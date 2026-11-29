@@ -76,7 +76,7 @@ La tabla siguiente resume la tabla 17 de Mietton et al. [@Mietton1994]. Indica q
 |:---|:---|:---|:---|:---|:---|
 | Leche | Más materia grasa | ++ | | | Aumentan la MG y la HFD del queso |
 | Leche | Leches ricas en proteína | | ++ | | Aumenta el poder tampón |
-| Leche | Aporte de proteína por UF, caseinato o retenido en polvo | | | ++ | Riesgo de bloqueo del desuerado final y de postacidificación |
+| Leche | Aporte de proteína por UF, caseinato o retentado en polvo | | | ++ | Riesgo de bloqueo del desuerado final y de postacidificación |
 | Leche | Leches pobres o albuminosas | ++ | | | Desuerado más lento, menor poder tampón |
 | Leche | Aporte de leche en polvo, caseinato de Na o proteínas séricas | +++ | | | Desuerado más lento, menor poder tampón |
 | Leche | Más calcio | | | ++ | Acción sobre el poder tampón |
@@ -104,6 +104,10 @@ La tabla siguiente resume la tabla 17 de Mietton et al. [@Mietton1994]. Indica q
 | Molde | Más prensado | | | + | |
 
 *Fuente: Mietton et al. [@Mietton1994], tabla 17 (Mietton, 1991). Transcripción condensada.*
+
+Hill y Ferrer [@HillFerrer2021, fig. 1.2] resumen en un cuadro análogo (@fig-hill-parametros) el efecto de dieciséis variables de proceso sobre el pH al desuerado, el pH mínimo, el calcio retenido, la sinéresis, la HFD y el cuajo retenido en el queso. En los factores comunes (tratamiento térmico de la leche, dosis de coagulante, temperatura de cuajado, tamaño del grano y cocción) sus tendencias coinciden con las de la tabla anterior. La excepción es el cloruro cálcico: ambos coinciden en que aumenta el calcio retenido, pero Hill y Ferrer le atribuyen una ligera disminución de la sinéresis y un aumento de la HFD, mientras que Mietton lo sitúa entre los factores que refuerzan el carácter enzimático.
+
+![Efecto de distintas condiciones de proceso, con los demás factores constantes, sobre el pH al desuerado, el pH mínimo durante los primeros días de maduración, el calcio retenido, la velocidad de sinéresis, la HFD (*MNFS*) y la actividad del cuajo retenida en el queso. Las líneas indican el sentido de la variación al aumentar la variable de la fila. UE: efecto desconocido, probablemente pequeño; NE: sin efecto; NA: no aplicable. (1) Tiempo entre la siembra y el cuajo; (2) tiempo total entre el corte y el desuerado; (3) tiempo entre el desuerado y el salado, en quesos salados en masa. Reproducida sin modificaciones de Hill y Ferrer [@HillFerrer2021, fig. 1.2], adaptada de Hill (2007); licencia CC BY-NC-ND 4.0.](imagenes/005/hill_fig1-2_parametros.png){#fig-hill-parametros width=85%}
 
 La misma lógica explica las diferencias entre especies. Los quesos de leche de cabra, pobre en caseína, tienen normalmente un carácter láctico muy marcado; para obtener una cuajada mixta hay que desuerar con más intensidad mecánica y térmica que con leche de vaca. Al contrario, la leche de vaca enriquecida en proteína por ultrafiltración y las leches de búfala y de oveja, ricas en caseína, dan quesos de carácter enzimático más marcado. Para obtener con ellas productos semejantes a los de leche de vaca hay que reforzar el carácter láctico: bajar la temperatura o el pH de cuajado, alargar el endurecimiento del gel, cortarlo en trozos más grandes o limitar la agitación [@Mietton1994].
 
@@ -201,7 +205,7 @@ Según Mietton et al. [@Mietton1994], las condiciones de coagulación y de desue
 
 ### El agua
 
-La grasa prácticamente no fija agua, de modo que el grado de desuerado no debe medirse con el agua referida al extracto seco total, que incluye la grasa, sino con el agua referida al **extracto seco desgrasado** (magro). Se expresa como **H₂O/ESD** (g de agua por g de ESD) o como humedad del queso desgrasado o magro, **HQD**. En este texto se usará la sigla francesa **HFD** (*humidité du fromage dégraissé*), por costumbre y porque es la que se emplea en la bibliografía.
+La grasa prácticamente no fija agua, de modo que el grado de desuerado no debe medirse con el agua referida al extracto seco total, que incluye la grasa, sino con el agua referida al **extracto seco desgrasado** (magro). Se expresa como **H₂O/ESD** (g de agua por g de ESD) o como humedad del queso desgrasado o magro, **HQD**. En este texto se usará la sigla francesa **HFD** (*humidité du fromage dégraissé*), por costumbre y porque es la que se emplea en la bibliografía; en la bibliografía en inglés es la **MNFS** (*moisture in the non-fat substance*).
 
 La consecuencia práctica es que, **a igual EST, un queso más graso está más húmedo** y, como la grasa frena la sinéresis, puede estar también más desmineralizado. El ejemplo de Mietton et al. [@Mietton1994], con un Camembert de referencia (n.º 2):
 
@@ -243,6 +247,10 @@ Tres quesos tipo ilustran la relación entre la composición al desmoldeo y la m
 *Fuente: Mietton et al. [@Mietton1994], tabla 19.*
 
 El Comté madura a mayor temperatura y desmoldea a un pH más alto que los otros dos, condiciones en principio más favorables a la actividad microbiana y enzimática. Sin embargo, su pH evoluciona más despacio, por su menor HFD. Además, alcanza el mismo nivel de proteólisis que los otros quesos (NS/NT = 25 %) a un pH mucho más bajo, porque está más tamponado al estar más mineralizado [@Mietton1994, figura 27].
+
+Hill y Ferrer [@HillFerrer2021, cap. 15] expresan la misma idea con el calcio referido al extracto seco magro. En los quesos de tipo suizo, desuerados a pH 6,3–6,5, hay unos 750 mmol de Ca por kilogramo de extracto seco magro y la micela de caseína se conserva casi intacta; en el Feta, con unos 400 mmol/kg, las micelas están muy desintegradas. Su clasificación por familias da intervalos coherentes con el mapa: 400–600 mmol/kg en las pastas blandas ácidas, 500–700 en las pastas prensadas lavadas y 600–800 en las pastas duras cocidas [@HillFerrer2021, tabla 3.1]. De ahí una consecuencia práctica que resume bien la lógica de las trayectorias: la estructura básica del queso queda fijada cuando la cuajada sale del suero. De una misma cuajada ácida y desmineralizada pueden salir un Feta o una pasta blanda enmohecida, pero de una cuajada de Emmental no puede salir un queso de otra familia [@HillFerrer2021, cap. 15].
+
+Los valores de HFD que dan para cada tipo de queso confirman los de Mietton: 71,8 % en el Camembert, 70,1 % en el Brie, 59,7 % en el Gouda y 54,8 % en el Emmental [@HillFerrer2021, tabla 11.1].
 
 ## Las dos escalas horizontales
 

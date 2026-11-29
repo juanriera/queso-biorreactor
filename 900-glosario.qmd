@@ -38,7 +38,7 @@
 
 **H₂O/ESD**: agua del queso referida a su extracto seco desgrasado, en g/g; mide el grado de desuerado.
 
-**HFD**: humedad del queso desgrasado o magro (HQD); se usa la sigla francesa, de *humidité du fromage dégraissé*: (100 − EST)/(100 − MG) × 100.
+**HFD**: humedad del queso desgrasado o magro (HQD); se usa la sigla francesa, de *humidité du fromage dégraissé*; en inglés, MNFS (*moisture in the non-fat substance*): (100 − EST)/(100 − MG) × 100.
 
 **$K$**: en los modelos de acidificación, pH final o asíntota inferior de la curva.
 
@@ -64,13 +64,22 @@
 
 **Pago por calidad**: sistema de pago de la leche según su composición y su calidad higiénico-sanitaria.
 
+**Permeado**: fracción que atraviesa una membrana; en la ultrafiltración del suero contiene la lactosa, las sales y el nitrógeno no proteico.
+
 **pH isoeléctrico**: pH al que la carga neta de las caseínas es nula (≈ 4,6).
 
 **Rendimiento quesero**: eficiencia de la transformación de la leche en queso; se mide con la recuperación de grasa y el coeficiente ESM/MP.
 
+**Retentado**: fracción que retiene una membrana; en la ultrafiltración del suero concentra la proteína y la grasa.
+
 **Sinéresis**: contracción espontánea del gel con expulsión de suero.
+
+**Suero dulce / suero ácido**: suero de quesos de coagulación enzimática (pH 5,9–6,6) o de quesos frescos de coagulación láctica (pH en torno a 5), más rico en calcio y ácido láctico.
 
 **$t_i$**: en los modelos de acidificación, tiempo de máxima velocidad de descenso del pH.
 
 **$V_{max}$**: velocidad máxima de acidificación, en unidades de pH por hora.
 
+**WPC**: concentrado de proteínas séricas, con un 35–80 % de proteína sobre extracto seco, obtenido por ultrafiltración del suero.
+
+**WPI**: aislado de proteínas séricas, con más del 90 % de proteína sobre extracto seco.

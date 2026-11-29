@@ -18,36 +18,119 @@ format:
     include-in-header:
       text: |
         #show table.cell: set par(justify: false)
+        #set table(column-gutter: 0.6em)
 bibliography: referencias.bib
 csl: estilos/vancouver-superscript.csl
 ---
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include index.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 010-biorreactor.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 020-leche.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 030-biocatalizadores.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 040-coagulacion.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 050-mietton.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 060-desuerado.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 070-acidificacion.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 080-salado.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 090-maduracion.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
+{{< include 095-suero.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 100-equipos.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 110-economia.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 900-glosario.qmd >}}
 
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 910-cuestiones.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
 
 {{< include 920-referencias.qmd >}}

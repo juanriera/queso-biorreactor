@@ -126,6 +126,19 @@ En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades
 
 La producción de ácido está ligada al crecimiento y al mantenimiento celular, como describe la ecuación de Luedeking–Piret (capítulo [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores)). Mietton et al. [@Mietton1994] señalan que, con dosis de siembra muy altas, el término de mantenimiento domina desde el principio y la curva deja de ser sigmoide para hacerse casi lineal; en el intervalo de dosis habitual en quesería, la forma de la curva se conserva y solo se desplaza en el tiempo.
 
+### Perfiles de pH de algunas tecnologías
+
+La @tbl-perfiles-ph recoge perfiles típicos de pH a lo largo de la fabricación de cuatro quesos, todos a partir de leche a pH 6,60 en el momento de la siembra. El Emmental y el Gouda, desuerados a pH alto, llegan al desmoldeo hacia pH 5,3–5,4; el Feta, con un corte más tardío y una acidificación más intensa, desmoldea a pH 4,6, y el Cottage, de coagulación ácida, se corta ya a pH 4,8. El Emmental tarda unas 16 horas en acercarse a pH 5,3: la acidificación lenta al principio, con poco fermento, conserva el calcio que necesita una pasta elástica capaz de formar ojos.
+
+| Queso | Cuajo (min) | Corte (min) | pH corte | Desuerado (min) | pH desuerado | Desmoldeo (h) | pH desmoldeo | pH mín. (1 sem.) |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Emmental | 15 | 45 | 6,55 | 150 | 6,35 | 16 | 5,30 | 5,20 |
+| Gouda | 60 | 90 | 6,45 | 180 | 6,35 | 8 | 5,40 | 5,20 |
+| Feta | 60 | 120 | 6,30 | 140 | 6,25 | 24 | 4,60 | 4,50 |
+| Cottage | 120 | 300–360 | 4,80 | 420–540 | 5,2 | — | — | — |
+
+: Perfiles de pH frente al tiempo, contado desde la siembra. En el Gouda, el desuerado es el primer desuerado, al que sigue el lavado; en el Cottage, el cuajo se añade en pequeña cantidad y el coagulante principal es el ácido láctico. Fuente: Hill y Ferrer [@HillFerrer2021, tabla 15.1]. {#tbl-perfiles-ph}
+
 ## Acidificación, desmineralización y textura
 
 La relación entre la acidificación y el contenido mineral del queso tiene dos componentes:
@@ -157,7 +170,7 @@ Riera [@Riera2026curvas] propone varias aplicaciones prácticas:
 
 - **Acidificación demasiado lenta.** La cuajada permanece mucho tiempo a pH alto, favorable al crecimiento de microorganismos indeseables. Es un riesgo para la seguridad y la calidad.
 - **Acidificación excesiva.** Cuajadas demasiado ácidas y desmineralizadas, quebradizas, con sabores ácidos o amargos.
-- **Acidificación detenida.** Por bacteriófagos o por inhibidores en la leche. Compromete el lote.
+- **Acidificación detenida.** Por bacteriófagos o por inhibidores en la leche. Compromete el lote. La forma de la curva orienta el diagnóstico: con fagos la acidificación arranca con normalidad y se frena o se detiene más tarde; con antibióticos es lenta o nula desde el principio [@HillFerrer2021, cap. 12].
 
 ::: {.callout-tip}
 ## Resumen

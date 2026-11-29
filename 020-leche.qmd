@@ -78,7 +78,7 @@ Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a 
 
 ## La grasa
 
-La grasa está emulsionada en **glóbulos** de unos pocos micrómetros, rodeados de una membrana. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
+La grasa está emulsionada en **glóbulos** de 1 a 15 µm [@HillFerrer2021, cap. 10], rodeados de una membrana. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
 
 La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
 
@@ -109,6 +109,7 @@ Además de la composición, influyen:
 | Pasteurización (72 °C, 15 s, o equivalente) | Higiene | Destruye patógenos y gran parte de la flora; desnaturaliza poca proteína sérica si es moderada |
 | Termización (tratamiento más suave) | Reducir la flora psicrótrofa antes del almacenamiento | Efecto moderado sobre la flora |
 | Adición de cloruro cálcico | Compensar el calcio perdido por refrigeración o tratamiento térmico | Mejora la coagulación y la firmeza del gel |
+| Bactofugación | Eliminar esporas por centrifugación a alta velocidad | Retira en torno al 95 % de las esporas (frente al 99 % de la microfiltración); el bactofugado, un 1–2 % de los sólidos de la leche, se esteriliza y se reincorpora [@HillFerrer2021, cap. 10] |
 | Microfiltración | Eliminar bacterias y esporas sin calentar | Alternativa o complemento a la pasteurización |
 | Ultrafiltración | Concentrar proteína y grasa antes de la coagulación | Aumenta el rendimiento, retiene proteína sérica, modifica la tecnología |
 
@@ -116,7 +117,7 @@ La @fig-tratamiento muestra una línea industrial de tratamiento de la leche que
 
 ![Tratamiento de la leche con microfiltración de doble circuito y esterilización del concentrado de bacterias junto con la nata para la estandarización: (1) depósito tampón; (2) pasteurizador; (3) separadora centrífuga; (4) estandarización automática; (5) planta de esterilización; (6) módulo de microfiltración. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.6 [@TetraPak2025].](imagenes/002/tp16-06_tratamiento_leche.jpg){#fig-tratamiento}
 
-La **ultrafiltración** merece una mención aparte. Al concentrar la leche antes de cuajarla, se reduce o se elimina el desuerado posterior y se retienen las proteínas séricas. Ha dado lugar a tecnologías específicas, sobre todo para quesos frescos y de pasta blanda. Como consecuencia, los quesos elaborados así están más mineralizados, lo que puede modificar su textura. Para reducir ese efecto, en la fabricación de prequesos líquidos por ultrafiltración se sala el retenido: el intercambio entre sodio y calcio disminuye el efecto tampón del calcio. Pero el salado hay que limitarlo, porque puede inhibir los fermentos y provocar defectos sensoriales. Mietton et al. [@Mietton1994] citan como solución un salado en dos tiempos: un 1 % antes de la premaduración del retenido y el resto justo antes del cuajado. Por encima del 2 % de sal hacen falta cepas seleccionadas para que la acidificación continúe.
+La **ultrafiltración** merece una mención aparte. Al concentrar la leche antes de cuajarla, se reduce o se elimina el desuerado posterior y se retienen las proteínas séricas. Ha dado lugar a tecnologías específicas, sobre todo para quesos frescos y de pasta blanda. Como consecuencia, los quesos elaborados así están más mineralizados, lo que puede modificar su textura. Para reducir ese efecto, en la fabricación de prequesos líquidos por ultrafiltración se sala el retentado: el intercambio entre sodio y calcio disminuye el efecto tampón del calcio. Pero el salado hay que limitarlo, porque puede inhibir los fermentos y provocar defectos sensoriales. Mietton et al. [@Mietton1994] citan como solución un salado en dos tiempos: un 1 % antes de la premaduración del retentado y el resto justo antes del cuajado. Por encima del 2 % de sal hacen falta cepas seleccionadas para que la acidificación continúe.
 
 ::: {.callout-tip}
 ## Resumen

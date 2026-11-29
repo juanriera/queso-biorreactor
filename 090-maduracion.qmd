@@ -66,6 +66,8 @@ La proteólisis es la transformación más importante de la maduración en la ma
 2. **Proteólisis secundaria.** Las peptidasas de las bacterias lácticas (fermentos y NSLAB) degradan los péptidos grandes a péptidos pequeños y aminoácidos libres.
 3. **Catabolismo de los aminoácidos.** Los aminoácidos se transforman en compuestos aromáticos: aldehídos, alcoholes, ácidos, compuestos azufrados y amoníaco.
 
+La cantidad de cada enzima que queda en la cuajada no es fija: depende sobre todo del **pH al desuerado** y de la **cocción** [@HillFerrer2021, caps. 14 y 15]. La plasmina, que prefiere pH neutro o ligeramente alcalino y es más soluble a pH bajo, queda más retenida en los quesos que se desueran a pH alto, como el Emmental, y su actividad aumenta con la cocción a temperatura alta. El coagulante sigue la tendencia contraria: es más soluble a pH alto, de modo que queda más retenido en los quesos que se cortan y desueran a pH bajo, y la cocción a 52–55 °C lo inactiva en gran parte. Por eso en las pastas cocidas predomina la acción de la plasmina, y en las pastas blandas y en las prensadas no cocidas, la del coagulante. Es un ejemplo claro de cómo la tecnología de la cuba fija la dotación de biocatalizadores con la que el queso empieza a madurar.
+
 La proteólisis explica el cambio de textura (de elástica a fundente o friable) y buena parte del sabor. Un desequilibrio, por ejemplo una acumulación de péptidos hidrófobos, produce amargor.
 
 ## Lipólisis
@@ -90,7 +92,7 @@ La @fig-azul resume una tecnología industrial de queso azul. No debe tomarse co
 | Variable | Efecto |
 |:---|:---|
 | **Temperatura** | Controla la velocidad de todas las reacciones y el crecimiento microbiano |
-| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con corteza, más del 90 % en pastas blandas enmohecidas y azules |
+| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14] |
 | **Ventilación y atmósfera** | Aporta oxígeno a la flora de superficie y elimina CO₂ y amoníaco |
 | **Tiempo** | Desde días (pastas blandas) hasta meses o años (pastas prensadas cocidas) |
 | **Manipulación** | Volteos, cepillados, lavados de la corteza, pinchado |

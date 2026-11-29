@@ -28,8 +28,10 @@ Los fermentos lácticos son cultivos de bacterias que transforman la lactosa en 
 
 | Tipo | Géneros y especies representativos | Temperatura óptima (°C) | Uso |
 |:---|:---|---:|:---|
-| **Mesófilos** | *Lactococcus lactis* (subespecies *lactis* y *cremoris*), *Leuconostoc* | 25–30 | Quesos frescos, pastas blandas, pastas prensadas no cocidas |
-| **Termófilos** | *Streptococcus thermophilus*, *Lactobacillus delbrueckii*, *Lactobacillus helveticus* | 40–45 | Pastas prensadas cocidas, pasta hilada, yogur |
+| **Mesófilos** | *Lactococcus lactis* (subespecies *lactis* y *cremoris*), *Leuconostoc* | 30–35 | Quesos frescos, pastas blandas, pastas prensadas no cocidas |
+| **Termófilos** | *Streptococcus thermophilus*, *Lactobacillus delbrueckii*, *Lactobacillus helveticus* | 39–50 | Pastas prensadas cocidas, pasta hilada, yogur |
+
+*Fuente de las temperaturas: Hill y Ferrer [@HillFerrer2021, cap. 12]. Los mesófilos apenas acidifican por debajo de 20 °C y se inhiben por encima de 39 °C; los termófilos resisten 55 °C o más. En los fermentos termófilos mixtos, los cocos (*S. thermophilus*, óptimo hacia 46 °C) y los bacilos (óptimo hacia 39 °C) crecen en protocooperación: los bacilos liberan aminoácidos y péptidos que estimulan a los cocos, y estos producen ácido fórmico, que necesitan los bacilos.*
 
 Según su metabolismo, son:
 

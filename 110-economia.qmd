@@ -33,6 +33,12 @@ Aun así, los litros por kilo siguen siendo una medida insuficiente:
 
 El rendimiento debe medirse con parámetros que no dependan de la humedad del queso: **la parte de la grasa y de la proteína de la leche que queda en el queso**. Por eso no se recomiendan los kilos de queso por 100 kg de leche, ni su inverso, los litros por kilo, como indicador del rendimiento [@Riera2026gestion].
 
+El efecto de la humedad es grande. En un queso de pasta firme con un 35 % de humedad, un punto más de humedad aumenta el rendimiento en torno al 1,8 %, porque además del agua se retienen los sólidos disueltos en ella [@HillFerrer2021, cap. 17]. Cuando se quieren comparar en kilos fabricaciones con humedades distintas, la bibliografía usa el **rendimiento ajustado a una humedad de referencia** [@HillFerrer2021, cap. 18]:
+
+$$ Y_{aj} = Y \cdot \frac{100 - H_{real}}{100 - H_{ref}} $$
+
+donde $Y$ es el rendimiento real (kg de queso por 100 kg de leche) y $H$ la humedad del queso (%). El ajuste corrige el efecto del agua, pero no el de la composición del extracto seco, de modo que tampoco sustituye a la recuperación de grasa y al coeficiente ESM/MP.
+
 ## La construcción del precio de la leche {#sec-precio-leche}
 
 ### El pago por calidad
@@ -341,6 +347,8 @@ Calculada así, la interacción es un término pequeño (producto de dos desviac
 - Un problema de **recuperación** apunta a causas tecnológicas en la cuba (temperatura de cuajado, firmeza al corte, tamaño del grano, agitación, curva de acidificación). Un problema de **extracto seco** puede tener además causas en el moldeo, el prensado, el salado o la maduración.
 
 Aquí enlaza el análisis económico con el capítulo [El mapa tecnológico de Mietton](#sec-mietton): una desviación del extracto seco al desmoldeo es una desviación de la trayectoria tecnológica, y su corrección pasa por ajustar la relación entre la acidificación y el desuerado. Y enlaza también con el capítulo [La coagulación](#sec-coagulacion): la firmeza del gel al corte condiciona la formación de finos y, con ella, la recuperación de grasa y proteína.
+
+La regularidad tiene también un valor económico directo. Si la humedad varía mucho de una cuba a otra, el quesero tiene que fijar un objetivo de humedad más bajo para que las cubas más húmedas no superen el límite legal o la especificación del producto, y pierde rendimiento en todas las demás. En el ejemplo que recogen Hill y Ferrer [@HillFerrer2021, cap. 20], a partir de Lacroix et al. (1991), una fábrica con una desviación típica de 0,55 puntos de humedad trabajaba en el objetivo, mientras que otra con 0,96 puntos se quedaba 1,8 puntos por debajo. Reducir la variabilidad permite subir el objetivo sin riesgo, y eso se traduce en rendimiento.
 
 ## Rendimientos y coeficientes de recuperación en la bibliografía {#sec-rendimientos-biblio}
 

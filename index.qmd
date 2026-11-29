@@ -1,18 +1,8 @@
 # Presentación {.unnumbered}
 
-Este texto acompaña a cinco sesiones presenciales de una hora sobre tecnología quesera en el Máster en Biotecnología, pero no se limita a lo que se expone en clase. Está pensado para que el contenido quede cerrado: cada capítulo puede leerse de forma independiente, y los conceptos que se introducen en uno se retoman en los siguientes.
+Este texto acompaña a cinco sesiones presenciales de una hora sobre tecnología quesera, pero no se limita a lo que se expone en clase. Está pensado para que el contenido quede cerrado: cada capítulo puede leerse de forma independiente, y los conceptos que se introducen en uno se retoman en los siguientes.
 
 Se da por supuesto que el lector maneja balances de materia, cinética química y enzimática, fenómenos de transporte y control de procesos. Lo que se presenta aquí es cómo se aplican esas herramientas a un sistema concreto: la transformación de la leche en queso.
-
-| Sesión | Capítulos |
-|:---|:---|
-| 1. El biorreactor y su sustrato | [El queso como biorreactor](#sec-biorreactor); [La leche: el sustrato](#sec-leche); [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores) |
-| 2. El mapa tecnológico: coagulación, acidificación y desuerado | [La coagulación](#sec-coagulacion); [El mapa tecnológico de Mietton](#sec-mietton); [El desuerado](#sec-desuerado); [La acidificación](#sec-acidificacion) |
-| 3. Salado y maduración | [El salado](#sec-salado); [La maduración](#sec-maduracion) |
-| 4. Equipos y líneas de proceso | [Equipos y líneas de proceso](#sec-equipos) |
-| 5. Economía del proceso | [Economía del proceso: precio, balance y rendimiento](#sec-economia) |
-
-: Distribución de los capítulos por sesión. {#tbl-sesiones}
 
 Los valores numéricos que aparecen son **órdenes de magnitud o intervalos típicos** de la bibliografía de referencia. Cada tecnología concreta, cada leche y cada instalación tienen sus propios valores.
 
