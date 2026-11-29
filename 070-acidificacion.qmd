@@ -68,7 +68,7 @@ Según el mismo trabajo, $\nu$ es una **característica intrínseca de la cepa**
 
 $$ \mathrm{pH}(t) = K + \frac{A - K}{1 + \exp\bigl(r\,(F(t) - t_0)\bigr)} $$
 
-donde $F(t)$ es un «tiempo fisiológico» que incorpora una fase de latencia mediante un parámetro $h_0$ [@Baranyi1994]. Con $h_0 = 0$, $F(t) = t$ y el modelo se reduce al logístico. La $V_{max}$ es la misma que en el modelo logístico y no depende de $h_0$.
+donde $F(t)$ es un «tiempo fisiológico» que incorpora una fase de latencia mediante un parámetro adimensional $h_0$ [@Baranyi1994], relacionado con la duración de la latencia, $\lambda$ (en horas), que usan otros autores. En la formulación original del modelo, para el crecimiento bacteriano, $\lambda = h_0/\mu_{max}$, donde $\mu_{max}$ es la velocidad específica máxima de crecimiento. Con $h_0 = 0$, $F(t) = t$ y el modelo se reduce al logístico. La $V_{max}$ es la misma que en el modelo logístico y no depende de $h_0$.
 
 El modelo exige muchos puntos en la fase de latencia, precisamente donde los cambios de pH son pequeños (±0,01–0,02) y pueden quedar por debajo del error de un pHmetro de producción. Con datos escasos puede no converger.
 

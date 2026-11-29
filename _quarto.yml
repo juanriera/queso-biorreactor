@@ -1,6 +1,6 @@
 project:
   type: book
-  output-dir: _book
+  output-dir: docs
 
 book:
   title: "El queso como biorreactor"
@@ -8,6 +8,11 @@ book:
   author: "Juan Riera"
   date: 2026-11-29
   date-format: short
+  sidebar:
+    tools:
+      - icon: file-pdf
+        href: queso-biorreactor.pdf
+        text: "Descargar en PDF"
   chapters:
     - index.qmd
     - part: "Sesión 1. El biorreactor y su sustrato"

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" font-family="DejaVu Sans, Arial, sans-serif" fill="#222">
+<defs><linearGradient id="pasta" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d488"/><stop offset="0.55" stop-color="#f8eccb"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="cuna" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#888"/><stop offset="1" stop-color="#eee"/></linearGradient><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><pattern id="moho" width="14" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#ffffff"/><circle cx="3" cy="4" r="1.6" fill="#d9d9d9"/><circle cx="10" cy="7" r="1.3" fill="#d0d0d0"/></pattern><linearGradient id="cuna2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eee"/><stop offset="1" stop-color="#888"/></linearGradient></defs>
+<rect width="1000" height="600" fill="white"/>
+<g id="queso"><rect x="180" y="170" width="560" height="250" fill="url(#pasta)" stroke="#bfa060" stroke-width="1"/><rect x="180" y="154" width="560" height="16" fill="url(#moho)" stroke="#999" stroke-width="1.2"/><line x1="180" y1="420" x2="740" y2="420" stroke="#bfa060" stroke-width="1" stroke-dasharray="6 4"/></g>
+<text x="748" y="167" font-size="12" fill="#555">superficie</text>
+<text x="748" y="424" font-size="12" fill="#555">centro</text>
+<text x="500.0" y="360" font-size="13" text-anchor="middle" fill="#8a7a50">pasta blanda y untuosa bajo la corteza;</text>
+<text x="500.0" y="380" font-size="13" text-anchor="middle" fill="#8a7a50">corazón todavía firme y ácido</text>
+<rect x="330" y="40" width="300" height="46" fill="white" stroke="#222" stroke-width="1.3"/>
+<text x="480.0" y="62" font-size="13.5" text-anchor="middle">Crecimiento de <tspan font-style="italic">Penicillium camemberti</tspan></text>
+<text x="480.0" y="80" font-size="13.5" text-anchor="middle">en la superficie</text>
+<line x1="480" y1="86" x2="480" y2="150" stroke="#222" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="10" y="150" width="155" height="82" fill="white" stroke="#222" stroke-width="1.3"/>
+<text x="87.5" y="172" font-size="13.5" text-anchor="middle">El lactato se</text>
+<text x="87.5" y="190" font-size="13.5" text-anchor="middle">metaboliza en la</text>
+<text x="87.5" y="208" font-size="13.5" text-anchor="middle">superficie; precipita</text>
+<text x="87.5" y="226" font-size="13.5" text-anchor="middle">Ca₃(PO₄)₂</text>
+<rect x="10" y="300" width="155" height="82" fill="white" stroke="#222" stroke-width="1.3"/>
+<text x="87.5" y="322" font-size="13.5" text-anchor="middle">Migración de Ca²⁺,</text>
+<text x="87.5" y="340" font-size="13.5" text-anchor="middle">PO₄³⁻ y lactato</text>
+<text x="87.5" y="358" font-size="13.5" text-anchor="middle">solubles hacia</text>
+<text x="87.5" y="376" font-size="13.5" text-anchor="middle">la superficie</text>
+<line x1="250" y1="390" x2="250" y2="200" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<polygon points="215,390 235,390 235,200" fill="url(#cuna2)" stroke="#666" stroke-width="0.8"/>
+<rect x="310" y="190" width="70" height="26" fill="white" stroke="#222"/><text x="345" y="208" font-size="13" text-anchor="middle">pH alto</text>
+<rect x="310" y="280" width="70" height="26" fill="white" stroke="#222"/><text x="345" y="298" font-size="13" text-anchor="middle">pH bajo</text>
+<line x1="300" y1="296" x2="300" y2="200" stroke="#222" stroke-width="2" marker-end="url(#ar)"/><text x="292" y="250" font-size="12" text-anchor="end">pH</text>
+<path d="M520,180 L560,180 L560,250 L578,250 L540,295 L502,250 L520,250 Z" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="600" y="210" font-size="13">La pasta se</text><text x="600" y="228" font-size="13">ablanda desde la</text><text x="600" y="246" font-size="13">superficie hacia</text><text x="600" y="264" font-size="13">el centro</text>
+<rect x="790" y="190" width="200" height="82" fill="white" stroke="#222" stroke-width="1.3"/>
+<text x="890.0" y="212" font-size="13.5" text-anchor="middle">El amoníaco producido</text>
+<text x="890.0" y="230" font-size="13.5" text-anchor="middle">en la superficie por</text>
+<text x="890.0" y="248" font-size="13.5" text-anchor="middle">la proteólisis difunde</text>
+<text x="890.0" y="266" font-size="13.5" text-anchor="middle">hacia el interior</text>
+<line x1="770" y1="200" x2="770" y2="390" stroke="#222" stroke-width="3" marker-end="url(#ar)"/>
+<polygon points="735,200 755,200 735,390" fill="url(#cuna)" stroke="#666" stroke-width="0.8"/>
+<polygon points="120,550 140,550 120,490" fill="url(#cuna)" stroke="#666" stroke-width="0.8"/><text x="150" y="525" font-size="13">gradiente de concentración</text>
+<line x1="420" y1="550" x2="420" y2="490" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+<text x="432" y="525" font-size="13">sentido de la migración</text>
+<rect x="640" y="505" width="40" height="22" fill="url(#moho)" stroke="#999"/><text x="690" y="521" font-size="13">corteza con moho</text>
+</svg>

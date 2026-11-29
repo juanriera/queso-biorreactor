@@ -1,8 +1,7 @@
 # Salidas de Quarto
-/_book/
 /.quarto/
 *_files/
-/_documentos
+/_documentos/
 documento-typst.typ
 
 # R y RStudio
@@ -19,3 +18,5 @@ documento-typst.typ
 .DS_Store
 Thumbs.db
 desktop.ini
+
+**/*.quarto_ipynb

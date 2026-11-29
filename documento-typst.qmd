@@ -6,6 +6,7 @@ date: 2026-11-29
 lang: es
 format:
   typst:
+    output-file: queso-biorreactor.pdf
     papersize: a4
     margin:
       x: 2.5cm
