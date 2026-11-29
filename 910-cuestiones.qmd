@@ -1,0 +1,20 @@
+# Cuestiones de repaso {#sec-cuestiones}
+
+1. Explica por qué el cuajo y la acidificación desestabilizan la micela de caseína por mecanismos distintos. ¿Qué componente de la micela «ataca» cada uno?
+2. Una leche refrigerada durante 48 horas coagula peor que una leche recién ordeñada. Propón una explicación y una medida correctora.
+3. Calcula la pendiente media dpH/dESD durante el desuerado en molde para las trayectorias 2, 4 y 7 del mapa de Mietton. ¿Qué proceso limita en cada caso?
+4. Si en la trayectoria 4 se duplicara la velocidad de acidificación sin cambiar el desuerado, ¿cómo se desplazaría el desmoldeo en el mapa? ¿Qué efecto tendría sobre la Ca/ESD y sobre la textura?
+5. Un queso da en el análisis EST = 60 %, MG = 30 % y Ca = 0,85 %. Calcula su HFD y su Ca/ESD, sitúalo en el mapa de Mietton y razona a qué familia tecnológica se aproxima.
+6. ¿Por qué un queso que se acidifica después del desmoldeo hasta un pH bajo puede seguir estando muy mineralizado?
+7. Un queso de 10 cm de espesor necesita 48 horas en salmuera. Estima el tiempo necesario para uno de 15 cm de la misma composición y explica las hipótesis.
+8. Explica por qué la superficie de un Camembert madura antes que el centro.
+9. Explica por qué una fabricación puede tener un litraje unitario mejor que el estándar y, al mismo tiempo, un coste de materia peor.
+10. Con un coste de leche puesta en fábrica de 0,60 €/L, una leche de 41 g/L de MG y 34 g/L de MP y un reparto 40/60, calcula el coste del kilogramo de grasa y de proteína. ¿Por qué la proteína resulta más cara aunque el reparto fuera del 50 %?
+11. En el estándar del capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia), recalcula el litraje unitario si el coeficiente ESM/MP bajara de 0,92 a 0,90. ¿Cuántos litros más por kilo de queso supone? Valóralo en euros por cada 1000 kg de queso.
+12. Una curva de acidificación ajustada con el modelo logístico da $A$ = 6,60, $K$ = 5,30 y $r$ = 0,60 h⁻¹. Calcula $V_{max}$. ¿Por qué no puede compararse directamente este $r$ con el obtenido con el modelo de Gompertz?
+13. Al sustituir un fermento por otro, ¿qué parámetro de la curva de acidificación consideras prioritario y por qué? ¿Cuáles pueden corregirse con el proceso y cuál no?
+14. Una quesería obtiene sistemáticamente una coeficiente ESM/MP un 2 % inferior a su estándar. Propón un plan para localizar las pérdidas, distinguiendo las del balance líquido y las de fabricación.
+15. Según la regla de Mietton, ¿qué efecto tendría sobre el carácter de la cuajada (láctico o enzimático) cortar el gel en trozos más grandes manteniendo la misma acidificación? ¿Y aumentar la temperatura de cuajado?
+16. Dos Camembert tienen el mismo EST (44 %), pero uno tiene un 40 % de G/ES y el otro un 50 %. Calcula la H₂O/ESD y la HFD de cada uno. ¿Cuál está más desuerado? ¿Qué EST debería tener el segundo para igualar el grado de desuerado del primero?
+17. Explica por qué en el Beaufort se acidifica bajo prensa solo con lactobacilos, mientras que en el Emmental se usan también estreptococos termófilos.
+18. ¿Por qué un queso tipo Gruyère no llega nunca al equilibrio de sal entre la superficie y el centro? Razónalo con la ley de Fick.

@@ -1,0 +1,154 @@
+# La coagulación {#sec-coagulacion}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Distinguir la coagulación enzimática, la ácida y la mixta, y las propiedades de cada gel.
+- Describir las fases de la coagulación enzimática y su cinética.
+- Conocer los factores que controlan la coagulación.
+- Entender el punto de corte como decisión de control y los métodos para medir la coagulación.
+:::
+
+## Tres modos de coagulación
+
+Según el agente que desestabiliza las micelas, se distinguen dos geles extremos, el gel de cuajo y el gel láctico, y toda una gama de geles mixtos. Sus propiedades son muy distintas [@Mietton1994, tabla 14]:
+
+| Propiedad | Gel láctico | Gel de cuajo |
+|:---|:---|:---|
+| Obtención | Acidificación lenta; gel a pH ≤ 5,0–5,2 | Coagulante en leche no ácida |
+| Tiempo de formación | 3–18 h | 10–30 min |
+| Estructura | Submicelas (pH 5,2–4,6) y caseínas (< 4,6) | Micelas en una estructura laxa |
+| Enlaces | Hidrófobos y electrostáticos | Hidrófobos, iónicos y quizá disulfuro |
+| Enlaces entre minerales y caseína | Muy débiles | Fuertes (los de la leche) |
+| Firmeza | Fuerte | Débil |
+| Friabilidad | Fuerte | Débil |
+| Elasticidad | Nula | Muy fuerte |
+| Plasticidad | Muy débil | Fuerte |
+| Permeabilidad | Muy elevada | Media |
+| Contractilidad | Muy débil | Muy fuerte, sobre todo a temperatura elevada |
+| Aptitud a tratamientos mecánicos | Débil | Fuerte |
+| Aptitud al secado | Fuerte | Débil |
+
+: Propiedades comparadas del gel láctico y del gel de cuajo. {#tbl-geles}
+
+La tabla corrige una idea extendida: el gel láctico no desuera mal por ser poco permeable, sino porque **apenas se contrae**. Es un gel rígido pero friable, sin elasticidad, que deja pasar el suero con facilidad pero no lo expulsa. El gel de cuajo, en cambio, es blando y elástico, pero muy contráctil: si se corta y se agita, expulsa el suero activamente. La «firmeza» de la tabla se refiere a la rigidez del gel formado, no a la firmeza al corte que se mide en la cuba (@sec-corte).
+
+::: {#fig-geles layout-ncol=2}
+
+![Gel láctico (cuajada ácida, desmineralizada): granuloso y friable, sin cohesión.](imagenes/004/foto_gel_lactico.jpg){#fig-gel-lactico}
+
+![Gel de cuajo en la prueba de corte: el gel se abre con una rotura limpia y deja ver suero claro.](imagenes/004/foto_prueba_corte.jpg){#fig-gel-cuajo}
+
+Aspecto del gel láctico y del gel de cuajo. Fuente de las fotografías: pendiente.
+:::
+
+En la práctica casi todos los quesos son de coagulación mixta, porque la acidificación empieza antes o durante la acción del cuajo. Lo que varía es el **peso relativo** de cada agente. Mietton et al. [@Mietton1994, tabla 15] distinguen cinco tipos de gel:
+
+| Gel | Coagulante (mL/100 L) | pH de cuajado | T (°C) | Tiempo de coagulación | pH al desuerado | Ejemplos |
+|:---|---:|---:|---:|:---|---:|:---|
+| Láctico puro | 0 | — | 20–43 | 3–18 h | Sin desuerado | Leches fermentadas |
+| Láctico dominante | 1–8 | 6,0–6,7 | 18–28 | 14–36 h | ≤ 4,6 | Pastas frescas, crottins |
+| Mixto | 16–30 | 6,15–6,45 | 28–38 | 20 min–2,5 h | 5,8–6,45 | Camembert, Brie, azules |
+| Cuajo dominante | 20–40 | 6,55–6,75 | 30–40 | 25–45 min | ≥ 6,50 | Pastas blandas estabilizadas, prensadas |
+| Cuajo puro | 40–50 | 6,7–6,8 | 40–45 | 10–15 min | Sin desuerado | Leches cuajadas aromatizadas |
+
+: Tipos de gel según el peso relativo de la acidificación y del cuajo (selección de columnas). {#tbl-tipos-gel}
+
+Incluso en los quesos frescos de cuajada láctica se añade una pequeña dosis de coagulante (1–2 mL de extracto por 100 L): forma primero un gel enzimático débil que después se desmineraliza por completo, y el resultado es un gel más firme y más fácil de desuerar que un gel láctico puro [@Mietton1994].
+
+## La coagulación enzimática
+
+### Acción de la quimosina sobre la micela {#sec-accion-quimosina}
+
+![Estructura de la κ-caseína bovina y su hidrólisis por la quimosina. Elaboración propia. Sitios de glicosilación según Pisano et al. [@Pisano1994].](imagenes/004/kappa_caseina.svg){#fig-kappa}
+
+La @fig-kappa muestra la molécula de κ-caseína y el enlace que rompe la quimosina; la @fig-quimosina, el efecto de esa hidrólisis sobre las micelas.
+
+![Representación esquemática de la coagulación enzimática de la leche: (a) micelas de caseína con la capa de κ-caseína intacta, atacadas por la quimosina; (b) micelas despojadas de κ-caseína, con el caseinomacropéptido liberado a la fase acuosa; (c) micelas de paracaseína en agregación. Adaptado de Fox et al. [@Fox2017, fig. 7.6a–c].](imagenes/004/quimosina_micelas.svg){#fig-quimosina}
+
+La coagulación enzimática se describe en dos fases que en la práctica se solapan [@Fox2017]:
+
+**Fase primaria: hidrólisis enzimática.** La estabilidad coloidal de la micela depende de la κ-caseína, situada sobre todo en su superficie. Su extremo C-terminal, el **caseinomacropéptido** (CMP), es hidrófilo y forma una capa pilosa que impide la aproximación de las micelas por repulsión estérica y electrostática (@fig-quimosina a). La quimosina hidroliza el enlace Phe105–Met106: la **para-κ-caseína** (residuos 1–105) queda unida a la micela y el CMP pasa a la fase acuosa, de donde se elimina con el suero (@fig-quimosina b). El potencial zeta de la micela pasa de unos −10/−20 mV a −5/−7 mV. La reacción sigue una cinética de Michaelis–Menten, con una constante de Michaelis muy baja para la κ-caseína (del orden de 0,001–0,005 mM): la enzima trabaja prácticamente saturada.
+
+**Fase secundaria: agregación y formación del gel.** Cuando la hidrólisis es casi completa, las micelas de paracaseína se agregan en presencia de Ca²⁺ (@fig-quimosina c) y forman una red que ocupa todo el volumen. La agregación necesita que se haya hidrolizado cerca del 97 % de la κ-caseína a pH 6,6, y alrededor del 80 % a pH 6,0. Esta fase es mucho más sensible a la temperatura que la primera (Q~10~ ≈ 16, frente a ≈ 2 de la fase enzimática) y no se produce por debajo de unos 18 °C. Después, el gel sigue reforzándose y, si se deja, empieza a contraerse por sí mismo [@Fox2017].
+
+La consecuencia práctica se aprecia cuando se miden a la vez la liberación de CMP y la viscosidad de la leche: hasta el 60 % del tiempo de coagulación visual las micelas siguen individualizadas aunque la reacción enzimática esté completa en un 85 %, y la viscosidad apenas cambia hasta que la hidrólisis está muy avanzada; entonces aumenta bruscamente [@Fox2017]. Durante la mayor parte del tiempo de coagulación, la leche no muestra ningún signo externo de lo que está ocurriendo.
+
+## Factores que controlan la coagulación enzimática {#sec-factores-coagulacion}
+
+| Factor | Efecto |
+|:---|:---|
+| **Dosis de coagulante** | El tiempo de coagulación es inversamente proporcional a la dosis (regla de Storch y Segelcke). Dosis práctica: la necesaria para coagular en 30–40 min, unos 200–220 mL de cuajo estándar por 1000 L |
+| **Temperatura** | Óptimo enzimático hacia 40–45 °C, pero se cuaja muy por debajo (≈ 31 °C) para favorecer a los fermentos mesófilos y porque el gel tiene mejor estructura a menor temperatura. Sin coagulación por debajo de ≈ 18 °C |
+| **pH** | Bajar el pH de 6,6 a 6,0 acelera mucho la coagulación y aumenta la firmeza, que es máxima hacia pH 5,9–6,0; por debajo, la solubilización del fosfato cálcico la reduce |
+| **Calcio** | La adición de CaCl₂ (≈ 0,2 g/L) acelera la coagulación y da un gel más firme; por encima de ≈ 1 g/L la firmeza disminuye |
+| **Proteína** | Por debajo de 2,5–3,0 % de proteína no se forma un gel útil en 40–60 min. La firmeza crece aproximadamente con el cuadrado de la concentración de proteína: pequeñas variaciones estacionales tienen efectos grandes |
+| **Tratamiento térmico** | Hasta ≈ 65 °C mejora la coagulación; por encima de 72 °C × 15 s la empeora. Con más del 15 % de proteína sérica desnaturalizada la leche no sirve para quesería |
+| **Frío** | Solubiliza fosfato cálcico y β-caseína; el efecto se revierte con la pasteurización o un calentamiento a la temperatura de cuajado |
+
+: Factores de la coagulación enzimática. Elaborada con datos de Fox et al. [@Fox2017, cap. 7]. {#tbl-factores-coagulacion}
+
+La @fig-factores resume de forma cualitativa el efecto de cada factor sobre el tiempo de toma, la velocidad de endurecimiento y la dureza del gel. Sigue a Mietton et al. [@Mietton1994], que sitúan en unos 10 °C la temperatura por debajo de la cual no hay coagulación; Fox et al. [@Fox2017] fijan en unos 18 °C el límite de la fase de agregación.
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+![Efecto de los principales factores sobre el tiempo de toma, la velocidad de endurecimiento y la dureza del gel en la coagulación enzimática de la leche. Elaboración propia a partir de Mietton et al. [@Mietton1994].](imagenes/004/factores_coagulacion.svg){#fig-factores height=21cm}
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+La proteína explica la mayor parte de la variación de la velocidad de endurecimiento y de la firmeza del gel entre leches (en torno al 60–65 %), y el calcio total, una parte menor [@Mietton1994]. Es el argumento técnico para estandarizar la proteína de la leche, que se retoma en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+
+## El punto de corte {#sec-corte}
+
+El momento de cortar el gel es una de las decisiones de control más importantes de la elaboración. En la mayoría de los quesos se deja, desde la coagulación visual hasta el corte, un tiempo aproximadamente igual al tiempo de coagulación [@Fox2017].
+
+- **Si se corta demasiado pronto**, el gel es demasiado blando: se rompe en partículas finas (menores de 1 mm) que se pierden con el suero y retiene mal la grasa.
+- **Si se corta demasiado tarde**, el gel es demasiado rígido: también se fragmenta al cortarlo, desuera peor y el queso puede quedar con una humedad distinta de la prevista.
+
+Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla.
+
+## Medida de la coagulación {#sec-medida-coagulacion}
+
+### El lactodinamógrafo {#sec-lactodinamografo}
+
+![Lactodinamógrafo (Lattodinamografo). (a) Principio de medida: mientras la leche es líquida el péndulo apenas se desplaza; cuando gelifica, el gel lo arrastra con la oscilación del bloque. (b) Trazados con el tiempo en el eje vertical, hacia abajo. En el trazado A se indican los parámetros: * adición del cuajo; *r*, tiempo de coagulación; *k*~20~, tiempo desde el inicio de la gelificación hasta una anchura del trazo de 20 mm; *a*~t~, anchura del trazo a un tiempo *t* desde la adición del cuajo (habitualmente *a*~30~), y anchura máxima, que corresponde a la firmeza máxima del gel. El trazado B corresponde a una leche de coagulación lenta. Esquema cualitativo, sin escala. Elaboración propia; parámetros según Fox et al. [@Fox2017].](imagenes/004/lactodinamografo.svg){#fig-lactodinamografo}
+
+El tiempo de coagulación por cuajo solo informa del instante en que aparecen los primeros flóculos. Los métodos dinámicos registran además cómo aumenta la firmeza del gel. El más extendido es el lactodinamógrafo (Lattodinamografo; Foss Italia): un bloque metálico calefactado con cavidades para las cubetas, un juego de péndulos y un transductor que mide el desplazamiento de cada péndulo [@Fox2017].
+
+Las muestras se atemperan en el bloque, habitualmente a 31 °C, se les añade el cuajo y se coloca un péndulo en forma de lazo en cada cubeta. El bloque oscila. Mientras la leche es fluida, el arrastre sobre el péndulo es pequeño y el trazo es una sola línea (@fig-lactodinamografo a). Cuando la leche coagula, el gel arrastra el péndulo en cada oscilación y el trazo se bifurca. Los brazos no se abren en línea recta: se separan primero despacio, después más deprisa y finalmente tienden a una anchura máxima, que refleja la firmeza máxima del gel (@fig-lactodinamografo b). Del trazado se obtienen tres parámetros:
+
+- ***r*** (min): tiempo de coagulación, desde la adición del cuajo hasta que el trazo empieza a bifurcarse.
+- ***k*~20~** (min): tiempo desde el inicio de la gelificación hasta que la anchura del trazo alcanza 20 mm. Su inverso mide la velocidad de endurecimiento.
+- ***a*~t~** (mm): firmeza a un tiempo *t* desde la adición del cuajo, habitualmente *a*~30~ o *a*~60~.
+
+Una leche con buena aptitud a la coagulación tiene un *r* corto, un *k*~20~ bajo y un *a*~30~ alto. Para una leche pasteurizada de mitad de lactación con un 3,3 % de proteína, cuajada con unas 16 RU/L de cuajo a pH 6,55 y 31 °C, los valores típicos son *r* = 5,5 min, *k*~20~ = 11 min y *a*~30~ = 48,5 mm [@Fox2017].
+
+Los parámetros del lactodinamógrafo no tienen un significado reológico preciso, a diferencia del módulo elástico *G*′ que se obtiene con un reómetro oscilatorio. Sin embargo, el método reproduce la gelificación en reposo de la cuba, no depende del juicio del operador y describe la evolución de la firmeza, no un único instante [@Fox2017].
+
+### Reometría y sensores en cuba
+
+La reometría oscilatoria de baja amplitud mide directamente el módulo elástico *G*′ del gel. De la curva de *G*′ frente al tiempo se obtienen parámetros objetivos: el tiempo de gelificación (cuando *G*′ alcanza un umbral, por ejemplo 0,2 Pa), la velocidad máxima de endurecimiento y el **tiempo de corte a una firmeza dada**, por ejemplo 40 Pa [@Fox2017]. Es la base para definir el punto de corte de forma objetiva.
+
+En planta se usan sensores instalados en la cuba: de hilo caliente, que detectan el aumento de viscosidad porque el hilo deja de disipar calor por convección, y ópticos, que miden la luz infrarroja dispersada por la grasa y las micelas, que aumenta al agregarse la paracaseína [@Fox2017]. La @fig-sensor muestra el tipo de registro que proporcionan.
+
+![Ejemplo de gráfica del proceso de coagulación registrada con un sensor óptico de reflectancia en la cuba, con el tiempo t~max~ y el momento de corte. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.9 [@TetraPak2025].](imagenes/004/tp16-09_coagulacion_sensor.png){#fig-sensor}
+
+## La coagulación ácida
+
+Cuando la leche se acidifica, normalmente por fermentación láctica [@Mietton1994]:
+
+1. el fosfato cálcico coloidal se solubiliza progresivamente y las micelas pierden su cohesión; la solubilización es total a pH 5,2 a 40 °C, 5,0 a 20 °C y 4,6 a 4 °C;
+2. hacia pH 5,0–5,2, según la temperatura, se desestabiliza la dispersión coloidal y las micelas se disgregan en submicelas;
+3. cerca del pH isoeléctrico (≈ 4,6), las caseínas pierden su carga neta y, si la leche está en reposo, se asocian formando una red que ocupa todo el volumen: el gel láctico.
+
+Las uniones de este gel son muy numerosas pero de muy baja energía. Por eso el gel es rígido pero friable, se contrae poco y no admite tratamientos mecánicos fuertes. Como está desmineralizado, el queso resultante es poco elástico y de textura friable o untuosa.
+
+::: {.callout-tip}
+## Resumen
+
+El cuajo elimina la capa estabilizadora de la micela y permite su agregación con ayuda del calcio cuando la hidrólisis de la κ-caseína es casi completa; da un gel blando, elástico, mineralizado y muy contráctil. La acidificación disuelve el fosfato cálcico coloidal y lleva las caseínas a su punto isoeléctrico; da un gel rígido, friable, desmineralizado y poco contráctil. La coagulación depende sobre todo de la dosis de cuajo, la temperatura, el pH, el calcio y la proteína. El punto de corte debe fijarse por firmeza, que puede medirse con el lactodinamógrafo, con reómetros o con sensores en la cuba.
+:::

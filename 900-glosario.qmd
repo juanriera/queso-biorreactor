@@ -1,0 +1,76 @@
+# Glosario {#sec-glosario}
+
+**a~w~**: actividad de agua: condiciona el crecimiento microbiano y la actividad enzimática en la maduración.
+
+**Balance líquido**: balance de materia entre la leche recibida en fábrica y la leche en cuba.
+
+**Ca/P**: relación calcio/fósforo del queso; refleja la preparación de la leche y el deslactosado.
+
+**Ca/ESD**: contenido de calcio del queso referido a su extracto seco desgrasado, en %.
+
+**Caseinomacropéptido**: fragmento C-terminal de la κ-caseína que el cuajo libera al suero.
+
+**Coeficiente ESM/MP**: relación entre el extracto seco magro del queso y la proteína de la leche puesta en cuba. No es la recuperación de la proteína, pero en fabricaciones de un mismo queso sus variaciones siguen a las de esta; indicador del rendimiento junto con la recuperación de grasa.
+
+**Coagulante**: preparación enzimática que desestabiliza las micelas de caseína.
+
+**Cocción**: calentamiento de la mezcla de granos y suero en la cuba para acelerar el desuerado.
+
+**Cuajada enzimática**: cuajada en la que el desuerado precede a la acidificación: muy desuerada, mineralizada, de pH alto.
+
+**Cuajada láctica**: cuajada en la que la acidificación precede al desuerado: poco desuerada, desmineralizada, de pH bajo.
+
+**Cuajada mixta**: cuajada en la que la acidificación y el desuerado son más o menos simultáneos.
+
+**Deslactosado**: lavado de la cuajada en cuba con agua para eliminar lactosa.
+
+**Desmoldeo**: separación del queso de su molde; en el mapa de Mietton, frontera entre el desuerado en molde y el oreo.
+
+**Desuerado**: separación del suero de la cuajada.
+
+**ESD / ESM**: extracto seco desgrasado o magro: ESD = ESM = EST − MG.
+
+**Estándar técnico de fabricación**: conjunto de valores de referencia (recuperación de grasa, coeficiente ESM/MP, litraje unitario, consumos de grasa y proteína por kilo) construido con los datos reales del proceso.
+
+**EST**: extracto seco total del queso, en %.
+
+**Fermento**: cultivo de bacterias lácticas que acidifica la leche.
+
+**H₂O/ESD**: agua del queso referida a su extracto seco desgrasado, en g/g; mide el grado de desuerado.
+
+**HFD**: humedad del queso desgrasado o magro (HQD); se usa la sigla francesa, de *humidité du fromage dégraissé*: (100 − EST)/(100 − MG) × 100.
+
+**$K$**: en los modelos de acidificación, pH final o asíntota inferior de la curva.
+
+**Litraje unitario**: litros de leche en cuba necesarios para obtener 1 kg de queso de composición estándar.
+
+**Merma**: pérdida de peso del queso durante el oreo y la maduración.
+
+**MG**: materia grasa, en %.
+
+**MP**: materia proteica (proteína total), en % o en g/L.
+
+**MSU**: materia seca útil: MG + MP de la leche; criterio de pago tradicional.
+
+**Micela**: agregado coloidal de caseínas unidas por fosfato cálcico coloidal.
+
+**Moldeo**: introducción de la cuajada en moldes; en el mapa de Mietton, frontera entre el desuerado en cuba y en molde.
+
+**NaCl/H₂O**: sal referida al agua del queso; indicador de la actividad de agua y del sabor salado.
+
+**NSLAB**: bacterias lácticas no iniciadoras, que crecen durante la maduración.
+
+**Oreo**: etapa posterior al desmoldeo en que el queso pierde humedad superficial.
+
+**Pago por calidad**: sistema de pago de la leche según su composición y su calidad higiénico-sanitaria.
+
+**pH isoeléctrico**: pH al que la carga neta de las caseínas es nula (≈ 4,6).
+
+**Rendimiento quesero**: eficiencia de la transformación de la leche en queso; se mide con la recuperación de grasa y el coeficiente ESM/MP.
+
+**Sinéresis**: contracción espontánea del gel con expulsión de suero.
+
+**$t_i$**: en los modelos de acidificación, tiempo de máxima velocidad de descenso del pH.
+
+**$V_{max}$**: velocidad máxima de acidificación, en unidades de pH por hora.
+

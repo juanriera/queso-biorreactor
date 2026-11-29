@@ -1,0 +1,125 @@
+# La leche: el sustrato {#sec-leche}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Conocer la composición de la leche y la función tecnológica de cada componente.
+- Entender la estructura de la micela de caseína y su dependencia del pH y del calcio.
+- Conocer los tratamientos previos a la elaboración y su efecto sobre la aptitud quesera.
+:::
+
+## Composición
+
+La composición de la leche de vaca varía con la raza, la alimentación, la fase de lactación y la estación. Los intervalos típicos son:
+
+| Componente | Contenido típico (g/100 g) | Destino principal en quesería |
+|:---|:---|:---|
+| Agua | 86–88 | Mayoritariamente al suero |
+| Grasa | 3,5–4,5 | Retenida en la cuajada (en su mayor parte) |
+| Proteína total | 3,1–3,6 | — |
+| — Caseínas | ≈ 80 % de la proteína | Forman la red del queso |
+| — Proteínas séricas | ≈ 20 % de la proteína | Mayoritariamente al suero |
+| Lactosa | 4,6–4,9 | Al suero; la fracción retenida se fermenta |
+| Minerales (cenizas) | ≈ 0,7 | Repartidos entre cuajada y suero según el pH |
+
+Las leches de oveja y de cabra tienen composiciones distintas; la de oveja, en particular, es mucho más rica en grasa y proteína, y por eso su rendimiento quesero es más alto.
+
+Desde el punto de vista físico, la leche es un sistema de tres fases superpuestas (@fig-emulsion): una **emulsión** de glóbulos de grasa, una **suspensión coloidal** de micelas de caseína y una **solución** de lactosa, sales y proteínas séricas. Cada fase se comporta de forma distinta en el proceso: la grasa se separa por centrifugación y queda atrapada en el gel; las micelas son las que coagulan y forman la red; lo disuelto pasa al suero y solo queda en el queso la parte contenida en el agua retenida.
+
+![La leche como emulsión, suspensión coloidal y solución. Elaboración propia.](imagenes/002/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
+
+La composición cambia también a lo largo del año (@fig-estacional). Esa variación obliga a adaptar la tecnología y es la razón principal para estandarizar la leche, como se verá en [La coagulación](#sec-coagulacion) y en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+
+![Ejemplo de variación estacional del contenido de proteína y de grasa de la leche (contenido de cada componente en la leche, %); medias de cinco años. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.7 [@TetraPak2025].](imagenes/002/tp16-07_variacion_estacional.png){#fig-estacional width=80%}
+
+Desde el punto de vista quesero, **la caseína es el componente estructural** y la **grasa es el principal componente de relleno**. El queso es, en esencia, una red de caseína que atrapa grasa y agua.
+
+## Las caseínas y la micela
+
+Las caseínas son una familia de fosfoproteínas con cuatro fracciones principales:
+
+| Fracción | Proporción aproximada de la caseína total (%) | Característica |
+|:---|---:|:---|
+| αs1-caseína | ≈ 38 | Muy fosforilada, sensible al calcio |
+| αs2-caseína | ≈ 10 | Muy fosforilada, sensible al calcio |
+| β-caseína | ≈ 36 | Hidrófoba, sensible al calcio |
+| κ-caseína | ≈ 13 | Glicosilada, insensible al calcio; estabiliza la micela |
+
+En la leche, las caseínas no están en disolución sino organizadas en **micelas**: agregados coloidales de entre unos 50 y 500 nm de diámetro, formados por miles de moléculas de caseína unidas entre sí por nanoagregados de **fosfato cálcico coloidal**. La micela contiene aproximadamente un 92–94 % de proteína y un 6–8 % de minerales.
+
+El modelo de estructura más aceptado hoy es el de los **nanoagregados de fosfato cálcico** (@fig-micela): las caseínas αs1, αs2 y β se unen por sus grupos fosfoserina a pequeños agregados de fosfato cálcico distribuidos por toda la micela, y entre sí por interacciones hidrófobas; la κ-caseína, que apenas está fosforilada, queda en la superficie [@Dalgleish2011].
+
+![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [@Dalgleish2011].](imagenes/002/micela_caseina.svg){#fig-micela width=85%}
+
+Dos rasgos de su estructura son decisivos para la quesería:
+
+1. **La κ-caseína está en la superficie.** Su extremo C-terminal, hidrófilo y con carga negativa, sobresale de la micela como una capa «pilosa» que la estabiliza por repulsión estérica y electrostática. Si esa capa se elimina, las micelas pueden agregarse. Esto es lo que hace el cuajo (capítulo [La coagulación](#sec-coagulacion)).
+2. **El fosfato cálcico coloidal actúa como cemento.** Mantiene unidas las submicelas. Cuando el pH baja, este fosfato se solubiliza y la micela pierde su elemento de cohesión. Esto es lo que hace la acidificación (capítulo [La acidificación](#sec-acidificacion)).
+
+## El equilibrio mineral y el pH
+
+El calcio y el fosfato de la leche se reparten entre una **fracción coloidal**, ligada a las micelas, y una **fracción soluble**, en la fase acuosa. Ese reparto depende del pH y de la temperatura:
+
+- A pH 6,6–6,7, el pH normal de la leche, una parte importante del calcio está en forma coloidal.
+- Al acidificar, el fosfato cálcico coloidal pasa progresivamente a la fase soluble.
+- La solubilización es completa a un pH que depende de la temperatura. Mietton et al. [@Mietton1994] la sitúan en pH 5,2 a 40 °C, pH 5,0 a 20 °C y pH 4,6 a 4 °C.
+- En el **pH isoeléctrico de las caseínas, en torno a 4,6**, su carga neta se anula y precipitan.
+
+La consecuencia tecnológica es que **el pH al que la cuajada pierde su suero determina cuánto calcio conserva el queso**. Esta idea es la base de la clasificación tecnológica del capítulo [El mapa tecnológico de Mietton](#sec-mietton).
+
+## Las proteínas séricas
+
+Las proteínas séricas (β-lactoglobulina, α-lactoalbúmina, inmunoglobulinas, seroalbúmina) son solubles y en la elaboración tradicional se pierden casi por completo con el suero. Son termosensibles: un tratamiento térmico intenso las desnaturaliza y una parte se asocia a la κ-caseína de la superficie de la micela. Esto tiene dos efectos contrarios:
+
+- aumenta el rendimiento, porque esas proteínas quedan retenidas en la cuajada;
+- dificulta la coagulación por cuajo y el desuerado, porque interfieren en la agregación de las micelas.
+
+Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a tratamientos térmicos más intensos que la pasteurización.
+
+## La grasa
+
+La grasa está emulsionada en **glóbulos** de unos pocos micrómetros, rodeados de una membrana. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
+
+La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
+
+![Estructura simplificada de la membrana del glóbulo graso de la leche. Elaboración propia.](imagenes/002/membrana_globulo_graso.svg){#fig-membrana width=90%}
+
+
+La relación entre grasa y proteína en la leche determina la relación entre grasa y extracto seco en el queso. Por eso se **estandariza**: se ajusta la grasa de la leche, por desnatado parcial o adición de nata, hasta la relación que corresponda al queso que se quiere obtener.
+
+## La lactosa
+
+La lactosa es el **sustrato de la fermentación láctica**. La mayor parte se pierde con el suero; la que queda retenida en la cuajada se fermenta durante las primeras horas o días. Su contenido residual en el queso y la velocidad a la que se consume condicionan el pH final y la evolución posterior.
+
+## Calidad de la leche para quesería
+
+Además de la composición, influyen:
+
+- **La calidad higiénica.** La carga microbiana total y la presencia de microorganismos indeseables, como coliformes, esporulados butíricos o *Pseudomonas* psicrótrofas, cuyas enzimas termorresistentes degradan proteínas y grasa.
+- **Las células somáticas.** Un recuento elevado se asocia a mastitis, a cambios en la composición (menos caseína, más proteasas) y a un menor rendimiento.
+- **Los inhibidores.** Los residuos de antibióticos impiden el crecimiento de los fermentos.
+- **La aptitud a la coagulación.** No todas las leches coagulan igual; influyen la variante genética de la κ-caseína, el contenido de calcio y el pH.
+
+## Acondicionamiento de la leche
+
+| Operación | Objetivo | Efecto tecnológico |
+|:---|:---|:---|
+| Refrigeración | Frenar el crecimiento microbiano | El frío solubiliza parte del calcio y de la β-caseína; la aptitud a la coagulación disminuye ligeramente y se recupera en parte al calentar |
+| Estandarización | Ajustar la relación grasa/proteína | Controla la composición del queso |
+| Pasteurización (72 °C, 15 s, o equivalente) | Higiene | Destruye patógenos y gran parte de la flora; desnaturaliza poca proteína sérica si es moderada |
+| Termización (tratamiento más suave) | Reducir la flora psicrótrofa antes del almacenamiento | Efecto moderado sobre la flora |
+| Adición de cloruro cálcico | Compensar el calcio perdido por refrigeración o tratamiento térmico | Mejora la coagulación y la firmeza del gel |
+| Microfiltración | Eliminar bacterias y esporas sin calentar | Alternativa o complemento a la pasteurización |
+| Ultrafiltración | Concentrar proteína y grasa antes de la coagulación | Aumenta el rendimiento, retiene proteína sérica, modifica la tecnología |
+
+La @fig-tratamiento muestra una línea industrial de tratamiento de la leche que combina pasteurización, desnatado, estandarización automática y microfiltración. En el diagrama de flujo de la quesería (@fig-pfd) estas operaciones corresponden a los equipos S-201, M-201 y E-401.
+
+![Tratamiento de la leche con microfiltración de doble circuito y esterilización del concentrado de bacterias junto con la nata para la estandarización: (1) depósito tampón; (2) pasteurizador; (3) separadora centrífuga; (4) estandarización automática; (5) planta de esterilización; (6) módulo de microfiltración. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.6 [@TetraPak2025].](imagenes/002/tp16-06_tratamiento_leche.jpg){#fig-tratamiento}
+
+La **ultrafiltración** merece una mención aparte. Al concentrar la leche antes de cuajarla, se reduce o se elimina el desuerado posterior y se retienen las proteínas séricas. Ha dado lugar a tecnologías específicas, sobre todo para quesos frescos y de pasta blanda. Como consecuencia, los quesos elaborados así están más mineralizados, lo que puede modificar su textura. Para reducir ese efecto, en la fabricación de prequesos líquidos por ultrafiltración se sala el retenido: el intercambio entre sodio y calcio disminuye el efecto tampón del calcio. Pero el salado hay que limitarlo, porque puede inhibir los fermentos y provocar defectos sensoriales. Mietton et al. [@Mietton1994] citan como solución un salado en dos tiempos: un 1 % antes de la premaduración del retenido y el resto justo antes del cuajado. Por encima del 2 % de sal hacen falta cepas seleccionadas para que la acidificación continúe.
+
+::: {.callout-tip}
+## Resumen
+
+La caseína forma la estructura del queso; la grasa la rellena; la lactosa es el combustible de los fermentos. La micela de caseína se mantiene estable gracias a la κ-caseína superficial y al fosfato cálcico coloidal; el cuajo actúa sobre la primera y la acidificación sobre el segundo. El pH al que se separa el suero determina el contenido mineral del queso.
+:::

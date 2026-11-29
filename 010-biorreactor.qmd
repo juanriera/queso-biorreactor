@@ -1,0 +1,111 @@
+# El queso como biorreactor {#sec-biorreactor}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Entender la fabricación de queso como un proceso de transformación con entradas, salidas y variables de estado.
+- Identificar las etapas del proceso y su equivalente en términos de operaciones unitarias.
+- Reconocer los dos procesos que gobiernan la tecnología quesera: la acidificación y el desuerado.
+:::
+
+## Un reactor que cambia de naturaleza
+
+La fabricación de un queso puede describirse como la operación de un **biorreactor discontinuo** que, a lo largo del proceso, cambia de naturaleza:
+
+1. **Al principio es un reactor homogéneo en fase líquida.** La leche contiene un sustrato (lactosa), unos biocatalizadores añadidos (fermentos lácticos y coagulante) y una fase dispersa (micelas de caseína y glóbulos de grasa).
+2. **La coagulación lo convierte en un gel.** Las micelas de caseína forman una red tridimensional que inmoviliza la fase acuosa, la grasa y las bacterias. A partir de aquí, los microorganismos son **células inmovilizadas** en una matriz proteica.
+3. **El desuerado separa dos fases.** La red de caseína se contrae y expulsa el suero. La operación es una separación sólido–líquido: la fase sólida (la cuajada) concentra la caseína y la grasa, y la fase líquida (el suero) arrastra la mayor parte del agua, la lactosa, las proteínas séricas y una parte de los minerales.
+4. **La maduración es un reactor en estado sólido.** El queso es un sistema heterogéneo, con gradientes de concentración (sal, agua, pH) y de actividad biológica, que evoluciona durante semanas o meses bajo condiciones ambientales controladas.
+
+Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.
+
+## Balance global
+
+En su forma más simple, el proceso transforma leche en queso y suero:
+
+$$ \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow\; \text{Queso} + \text{Suero} + \text{Salmuera agotada} + \text{Agua evaporada} $$
+
+La cantidad de queso que se obtiene de una cantidad de leche depende de tres factores:
+
+- la **composición de la leche**, sobre todo su contenido en caseína y grasa;
+- la **eficacia de recuperación** de esos componentes en la cuajada;
+- la **humedad** del queso.
+
+La @fig-composicion muestra el resultado de ese reparto para un litro de leche de oveja: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.
+
+![Composición del queso y del suero obtenidos a partir de 1 L de leche de oveja. Elaboración propia.](imagenes/001/composicion_leche_queso_suero.svg){#fig-composicion width=80%}
+
+Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento.
+
+## Variables de estado y variables de control
+
+Desde el punto de vista del técnico, interesan dos tipos de variables:
+
+**Variables de estado** del producto:
+- **pH**, que resulta de la fermentación láctica;
+- **extracto seco** (o su complemento, la humedad), que resulta del desuerado;
+- **contenido mineral**, en particular el calcio, que depende de la relación entre los dos anteriores;
+- **contenido de sal**.
+
+**Variables de control** del proceso:
+- temperatura en cada etapa;
+- tipo y dosis de fermento;
+- tipo y dosis de coagulante;
+- tiempos de cada operación;
+- acciones mecánicas: corte, agitación, prensado;
+- condiciones de salado y de maduración.
+
+La idea central del curso es que el quesero **no controla el pH y la humedad por separado**. Controla la velocidad relativa de dos procesos simultáneos, la acidificación y el desuerado, y esa relación determina el tipo de queso. El capítulo [El mapa tecnológico de Mietton](#sec-mietton) desarrolla esta idea con una herramienta gráfica.
+
+## Las etapas del proceso
+
+| Etapa | Qué ocurre | Naturaleza |
+|:---|:---|:---|
+| Recepción y acondicionamiento de la leche | Estandarización, tratamiento térmico, adición de calcio | Operaciones de preparación |
+| Siembra y maduración de la leche | Inicio del crecimiento de los fermentos | Reacción biológica |
+| Coagulación | Formación del gel | Reacción enzimática y agregación coloidal |
+| Corte, agitación, cocción | Inicio del desuerado en cuba | Separación sólido–líquido |
+| Moldeo, desuerado en molde, prensado | Continuación del desuerado | Separación sólido–líquido |
+| Acidificación | Producción de ácido láctico | Fermentación (simultánea a las anteriores) |
+| Desmoldeo y oreo | Fin del desuerado, primera pérdida de humedad superficial | Secado |
+| Salado | Entrada de sal, salida de agua | Transferencia de materia |
+| Maduración | Transformaciones bioquímicas | Reactor en estado sólido |
+: Etapas del proceso quesero y su naturaleza. {#tbl-etapas}
+
+## Diagrama de flujo de una quesería {#sec-pfd}
+
+La @fig-pfd representa esas etapas como lo haría un técnico de proceso: equipos con su código (tag), líneas de proceso, instrumentos y destinos de cada corriente. Corresponde a una quesería de pasta prensada que recibe leche entera y nata, estandariza la leche con desnatado y ultrafiltración, prepara sus propios fermentos y recupera la nata del suero. El dibujo sigue de forma simplificada la simbología de la norma ISO 10628-2.
+
+::: {.content-visible when-format="html"}
+![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/001/pfd_queseria.svg){#fig-pfd}
+
+:::
+
+::: {.content-visible unless-format="html"}
+```{=typst}
+#pagebreak(weak: true)
+```
+
+![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/001/pfd_queseria_vertical.svg){#fig-pfd height=22cm}
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+:::
+
+El diagrama se organiza en cinco bloques:
+
+1. **Recepción y almacenamiento.** La leche y la nata llegan en cisternas, se filtran, se miden (FQ, caudal totalizado), se enfrían y se almacenan en silos separados según su origen (T-101 a T-103).
+2. **Preparación de la leche.** La desnatadora estandarizadora (S-201) separa nata y leche desnatada; el módulo de ultrafiltración (M-201) concentra la proteína de una parte de la leche desnatada. Los excedentes y el permeado salen del proceso.
+3. **Fermentos.** Se preparan a partir de leche en polvo reconstituida en un mezclador (X-301) y se cultivan en tanques con agitación y control de temperatura y pH (T-301, T-302).
+4. **Fabricación.** Las corrientes se mezclan en el colector de estandarización en la proporción calculada, la mezcla se pasteuriza (E-401) y pasa a la cuba (V-401), donde se añaden el fermento y el cuajo. La cuajada se desuera, se moldea y se prensa, se sala en salmuera (B-501), madura en cámara (C-601) y se envasa (EN-701).
+5. **Tratamiento del suero.** El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.
+
+Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en [La leche: el sustrato](#sec-leche), la cuba en [La coagulación](#sec-coagulacion) y [El desuerado](#sec-desuerado), el saladero en [El salado](#sec-salado) y la cámara en [La maduración](#sec-maduracion). El capítulo [Equipos y líneas de proceso](#sec-equipos) describe los equipos, y el capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) usa el mismo esquema para plantear el balance de materia.
+
+::: {.callout-tip}
+## Resumen
+
+El queso puede estudiarse como un biorreactor que pasa de fase líquida a gel y de gel a sólido. Su estado se describe esencialmente con el pH y el extracto seco, y su tecnología depende de la relación entre la velocidad de acidificación y la velocidad de desuerado.
+:::

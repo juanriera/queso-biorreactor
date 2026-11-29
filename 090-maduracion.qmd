@@ -1,0 +1,110 @@
+# La maduración {#sec-maduracion}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Entender la maduración como un reactor en estado sólido.
+- Conocer las principales transformaciones bioquímicas: glucólisis, proteólisis y lipólisis.
+- Relacionar las condiciones ambientales con la evolución del queso.
+:::
+
+## Un reactor en estado sólido
+
+Al salir del salado, el queso es una matriz sólida y heterogénea que contiene:
+
+- un **sustrato**: caseína, grasa, lactosa residual, lactato y citrato;
+- **biocatalizadores**: enzimas del coagulante retenidas en la cuajada, enzimas propias de la leche, enzimas liberadas por los fermentos al lisarse y microorganismos vivos;
+- **gradientes** de sal, humedad, pH y oxígeno desde la superficie hacia el centro.
+
+La maduración es el conjunto de transformaciones que este sistema experimenta durante semanas o meses. Mietton et al. [@Mietton1994] la describen como el resultado de la acción de las enzimas (de la leche, del coagulante, de la flora contaminante, de los fermentos lácticos y de la flora de maduración) y de las fermentaciones microbianas, ambas reguladas por el medio: temperatura, humedad relativa y composición de la atmósfera de las cámaras.
+
+## Lactosa residual, lactato y citrato
+
+Los contenidos de azúcares residuales y de lactato determinan la **fermentescibilidad** de la cuajada [@Mietton1994].
+
+**Lactosa residual.** En las primeras horas o días, los fermentos consumen la lactosa que ha quedado en la cuajada.
+
+- En las **pastas blandas**, la lactosa residual condiciona el grado de postacidificación por la flora láctica al inicio de la maduración. Si es excesiva, o si no puede reducirse por falta de *Kluyveromyces* en la cuajada, aparecen defectos importantes: corazón blanco, sabores ácidos o amargos.
+- En las **pastas prensadas**, cocidas o no, la lactosa residual, o la galactosa (*Lb. delbrueckii* subsp. *bulgaricus* no fermenta la galactosa), puede dar lugar a fermentaciones secundarias por bacterias heterofermentativas, a menudo termorresistentes, con defectos de sabor y de apertura.
+
+**Isómeros del lactato.** La proporción de lactato L(+) y D(−), sobre todo en las pastas prensadas cocidas, informa sobre la actividad de la flora láctica empleada [@Mietton1994]:
+
+- *Lactococcus lactis* y *Streptococcus thermophilus* producen exclusivamente lactato L(+);
+- *Lactobacillus helveticus* produce lactato DL;
+- *Lactobacillus delbrueckii* produce lactato D(−);
+- las bacterias propiónicas, responsables en parte de los ojos de las pastas cocidas, **solo fermentan el lactato L(+)**.
+
+Esto explica las diferencias entre las tres grandes pastas prensadas cocidas francesas:
+
+| | Emmental | Comté | Beaufort |
+|:---|:---|:---|:---|
+| Apertura buscada | Importante | Media a escasa | Ninguna |
+| Grasa/extracto seco | 45 % | 47–48 % | > 50 % |
+| Calcio | 0,9–1,1 % | 0,9–1,1 % | 0,8–1,1 % |
+| Fermentos | *S. thermophilus*, *Lb. helveticus*, *Lb. delbrueckii* subsp. *lactis* | *S. thermophilus*, *Lb. helveticus*, *Lb. delbrueckii* subsp. *lactis* | *Lb. helveticus*, *Lb. delbrueckii* subsp. *lactis* |
+| Temperatura máxima de maduración en cava | 19–24 °C | ≤ 19 °C | ≤ 15 °C |
+| Lactato al desmoldeo, L(+) / D(−) (mg/100 g) | 750 / 454 (62 % / 38 %) | 922 / 322 (75 % / 25 %) | 400–700 / 500–1000 |
+| Lactato total al final de la maduración (mg/100 g) | 200–600 | 400–800 | 1000–1500 |
+| Propiónico (C3) al final de la maduración (mg/100 g) | 200–700 | 100–400 | 5–20 |
+
+*Fuente: Mietton et al. [@Mietton1994], tabla 20, con datos del ITG (1990). Selección de filas. Los porcentajes de L(+) y D(−) se refieren al lactato total al desmoldeo.*
+
+En el Beaufort se busca **evitar** la fermentación propiónica: la acidificación bajo prensa se hace solo con lactobacilos y la maduración, a baja temperatura. En el Emmental y el Comté se busca la **simbiosis** entre estreptococos y lactobacilos para una acidificación rápida bajo prensa y una producción de lactato L(+) que favorezca la apertura por las bacterias propiónicas. La apertura se ve favorecida además por la presencia de *Lc. lactis* subsp. *lactis* var. *diacetylactis*, por una relación grasa/extracto seco más baja y por una maduración más caliente en cava caliente.
+
+**Otras vías del lactato:**
+
+- en los quesos con mohos de superficie, el lactato se oxida en la superficie y el pH sube (desacidificación, @sec-mohos);
+- en algunos quesos, la fermentación butírica del lactato por *Clostridium tyrobutyricum* produce hinchazón tardía, un defecto grave.
+
+**Citrato.** Lo metabolizan algunas bacterias lácticas, con producción de CO₂ y de compuestos aromáticos como el diacetilo.
+
+## Proteólisis
+
+La proteólisis es la transformación más importante de la maduración en la mayoría de los quesos. Se produce en varias etapas:
+
+1. **Proteólisis primaria.** El coagulante retenido rompe la αs1-caseína en un enlace concreto (Phe23–Phe24). La plasmina, una proteasa propia de la leche, hidroliza sobre todo la β-caseína. Esta etapa debilita la red y ablanda la pasta.
+2. **Proteólisis secundaria.** Las peptidasas de las bacterias lácticas (fermentos y NSLAB) degradan los péptidos grandes a péptidos pequeños y aminoácidos libres.
+3. **Catabolismo de los aminoácidos.** Los aminoácidos se transforman en compuestos aromáticos: aldehídos, alcoholes, ácidos, compuestos azufrados y amoníaco.
+
+La proteólisis explica el cambio de textura (de elástica a fundente o friable) y buena parte del sabor. Un desequilibrio, por ejemplo una acumulación de péptidos hidrófobos, produce amargor.
+
+## Lipólisis
+
+La lipólisis libera ácidos grasos de los triglicéridos. En la mayoría de los quesos es moderada, pero es intensa en los quesos azules, donde las lipasas de *Penicillium roqueforti* liberan ácidos grasos que el propio moho transforma en metilcetonas, responsables del aroma característico. También es importante en algunos quesos de oveja y de cabra.
+
+## El caso de los quesos con mohos {#sec-mohos}
+
+Los quesos enmohecidos ilustran bien el carácter heterogéneo del reactor:
+
+- **Pastas blandas con moho de superficie** (tipo Camembert). *Penicillium camemberti* y las levaduras de la superficie consumen lactato y producen amoníaco. El pH sube en la superficie antes que en el centro, y se crea un gradiente de pH que avanza hacia el interior. La pasta se ablanda desde fuera hacia dentro, porque el aumento de pH favorece la proteólisis y cambia la solubilidad de la caseína (@fig-camembert).
+- **Quesos azules.** *Penicillium roqueforti* crece en el interior, en las cavidades de la pasta. Necesita oxígeno, por lo que los quesos se pinchan para airear el interior. Su intensa actividad proteolítica y lipolítica da a estos quesos su sabor y su textura.
+
+![Cambios en un queso tipo Camembert durante la maduración como consecuencia del crecimiento de *Penicillium camemberti* en la superficie. Adaptado de McSweeney y Fox [@McSweeneyFox2004].](imagenes/009/maduracion_camembert.svg){#fig-camembert}
+
+La @fig-azul resume una tecnología industrial de queso azul. No debe tomarse como general para los azules tradicionales: incluye, por ejemplo, la homogeneización de la nata, que favorece la lipólisis.
+
+![Principio de producción de un queso azul industrial, con temperaturas y tiempos de cada etapa. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.38 [@TetraPak2025].](imagenes/009/tp16-38_queso_azul.png){#fig-azul}
+
+## Condiciones de maduración
+
+| Variable | Efecto |
+|:---|:---|
+| **Temperatura** | Controla la velocidad de todas las reacciones y el crecimiento microbiano |
+| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con corteza, más del 90 % en pastas blandas enmohecidas y azules |
+| **Ventilación y atmósfera** | Aporta oxígeno a la flora de superficie y elimina CO₂ y amoníaco |
+| **Tiempo** | Desde días (pastas blandas) hasta meses o años (pastas prensadas cocidas) |
+| **Manipulación** | Volteos, cepillados, lavados de la corteza, pinchado |
+
+: Variables de control de la maduración. {#tbl-maduracion}
+
+Los programas de cámara combinan varias etapas. En un Emmental, por ejemplo, unas semanas a 8–12 °C, tres a seis semanas a 19–25 °C para la fermentación propiónica y la formación de ojos, y varios meses a 8–12 °C; en un Gouda, varias semanas a 10–12 °C, tres o cuatro a 12–18 °C y varios meses a 10–12 °C [@Legg2017; @TetraPak2025]. En el diagrama de flujo de la quesería (@fig-pfd) la cámara (C-601) lleva control de temperatura (TIC) y de humedad (MIC).
+
+La composición del queso al desmoldeo condiciona la velocidad de la maduración tanto como las condiciones de la cámara. El Camembert, el Saint-Paulin y el Comté (@sec-agua-minerales) llegan al mismo nivel de proteólisis a pH muy distintos y en tiempos muy distintos: el Comté, aunque madura más caliente, evoluciona más despacio por su menor HFD, y está más tamponado por su mayor mineralización [@Mietton1994, figura 27].
+
+La pérdida de peso durante la maduración, la **merma**, tiene consecuencias económicas directas (capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia)).
+
+::: {.callout-tip}
+## Resumen
+
+La maduración es un reactor en estado sólido con gradientes internos, en el que actúan enzimas de distintos orígenes y microorganismos. La proteólisis cambia la textura y forma el sabor; la lipólisis es decisiva en los azules; el metabolismo del lactato puede subir el pH o producir gas. Temperatura, humedad y ventilación son las variables de control.
+:::

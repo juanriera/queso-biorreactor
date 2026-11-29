@@ -1,0 +1,21 @@
+# Salidas de Quarto
+/_book/
+/.quarto/
+*_files/
+/_documentos
+documento-typst.typ
+
+# R y RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Positron / VS Code
+.vscode/
+.luarc.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

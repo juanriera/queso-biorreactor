@@ -1,0 +1,101 @@
+# El desuerado {#sec-desuerado}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Entender los mecanismos activos (sinéresis) y pasivos (porosidad, permeabilidad) del desuerado.
+- Relacionar el comportamiento al desuerado con el tipo de cuajada.
+- Conocer las operaciones de desuerado en cuba y en molde.
+- Relacionar las condiciones de desuerado con la humedad y la composición del queso.
+:::
+
+## Mecanismos del desuerado
+
+Los geles formados por acidificación o por vía enzimática están en un estado físico inestable. Son una red proteica que incluye el suero (agua y solutos), la grasa y los microorganismos. Si se observa un gel en reposo, aparecen en su superficie gotitas de suero que crecen, se unen y forman una película líquida. Esas primeras gotas son solo la manifestación visible de una separación de fases que empezó con los cambios fisicoquímicos de la coagulación (fase secundaria).
+
+Mietton et al. [@Mietton1994] señalan que el desuerado es un fenómeno complejo, cuyos mecanismos no se conocen por completo, y que resulta de dos tipos de fenómenos:
+
+- **Activos: la sinéresis**, es decir, la contracción del gel. Es especialmente importante en los geles de cuajo. Tras la modificación de la micela por el coagulante y por la acidificación se produce primero una reorganización molecular que da lugar al gel. Después, la proteólisis va descubriendo nuevos sitios de unión y se forman nuevos enlaces (puentes de hidrógeno, puentes disulfuro, uniones por calcio) que contraen el gel y expulsan el suero. Se llega así a una red cada vez más densa y sólida que retiene los glóbulos de grasa y las bacterias y expulsa una gran parte de la fase acuosa libre y de sus solutos.
+- **Pasivos: la porosidad y la permeabilidad** del gel, que dependen de su estructura:
+  - En el **gel de cuajo**, de estructura coherente y organizada, la porosidad y la permeabilidad **disminuyen** durante la sinéresis, porque las mallas del gel se cierran.
+  - En el **gel láctico**, un continuo muy desmineralizado que se contrae poco y desuera débilmente, la permeabilidad **sigue siendo alta**, pero la porosidad disminuye durante el desuerado.
+  - En los **geles mixtos**, la estructura, primero de tipo cuajo, **gana permeabilidad** a medida que se acidifica, y eso permite que el desuerado continúe.
+
+Mietton et al. [@Mietton1994] lo resumen así: **la velocidad y el grado de acidificación del gel determinan la intensidad de su desmineralización**, y de esta dependen su cohesión, su aptitud al desuerado (contracción, porosidad, permeabilidad) y su contenido final de agua.
+
+## Factores del desuerado
+
+Las condiciones de coagulación predeterminan e inician el desuerado, pero no bastan para eliminar suficiente suero. Para ello se recurre a acciones **mecánicas, térmicas y fisicoquímicas** [@Mietton1994]. Cuáles pueden aplicarse depende del tipo de cuajada:
+
+| Tipo de cuajada | Comportamiento | Acciones aplicables |
+|:---|:---|:---|
+| **Enzimática, poco desmineralizada** (pastas prensadas) | Poco o nada ácida, poco permeable, pero contráctil por sinéresis; resistente | Acciones mecánicas intensas |
+| **Mixta, relativamente ácida y desmineralizada** (pastas blandas) | Frágil: los golpes y las manipulaciones le hacen perder cohesión, desuera de forma irregular y forma finos que se pierden con el suero | Manipulación suave. Esta fragilidad es uno de los obstáculos para mecanizar estas fabricaciones |
+| **Láctica, muy desmineralizada** (pastas frescas) | Desuera espontáneamente pero poco, porque su contractilidad es muy limitada; friable | Solo admite acciones mecánicas fuertes, como la centrifugación, porque se mantiene como pasta plástica durante toda la fabricación |
+
+### Cuajadas lácticas
+
+Su desuerado es espontáneo pero limitado. Salvo en los productos pastosos (quesos frescos batidos), no soportan acciones mecánicas fuertes. Se desueran en sacos o telas filtrantes (oscilantes o no), en moldes, por centrifugación o por ultrafiltración. Las cuajadas obtenidas se consumen normalmente frescas y conservan mucha agua, entre el 71 y el 85 %. En algunos casos se secan al aire y pueden conservarse varios meses [@Mietton1994].
+
+### Cuajadas enzimáticas y mixtas
+
+Se desueran con trabajo mecánico, a veces con tratamiento térmico, y siempre con la ayuda de acciones fisicoquímicas y bioquímicas:
+
+| Acción | Detalle |
+|:---|:---|
+| **Mecánica** | Corte, agitación, moldeo, volteos y prensado. Son más intensos cuanto más enzimática es la cuajada y cuanto más hay que desuerar el queso |
+| **Térmica** | Cocción en las pastas cocidas: acelera la sinéresis y da pastas más secas y más mineralizadas |
+| **Fisicoquímica: acidificación** | Su influencia crece a medida que avanza el desuerado. El cambio de pH modifica el equilibrio electrostático de las micelas, reduce su hidratación y aumenta los sitios activos de polimerización de la caseína; la desmineralización reduce la textura y la consistencia del gel; el aumento de permeabilidad facilita la salida del suero. Pero por debajo de pH 4,6 la desestructuración del estado submicelar **frena** el desuerado |
+| **Bioquímica: acción residual del coagulante** | Interacción compleja y mal explicada: continuación de la proteólisis, que revela sitios activos; degradación de las caseínas durante la floculación y el endurecimiento, que son etapas visibles de un continuo; participación en el equilibrio entre contracción e hinchamiento que lleva a expulsar o a retener el suero |
+
+A estos factores se añaden fenómenos propios de cada tecnología. Por ejemplo, una temperatura de pasteurización elevada insolubiliza las proteínas séricas, que quedan atrapadas en la red y dan a la cuajada un fuerte poder de retención de agua, con lo que cambia profundamente su aptitud al desuerado [@Mietton1994].
+
+## Una aproximación cuantitativa
+
+La sinéresis es inicialmente un proceso de primer orden: su velocidad depende de la cantidad de suero que queda en la cuajada [@Fox2017]. Puede escribirse:
+
+$$ \frac{dV}{dt} = k\,(V_\infty - V) $$
+
+donde $V$ es el volumen de suero expulsado en el tiempo $t$, $V_\infty$ el volumen expulsable a tiempo infinito en esas condiciones y $k$ una constante que aumenta con la temperatura, con el grado de división de la cuajada y con la acidificación (hasta pH 4,6; por debajo, la acidificación frena el desuerado, como se ha visto). El régimen de primer orden solo vale al principio: cuando la cuajada se ha reducido a un 70 % de su volumen inicial, la velocidad deja de depender solo del suero residual y pasan a dominar las interacciones hidrófobas e iónicas de la red de caseína [@Fox2017]. La presión sinerética de un gel sin cortar es muy pequeña, del orden de 1 Pa; por eso el gel apenas desuera hasta que se corta, y mantener los granos sumergidos en el suero frena la sinéresis por contrapresión.
+
+El tamaño del grano es especialmente importante. El suero sale a través del propio grano, de modo que el tiempo característico de desuerado crece con el cuadrado de la dimensión del grano, como en cualquier proceso controlado por difusión o por flujo en un medio poroso. Granos pequeños desueran más deprisa y dan quesos más secos; granos grandes retienen más humedad. Una distribución de tamaños muy dispersa produce cuajadas heterogéneas: los granos finos se secan en exceso o se pierden con el suero, y los gruesos quedan húmedos.
+
+## Desuerado en cuba
+
+Las operaciones en cuba son [@Mietton1994]:
+
+1. **Corte.** Divide la cuajada en cubos regulares para aumentar la superficie de exudación del suero. El tamaño final de los granos determina en parte el grado de desuerado. Va desde trozos grandes, como en algunas pastas blandas, hasta granos del tamaño de un grano de arroz o menores, como en las pastas cocidas; en las cubas industriales, entre 1 y 15 mm [@TetraPak2025]. Un corte más fino da quesos más secos, pero aumenta las pérdidas de grasa y de proteína. La velocidad y la duración del corte, que dependen del diseño de la cuba, fijan la distribución de tamaños del grano [@Legg2017].
+2. **Agitación.** Mantiene los granos en suspensión en el suero para conservar desplegada la superficie de desuerado y evitar que se unan durante la sinéresis. También asegura una buena transferencia de calor, sobre todo cuando la cuba se calienta por la doble pared.
+3. **Cocción.** En las pastas cocidas se calientan en la cuba los granos suspendidos en el suero, con agitación. Las temperaturas dependen del queso: 52–55 °C durante 45–60 minutos en el Gruyère [@Mietton1994]; 50–56 °C en el Emmental, el Parmesano o el Grana. El calentamiento debe ser gradual, de 0,2 a 0,5 °C por minuto, para no formar una capa cerrada en la superficie del grano [@TetraPak2025]. Además de acelerar la sinéresis, la cocción hace una selección térmica de las bacterias lácticas y propiónicas y reduce los sistemas enzimáticos de la leche, con efectos notables sobre la acidificación en molde y la maduración (@fig-cuba-cobre).
+4. **Lavado de la cuajada (deslactosado).** En algunas tecnologías se sustituye una parte del suero por agua. Así se elimina lactosa y se limita la acidificación posterior.
+
+![Cuajada de pasta cocida trabajada en una cuba tradicional de cobre. Fuente: pendiente.](imagenes/006/foto_cuba_cobre.jpg){#fig-cuba-cobre width=75%}
+
+**La homogeneidad de la temperatura es crítica.** Para cualquier fabricación, pequeñas diferencias de temperatura se traducen en variaciones locales del desuerado, con dos consecuencias: diferencias de peso, especialmente perjudiciales en los quesos que se venden por pieza, y heterogeneidad de humedad, que se traslada al salado y a la maduración [@Mietton1994].
+
+## Moldeo, desuerado en molde y prensado
+
+El **moldeo** y los **volteos** dan forma al queso y continúan la evacuación del suero. Según el tipo de queso, el desuerado en molde es más o menos importante. En algunas pastas blandas, como el Camembert tradicional, no hay desuerado previo en cuba, y el moldeo y los volteos son esenciales.
+
+- Las **perforaciones de los moldes** permiten que el suero salga más deprisa; la velocidad crece con la superficie total de los orificios.
+- Los **volteos** durante el desuerado en molde desatascan los orificios obstruidos por la cuajada y aseguran que el producto sea homogéneo e isótropo.
+- El **prensado** completa el desuerado, refuerza la soldadura de los granos y termina de dar forma al queso. La presión se aumenta de forma gradual: una presión inicial alta cierra la superficie y atrapa la humedad en el interior [@Legg2017]. Por ejemplo, un Gouda de 10 kg se prensa 20 min a 1 bar y 40 min a 2 bar.
+
+La sinéresis continúa después del moldeo y es la parte principal del desuerado en las pastas blandas [@Fox2017], lo que coincide con la zona de desuerado en molde del mapa de Mietton.
+
+En el molde la acidificación toma protagonismo, y la combinación de pH, temperatura y tiempo determina el estado del queso al desmoldeo (capítulo [El mapa tecnológico de Mietton](#sec-mietton)).
+
+## Pérdidas en el suero
+
+El suero no solo arrastra agua, lactosa y proteínas séricas. También arrastra:
+
+- **grasa**, que se escapa cuando se dañan los glóbulos o cuando el corte y la agitación son demasiado bruscos;
+- **finos de cuajada**, partículas de caseína generadas por un corte prematuro o una agitación excesiva.
+
+Estas pérdidas son pérdidas de rendimiento. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) las cuantifica.
+
+::: {.callout-tip}
+## Resumen
+
+El desuerado combina un fenómeno activo, la sinéresis, y fenómenos pasivos, la porosidad y la permeabilidad del gel, que dependen del tipo de cuajada. Se controla con acciones mecánicas, térmicas y fisicoquímicas; la acidificación lo favorece hasta pH 4,6 y lo frena por debajo. El tamaño del grano y la homogeneidad de la temperatura son determinantes. Las pérdidas de grasa y finos en el suero reducen el rendimiento.
+:::

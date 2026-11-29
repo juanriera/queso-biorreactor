@@ -1,0 +1,53 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "El queso como biorreactor"
+  subtitle: "Introducción a la tecnología quesera"
+  author: "Juan Riera"
+  date: 2026-11-29
+  date-format: short
+  chapters:
+    - index.qmd
+    - part: "Sesión 1. El biorreactor y su sustrato"
+      chapters:
+        - 010-biorreactor.qmd
+        - 020-leche.qmd
+        - 030-biocatalizadores.qmd
+    - part: "Sesión 2. Coagulación, mapa tecnológico, desuerado y acidificación"
+      chapters:
+        - 040-coagulacion.qmd
+        - 050-mietton.qmd
+        - 060-desuerado.qmd
+        - 070-acidificacion.qmd
+    - part: "Sesión 3. Salado y maduración"
+      chapters:
+        - 080-salado.qmd
+        - 090-maduracion.qmd
+    - part: "Sesión 4. Equipos y líneas de proceso"
+      chapters:
+        - 100-equipos.qmd
+    - part: "Sesión 5. Economía del proceso"
+      chapters:
+        - 110-economia.qmd
+  appendices:
+    - 900-glosario.qmd
+    - 910-cuestiones.qmd
+    - 920-referencias.qmd
+
+lang: es
+language:
+  section-title-appendices: "Apéndices"
+  label:
+    appendix: "Apéndice"
+number-depth: 2
+
+bibliography: referencias.bib
+csl: estilos/vancouver-superscript.csl
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    link-external-newtab: true

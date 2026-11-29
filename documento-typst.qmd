@@ -1,0 +1,52 @@
+---
+title: "El queso como biorreactor"
+subtitle: "Introducción a la tecnología quesera"
+author: "Juan Riera"
+date: 2026-11-29
+lang: es
+format:
+  typst:
+    papersize: a4
+    margin:
+      x: 2.5cm
+      y: 2.5cm
+    fontsize: 11pt
+    toc: true
+    toc-depth: 2
+    section-numbering: 1.1.
+    include-in-header:
+      text: |
+        #show table.cell: set par(justify: false)
+bibliography: referencias.bib
+csl: estilos/vancouver-superscript.csl
+---
+
+{{< include index.qmd >}}
+
+{{< include 010-biorreactor.qmd >}}
+
+{{< include 020-leche.qmd >}}
+
+{{< include 030-biocatalizadores.qmd >}}
+
+{{< include 040-coagulacion.qmd >}}
+
+{{< include 050-mietton.qmd >}}
+
+{{< include 060-desuerado.qmd >}}
+
+{{< include 070-acidificacion.qmd >}}
+
+{{< include 080-salado.qmd >}}
+
+{{< include 090-maduracion.qmd >}}
+
+{{< include 100-equipos.qmd >}}
+
+{{< include 110-economia.qmd >}}
+
+{{< include 900-glosario.qmd >}}
+
+{{< include 910-cuestiones.qmd >}}
+
+{{< include 920-referencias.qmd >}}

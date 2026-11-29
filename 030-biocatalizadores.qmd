@@ -1,0 +1,71 @@
+# Los biocatalizadores: coagulantes y fermentos {#sec-biocatalizadores}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Conocer los tipos de coagulante y su modo de acción.
+- Conocer los principales fermentos lácticos y su cinética.
+- Situar la flora secundaria y su papel en la maduración.
+:::
+
+## Coagulantes
+
+Un coagulante es una preparación enzimática capaz de desestabilizar las micelas de caseína. El más clásico es el **cuajo**, extraído del cuarto estómago (abomaso) de terneros, cabritos o corderos lactantes. Su enzima principal es la **quimosina**, una aspartil proteasa muy específica, acompañada de una proporción variable de **pepsina**.
+
+| Origen | Enzima principal | Observaciones |
+|:---|:---|:---|
+| Animal (rumiantes lactantes) | Quimosina con algo de pepsina | Referencia por su especificidad |
+| Animal (rumiantes adultos, porcino) | Pepsina con algo de quimosina | Más proteolítico |
+| Microbiano (mohos del género *Rhizomucor* y otros) | Proteasas aspárticas | Más sensibles a la temperatura según el tipo; más proteolíticos que la quimosina |
+| Quimosina producida por fermentación | Quimosina idéntica a la animal, producida por microorganismos modificados genéticamente | Muy extendida en la industria |
+| Vegetal (flor del cardo, *Cynara cardunculus*) | Cardosinas | Tradicional en algunos quesos de oveja de la península ibérica |
+
+La característica que distingue a un buen coagulante es la **relación entre actividad coagulante y actividad proteolítica general**. Un coagulante debe romper la κ-caseína con mucha especificidad y degradar poco el resto de las caseínas. Si la proteólisis general es excesiva, se pierden péptidos en el suero (menor rendimiento) y pueden aparecer amargor y defectos de textura durante la maduración.
+
+## Fermentos lácticos
+
+Los fermentos lácticos son cultivos de bacterias que transforman la lactosa en ácido láctico. Se clasifican según su temperatura óptima de crecimiento:
+
+| Tipo | Géneros y especies representativos | Temperatura óptima (°C) | Uso |
+|:---|:---|---:|:---|
+| **Mesófilos** | *Lactococcus lactis* (subespecies *lactis* y *cremoris*), *Leuconostoc* | 25–30 | Quesos frescos, pastas blandas, pastas prensadas no cocidas |
+| **Termófilos** | *Streptococcus thermophilus*, *Lactobacillus delbrueckii*, *Lactobacillus helveticus* | 40–45 | Pastas prensadas cocidas, pasta hilada, yogur |
+
+Según su metabolismo, son:
+
+- **Homofermentativos**: producen casi exclusivamente ácido láctico.
+- **Heterofermentativos**: producen además CO₂, etanol o acetato, y en algunos casos compuestos aromáticos como el diacetilo (a partir del citrato).
+
+Pueden emplearse **cultivos definidos**, con cepas seleccionadas y conocidas, o **cultivos mixtos**, con una composición más compleja. Una amenaza importante para los fermentos son los **bacteriófagos**, virus que infectan las bacterias lácticas y pueden detener la acidificación. Su control se basa en la rotación de cepas, la higiene y el diseño de las instalaciones.
+
+## Cinética de los fermentos
+
+El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria. La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de **Luedeking–Piret**:
+
+$$ \frac{dP}{dt} = \alpha \frac{dX}{dt} + \beta X $$
+
+donde $P$ es la concentración de producto (ácido láctico), $X$ la biomasa, $\alpha$ el coeficiente asociado al crecimiento y $\beta$ el asociado al mantenimiento celular.
+
+La curva de pH en función del tiempo tiene forma sigmoide. Su forma depende de:
+
+- la **dosis de siembra**: con dosis más altas, la acidificación empieza antes;
+- la **temperatura**: controla la velocidad de crecimiento;
+- la **capacidad tampón** del medio: proteínas, fosfatos y citratos frenan el descenso del pH, de modo que una leche concentrada (por ejemplo, por ultrafiltración) se acidifica más despacio con el mismo fermento;
+- la **inhibición por el propio ácido láctico** y por el pH bajo, que detiene la fermentación.
+
+El capítulo [La acidificación](#sec-acidificacion) describe esta curva con modelos sigmoides y estudia sus consecuencias.
+
+## Flora secundaria
+
+Además de los fermentos que acidifican, en muchos quesos intervienen microorganismos que actúan sobre todo durante la maduración:
+
+- **Bacterias lácticas no iniciadoras** (NSLAB, por sus siglas en inglés): lactobacilos mesófilos procedentes de la leche o del ambiente, que crecen lentamente durante la maduración y participan en la formación del sabor.
+- **Bacterias propiónicas** (*Propionibacterium freudenreichii*): fermentan el lactato y producen propionato, acetato y CO₂. Son responsables de los ojos y del sabor de los quesos tipo Emmental.
+- **Mohos**: *Penicillium camemberti* en la superficie de las pastas blandas enmohecidas; *Penicillium roqueforti* en el interior de los quesos azules.
+- **Levaduras** y **bacterias de superficie** (corinebacterias, *Brevibacterium*): forman la corteza lavada de algunos quesos.
+
+::: {.callout-tip}
+## Resumen
+
+El coagulante desestabiliza la micela; debe ser específico y poco proteolítico. Los fermentos producen ácido láctico con una cinética sigmoide que depende de la dosis, la temperatura y la capacidad tampón. La flora secundaria actúa sobre todo durante la maduración.
+:::

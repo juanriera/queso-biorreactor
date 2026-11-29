@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="2035" viewBox="0 0 1660 2035" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<defs><marker id="fn" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ed7d31"/></marker></defs>
+<rect width="1660" height="2035" fill="white"/>
+<g id="bandas">
+<g id="recepcion"><rect x="239" y="2" width="1402" height="44" fill="#d9d9d9" stroke="#595959" stroke-width="2.5"/><text text-anchor="middle" font-size="23" font-weight="bold" fill="#000"><tspan x="940" y="32.0">Recepción</tspan></text></g>
+<g id="desv_balance"><rect x="239" y="742" width="1402" height="45" fill="#d9d9d9" stroke="#595959" stroke-width="2.5"/><text text-anchor="middle" font-size="23" font-weight="bold" fill="#000"><tspan x="940" y="772.5">DESVIACIONES SOBRE BALANCE</tspan></text></g>
+<g id="desv_formulas"><rect x="239" y="836" width="1402" height="45" fill="#d9d9d9" stroke="#595959" stroke-width="2.5"/><text text-anchor="middle" font-size="23" font-weight="bold" fill="#000"><tspan x="940" y="866.5">DESVIACIONES SOBRE FÓRMULAS</tspan></text></g>
+<g id="desv_producto"><rect x="239" y="1340" width="1402" height="44" fill="#d9d9d9" stroke="#595959" stroke-width="2.5"/><text text-anchor="middle" font-size="23" font-weight="bold" fill="#000"><tspan x="940" y="1370.0">DESVIACIONES SOBRE CARACTERÍSTICAS DE PRODUCTO</tspan></text></g>
+<g id="desv_desclasificados"><rect x="239" y="1743" width="1402" height="44" fill="#d9d9d9" stroke="#595959" stroke-width="2.5"/><text text-anchor="middle" font-size="23" font-weight="bold" fill="#000"><tspan x="940" y="1773.0">DESVIACIONES SOBRE DESCLASIFICADOS TÉCNICOS</tspan></text></g>
+<g id="excedentes"><rect x="2" y="77" width="58" height="284" fill="white" stroke="#000" stroke-width="2.5"/><text text-anchor="middle" font-size="18" font-weight="bold" fill="#000" transform="rotate(-90 31 219.0)"><tspan x="31" y="225.3">EXCEDENTES</tspan></text></g>
+<g id="coproductos"><rect x="2" y="376" width="58" height="940" fill="white" stroke="#000" stroke-width="2.5"/><text text-anchor="middle" font-size="18" font-weight="bold" fill="#000" transform="rotate(-90 31 846.0)"><tspan x="31" y="852.3">COPRODUCTOS</tspan></text></g>
+</g>
+<g id="conexiones">
+<path d="M472,157 L472,548" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M641,157 L641,183 L976,183" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M894,121 L978,121 L978,548" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M823,157 L823,218" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M752,121 L737,121 L737,218 L62,218" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M708,251 L474,253" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M823,283 L824,331" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M753,355 L722,355 L722,275 L62,275" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M824,378 L824,407 L735,407" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M824,407 L823,548" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M499,407 L344,407" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M213,407 L62,407" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M615,376 L615,358" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M615,439 L615,548" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M938,251 L1101,251 L1101,400" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M1286,163 L1288,276" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M1440,162 L1440,310 L1408,310" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M1289,342 L1289,548" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M1289,446 L1444,446 L1444,548" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M316,550 L316,511 L62,511" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M1444,628 L1444,659 L198,659" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M823,628 L823,705 L143,705 L143,684" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M316,628 L316,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M472,628 L472,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M615,628 L615,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M823,628 L823,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M978,628 L978,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M1289,628 L1289,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M1444,628 L1444,740" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,787 L940,834" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,881 L940,946" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M1194,979 L1070,979" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M810,979 L610,979" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M810,979 L745,979 L745,1036" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M537,998 L537,1089" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M421,1122 L212,1122 L212,589 L250,589" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M653,1122 L758,1122 L758,1162" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M537,1154 L537,1249" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M459,1271 L62,1271" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,1010 L940,1065" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,1125 L940,1179" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,1245 L940,1338" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,1384 L940,1426" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M823,1459 L688,1459" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M940,1492 L940,1543" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M823,1576 L688,1576" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M1057,1576 L1349,1576 L1349,1656" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M1154,1576 L1154,1656" fill="none" stroke="#ed7d31" stroke-dasharray="9 6" stroke-width="2.5" marker-end="url(#fa)"/>
+<path d="M940,1608 L940,1741" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+<path d="M940,1787 L940,1832" fill="none" stroke="#000" stroke-width="2.5" marker-end="url(#fn)"/>
+</g>
+<g id="materias_y_productos">
+<g id="nata_compra"><rect x="401" y="86" width="142" height="71" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="472.0" y="117.7">Nata de leche</tspan><tspan x="472.0" y="137.2">de compra</tspan></text></g>
+<g id="leche_compra"><rect x="570" y="86" width="142" height="71" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="641.0" y="117.7">Leche entera</tspan><tspan x="641.0" y="137.2">de compra</tspan></text></g>
+<g id="leche_recogida"><rect x="752" y="86" width="142" height="71" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="823.0" y="117.7">Leche entera</tspan><tspan x="823.0" y="137.2">de recogida</tspan></text></g>
+<g id="leche_polvo"><rect x="1221" y="93" width="130" height="70" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="1286.0" y="124.2">Leche en</tspan><tspan x="1286.0" y="143.7">polvo</tspan></text></g>
+<g id="agua"><rect x="1375" y="92" width="130" height="70" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="1440.0" y="132.9">Agua</tspan></text></g>
+<g id="leche_desnatada_1"><rect x="753" y="333" width="143" height="45" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="824.5" y="351.7">Leche</tspan><tspan x="824.5" y="371.2">desnatada</tspan></text></g>
+<g id="permeado"><rect x="213" y="388" width="129" height="38" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="277.5" y="412.9">Permeado</tspan></text></g>
+<g id="nata_suero"><rect x="252" y="550" width="128" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="316.0" y="585.2">Nata de</tspan><tspan x="316.0" y="604.7">suero</tspan></text></g>
+<g id="nata_leche"><rect x="407" y="550" width="129" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="471.5" y="585.2">Nata de</tspan><tspan x="471.5" y="604.7">leche</tspan></text></g>
+<g id="retentado"><rect x="551" y="550" width="129" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="615.5" y="595.0">Retentado</tspan></text></g>
+<g id="leche_desnatada_2"><rect x="758" y="550" width="129" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="822.5" y="585.2">Leche</tspan><tspan x="822.5" y="604.7">desnatada</tspan></text></g>
+<g id="leche_entera"><rect x="914" y="550" width="129" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="978.5" y="595.0">Leche entera</tspan></text></g>
+<g id="ferm_maduracion"><rect x="1224" y="550" width="130" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="1289.0" y="575.4">Fermentos</tspan><tspan x="1289.0" y="595.0">de</tspan><tspan x="1289.0" y="614.5">maduración</tspan></text></g>
+<g id="ferm_fabricacion"><rect x="1380" y="550" width="129" height="78" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="1444.5" y="575.4">Fermentos</tspan><tspan x="1444.5" y="595.0">de</tspan><tspan x="1444.5" y="614.5">fabricación</tspan></text></g>
+<g id="suero"><rect x="466" y="960" width="142" height="38" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="537.0" y="985.0">Suero</tspan></text></g>
+<g id="cuajo"><rect x="1194" y="960" width="116" height="38" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="1252.0" y="985.0">Cuajo</tspan></text></g>
+<g id="piezas_moldeadas"><rect x="862" y="1067" width="156" height="58" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="940.0" y="1092.2">PIEZAS</tspan><tspan x="940.0" y="1111.7">MOLDEADAS</tspan></text></g>
+<g id="suero_desnatado"><rect x="459" y="1251" width="155" height="40" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="536.5" y="1267.2">Suero</tspan><tspan x="536.5" y="1286.7">desnatado</tspan></text></g>
+<g id="piezas_buenas"><rect x="856" y="1834" width="168" height="57" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="940.0" y="1858.7">PIEZAS BUENAS</tspan><tspan x="940.0" y="1878.2">1.ª CALIDAD</tspan></text></g>
+</g>
+<g id="perdidas_y_desclasificados">
+<g id="perdidas_uf"><rect x="557" y="316" width="116" height="39" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="615.0" y="341.4">Pérdidas</tspan></text></g>
+<g id="arrastres_1"><rect x="1040" y="402" width="123" height="45" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="1101.5" y="420.7">Arrastres</tspan><tspan x="1101.5" y="440.2">(chasses)</tspan></text></g>
+<g id="pies_cuba"><rect x="91" y="637" width="103" height="45" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="15" fill="#000"><tspan x="142.5" y="656.1">Pies de</tspan><tspan x="142.5" y="673.4">cuba</tspan></text></g>
+<g id="finos"><rect x="693" y="1038" width="104" height="38" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="745.0" y="1063.0">Finos</tspan></text></g>
+<g id="arrastres_2"><rect x="697" y="1164" width="122" height="45" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="758.0" y="1182.7">Arrastres</tspan><tspan x="758.0" y="1202.2">(chasses)</tspan></text></g>
+<g id="pca_maduracion"><rect x="583" y="1440" width="103" height="39" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="634.5" y="1465.5">PCA</tspan></text></g>
+<g id="pca_envasado"><rect x="583" y="1557" width="103" height="39" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="634.5" y="1582.5">PCA</tspan></text></g>
+<g id="segunda_calidad"><rect x="1097" y="1658" width="115" height="44" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="1154.5" y="1686.0">2.ª calidad</tspan></text></g>
+<g id="otros_descl"><rect x="1278" y="1658" width="142" height="44" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="1349.0" y="1676.2">Otros</tspan><tspan x="1349.0" y="1695.7">desclasificados</tspan></text></g>
+</g>
+<g id="operaciones">
+<g id="desnatado"><polygon points="708.0,251 823,219.5 938.0,251 823,282.5" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="823" y="256.9">Desnatado</tspan></text></g>
+<g id="ultrafiltracion"><polygon points="499.0,407 615,375.5 731.0,407 615,438.5" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="15" fill="#000"><tspan x="615" y="412.2">Ultrafiltración</tspan></text></g>
+<g id="tri_blender"><polygon points="1172.0,310 1289,278.0 1406.0,310 1289,342.0" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="1289" y="315.9">Tri-blender</tspan></text></g>
+<g id="coagulacion"><polygon points="811.0,979 940,948.0 1069.0,979 940,1010.0" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="940" y="975.2">Coagulación y</tspan><tspan x="940" y="994.7">moldeo</tspan></text></g>
+<g id="desnatado_suero"><polygon points="421.0,1122 537,1090.5 653.0,1122 537,1153.5" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="537" y="1118.2">Desnatado</tspan><tspan x="537" y="1137.7">del suero</tspan></text></g>
+<g id="salado"><polygon points="843.0,1213 940,1181.0 1037.0,1213 940,1245.0" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="940" y="1219.0">Salado</tspan></text></g>
+<g id="maduracion"><polygon points="823.0,1459 940,1427.0 1057.0,1459 940,1491.0" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="940" y="1465.0">Maduración</tspan></text></g>
+<g id="envasado"><polygon points="823.0,1576 940,1544.0 1057.0,1576 940,1608.0" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="940" y="1582.0">Envasado</tspan></text></g>
+</g>
+<g id="leyenda">
+<g id="ley_materias"><rect x="44" y="1967" width="207" height="38" fill="#deebf7" stroke="#2f5597" stroke-width="2.5"/><text text-anchor="middle" font-size="17" font-weight="bold" fill="#000"><tspan x="147.5" y="1982.2">Materias primas y</tspan><tspan x="147.5" y="2001.7">productos</tspan></text></g>
+<g id="ley_perdidas"><rect x="304" y="1967" width="207" height="38" fill="#fff2cc" stroke="#bf9000" stroke-width="2.5"/><text text-anchor="middle" font-size="17" fill="#000"><tspan x="407.5" y="1982.2">Pérdidas y</tspan><tspan x="407.5" y="2001.7">desclasificados</tspan></text></g>
+<g id="ley_operaciones"><polygon points="570.0,1986 706,1960.0 842.0,1986 706,2012.0" fill="white" stroke="#c00000" stroke-width="3.5"/><text text-anchor="middle" font-size="15" fill="#000"><tspan x="706" y="1982.6">Operaciones</tspan><tspan x="706" y="1999.9">clave</tspan></text></g>
+<text x="900" y="1982" font-size="15">Línea continua: flujo de materia.</text>
+<text x="900" y="2002" font-size="15">Línea discontinua naranja: pérdidas, desclasificados y retornos.</text>
+</g></svg>
