@@ -191,12 +191,12 @@ En condiciones habituales los finos representan entre el 1 y el 3 % de la materi
 La caseína forma la red del queso y retiene la grasa. Por eso el cálculo del rendimiento empieza por la proteína. Se usan tres indicadores [@Riera2026gestion, cap. 4]:
 
 - **Recuperación de MG** = MG del queso / MG en cuba. Es una recuperación en sentido estricto: no puede superar el 100 %.
-- **Coeficiente ESM/MP** = ESM del queso / MP en cuba.
+- **Coeficiente ESM/MP** = ESM del queso / MP en cuba, expresado en %.
 - **Litraje unitario** = litros de leche en cuba por kilo de queso.
 
-$$ \text{Coeficiente ESM/MP} = \frac{\text{kg de ESM en el queso}}{\text{kg de MP en la leche en cuba}} $$
+$$ \text{Coeficiente ESM/MP (\%)} = \frac{\text{kg de ESM en el queso}}{\text{kg de MP en la leche en cuba}} \times 100 $$
 
-**El coeficiente ESM/MP no es la recuperación de la proteína.** El ESM del queso está formado en su mayor parte por la proteína retenida, pero incluye también lactosa y lactato residuales, sales minerales y la sal añadida; por eso el coeficiente supera a la recuperación de proteína, y puede ser mayor que 1. Su utilidad está en que se obtiene de los análisis rutinarios del queso (extracto seco y grasa), sin analizar su proteína. En fabricaciones de un mismo tipo de queso, con la misma tecnología y el mismo salado, la cantidad de esos otros componentes varía poco, y las variaciones del coeficiente entre fabricaciones reflejan las de la recuperación de proteína. Esa es la condición para usarlo en la comparación de fabricaciones y en la construcción del estándar técnico; no sirve para comparar quesos de distinto tipo o tecnología, ni fabricaciones con distinto salado [@Riera2026gestion].
+**El coeficiente ESM/MP no es la recuperación de la proteína.** El ESM del queso está formado en su mayor parte por la proteína retenida, pero incluye también lactosa y lactato residuales, sales minerales y la sal añadida; por eso el coeficiente supera a la recuperación de proteína, y puede ser mayor del 100 %. Su utilidad está en que se obtiene de los análisis rutinarios del queso (extracto seco y grasa), sin analizar su proteína. En fabricaciones de un mismo tipo de queso, con la misma tecnología y el mismo salado, la cantidad de esos otros componentes varía poco, y las variaciones del coeficiente entre fabricaciones reflejan las de la recuperación de proteína. Esa es la condición para usarlo en la comparación de fabricaciones y en la construcción del estándar técnico; no sirve para comparar quesos de distinto tipo o tecnología, ni fabricaciones con distinto salado [@Riera2026gestion].
 
 Su valor no interesa en términos absolutos sino como **referencia del propio proceso**: en un proceso estable las pérdidas son semejantes de un día a otro y el coeficiente se mantiene en un intervalo estrecho. Un valor anormalmente alto o bajo indica una incidencia tecnológica.
 
@@ -211,8 +211,8 @@ Con los datos anuales del ejemplo y un queso estándar con un 52 % de EST y un 2
 | Paso | Cálculo | Resultado | Unidad |
 |:---|:---|---:|:---|
 | 1. MP media en cuba | 44 617 kg / 1 308 012 L | 34,11 | g/L |
-| 2. Coeficiente ESM/MP | ESM del queso / MP en cuba (año) | 0,92 | — |
-| 3. ESM obtenido por litro | 34,11 × 0,92 | 31,38 | g ESM/L |
+| 2. Coeficiente ESM/MP | ESM del queso / MP en cuba (año) | 92,0 | % |
+| 3. ESM obtenido por litro | 34,11 × 92,0 % | 31,38 | g ESM/L |
 | 4. Litraje unitario | 250 g ESM/kg / 31,38 g/L | 7,967 | L/kg |
 | 5. Consumo de MP | 7,967 × 34,11 | 271,74 | g MP/kg de queso |
 | 6. MG media en cuba | 52 772 kg / 1 308 012 L | 40,35 | g/L |
@@ -221,7 +221,7 @@ Con los datos anuales del ejemplo y un queso estándar con un 52 % de EST y un 2
 
 : Construcción del estándar técnico de fabricación [@Riera2026gestion, tabla 4.1]. {#tbl-estandar}
 
-El paso 3 es la **conversión clave de la tecnología**: cuántos gramos de ESM de queso se obtienen de cada litro de leche. Combinado con la pérdida del balance líquido (0,96 × 0,92 ≈ 0,88), indica que por cada kilogramo de proteína comprada se obtienen unos 0,88 kg de ESM en el queso.
+El paso 3 es la **conversión clave de la tecnología**: cuántos gramos de ESM de queso se obtienen de cada litro de leche. Combinado con la pérdida del balance líquido (96 % × 92 % ≈ 88 %), indica que por cada kilogramo de proteína comprada se obtienen unos 0,88 kg de ESM en el queso.
 
 Estos valores solo son válidos para **esa composición de leche, esa composición de queso y ese proceso**. Si se obtiene más o menos queso del previsto, la causa está en uno de esos tres elementos, y no se corrige igual un problema de composición de la leche que uno de composición del queso o uno de tecnología. Además, la proporción de caseína en la proteína total varía con la raza, la alimentación y el estado de lactación, y el análisis de proteína total no la refleja; en condiciones de estrés (mastitis, proteólisis por psicrotrofos) puede bajar sensiblemente sin que cambie la proteína total [@Riera2026gestion, cap. 4].
 
@@ -251,6 +251,23 @@ $$ A + B = 3400\ \text{L} \qquad 0{,}032\,A + 0{,}090\,B = 178\ \text{kg de MP} 
 
 de donde B = 1193 L y A = 2207 L. En esta secuencia se juega buena parte del rendimiento y de la regularidad del producto.
 
+### Factores tecnológicos que reducen el rendimiento
+
+Walstra et al. [@Walstra2006] cuantifican el efecto de varios factores sobre el rendimiento. Son pérdidas relativas, no puntos porcentuales, y dan el orden de magnitud de lo que explica una desviación del coeficiente ESM/MP o de la recuperación de grasa:
+
+| Factor | Efecto sobre el rendimiento |
+|:---|:---|
+| Proteólisis por la plasmina de la leche antes del desuerado | −1 a −4 %, según el tiempo de almacenamiento de la leche y su estado sanitario |
+| Proteasas termorresistentes de psicrotrofos (leche muy contaminada y almacenada varios días) | Hasta −5 % de la proteína |
+| Proteólisis por los fermentos antes del prensado (premaduración, dosis de siembra) | −1 a −5 % |
+| Lavado de la cuajada | −2 a −3 % |
+| Adición de CaCl₂ (≈ 1 mmol/L) | +0,3 % |
+| Grasa y finos que pasan al suero en el corte y la agitación | 5–12 % de la grasa y 0,2–1 % de la paracaseína de la leche |
+
+: Efecto de algunos factores tecnológicos sobre el rendimiento quesero, según Walstra et al. [@Walstra2006]. Valores orientativos. {#tbl-walstra-rendimiento}
+
+A estos factores se añade el **pH de la cuajada al prensado**. Cuanto más bajo es, más fosfato cálcico coloidal se disuelve y se pierde con el suero. Según la curva de Walstra et al. [@Walstra2006, fig. 24.24], la paracaseína retiene unos 6–7 g de minerales por 100 g a pH 6,3–6,4, cercano al pH al desuerado del Emmental y del Gouda (@tbl-perfiles-ph); unos 2 g a pH 5,5 y menos de 1 g a pH 5,0. Entre una cuajada prensada a pH ≈ 6,35 y otra a pH ≈ 5,5, la diferencia es de unos 4–5 g por 100 g de paracaseína, y repercute directamente en el ESM del queso. Son valores leídos sobre la gráfica, aproximados. Es la traducción económica de la mineralización que describe el mapa de Mietton.
+
 ## Análisis de las desviaciones de una fabricación {#sec-desviaciones}
 
 ### Comparación con el estándar
@@ -271,7 +288,7 @@ Se analiza la fabricación del 01/01/2024, de **637,56 kg** de queso. Se usa la 
 | MP en cuba (g/L) | 34,11 | 33,95 |
 | Litraje unitario (L/kg) | 7,967 | 7,882 |
 | Recuperación de MG (%) | 83,99 | 78,65 |
-| Coeficiente ESM/MP | 0,920 | 0,915 |
+| Coeficiente ESM/MP (%) | 92,0 | 91,5 |
 
 : Comparación entre el estándar y la fabricación real. Los litros del estándar son los que habrían hecho falta para fabricar los mismos kilos de queso [@Riera2026gestion, tabla 4.4]. {#tbl-comparacion}
 
@@ -376,7 +393,7 @@ Tres conclusiones de @Mietton1994:
 - **Al aumentar el carácter láctico** de un queso tienden a aumentar sus rendimientos y coeficientes de recuperación; **al aumentar el carácter enzimático** tienden a reducirse, y con ello aumenta el coste de materia de la fabricación.
 - El rendimiento en kilos por 100 kg de leche varía de 8,5 a 45 según la tecnología, sobre todo por la humedad del queso. Es otra forma de ver por qué no sirve para comparar fabricaciones.
 
-En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el **estándar técnico propio**, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición.
+En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el **estándar técnico propio**, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición. Walstra et al. [@Walstra2006] llegan a la misma conclusión: los parámetros de cualquier fórmula de rendimiento dependen mucho del tipo de queso y del proceso, y recomiendan controlar el rendimiento comparándolo con una referencia construida con las fabricaciones anteriores de la propia quesería.
 
 ::: {.callout-tip}
 ## Resumen

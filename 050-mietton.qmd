@@ -345,6 +345,23 @@ La última fila conecta esta clasificación con el mapa de Mietton. Cuanto más 
 
 Almena-Aliste y Mietton [@AlmenaAliste2014] proponen además una clasificación global que amplía la de Lenoir. Agrupa los productos en tres grandes conjuntos: *Lacticinia*, los obtenidos por coagulación ácida de leche, nata, suero o mazada, con o sin calentamiento; *Formatica*, los quesos de coagulación por cuajo; y *Miscellanea*, que reúne los quesos fundidos, ahumados, rallados o en salmuera, los que llevan ingredientes no lácteos y los análogos. Cada conjunto se divide en clases y familias que integran la materia prima, la coagulación, las operaciones principales y la textura del queso.
 
+Walstra et al. [@Walstra2006] usan otro indicador para ordenar los quesos: la **relación agua/proteína** ($A/P$). Señalan que determina sobre todo la vida útil, y también, en gran medida, el tamaño del queso, porque un queso grande queda inevitablemente más seco. Distinguen los quesos frescos ($A/P \approx 4$ o más, se conservan hasta una semana), los blandos (≈ 2,5, en torno a un mes), los semiduros (1,5–2, varios meses) y los duros (menos de 1,2, varios años).
+
+En este libro se usa la HFD, que contiene la misma información referida al queso desgrasado. Si $f$ es la proporción de proteína en el ESM:
+
+$$ \text{HFD} = \frac{f\,(A/P)}{1 + f\,(A/P)} $$
+
+| Tipo según Walstra | $A/P$ | Vida útil | HFD aproximada (%) | Codex (HFD, %) |
+|:---|---:|:---|---:|:---|
+| Fresco | ≥ 4 | ≈ 1 semana | ≥ 76 | Blando, > 67 |
+| Blando | ≈ 2,5 | ≈ 1 mes | ≈ 67 | Blando, > 67 |
+| Semiduro | 1,5–2 | Meses | 55–62 | Firme o semiduro, 54–69 |
+| Duro | < 1,2 | Años | < 49 | Duro y extraduro, < 51–56 |
+
+: Clasificación por la relación agua/proteína según Walstra et al. [@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = 0{,}8$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
+
+Las correspondencias con los límites del Codex (@tbl-codex-consistencia) son razonables, lo que confirma que la humedad referida a la materia no grasa es el criterio de fondo de todas estas clasificaciones.
+
 ::: {.callout-tip}
 ## Resumen
 

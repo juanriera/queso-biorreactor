@@ -67,7 +67,7 @@ La proteólisis es la transformación más importante de la maduración en la ma
 2. **Proteólisis secundaria.** Las peptidasas de las bacterias lácticas (fermentos y NSLAB) degradan los péptidos grandes a péptidos pequeños y aminoácidos libres.
 3. **Catabolismo de los aminoácidos.** Los aminoácidos se transforman en compuestos aromáticos: aldehídos, alcoholes, ácidos, compuestos azufrados y amoníaco.
 
-La cantidad de cada enzima que queda en la cuajada no es fija: depende sobre todo del **pH al desuerado** y de la **cocción** [@HillFerrer2021, caps. 14 y 15]. La plasmina, que prefiere pH neutro o ligeramente alcalino y es más soluble a pH bajo, queda más retenida en los quesos que se desueran a pH alto, como el Emmental, y su actividad aumenta con la cocción a temperatura alta. El coagulante sigue la tendencia contraria: es más soluble a pH alto, de modo que queda más retenido en los quesos que se cortan y desueran a pH bajo, y la cocción a 52–55 °C lo inactiva en gran parte. Por eso en las pastas cocidas predomina la acción de la plasmina, y en las pastas blandas y en las prensadas no cocidas, la del coagulante. Es un ejemplo claro de cómo la tecnología de la cuba fija la dotación de biocatalizadores con la que el queso empieza a madurar.
+La cantidad de cada enzima que queda en la cuajada no es fija: depende sobre todo del **pH al desuerado** y de la **cocción** [@HillFerrer2021, caps. 14 y 15]. La plasmina, que prefiere pH neutro o ligeramente alcalino y es más soluble a pH bajo, queda más retenida en los quesos que se desueran a pH alto, como el Emmental, y su actividad aumenta con la cocción a temperatura alta. El coagulante sigue la tendencia contraria: es más soluble a pH alto, de modo que queda más retenido en los quesos que se cortan y desueran a pH bajo (según Walstra et al. [@Walstra2006], entre el 1 y el 20 % del añadido a la leche, uno de los factores que más influyen en la velocidad de la proteólisis), y la cocción a 52–55 °C lo inactiva en gran parte. Por eso en las pastas cocidas predomina la acción de la plasmina, y en las pastas blandas y en las prensadas no cocidas, la del coagulante. Es un ejemplo claro de cómo la tecnología de la cuba fija la dotación de biocatalizadores con la que el queso empieza a madurar.
 
 La proteólisis explica el cambio de textura (de elástica a fundente o friable) y buena parte del sabor. Un desequilibrio, por ejemplo una acumulación de péptidos hidrófobos, produce amargor.
 
@@ -93,7 +93,7 @@ La @fig-azul resume una tecnología industrial de queso azul. No debe tomarse co
 | Variable | Efecto |
 |:---|:---|
 | **Temperatura** | Controla la velocidad de todas las reacciones y el crecimiento microbiano |
-| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14]; en el afinado industrial de pastas blandas tipo Camembert se trabaja más alto, entre el 90 y el 96 % [@Sicard2010] |
+| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14]; para las pastas blandas tipo Camembert las fuentes no coinciden (@tbl-camaras) |
 | **Ventilación y atmósfera** | Aporta oxígeno a la flora de superficie y elimina CO₂ y amoníaco |
 | **Tiempo** | Desde días (pastas blandas) hasta meses o años (pastas prensadas cocidas) |
 | **Manipulación** | Volteos, cepillados, lavados de la corteza, pinchado |
@@ -101,6 +101,34 @@ La @fig-azul resume una tecnología industrial de queso azul. No debe tomarse co
 : Variables de control de la maduración. {#tbl-maduracion}
 
 Los programas de cámara combinan varias etapas. En un Emmental, por ejemplo, unas semanas a 8–12 °C, tres a seis semanas a 19–25 °C para la fermentación propiónica y la formación de ojos, y varios meses a 8–12 °C; en un Gouda, varias semanas a 10–12 °C, tres o cuatro a 12–18 °C y varios meses a 10–12 °C [@Legg2017; @TetraPak2025]. En el diagrama de flujo de la quesería (@fig-pfd) la cámara (C-601) lleva control de temperatura (TIC) y de humedad (MIC).
+
+La @tbl-camaras recoge condiciones orientativas de cámara para distintos tipos de queso.
+
+| Tipo de queso | Etapa | Temperatura (°C) | Humedad relativa (%) | Maduración (días) |
+|:---|:---|---:|---:|---:|
+| Blando sin flora de superficie (Butterkäse) | | 12–14 | 95 | 15–20 |
+| Blando de corteza lavada (Munster) | | 12–16 | ≥ 95 | 35 |
+| Blando de moho blanco (Camembert) | 1. Cámara (10 días) | 11–14 | 85–90 | |
+| | 2. Envasado | 4 | 85–90 | 35 |
+| Azul (Roquefort) | | 7–10 | 95 | 100 |
+| Semiduro sin flora de superficie (Gouda) | | 12–16 | 85–90 | 50–300 |
+| Semiduro con flora de superficie (Tilsit) | | 12–16 | 90–95 | 150 |
+| Duro con flora de superficie (Gruyère) | 1. 2 semanas | 10–14 | ≥ 95 | |
+| | 2. 5–10 semanas | 16 | 85–90 | |
+| | 3. Resto | 10–14 | 85 | 300 |
+| Duro con ojos grandes (Emmental) | 1. 2 semanas | 10–14 | 80–85 | |
+| | 2. 5–10 semanas | 20–24 | 80–85 | |
+| | 3. Resto | 10–14 | 85 | 90–200 |
+| Duro salado en seco (Cheddar) | 1. 2 semanas | 12–16 | 75–80 | |
+| | 2. Resto | 5–7 | 75–80 | 60–300 |
+| Muy duro (Parmesano) | 1. 1 año | 16–18 | 80–85 | |
+| | 2. 1 año | 10–12 | 85–90 | 700 |
+
+: Ejemplos aproximados de condiciones de cámara y tiempos de maduración. Elaborada a partir de Walstra et al. [@Walstra2006, tabla 24.3]. {#tbl-camaras}
+
+Para las cámaras de maduración del Camembert, la @tbl-camaras y Hill y Ferrer [@HillFerrer2021, cap. 14] dan un 85–90 % de humedad relativa, mientras que Sicard [@Sicard2010] indica que la industria trabaja entre el 90 y el 96 %. El intervalo de Sicard está más cerca de la práctica industrial actual; el de Walstra y Hill, de la práctica artesanal o de la industrial más antigua.
+
+La merma por evaporación es mayor al principio: en un Gouda de 10 kg es de un 0,2 % diario durante las dos primeras semanas [@Walstra2006]. En las pastas prensadas sin flora de superficie la corteza se protege con un recubrimiento de látex (un polímero de acetato de vinilo u otros), que frena la evaporación y el crecimiento de mohos y suele llevar natamicina como antifúngico; la natamicina apenas penetra unos milímetros en el queso [@Walstra2006].
 
 La composición del queso al desmoldeo condiciona la velocidad de la maduración tanto como las condiciones de la cámara. El Camembert, el Saint-Paulin y el Comté (@sec-agua-minerales) llegan al mismo nivel de proteólisis a pH muy distintos y en tiempos muy distintos: el Comté, aunque madura más caliente, evoluciona más despacio por su menor HFD, y está más tamponado por su mayor mineralización [@Mietton1994, figura 27].
 
@@ -123,7 +151,7 @@ Los cuatro microorganismos no crecen a la vez: cada uno prepara el medio para el
 
 : Sucesión de la flora de superficie en un afinado de referencia de Camembert (12 °C, 92 % HR). Elaborada a partir de los datos de Sicard [@Sicard2010]. {#tbl-camembert-sucesion}
 
-Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por postacidificación. Desde el día 7, el consumo de lactato por *G. candidum* y *P. camemberti* hace subir el pH de la superficie, que llega a unos 7,5 hacia el día 10. En el centro, el pH sigue bajo y solo aumenta al final, a medida que avanza la capa proteolizada bajo la corteza. Los gradientes se establecen en los dos sentidos: el lactato migra del centro hacia la superficie, donde se consume, y el amoníaco producido en la superficie difunde hacia el centro. Es la secuencia que resume la @fig-camembert, ahora con cifras. En el afinado de referencia, los quesos perdían de media un 12 % de su masa y a los 40 días aún no estaban afinados en el centro.
+Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por postacidificación. Desde el día 7, el consumo de lactato por *G. candidum* y *P. camemberti* hace subir el pH de la superficie, que llega a unos 7,5 hacia el día 10. En el centro, el pH sigue bajo y solo aumenta al final, a medida que avanza la capa proteolizada bajo la corteza. Los gradientes se establecen en los dos sentidos: el lactato migra del centro hacia la superficie, donde se consume, y el amoníaco producido en la superficie difunde hacia el centro. Es la secuencia que resume la @fig-camembert, ahora con cifras. Según Walstra et al. [@Walstra2006], la pasta se vuelve blanda y casi fluida cuando se cumplen a la vez cuatro condiciones: una HFD superior al 67 % (agua/ESM mayor que 2), un pH superior a 5,2, al menos un 60 % de la αs1-caseína degradada, sobre todo por el coagulante, y un contenido de fosfato cálcico no muy alto. En el afinado de referencia, los quesos perdían de media un 12 % de su masa y a los 40 días aún no estaban afinados en el centro.
 
 ### Variables de control
 

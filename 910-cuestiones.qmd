@@ -10,10 +10,10 @@
 8. Explica por qué la superficie de un Camembert madura antes que el centro.
 9. Explica por qué una fabricación puede tener un litraje unitario mejor que el estándar y, al mismo tiempo, un coste de materia peor.
 10. Con un coste de leche puesta en fábrica de 0,60 €/L, una leche de 41 g/L de MG y 34 g/L de MP y un reparto 40/60, calcula el coste del kilogramo de grasa y de proteína. ¿Por qué la proteína resulta más cara aunque el reparto fuera del 50 %?
-11. En el estándar del capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia), recalcula el litraje unitario si el coeficiente ESM/MP bajara de 0,92 a 0,90. ¿Cuántos litros más por kilo de queso supone? Valóralo en euros por cada 1000 kg de queso.
+11. En el estándar del capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia), recalcula el litraje unitario si el coeficiente ESM/MP bajara del 92 al 90 %. ¿Cuántos litros más por kilo de queso supone? Valóralo en euros por cada 1000 kg de queso.
 12. Una curva de acidificación ajustada con el modelo logístico da $A$ = 6,60, $K$ = 5,30 y $r$ = 0,60 h⁻¹. Calcula $V_{max}$. ¿Por qué no puede compararse directamente este $r$ con el obtenido con el modelo de Gompertz?
 13. Al sustituir un fermento por otro, ¿qué parámetro de la curva de acidificación consideras prioritario y por qué? ¿Cuáles pueden corregirse con el proceso y cuál no?
-14. Una quesería obtiene sistemáticamente una coeficiente ESM/MP un 2 % inferior a su estándar. Propón un plan para localizar las pérdidas, distinguiendo las del balance líquido y las de fabricación.
+14. Una quesería obtiene sistemáticamente un coeficiente ESM/MP 2 puntos inferior a su estándar. Propón un plan para localizar las pérdidas, distinguiendo las del balance líquido y las de fabricación.
 15. Según la regla de Mietton, ¿qué efecto tendría sobre el carácter de la cuajada (láctico o enzimático) cortar el gel en trozos más grandes manteniendo la misma acidificación? ¿Y aumentar la temperatura de cuajado?
 16. Dos Camembert tienen el mismo EST (44 %), pero uno tiene un 40 % de G/ES y el otro un 50 %. Calcula la H₂O/ESD y la HFD de cada uno. ¿Cuál está más desuerado? ¿Qué EST debería tener el segundo para igualar el grado de desuerado del primero?
 17. Explica por qué en el Beaufort se acidifica bajo prensa solo con lactobacilos, mientras que en el Emmental se usan también estreptococos termófilos.

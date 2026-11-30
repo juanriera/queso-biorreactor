@@ -19,6 +19,8 @@ La fabricación de un queso puede describirse como la operación de un **biorrea
 
 Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.
 
+El resultado de esa operación es un producto que se conserva mucho más que la leche. Walstra et al. [@Walstra2006] atribuyen esa estabilidad a la suma de varias barreras creadas durante la fabricación: una concentración alta de ácido láctico a pH bajo, un potencial redox muy bajo (el oxígeno que penetra lo consumen enseguida las bacterias lácticas), la ausencia de azúcar fermentable para la mayoría de las bacterias, la sal y la corteza cerrada, que impide la contaminación del interior. A ello se añade que el queso es un sólido: las bacterias están inmovilizadas y las moléculas difunden con lentitud.
+
 La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Schmidt y Tourneur la formularon en 1985 en un trabajo titulado precisamente *La maîtrise du bioréacteur fromage* («El control del biorreactor queso») [@Lenoir1985], del que procede también la clasificación tecnológica de los quesos que se presenta en el capítulo [El mapa tecnológico del queso](#sec-clasificacion-tecnologica).
 
 ## Balance global

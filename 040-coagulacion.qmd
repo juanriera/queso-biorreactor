@@ -68,11 +68,24 @@ La @fig-kappa muestra la molécula de κ-caseína y el enlace que rompe la quimo
 
 La coagulación enzimática se describe en dos fases que en la práctica se solapan [@Fox2017]:
 
-**Fase primaria: hidrólisis enzimática.** La estabilidad coloidal de la micela depende de la κ-caseína, situada sobre todo en su superficie. Su extremo C-terminal, el **caseinomacropéptido** (CMP), es hidrófilo y forma una capa pilosa que impide la aproximación de las micelas por repulsión estérica y electrostática (@fig-quimosina a). La quimosina hidroliza el enlace Phe105–Met106: la **para-κ-caseína** (residuos 1–105) queda unida a la micela y el CMP pasa a la fase acuosa, de donde se elimina con el suero (@fig-quimosina b). El potencial zeta de la micela pasa de unos −10/−20 mV a −5/−7 mV. La reacción sigue una cinética de Michaelis–Menten, con una constante de Michaelis muy baja para la κ-caseína (del orden de 0,001–0,005 mM): la enzima trabaja prácticamente saturada.
+**Fase primaria: hidrólisis enzimática.** La estabilidad coloidal de la micela depende de la κ-caseína, situada sobre todo en su superficie. Su extremo C-terminal, el **caseinomacropéptido** (CMP), es hidrófilo y forma una capa pilosa que impide la aproximación de las micelas por repulsión estérica y electrostática (@fig-quimosina a). La quimosina hidroliza el enlace Phe105–Met106: la **para-κ-caseína** (residuos 1–105) queda unida a la micela y el CMP pasa a la fase acuosa, de donde se elimina con el suero (@fig-quimosina b). El potencial zeta de la micela pasa de unos −10/−20 mV a −5/−7 mV. La reacción sigue una cinética de Michaelis–Menten, con una constante de Michaelis muy baja para la κ-caseína (del orden de 0,001–0,005 mM): la enzima trabaja prácticamente saturada. Walstra et al. [@Walstra2006] lo describen de otra forma: a pH 6,6–6,7 la reacción sería de primer orden respecto al tiempo y a la concentración de enzima, porque está limitada por la difusión. Hay del orden de una molécula de enzima por cada 30 micelas, las micelas son grandes y prácticamente inmóviles, y es la enzima la que tiene que llegar hasta ellas y atravesar la capa pilosa. Eso explicaría también que la temperatura influya tan poco en esta fase.
 
 **Fase secundaria: agregación y formación del gel.** Cuando la hidrólisis es casi completa, las micelas de paracaseína se agregan en presencia de Ca²⁺ (@fig-quimosina c) y forman una red que ocupa todo el volumen. La agregación necesita que se haya hidrolizado cerca del 97 % de la κ-caseína a pH 6,6, y alrededor del 80 % a pH 6,0. Esta fase es mucho más sensible a la temperatura que la primera (Q~10~ ≈ 16, frente a ≈ 2 de la fase enzimática) y no se produce por debajo de unos 18 °C. Después, el gel sigue reforzándose y, si se deja, empieza a contraerse por sí mismo [@Fox2017].
 
 La consecuencia práctica se aprecia cuando se miden a la vez la liberación de CMP y la viscosidad de la leche: hasta el 60 % del tiempo de coagulación visual las micelas siguen individualizadas aunque la reacción enzimática esté completa en un 85 %, y la viscosidad apenas cambia hasta que la hidrólisis está muy avanzada; entonces aumenta bruscamente [@Fox2017]. Durante la mayor parte del tiempo de coagulación, la leche no muestra ningún signo externo de lo que está ocurriendo.
+
+Las cifras de hidrólisis que dan las distintas fuentes no se contradicen si se tiene en cuenta a qué momento se refiere cada una (@tbl-hidrolisis-kappa). Walstra et al. [@Walstra2006] sitúan el **comienzo de la agregación**, detectable como un aumento de viscosidad pero todavía invisible, hacia el 70 % de κ-caseína hidrolizada a pH 6,6. A partir de ahí la velocidad de agregación crece muy deprisa: entre el 80 y el 100 % de hidrólisis aumenta unas 10 000 veces. Por eso los flóculos visibles, que marcan el **tiempo de toma**, solo aparecen cuando la hidrólisis está casi completa. Al bajar el pH, la quimosina deja de cortar al azar y forma zonas desnudas en la superficie de la micela, de modo que la agregación empieza con menos hidrólisis.
+
+| Momento | pH | κ-caseína hidrolizada | Fuente |
+|:---|---:|---:|:---|
+| Comienzo de la agregación (aumento de viscosidad, no visible) | 6,6 | ≈ 70 % | Walstra et al. [@Walstra2006] |
+| | 6,2 | ≈ 60 % | |
+| | 5,6 | ≈ 40 % | |
+| Micelas aún individualizadas, al 60 % del tiempo de toma | 6,6 | ≈ 85 % | Fox et al. [@Fox2017] |
+| Tiempo de toma (floculación visible) | 6,6 | ≈ 97 % | Fox et al. [@Fox2017] |
+| | 6,0 | ≈ 80 % | |
+
+: Grado de hidrólisis de la κ-caseína en las distintas etapas de la coagulación enzimática, a unos 30 °C. {#tbl-hidrolisis-kappa}
 
 ## Factores que controlan la coagulación enzimática {#sec-factores-coagulacion}
 
@@ -109,7 +122,7 @@ El momento de cortar el gel es una de las decisiones de control más importantes
 - **Si se corta demasiado pronto**, el gel es demasiado blando: se rompe en partículas finas (menores de 1 mm) que se pierden con el suero y retiene mal la grasa.
 - **Si se corta demasiado tarde**, el gel es demasiado rígido: también se fragmenta al cortarlo, desuera peor y el queso puede quedar con una humedad distinta de la prevista.
 
-Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla.
+Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla. Como orientación, Walstra et al. [@Walstra2006] sitúan el inicio del corte cuando el módulo elástico del gel ronda los 30 Pa.
 
 ## Medida de la coagulación {#sec-medida-coagulacion}
 

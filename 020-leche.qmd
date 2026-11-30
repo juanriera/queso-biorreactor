@@ -109,7 +109,7 @@ Además de la composición, influyen:
 | Pasteurización (72 °C, 15 s, o equivalente) | Higiene | Destruye patógenos y gran parte de la flora; desnaturaliza poca proteína sérica si es moderada |
 | Termización (tratamiento más suave) | Reducir la flora psicrótrofa antes del almacenamiento | Efecto moderado sobre la flora |
 | Adición de cloruro cálcico | Compensar el calcio perdido por refrigeración o tratamiento térmico | Mejora la coagulación y la firmeza del gel |
-| Bactofugación | Eliminar esporas por centrifugación a alta velocidad | Retira en torno al 95 % de las esporas (frente al 99 % de la microfiltración); el bactofugado, un 1–2 % de los sólidos de la leche, se esteriliza y se reincorpora [@HillFerrer2021, cap. 10] |
+| Bactofugación | Eliminar esporas por centrifugación a alta velocidad | Retira entre el 95 y el 97 % de las esporas (frente al 99 % de la microfiltración); el bactofugado, un 1–2 % de los sólidos de la leche, se esteriliza y se reincorpora [@HillFerrer2021, cap. 10; @Walstra2006] |
 | Microfiltración | Eliminar bacterias y esporas sin calentar | Alternativa o complemento a la pasteurización |
 | Ultrafiltración | Concentrar proteína y grasa antes de la coagulación | Aumenta el rendimiento, retiene proteína sérica, modifica la tecnología |
 
