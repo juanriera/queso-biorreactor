@@ -225,10 +225,7 @@ La consecuencia práctica es que, **a igual EST, un queso más graso está más 
 
 Por tanto, **si se quiere aumentar la relación grasa/extracto seco de un queso manteniendo su grado de desuerado, hay que aumentar también su EST**, y al revés.
 
-El contenido de agua y el de sal son los factores principales de la **actividad de agua** (a~w~) del queso, que condiciona el desarrollo microbiano y la actividad enzimática durante la maduración. Mietton et al. [@Mietton1994] reproducen la relación entre humedad y a~w~ de 24 quesos (@fig-humedad-aw) (Ruegg y Blanc, 1977): desde la leche y los quesos frescos (a~w~ próxima a 1, humedad del 75–85 %) hasta las pastas duras (a~w~ ≈ 0,88–0,90, humedad en torno al 25–32 %). Valores leídos sobre la figura, aproximados.
-
-
-![Relación entre la humedad y la actividad de agua en distintos tipos de queso. Elaboración propia a partir de Mietton et al. [@Mietton1994] (datos de Ruegg y Blanc, 1977).](imagenes/005/humedad_aw_quesos.svg){#fig-humedad-aw width=100%}
+El contenido de agua y el de sal son los factores principales de la **actividad de agua** (a~w~) del queso, que condiciona el desarrollo microbiano y la actividad enzimática durante la maduración. Su relación con la humedad y con la sal se trata en el capítulo del salado (@sec-salado), donde se recoge la relación entre humedad y a~w~ de 24 quesos (@fig-humedad-aw).
 
 ### Los minerales
 
