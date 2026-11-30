@@ -19,6 +19,8 @@ La fabricación de un queso puede describirse como la operación de un **biorrea
 
 Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.
 
+La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Schmidt y Tourneur la formularon en 1985 en un trabajo titulado precisamente *La maîtrise du bioréacteur fromage* («El control del biorreactor queso») [@Lenoir1985], del que procede también la clasificación tecnológica de los quesos que se presenta en el capítulo [El mapa tecnológico del queso](#sec-clasificacion-tecnologica).
+
 ## Balance global
 
 En su forma más simple, el proceso transforma leche en queso y suero:
@@ -55,7 +57,7 @@ Desde el punto de vista del técnico, interesan dos tipos de variables:
 - acciones mecánicas: corte, agitación, prensado;
 - condiciones de salado y de maduración.
 
-La idea central del curso es que el quesero **no controla el pH y la humedad por separado**. Controla la velocidad relativa de dos procesos simultáneos, la acidificación y el desuerado, y esa relación determina el tipo de queso. El capítulo [El mapa tecnológico de Mietton](#sec-mietton) desarrolla esta idea con una herramienta gráfica.
+La idea central del curso es que el quesero **no controla el pH y la humedad por separado**. Controla la velocidad relativa de dos procesos simultáneos, la acidificación y el desuerado, y esa relación determina el tipo de queso. El capítulo [El mapa tecnológico del queso](#sec-mietton) desarrolla esta idea con una herramienta gráfica.
 
 ## Las etapas del proceso
 

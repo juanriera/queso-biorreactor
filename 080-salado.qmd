@@ -55,6 +55,8 @@ Un ejemplo cuantitativo: un queso tipo Camembert de 1 kg, sumergido 35 minutos e
 
 *Fuente: datos citados por Mietton et al. [@Mietton1994], tabla 22.*
 
+Como referencia de condiciones de trabajo, en la fabricación piloto de Camembert de Sicard [@Sicard2010] los quesos, de unos 300 g, se sumergen 25 min en una salmuera de 300 g/L de NaCl, a pH 5,5 y 14 °C, y alcanzan un contenido medio de sal del 1,7 %.
+
 ## El salado como transferencia de materia
 
 La entrada de sal y la salida de agua son un proceso de **difusión en contracorriente**. Si la sal no se incorpora a la masa antes del moldeo, la toma de sal da lugar a un **gradiente de concentración** que tiende al equilibrio con más o menos lentitud según el tipo de cuajada [@Mietton1994]:

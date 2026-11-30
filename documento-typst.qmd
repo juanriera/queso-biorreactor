@@ -98,6 +98,13 @@ csl: estilos/vancouver-superscript.csl
 #v(4cm)
 ```
 
+{{< include 090b-maduracion.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 095-suero.qmd >}}
 
 ```{=typst}
