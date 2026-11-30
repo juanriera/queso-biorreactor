@@ -88,6 +88,54 @@ La @fig-azul resume una tecnología industrial de queso azul. No debe tomarse co
 
 ![Principio de producción de un queso azul industrial, con temperaturas y tiempos de cada etapa. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.38 [@TetraPak2025].](imagenes/009/tp16-38_queso_azul.png){#fig-azul}
 
+### Dos quesos asturianos con mohos: Cabrales y Gamonéu {#sec-cabrales-gamoneu}
+
+El Cabrales y el Gamonéu se elaboran en zonas vecinas de los Picos de Europa, con leche cruda de vaca, oveja o cabra y maduración en cueva, pero sus pliegos de condiciones describen quesos distintos (@tbl-cabrales-gamoneu). El del Cabrales lo define como un queso de pasta azul; el del Gamonéu, como un queso de corteza natural y pasta blanca o blanco amarillenta, con leves afloraciones verde azuladas en los bordes. La diferencia tecnológica más visible es el ahumado del Gamonéu, que da a la corteza su color siena tostado y limita la entrada de oxígeno, y con ella el desarrollo de *P. roqueforti* en el interior.
+
+| | Cabrales | Gamonéu |
+|:-----|:-----------|:-----------|
+| Leche | Cruda y entera de vaca, oveja o cabra, solas o mezcladas | Cruda y entera de vaca, oveja o cabra, solas o mezcladas |
+| Coagulación | Cuajo animal; 22–35 °C; mínimo 1 h, normalmente 2–3 h; cuajada mixta | Cuajo animal u otros coagulantes autorizados; 22–30 °C; mínimo 1 h |
+| Corte y moldeo | Granos redondeados de 1–2 cm; 2–4 días en molde, con volteos, sin prensa | Granos de 5–15 mm; prensado ligero opcional |
+| Salado | En seco, por las dos caras (mínimo 12 h cada una); oreo de unos 15 días | En seco, por las dos caras, entre 6 y 72 h después del moldeo |
+| Ahumado | No | Sí, con fresno, brezo, haya u otras maderas autóctonas no resinosas |
+| Mohos | Siembra natural en la cueva; no es necesario añadir esporas | Proceden de los locales de maduración; no pueden añadirse a la leche |
+| Cueva | 6–10 °C, humedad relativa superior al 90 % | Al menos 30 días en cueva caliza; no más de 12 °C, humedad relativa no inferior al 85 % |
+| Maduración mínima | 2 meses | 2 meses (3 meses en piezas de más de 7 kg) |
+| Pasta | Azul | Blanca o blanco amarillenta, con leves afloraciones verde azuladas en los bordes |
+
+: Elaboración del Cabrales y del Gamonéu según sus pliegos de condiciones vigentes [@PliegoCabrales2025; @PliegoGamoneu2024]. {#tbl-cabrales-gamoneu}
+
+Los estudios publicados describen la práctica real, que no siempre coincide con el pliego. En el Cabrales, según Rodríguez et al. [@Rodriguez2025Cabrales], hoy es habitual añadir un fermento de *Lactococcus lactis* autóctono y esporas comerciales de *P. roqueforti*, algo que el pliego no exige ni prohíbe expresamente; los quesos estudiados se maduraban a 9–12 °C y 90–95 % de humedad relativa. En el Gamonéu de los años ochenta, González de Llano et al. [@GonzalezDeLlano1990] describen una elaboración sin fermentos ni esporas, un ahumado de 2–3 semanas con fresno o haya y una maduración en cueva a 12–15 °C y 85–90 % de humedad relativa, un intervalo de temperatura que supera el límite que fija el pliego actual.
+
+En los dos quesos, el aroma es sobre todo de origen lipolítico. En el Gamonéu, los compuestos volátiles más abundantes del queso maduro eran ácidos grasos libres de 4 a 14 átomos de carbono, metilcetonas de cadena impar (2-heptanona y, sobre todo, 2-nonanona) y los alcoholes secundarios correspondientes (2-heptanol y 2-nonanol), que proceden de la β-oxidación de los ácidos grasos por *Penicillium* [@GonzalezDeLlano1990]. A los 3 días de maduración estos compuestos apenas se detectaban; las metilcetonas y los alcoholes alcanzaron su máximo hacia los 60 días y disminuyeron después, mientras que los ésteres etílicos se formaron más despacio y llegaron a su máximo a los 180 días. Aunque los quesos tenían un ligero sabor ahumado, el método de extracción utilizado no detectó fenoles en cantidad medible. En el Cabrales, los compuestos volátiles mayoritarios son los mismos grupos: ácidos grasos de cadena corta y media, 2-heptanona, 2-nonanona, 2-heptanol, 2-nonanol y ésteres etílicos [@Rodriguez2025Cabrales].
+
+El estudio del Cabrales muestra también la sucesión microbiana de un queso de maduración larga. Las bacterias lácticas, abundantes en los primeros meses, disminuyen hasta niveles bajos, y dominan los mohos y las levaduras; la lisis de las bacterias libera sus enzimas en la pasta y contribuye a la formación de aroma. La correlación positiva entre *L. lactis* y *P. roqueforti* se explica porque el moho consume el lactato que producen las bacterias. La proteólisis es intensa: el contenido de amoníaco es alto y el ácido glutámico es el aminoácido libre más abundante, y la calidad sensorial se relacionó más con el equilibrio entre aminoácidos que con su cantidad total [@Rodriguez2025Cabrales].
+
+Los datos de los dos trabajos no son comparables cifra a cifra: el del Gamonéu analizó tres lotes en los años ochenta, con destilación-extracción simultánea, y el del Cabrales, dieciséis quesos actuales, con microextracción en fase sólida. Sirven, sin embargo, para ilustrar el mismo principio: en estos quesos el aroma depende de la actividad de los mohos sobre la grasa, y cualquier factor que limite su desarrollo, como el ahumado, modifica el perfil aromático.
+
+::: {.callout-note}
+## Caso práctico: ¿cómo intensificar el aroma del Gamonéu sin aumentar de forma apreciable sus vetas azules?
+
+Un Gamonéu de pasta mayoritariamente blanca puede resultar poco aromático. Eso no indica por sí mismo una maduración defectuosa: es consecuencia de la propia tecnología, porque el ahumado cierra la corteza, limita la entrada de oxígeno y frena el desarrollo de *P. roqueforti*, que es aerobio. Para decidir si falta aroma hay que compararlo con un perfil objetivo, medido con un análisis de compuestos volátiles y un análisis sensorial. Si se quiere intensificarlo sin aumentar de forma apreciable las vetas azules (el pliego las admite como leves afloraciones verde azuladas), para mantener la diferencia con el Cabrales, conviene distinguir qué controla cada componente del sabor y qué margen deja el pliego de condiciones [@PliegoGamoneu2024].
+
+**Qué controla cada componente.** El aroma característico de los quesos con *P. roqueforti* (metilcetonas y alcoholes secundarios) procede de la acción del moho sobre la grasa, y su factor limitante en el Gamonéu es el oxígeno, no el agua: con actividades de agua del orden de 0,95–0,97, el moho no está limitado, porque tolera valores mucho más bajos (@sec-salado). La textura y los sabores de origen proteico (péptidos, aminoácidos libres y sus derivados) dependen en cambio de la proteólisis, que sí responde a la humedad y a la sal: una pasta más húmeda y con menos sal en la fase acuosa favorece la actividad del coagulante retenido, de la plasmina y de las peptidasas bacterianas.
+
+**Qué no permite el pliego.** Los mohos y las levaduras deben proceder de los locales de maduración y no pueden añadirse a la leche, de modo que no caben cultivos de maduración ni esporas seleccionadas. La temperatura de la cueva no puede superar los 12 °C, ni la humedad relativa bajar del 85 %, y el queso debe pasar al menos 30 días en cueva. La composición mínima limita la humedad: con un 55 % de extracto seco y un 45 % de grasa sobre extracto seco, la humedad no puede pasar del 45 % y la HFD queda por debajo de 45/(100 − 24,75) ≈ 60 %, tanto menos cuanto más graso sea el queso. Subir la humedad deja, por tanto, poco recorrido.
+
+**Palancas posibles dentro del pliego.**
+
+- **El ahumado.** Su intensidad y su momento determinan cuándo se cierra la corteza. Un ahumado más ligero, o realizado cuando el moho ya ha empezado a implantarse, permitiría más actividad aerobia en la superficie y bajo ella.
+- **El manejo en la cueva.** Los volteos y la limpieza de la corteza regulan la colonización de la superficie y, con ella, la entrada de oxígeno.
+- **La duración de la maduración.** En el estudio de 1990, las metilcetonas y los alcoholes secundarios alcanzaron su máximo hacia los 60 días y disminuyeron después, mientras que los ésteres siguieron formándose hasta los 180 días [@GonzalezDeLlano1990]. Madurar más tiempo no da necesariamente más aroma de moho, pero cambia el equilibrio del perfil.
+- **La sal en la fase acuosa.** Reducirla algo, sin salir de los márgenes de seguridad, aceleraría la proteólisis y suavizaría la textura. Es un complemento, no la palanca principal del aroma.
+- **El coagulante.** El pliego admite cuajo animal u otras enzimas coagulantes autorizadas, de modo que la elección del cuajo queda abierta. Un cuajo con mucha pepsina es menos específico y más proteolítico que uno rico en quimosina: corta las caseínas en más puntos, genera más péptidos hidrófobos (y con ellos más riesgo de amargor), pierde más nitrógeno en el suero y su actividad depende mucho del pH, por lo que la proteólisis varía de una fabricación a otra. Pasar a un cuajo rico en quimosina daría una proteólisis primaria más ordenada y regular, menos amargor y algo más de rendimiento; su efecto sobre el aroma sería indirecto, por un mejor equilibrio entre péptidos y aminoácidos. Otra variante es la pasta de cuajo de cordero o de cabrito, cuyas esterasas pregástricas liberan ácidos grasos de cadena corta: aportan notas picantes y son además el sustrato del que *P. roqueforti* forma metilcetonas, de modo que esta opción sí actuaría sobre el aroma lipolítico sin necesidad de más moho. Antes de considerarla habría que comprobar si el término «cuajo animal» del pliego incluye la pasta de cuajo y qué exige la normativa sanitaria para su uso con leche cruda.
+
+**Riesgos.** Una pasta más húmeda y menos salada favorece también a la flora no deseada (mohos de corteza como *Mucor*, bacterias productoras de gas) y puede dar amargor por exceso de proteólisis o defectos de textura. En un queso de leche cruda, la sal, la actividad de agua y el pH son además barreras sanitarias, que no deben debilitarse sin control.
+
+Estas palancas son conclusiones razonadas a partir de los mecanismos y de los datos disponibles, no resultados medidos en el Gamonéu: su efecto real habría que comprobarlo con ensayos, midiendo los compuestos volátiles, la proteólisis y el perfil sensorial.
+:::
+
 ## Condiciones de maduración
 
 | Variable | Efecto |

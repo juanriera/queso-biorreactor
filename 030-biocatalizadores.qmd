@@ -66,6 +66,8 @@ Además de los fermentos que acidifican, en muchos quesos intervienen microorgan
 - **Mohos**: *Penicillium camemberti* en la superficie de las pastas blandas enmohecidas; *Penicillium roqueforti* en el interior de los quesos azules.
 - **Levaduras** y **bacterias de superficie** (corinebacterias, *Brevibacterium*): forman la corteza lavada de algunos quesos.
 
+En los quesos tradicionales de leche cruda, la flora secundaria es mucho más diversa que la de cualquier fermento comercial. En dieciséis quesos de Cabrales de larga maduración se identificaron 52 especies de bacterias y 43 de hongos: junto a *P. roqueforti* y la levadura *Debaryomyces hansenii*, presentes en todos ellos, aparecían bacterias halotolerantes (*Tetragenococcus*, *Staphylococcus equorum*), corineformes y otras levaduras (*Geotrichum candidum*, *Kluyveromyces*) [@Rodriguez2025Cabrales]. El capítulo [La maduración](#sec-maduracion) vuelve sobre este ejemplo.
+
 ::: {.callout-tip}
 ## Resumen
 
