@@ -74,6 +74,21 @@ Walstra et al. [@Walstra2006] añaden tres observaciones útiles para el control
 
 El tamaño del grano es especialmente importante. El suero sale a través del propio grano, de modo que el tiempo característico de desuerado crece con el cuadrado de la dimensión del grano, como en cualquier proceso controlado por difusión o por flujo en un medio poroso. Granos pequeños desueran más deprisa y dan quesos más secos; granos grandes retienen más humedad. Una distribución de tamaños muy dispersa produce cuajadas heterogéneas: los granos finos se secan en exceso o se pierden con el suero, y los gruesos quedan húmedos.
 
+La razón es geométrica. Para un mismo volumen de cuajada, la superficie total de los granos es inversamente proporcional a su tamaño: en cubos de lado $a$, $S = 6V/a$. Cada vez que el corte reduce el lado a la mitad, la superficie por la que sale el suero se duplica y el recorrido del suero hasta esa superficie se reduce a la mitad (@fig-corte-superficie). Como el caudal es proporcional a la superficie e inversamente proporcional al recorrido (ley de Darcy para la sinéresis; ley de Fick para la difusión de la lactosa en el lavado o de la sal en el salado), el tiempo de desuerado se reduce unas cuatro veces (@tbl-corte-superficie).
+
+| Lado del cubo (cm) | Número de cubos | Superficie total (cm²) | Recorrido relativo | Tiempo relativo |
+|---:|---:|---:|---:|---:|
+| 1 | 1 | 6 | 1 | 1 |
+| 0,5 | 8 | 12 | 1/2 | 1/4 |
+| 0,25 | 64 | 24 | 1/4 | 1/16 |
+| 0,125 | 512 | 48 | 1/8 | 1/64 |
+
+: Efecto del tamaño de corte sobre la superficie de desuerado de 1 cm³ de cuajada. El tiempo relativo supone que el desuerado depende solo de la geometría (régimen inicial). Elaboración propia. {#tbl-corte-superficie}
+
+![Superficie de desuerado y corte con liras. (a) Al dividir el lado del cubo por dos, el número de granos se multiplica por ocho y la superficie total se duplica. (b) Con dos liras, una de cuchillas verticales que se pasa dos veces (a lo largo y a lo ancho) y otra de cuchillas horizontales que se pasa una vez, se obtienen cubos; con tres cuchillas por lira, 64 cubos por cada cubo inicial, como en el panel (a). Elaboración propia.](imagenes/006/corte_cuajada_superficie.svg){#fig-corte-superficie}
+
+La consecuencia práctica es que la regularidad del corte importa tanto como su tamaño medio. Si en la misma cuba conviven granos grandes y pequeños, desueran a velocidades muy distintas y llegan al moldeo con distinta humedad y distinta lactosa. En el molde, esas diferencias se convierten en zonas con más suero que acidifican de forma irregular y afectan a la textura, al sabor y al aspecto del queso. Un útil que desgarra la cuajada en lugar de cortarla no puede dar granos regulares.
+
 ## Desuerado en cuba
 
 Las operaciones en cuba son [@Mietton1994]:
