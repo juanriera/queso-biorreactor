@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -207,26 +226,20 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./090b-maduracion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">La maduración (versión B)</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="./095-suero.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./100-equipos.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./110-economia.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -325,6 +338,7 @@ window.Quarto = {
 <li><strong>La maduración es un reactor en estado sólido.</strong> El queso es un sistema heterogéneo, con gradientes de concentración (sal, agua, pH) y de actividad biológica, que evoluciona durante semanas o meses bajo condiciones ambientales controladas.</li>
 </ol>
 <p>Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.</p>
+<p>La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Schmidt y Tourneur la formularon en 1985 en un trabajo titulado precisamente <em>La maîtrise du bioréacteur fromage</em> («El control del biorreactor queso»)<span class="citation" data-cites="Lenoir1985"><sup><a href="920-referencias.html#ref-Lenoir1985" role="doc-biblioref">1</a></sup></span>, del que procede también la clasificación tecnológica de los quesos que se presenta en el capítulo <a href="050-mietton.html#sec-clasificacion-tecnologica">El mapa tecnológico del queso</a>.</p>
 </section>
 <section id="balance-global" class="level2" data-number="1.2">
 <h2 data-number="1.2" class="anchored" data-anchor-id="balance-global"><span class="header-section-number">1.2</span> Balance global</h2>
@@ -466,6 +480,11 @@ Figura&nbsp;1.2: Diagrama de flujo de proceso de una quesería de pasta prensada
 </div>
 
 
+<div id="refs" class="references csl-bib-body" role="list" style="display: none">
+<div id="ref-Lenoir1985" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Lenoir J, Lambert G, Schmidt JL, Tourneur C. La maîtrise du bioréacteur fromage. Biofutur. 1985;(41):23-50. </div>
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->

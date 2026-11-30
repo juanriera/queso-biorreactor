@@ -6,6 +6,7 @@
 - Entender la maduración como un reactor en estado sólido.
 - Conocer las principales transformaciones bioquímicas: glucólisis, proteólisis y lipólisis.
 - Relacionar las condiciones ambientales con la evolución del queso.
+- Seguir, con datos medidos, el afinado de un queso tipo Camembert como ejemplo de biorreactor en estado sólido.
 :::
 
 ## Un reactor en estado sólido
@@ -92,7 +93,7 @@ La @fig-azul resume una tecnología industrial de queso azul. No debe tomarse co
 | Variable | Efecto |
 |:---|:---|
 | **Temperatura** | Controla la velocidad de todas las reacciones y el crecimiento microbiano |
-| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14] |
+| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14]; en el afinado industrial de pastas blandas tipo Camembert se trabaja más alto, entre el 90 y el 96 % [@Sicard2010] |
 | **Ventilación y atmósfera** | Aporta oxígeno a la flora de superficie y elimina CO₂ y amoníaco |
 | **Tiempo** | Desde días (pastas blandas) hasta meses o años (pastas prensadas cocidas) |
 | **Manipulación** | Volteos, cepillados, lavados de la corteza, pinchado |
@@ -105,8 +106,55 @@ La composición del queso al desmoldeo condiciona la velocidad de la maduración
 
 La pérdida de peso durante la maduración, la **merma**, tiene consecuencias económicas directas (capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia)).
 
+## El afinado del Camembert, paso a paso {#sec-afinado-camembert}
+
+El Camembert permite seguir con datos el funcionamiento del biorreactor en estado sólido. Sicard [@Sicard2010] estudió en un secadero piloto del INRA el afinado de camemberts de unos 300 g, fabricados con leche pasteurizada y sembrados con cuatro microorganismos de afinado: la levadura *Kluyveromyces marxianus*, el hongo levaduriforme *Geotrichum candidum*, el moho *Penicillium camemberti* y la bacteria *Brevibacterium aurantiacum*. El afinado de referencia se hizo a 12 °C y 92 % de humedad relativa, salvo las primeras 24 h, dedicadas al oreo a una humedad más baja (84–85 %).
+
+### Sucesión microbiana y evolución del pH
+
+Los cuatro microorganismos no crecen a la vez: cada uno prepara el medio para el siguiente (@tbl-camembert-sucesion).
+
+| Microorganismo | Inicio del crecimiento | Nivel máximo (log ufc/g) | Función principal |
+|:---|:---|---:|:---|
+| *K. marxianus* | Día 1 | ≈ 7,5 | Consume la lactosa residual; olor a manzana verde fermentada |
+| *G. candidum* | Día 3 | 7,2–7,4 (día 10) | Consume lactato; desacidifica la superficie |
+| *P. camemberti* | Micelio visible el día 5–6 | — | Consume lactato; olor a champiñón; fieltro de 2–3 mm hacia el día 10–12 |
+| *B. aurantiacum* | Solo con pH > 5,5 | ≈ 8,5 (final) | Sensible a la acidez; crecimiento exponencial hasta el día 20 |
+
+: Sucesión de la flora de superficie en un afinado de referencia de Camembert (12 °C, 92 % HR). Elaborada a partir de los datos de Sicard [@Sicard2010]. {#tbl-camembert-sucesion}
+
+Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por postacidificación. Desde el día 7, el consumo de lactato por *G. candidum* y *P. camemberti* hace subir el pH de la superficie, que llega a unos 7,5 hacia el día 10. En el centro, el pH sigue bajo y solo aumenta al final, a medida que avanza la capa proteolizada bajo la corteza. Los gradientes se establecen en los dos sentidos: el lactato migra del centro hacia la superficie, donde se consume, y el amoníaco producido en la superficie difunde hacia el centro. Es la secuencia que resume la @fig-camembert, ahora con cifras. En el afinado de referencia, los quesos perdían de media un 12 % de su masa y a los 40 días aún no estaban afinados en el centro.
+
+### Variables de control
+
+Sicard [@Sicard2010] recoge el efecto de cada variable de la cámara sobre este sistema:
+
+- **Temperatura.** Por encima de 14 °C la flora se implanta antes, pero el afinado es más difícil de controlar y aumentan los defectos de aroma, el amargor y la licuación bajo la corteza. Por debajo de 8 °C se frena el crecimiento de *K. marxianus*. En la industria se trabaja entre 11 y 14 °C.
+- **Humedad relativa y velocidad del aire.** Fijan la merma y la actividad de agua de la superficie (la a~w~ media del Camembert durante el afinado ronda 0,975). Una humedad demasiado alta reduce la merma pero perjudica la calidad sensorial, de modo que hay que buscar un equilibrio. El aire debe moverse lo bastante para evitar microambientes alrededor de los quesos, sin secar la superficie.
+- **Atmósfera.** Sin oxígeno no crecen *P. camemberti* ni *G. candidum*. Un 2–4 % de CO₂ activa ambos y acelera el afinado; con un 6 % aparece la licuación bajo la corteza.
+- **Manipulación.** El volteo hacia el día 5–6 airea la cara apoyada en la rejilla y permite que la flora se implante por igual en las dos caras. Un segundo oreo hacia los días 11–12 limita la humedad superficial antes del envasado.
+
+Los quesos permanecen entre 9 y 16 días en el secadero y después se envasan y se conservan en frío (4 °C en el estudio). El envase debe limitar la pérdida de agua, que ya envasado debe quedar en un 2,5–5 %, y dejar respirar a la flora aerobia de la superficie.
+
+Los defectos más habituales del Camembert son el «accidente del azul» (*Penicillium chrysogenum*), el «pelo de gato» (manchas oscuras de *Mucor* sobre el fieltro, por falta de higiene en el secadero), la «piel de sapo» (exceso de *G. candidum* frente a *P. camemberti*), una mala implantación de *P. camemberti*, que da una capa bajo la corteza muy fluida y amarga, y una postacidificación excesiva.
+
+### Cómo leen los expertos el estado del biorreactor
+
+Los maestros afinadores entrevistados por Sicard [@Sicard2010] distinguen cuatro fases, cada una con sus indicadores visuales y olfativos:
+
+1. **Oreo.** Se vigila la humedad de la superficie, el pH y el olor. Debe percibirse un olor a manzana verde fermentada, señal de que *K. marxianus* está consumiendo la lactosa.
+2. **Implantación.** *G. candidum* tiñe de amarillo la superficie, antes blanca; después aparece el micelio de *P. camemberti* y domina el olor a champiñón.
+3. **Cobertura.** El queso está cubierto de micelio en las dos caras y empieza a formarse la capa bajo la corteza. Aparece el olor típico de Camembert.
+4. **Afinado del centro.** La capa bajo la corteza ocupa casi todo el queso, el centro está proteolizado y el olor de referencia es el de amoníaco.
+
+Es un ejemplo de cómo se estima el estado del reactor sin instrumentos: cada fase corresponde a una etapa de la sucesión microbiana de la @tbl-camembert-sucesion.
+
+### Un ejemplo de conducción optimizada
+
+La última parte del trabajo de Sicard [@Sicard2010] busca una trayectoria de temperatura y humedad que alcance el peso objetivo con la menor pérdida de materia. La conducción optimizada, de 8 días, mantiene el oreo del primer día, sube la humedad relativa al 94 % y varía la temperatura (entre 12 y 14 °C en los primeros días y 9 °C en las últimas 24 h antes del envasado). Ensayada en el secadero piloto, alcanzó el mismo peso final que el afinado de referencia perdiendo 34 g de materia por queso en lugar de 54 g. El ejemplo muestra que la cámara de afinado puede tratarse como un reactor con variables manipulables y una función objetivo, el enfoque propio de la ingeniería de procesos.
+
 ::: {.callout-tip}
 ## Resumen
 
-La maduración es un reactor en estado sólido con gradientes internos, en el que actúan enzimas de distintos orígenes y microorganismos. La proteólisis cambia la textura y forma el sabor; la lipólisis es decisiva en los azules; el metabolismo del lactato puede subir el pH o producir gas. Temperatura, humedad y ventilación son las variables de control.
+La maduración es un reactor en estado sólido con gradientes internos, en el que actúan enzimas de distintos orígenes y microorganismos. La proteólisis cambia la textura y forma el sabor; la lipólisis es decisiva en los azules; el metabolismo del lactato puede subir el pH o producir gas. Temperatura, humedad y ventilación son las variables de control. El afinado del Camembert muestra la sucesión de la flora de superficie (levaduras, *G. candidum*, *P. camemberti* y bacterias corineformes), los gradientes de lactato, amoníaco y pH entre la superficie y el centro, y la posibilidad de optimizar la conducción de la cámara.
 :::
