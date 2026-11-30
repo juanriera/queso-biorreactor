@@ -1,8 +1,4 @@
 ---
-title: "El queso como biorreactor"
-subtitle: "Introducción a la tecnología quesera"
-author: "Juan Riera"
-date: 2026-11-29
 lang: es
 format:
   typst:
@@ -12,16 +8,71 @@ format:
       x: 2.5cm
       y: 2.5cm
     fontsize: 11pt
-    toc: true
-    toc-depth: 2
+    toc: false
     section-numbering: 1.1.
     include-in-header:
       text: |
+        #set document(title: "El queso como biorreactor. Introducción a la tecnología quesera", author: "Juan Riera")
         #show table.cell: set par(justify: false)
         #set table(column-gutter: 0.6em)
 bibliography: referencias.bib
 csl: estilos/vancouver-superscript.csl
 ---
+
+```{=typst}
+#let azul = rgb("#1F4E79")
+#set page(numbering: none)
+#align(center)[
+  #v(6cm)
+  #text(size: 30pt, weight: "bold")[El queso como biorreactor]
+  #v(0.6cm)
+  #text(size: 17pt)[Introducción a la tecnología quesera]
+  #v(3cm)
+  #text(size: 15pt)[Juan Riera]
+  #v(0.4cm)
+  #text(size: 12pt)[2026]
+]
+#pagebreak()
+#set par(justify: false)
+#v(1fr)
+#text(size: 13pt, weight: "bold", fill: azul)[El queso como biorreactor] \
+Introducción a la tecnología quesera \
+#v(0.2cm)
+Juan Riera \
+2026
+#v(0.4cm)
+#line(length: 100%, stroke: 0.6pt + azul)
+#text(size: 13pt, weight: "bold", fill: azul)[Licencia] \
+#text(size: 10pt)[
+Esta obra se distribuye bajo licencia *Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)*.
+
+Eres libre de compartir y adaptar el contenido de esta obra siempre que:
+
+#h(1em)– Cites al autor (Juan Riera). \
+#h(1em)– No hagas un uso comercial de la obra ni de sus derivadas. \
+#h(1em)– Distribuyas las obras derivadas bajo la misma licencia.
+
+Las figuras y tablas tomadas de otras fuentes, que se indican en cada pie, mantienen los derechos y la licencia de su origen y no quedan incluidas en esta licencia.
+
+#text(fill: azul)[Más información: #link("https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es")]
+]
+#v(0.4cm)
+#line(length: 100%, stroke: 0.6pt + azul)
+#text(size: 13pt, weight: "bold", fill: azul)[Versión web y fuentes] \
+#text(size: 10pt)[
+El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanriera.github.io/queso-biorreactor/")]. Sus fuentes están disponibles en el repositorio #text(fill: azul)[#link("https://github.com/juanriera/queso-biorreactor")].
+]
+#v(0.4cm)
+#line(length: 100%, stroke: 0.6pt + azul)
+#text(size: 13pt, weight: "bold", fill: azul)[Contacto] \
+#text(size: 10pt, fill: azul)[#link("https://talamera.com")[talamera.com]]
+#pagebreak()
+#set par(justify: true)
+#outline(title: [Índice], depth: 2, indent: 1.5em)
+#pagebreak()
+#set page(numbering: "1")
+#counter(page).update(1)
+```
 
 ```{=typst}
 #pagebreak(weak: true)

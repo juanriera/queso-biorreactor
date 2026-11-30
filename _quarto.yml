@@ -13,6 +13,9 @@ book:
       - icon: file-pdf
         href: queso-biorreactor.pdf
         text: "Descargar en PDF"
+  page-footer:
+    left: "© 2026 Juan Riera · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es)"
+    right: "[talamera.com](https://talamera.com)"
   chapters:
     - index.qmd
     - 010-biorreactor.qmd

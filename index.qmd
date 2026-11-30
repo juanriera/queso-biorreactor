@@ -1,9 +1,13 @@
 # Presentación {.unnumbered}
 
-Este texto acompaña a cinco sesiones presenciales de una hora sobre tecnología quesera, pero no se limita a lo que se expone en clase. Está pensado para que el contenido quede cerrado: cada capítulo puede leerse de forma independiente, y los conceptos que se introducen en uno se retoman en los siguientes.
+Este texto es el soporte documental de una formación universitaria en tecnología quesera, pero no se limita a lo que se expone en clase. Está pensado para que el contenido quede cerrado: cada capítulo puede leerse de forma independiente, y los conceptos que se introducen en uno se retoman en los siguientes.
 
 Se da por supuesto que el lector maneja balances de materia, cinética química y enzimática, fenómenos de transporte y control de procesos. Lo que se presenta aquí es cómo se aplican esas herramientas a un sistema concreto: la transformación de la leche en queso.
 
 Los valores numéricos que aparecen son **órdenes de magnitud o intervalos típicos** de la bibliografía de referencia. Cada tecnología concreta, cada leche y cada instalación tienen sus propios valores.
 
 Los apéndices recogen un glosario, cuestiones de repaso y las referencias bibliográficas.
+
+::: {.content-visible when-format="html"}
+El libro también puede descargarse completo en [PDF](queso-biorreactor.pdf).
+:::
