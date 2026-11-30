@@ -114,7 +114,7 @@ La misma lógica explica las diferencias entre especies. Los quesos de leche de 
 
 ### Un ejemplo: tres cuajadas durante el desuerado en molde
 
-Mietton et al. [@Mietton1994, figura 25] comparan la evolución de una cuajada mixta (Carré de l'Est) y dos enzimáticas (Morbier y Comté) entre el moldeo y el desmoldeo, unas 10 horas. Valores leídos sobre la figura, aproximados:
+Mietton et al. [@Mietton1994, figura 25] comparan la evolución de una cuajada mixta (Carré de l'Est) y dos enzimáticas (Morbier y Comté) entre el moldeo y el desmoldeo, unas 10 horas:
 
 | | Carré de l'Est | Morbier | Comté |
 |:---|:---|:---|:---|
@@ -164,8 +164,6 @@ La figura distingue tres zonas que corresponden a tres etapas del proceso. Los c
 **Oreo–secado (zona blanca).** Los tramos discontinuos atraviesan esta zona: el queso sigue perdiendo agua a pH prácticamente constante. El desuerado no termina bruscamente con el desmoldeo; Mietton et al. [@Mietton1994] indican que la acidificación, al aumentar la permeabilidad del gel, permite que continúe hasta el final del salado.
 
 **La trayectoria 1: procesos secuenciales.** Es la única en que la acidificación y el desuerado no van acoplados. Primero baja verticalmente desde pH ≈ 6,1 hasta ≈ 4,5 sin desuerado: la leche, apenas cuajada, se acidifica en reposo hasta formar el gel láctico. Después el desuerado avanza a pH constante. Es la tecnología de los quesos frescos de cuajada láctica.
-
-*Los valores de pH y ESD de este capítulo se han leído sobre la figura y son aproximados.*
 
 ## El panel izquierdo: por qué importa el pH
 

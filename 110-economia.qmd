@@ -266,7 +266,7 @@ Walstra et al. [@Walstra2006] cuantifican el efecto de varios factores sobre el 
 
 : Efecto de algunos factores tecnológicos sobre el rendimiento quesero, según Walstra et al. [@Walstra2006]. Valores orientativos. {#tbl-walstra-rendimiento}
 
-A estos factores se añade el **pH de la cuajada al prensado**. Cuanto más bajo es, más fosfato cálcico coloidal se disuelve y se pierde con el suero. Según la curva de Walstra et al. [@Walstra2006, fig. 24.24], la paracaseína retiene unos 6–7 g de minerales por 100 g a pH 6,3–6,4, cercano al pH al desuerado del Emmental y del Gouda (@tbl-perfiles-ph); unos 2 g a pH 5,5 y menos de 1 g a pH 5,0. Entre una cuajada prensada a pH ≈ 6,35 y otra a pH ≈ 5,5, la diferencia es de unos 4–5 g por 100 g de paracaseína, y repercute directamente en el ESM del queso. Son valores leídos sobre la gráfica, aproximados. Es la traducción económica de la mineralización que describe el mapa de Mietton.
+A estos factores se añade el **pH de la cuajada al prensado**. Cuanto más bajo es, más fosfato cálcico coloidal se disuelve y se pierde con el suero. Según la curva de Walstra et al. [@Walstra2006, fig. 24.24], la paracaseína retiene unos 6–7 g de minerales por 100 g a pH 6,3–6,4, cercano al pH al desuerado del Emmental y del Gouda (@tbl-perfiles-ph); unos 2 g a pH 5,5 y menos de 1 g a pH 5,0. Entre una cuajada prensada a pH ≈ 6,35 y otra a pH ≈ 5,5, la diferencia es de unos 4–5 g por 100 g de paracaseína, y repercute directamente en el ESM del queso. Es la traducción económica de la mineralización que describe el mapa de Mietton.
 
 ## Análisis de las desviaciones de una fabricación {#sec-desviaciones}
 
