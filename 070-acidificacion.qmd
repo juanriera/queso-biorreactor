@@ -15,7 +15,7 @@ El pH desciende desde el valor de la leche (en torno a 6,6–6,8) hasta un valor
 
 Esta curva controla tres procesos con consecuencias directas sobre el queso:
 
-- **La desmineralización de la cuajada**, es decir, la solubilización del fosfato cálcico coloidal (capítulos [La leche: el sustrato](#sec-leche) y [El mapa tecnológico de Mietton](#sec-mietton)).
+- **La desmineralización de la cuajada**, es decir, la solubilización del fosfato cálcico coloidal (capítulos [La leche: el sustrato](#sec-leche) y [El mapa tecnológico del queso](#sec-mietton)).
 - **El control microbiológico.** El descenso del pH es la barrera frente a microorganismos patógenos e indeseables (*Listeria*, *Staphylococcus aureus*, coliformes). La velocidad del descenso importa tanto como el pH final.
 - **La maduración.** El perfil de acidificación condiciona la proteólisis posterior.
 
@@ -144,11 +144,11 @@ La @tbl-perfiles-ph recoge perfiles típicos de pH a lo largo de la fabricación
 La relación entre la acidificación y el contenido mineral del queso tiene dos componentes:
 
 1. **El nivel de pH alcanzado.** Riera [@Riera2026curvas] señala que la desmineralización depende sobre todo de $K$. Un $K$ bajo produce más desmineralización y una textura más corta y friable; un $K$ alto conserva más calcio y da una textura más elástica.
-2. **El momento en que se alcanza ese pH respecto al desuerado.** Es la aportación del mapa de Mietton (capítulo [El mapa tecnológico de Mietton](#sec-mietton)): el calcio solubilizado solo sale del queso mientras sale suero. Por eso la mineralización final depende del pH al desmoldeo. Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.
+2. **El momento en que se alcanza ese pH respecto al desuerado.** Es la aportación del mapa de Mietton (capítulo [El mapa tecnológico del queso](#sec-mietton)): el calcio solubilizado solo sale del queso mientras sale suero. Por eso la mineralización final depende del pH al desmoldeo. Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.
 
 La **velocidad** de acidificación interviene de dos maneras:
 
-- **Respecto al desuerado.** Mietton et al. [@Mietton1994] establecen que, a igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada (más desmineralizada) y ralentizarla refuerza el carácter enzimático (capítulo [El mapa tecnológico de Mietton](#sec-mietton)). Es un efecto sobre la **mineralización**, a través del momento en que se alcanza cada pH mientras sale suero. Los mismos autores afirman que la velocidad y el grado de acidificación del gel determinan la intensidad de su desmineralización.
+- **Respecto al desuerado.** Mietton et al. [@Mietton1994] establecen que, a igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada (más desmineralizada) y ralentizarla refuerza el carácter enzimático (capítulo [El mapa tecnológico del queso](#sec-mietton)). Es un efecto sobre la **mineralización**, a través del momento en que se alcanza cada pH mientras sale suero. Los mismos autores afirman que la velocidad y el grado de acidificación del gel determinan la intensidad de su desmineralización.
 - **Sobre la textura, a $K$ constante.** La dirección exacta de ese efecto no está establecida [@Riera2026curvas]. Lo que sí se sabe es que $r$ y $V_{max}$ determinan el estado de la cuajada durante el moldeo y el prensado.
 
 La relación general entre mineralización y textura es la siguiente:

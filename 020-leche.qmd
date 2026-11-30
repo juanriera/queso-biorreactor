@@ -65,7 +65,7 @@ El calcio y el fosfato de la leche se reparten entre una **fracción coloidal**,
 - La solubilización es completa a un pH que depende de la temperatura. Mietton et al. [@Mietton1994] la sitúan en pH 5,2 a 40 °C, pH 5,0 a 20 °C y pH 4,6 a 4 °C.
 - En el **pH isoeléctrico de las caseínas, en torno a 4,6**, su carga neta se anula y precipitan.
 
-La consecuencia tecnológica es que **el pH al que la cuajada pierde su suero determina cuánto calcio conserva el queso**. Esta idea es la base de la clasificación tecnológica del capítulo [El mapa tecnológico de Mietton](#sec-mietton).
+La consecuencia tecnológica es que **el pH al que la cuajada pierde su suero determina cuánto calcio conserva el queso**. Esta idea es la base de la clasificación tecnológica del capítulo [El mapa tecnológico del queso](#sec-mietton).
 
 ## Las proteínas séricas
 

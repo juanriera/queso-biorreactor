@@ -10,7 +10,7 @@
 
 ## Planteamiento
 
-Cada familia tecnológica del mapa de Mietton exige una línea de equipos distinta, porque cada una reparte de forma diferente el desuerado entre la cuba, el molde y el oreo (véase [El mapa tecnológico de Mietton](#sec-mietton)). Pasar de la elaboración artesanal a la industrial es, sobre todo, **mecanizar y hacer continuas** esas operaciones sin cambiar la trayectoria del producto. En la quesería moderna casi todas las operaciones son continuas; la coagulación es la principal operación que se mantiene por lotes [@Fox2017].
+Cada familia tecnológica del mapa de Mietton exige una línea de equipos distinta, porque cada una reparte de forma diferente el desuerado entre la cuba, el molde y el oreo (véase [El mapa tecnológico del queso](#sec-mietton)). Pasar de la elaboración artesanal a la industrial es, sobre todo, **mecanizar y hacer continuas** esas operaciones sin cambiar la trayectoria del producto. En la quesería moderna casi todas las operaciones son continuas; la coagulación es la principal operación que se mantiene por lotes [@Fox2017].
 
 Este capítulo recorre los equipos en el orden del proceso. Los códigos entre paréntesis remiten al diagrama de flujo de la quesería del capítulo [El queso como biorreactor](#sec-biorreactor) (@fig-pfd).
 
