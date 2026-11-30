@@ -89,6 +89,10 @@ La razón es geométrica. Para un mismo volumen de cuajada, la superficie total 
 
 La consecuencia práctica es que la regularidad del corte importa tanto como su tamaño medio. Si en la misma cuba conviven granos grandes y pequeños, desueran a velocidades muy distintas y llegan al moldeo con distinta humedad y distinta lactosa. En el molde, esas diferencias se convierten en zonas con más suero que acidifican de forma irregular y afectan a la textura, al sabor y al aspecto del queso. Un útil que desgarra la cuajada en lugar de cortarla no puede dar granos regulares.
 
+La @fig-desuerado-irregular muestra el resultado en un queso tradicional: la zona central, más amarilla y de aspecto más cerrado y céreo, corresponde a cuajada que retuvo suero, con una acidificación y una maduración distintas de las del resto de la pasta.
+
+![Queso tradicional (Gamonéu) con desuerado irregular: la cuajada retuvo suero en el interior, que aparece como una zona más amarilla y de textura distinta. Fotografía: Juan Riera.](imagenes/006/foto_gamoneu_desuerado_irregular.jpg){#fig-desuerado-irregular width=75%}
+
 ## Desuerado en cuba
 
 Las operaciones en cuba son [@Mietton1994]:
