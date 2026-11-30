@@ -115,6 +115,23 @@ La actividad de agua condiciona todas las reacciones de la maduración (@fig-aw-
 
 Los fermentos termófilos (*S. thermophilus*) son los más sensibles a la sal; los mohos, los más tolerantes. Sin embargo, en los quesos salados en salmuera o en superficie la sal no llega al interior en concentración inhibidora antes de que el fermento termine su trabajo, por agotamiento de la lactosa o por el pH bajo [@Fox2017]. Por eso la sal favorece selectivamente la flora de maduración de superficie. La heterogeneidad de la actividad de agua entre la superficie y el centro explica, por ejemplo, que las pastas blandas saladas en seco sean menos sensibles a *Mucor* y que las pastas prensadas cocidas no tengan ojos bajo la corteza [@Mietton1994].
 
+### ¿Es la HFD un estimador fiable de la actividad de agua?
+
+La HFD se usa a menudo como estimador indirecto de la a~w~, y tiene fundamento: la grasa no influye en la actividad de agua [@Walstra2006], de modo que la humedad que cuenta es la del queso desgrasado, no la humedad total. Dentro de una misma tecnología, con un salado y una maduración parecidos, una HFD mayor significa solutos más diluidos y, por tanto, una a~w~ más alta. En ese marco, la HFD sirve para comparar quesos o fabricaciones de un mismo tipo.
+
+Pero la HFD no basta. La a~w~ depende de la cantidad de agua y también de lo que lleva disuelto: la sal y, a medida que avanza la maduración, el lactato, los péptidos y los aminoácidos. Dos quesos con la misma HFD pueden tener actividades de agua distintas si uno tiene el doble de sal en la humedad o está mucho más madurado. Por eso, entre tecnologías distintas, la HFD sola puede llevar a error, y hay que conocer también la relación NaCl/H₂O [@Mietton1994]. La HFD es un estimador necesario, porque fija el agua disponible, pero incompleto.
+
+Los intervalos por tipo de queso muestran el solapamiento (@tbl-aw-hfd): para una misma HFD, la a~w~ puede variar varias centésimas.
+
+| Tipo de queso | Ejemplos | HFD (%) | a~w~ |
+|:---|:---|---:|---:|
+| Coagulación ácida | Cottage, Quark, queso crema | 72–80 | 0,980–0,995 |
+| Blandos madurados, muy ácidos | Feta, Camembert, azules | 60–70 | 0,96–0,99 |
+| Semiduros lavados | Gouda, Edam, Havarti | 55–65 | 0,95–0,97 |
+| Duros, baja temperatura de cocción | Cheddar, Provolone | 52–60 | 0,94–0,96 |
+
+: Intervalos orientativos de HFD y actividad de agua por tipo de queso, según Hill y Ferrer [@HillFerrer2021, tabla 3.1]. {#tbl-aw-hfd}
+
 ## El momento del salado
 
 El momento del salado condiciona la mineralización de la cuajada y el pH al inicio de la maduración, porque frena o detiene la acidificación [@Mietton1994]:
