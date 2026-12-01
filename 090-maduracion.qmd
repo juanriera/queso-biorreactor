@@ -79,10 +79,8 @@ La lipólisis libera ácidos grasos de los triglicéridos. En la mayoría de los
 
 Los quesos enmohecidos ilustran bien el carácter heterogéneo del reactor:
 
-- **Pastas blandas con moho de superficie** (tipo Camembert). *Penicillium camemberti* y las levaduras de la superficie consumen lactato y producen amoníaco. El pH sube en la superficie antes que en el centro, y se crea un gradiente de pH que avanza hacia el interior. La pasta se ablanda desde fuera hacia dentro, porque el aumento de pH favorece la proteólisis y cambia la solubilidad de la caseína (@fig-camembert).
+- **Pastas blandas con moho de superficie** (tipo Camembert). *Penicillium camemberti* y las levaduras de la superficie consumen lactato y producen amoníaco. El pH sube en la superficie antes que en el centro, y se crea un gradiente de pH que avanza hacia el interior. La pasta se ablanda desde fuera hacia dentro, porque el aumento de pH favorece la proteólisis y cambia la solubilidad de la caseína. El caso se desarrolla con detalle más adelante (@sec-afinado-camembert).
 - **Quesos azules.** *Penicillium roqueforti* crece en el interior, en las cavidades de la pasta. Necesita oxígeno, por lo que los quesos se pinchan para airear el interior. Su intensa actividad proteolítica y lipolítica da a estos quesos su sabor y su textura. En los azules industriales se homogeneiza la nata para favorecer la lipólisis [@TetraPak2025].
-
-![Cambios en un queso tipo Camembert durante la maduración como consecuencia del crecimiento de *Penicillium camemberti* en la superficie. Adaptado de McSweeney y Fox [@McSweeneyFox2004].](imagenes/009/maduracion_camembert.svg){#fig-camembert}
 
 ### Dos quesos asturianos con mohos: Cabrales y Gamonéu {#sec-cabrales-gamoneu}
 
@@ -195,7 +193,9 @@ Los cuatro microorganismos no crecen a la vez: cada uno prepara el medio para el
 
 : Sucesión de la flora de superficie en un afinado de referencia de Camembert (12 °C, 92 % HR). Elaborada a partir de los datos de Sicard [@Sicard2010]. {#tbl-camembert-sucesion}
 
-Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por postacidificación. Desde el día 7, el consumo de lactato por *G. candidum* y *P. camemberti* hace subir el pH de la superficie, que llega a unos 7,5 hacia el día 10. En el centro, el pH sigue bajo y solo aumenta al final, a medida que avanza la capa proteolizada bajo la corteza. Los gradientes se establecen en los dos sentidos: el lactato migra del centro hacia la superficie, donde se consume, y el amoníaco producido en la superficie difunde hacia el centro. Es la secuencia que resume la @fig-camembert, ahora con cifras. Según Walstra et al. [@Walstra2006], la pasta se vuelve blanda y casi fluida cuando se cumplen a la vez cuatro condiciones: una HFD superior al 67 % (agua/ESM mayor que 2), un pH superior a 5,2, al menos un 60 % de la αs1-caseína degradada, sobre todo por el coagulante, y un contenido de fosfato cálcico no muy alto. En el afinado de referencia, los quesos perdían de media un 12 % de su masa y a los 40 días aún no estaban afinados en el centro.
+Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por postacidificación. Desde el día 7, el consumo de lactato por *G. candidum* y *P. camemberti* hace subir el pH de la superficie, que llega a unos 7,5 hacia el día 10. En el centro, el pH sigue bajo y solo aumenta al final, a medida que avanza la capa proteolizada bajo la corteza. Los gradientes se establecen en los dos sentidos: el lactato migra del centro hacia la superficie, donde se consume, y el amoníaco producido en la superficie difunde hacia el centro. La @fig-camembert resume esta secuencia. Según Walstra et al. [@Walstra2006], la pasta se vuelve blanda y casi fluida cuando se cumplen a la vez cuatro condiciones: una HFD superior al 67 % (agua/ESM mayor que 2), un pH superior a 5,2, al menos un 60 % de la αs1-caseína degradada, sobre todo por el coagulante, y un contenido de fosfato cálcico no muy alto. En el afinado de referencia, los quesos perdían de media un 12 % de su masa y a los 40 días aún no estaban afinados en el centro.
+
+![Cambios en un queso tipo Camembert durante la maduración como consecuencia del crecimiento de *Penicillium camemberti* en la superficie. Adaptado de McSweeney y Fox [@McSweeneyFox2004].](imagenes/009/maduracion_camembert.svg){#fig-camembert}
 
 ### Variables de control
 
