@@ -203,7 +203,7 @@ Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por p
 
 El calcio y el fosfato siguen un camino propio. Al subir el pH en la superficie precipitan fosfatos di- y tricálcicos, y la precipitación hace migrar hacia fuera el calcio y el fosfato del interior: en un Camembert maduro, alrededor del 80 % del calcio y del 50 % del fosfato inorgánico se encuentran en los pocos milímetros exteriores [@Walstra2006]. El interior se desmineraliza y la proteína se vuelve más soluble [@Walstra2006]; la menor concentración de fosfato cálcico, junto con la subida del pH y la proteólisis, es lo que ablanda el interior del Camembert maduro [@McSweeney2004]. Esta desmineralización es lo contrario de la mineralización que se describe en el mapa tecnológico (@sec-agua-minerales). La textura resulta así de tres flujos acoplados (el lactato hacia fuera, el amoníaco hacia dentro y el fosfato cálcico hacia fuera) y de la proteólisis que esas condiciones permiten. La @fig-camembert resume estos cambios.
 
-![Cambios en un queso tipo Camembert durante la maduración como consecuencia del crecimiento de *Penicillium camemberti* en la superficie. Adaptado de McSweeney y Fox [@McSweeneyFox2004].](imagenes/009/maduracion_camembert.svg){#fig-camembert}
+![Cambios en un queso tipo Camembert durante la maduración como consecuencia del crecimiento de la flora de superficie: sección completa del queso, perfil de pH y migración de los solutos. Elaboración propia a partir de McSweeney y Fox [@McSweeneyFox2004], Walstra et al. [@Walstra2006] y Sicard [@Sicard2010].](imagenes/009/maduracion_camembert.svg){#fig-camembert}
 
 ### Variables de control
 
