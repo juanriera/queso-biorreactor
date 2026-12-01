@@ -176,9 +176,13 @@ La composición del queso al desmoldeo condiciona la velocidad de la maduración
 
 La pérdida de peso durante la maduración, la **merma**, tiene consecuencias económicas directas (capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia)).
 
-## El afinado del Camembert, paso a paso {#sec-afinado-camembert}
+## El Camembert, de la cuba al afinado {#sec-afinado-camembert}
 
-El Camembert permite seguir con datos el funcionamiento del biorreactor en estado sólido. Sicard [@Sicard2010] estudió en un secadero piloto del INRA el afinado de camemberts de unos 300 g, fabricados con leche pasteurizada y sembrados con cuatro microorganismos de afinado: la levadura *Kluyveromyces marxianus*, el hongo levaduriforme *Geotrichum candidum*, el moho *Penicillium camemberti* y la bacteria *Brevibacterium aurantiacum*. El afinado de referencia se hizo a 12 °C y 92 % de humedad relativa, salvo las primeras 24 h, dedicadas al oreo a una humedad más baja (84–85 %).
+El Camembert permite seguir con datos el funcionamiento del biorreactor en estado sólido. Sicard [@Sicard2010] estudió en un secadero piloto del INRA el afinado de camemberts de unos 300 g, de leche pasteurizada, sembrada con los fermentos y con cuatro microorganismos de afinado: la levadura *Kluyveromyces marxianus*, el hongo levaduriforme *Geotrichum candidum*, el moho *Penicillium camemberti* y la bacteria *Brevibacterium aurantiacum*.
+
+### La fabricación
+
+La leche se premadura a 34 °C hasta que el pH baja de 6,6 a 6,3 (45–55 min). Se añade el cuajo y se baja la temperatura a 28 °C; la toma dura 20 min y el endurecimiento del gel, otros 40 min. La cuajada se corta en cubos de 2 × 2 cm y se retira enseguida un 40 % del volumen inicial como suero. Tras el moldeo, el queso se voltea a los 30 min, a la 1 h 30 min y a las 5 h, y la sala se enfría de 28 °C a 20–22 °C a partir de las 3 h. Al desmoldeo, 22 h después del moldeo, el pH de la superficie es de 4,8–4,9 y el extracto seco en el centro, del 40–42 %. Los quesos se salan después por inmersión durante 25 min en una salmuera de 300 g/L de NaCl, a pH 5,5 y 14 °C, y alcanzan un contenido medio de sal del 1,7 % (@sec-salado). El afinado de referencia se hizo a 12 °C y 92 % de humedad relativa, salvo las primeras 24 h, dedicadas al oreo a una humedad más baja (84–85 %).
 
 ### Sucesión microbiana y evolución del pH
 

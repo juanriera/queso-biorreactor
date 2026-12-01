@@ -124,7 +124,7 @@ La sinéresis continúa después del moldeo y es la parte principal del desuerad
 
 En el molde la acidificación toma protagonismo, y la combinación de pH, temperatura y tiempo determina el estado del queso al desmoldeo (capítulo [El mapa tecnológico del queso](#sec-mietton)).
 
-Un ejemplo completo es la fabricación de Camembert en planta piloto descrita por Sicard [@Sicard2010], con leche pasteurizada. La leche, sembrada con los fermentos y la flora de afinado, se premadura a 34 °C hasta que el pH baja de 6,6 a 6,3 (45–55 min). Se añade el cuajo y se baja la temperatura a 28 °C; la toma dura 20 min y el endurecimiento del gel, otros 40 min. La cuajada se corta en cubos de 2 × 2 cm y se retira enseguida un 40 % del volumen inicial como suero. Tras el moldeo, el queso se voltea a los 30 min, a la 1 h 30 min y a las 5 h, y la sala se enfría de 28 °C a 20–22 °C a partir de las 3 h. Al desmoldeo, 22 h después del moldeo, el pH de la superficie es de 4,8–4,9 y el extracto seco en el centro, del 40–42 %.
+Un ejemplo completo es la fabricación de Camembert en planta piloto descrita por Sicard [@Sicard2010]: tras el corte se retira enseguida un 40 % del volumen como suero, y el desuerado se completa en el molde, con volteos y un descenso progresivo de la temperatura de la sala, hasta un extracto seco del 40–42 % en el centro al desmoldeo. La fabricación completa se describe en el capítulo de la maduración (@sec-afinado-camembert).
 
 ## Pérdidas en el suero
 
