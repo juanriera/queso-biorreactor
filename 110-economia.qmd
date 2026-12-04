@@ -397,6 +397,54 @@ Tres conclusiones de @Mietton1994:
 
 En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el **estándar técnico propio**, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición. Walstra et al. [@Walstra2006] llegan a la misma conclusión: los parámetros de cualquier fórmula de rendimiento dependen mucho del tipo de queso y del proceso, y recomiendan controlar el rendimiento comparándolo con una referencia construida con las fabricaciones anteriores de la propia quesería.
 
+## El balance por etapas con pérdidas {#sec-balance-perdidas}
+
+La @fig-balance-perdidas vuelve al litro de leche de vaca del apartado [Balance de materia por etapas](#sec-balance-etapas), con la misma composición, pero añade las pérdidas que allí se consideraban nulas. Se han supuesto una pérdida del 2 % en el balance líquido, entre la leche recibida y la leche en cuba; unos finos no recuperados equivalentes al 1 % de la grasa en cuba, el extremo inferior del intervalo habitual [@Riera2026gestion, cap. 5]; un 1 % de pérdidas físicas en la maduración (cepillado, muestreo y manipulación), además de la merma, que se mantiene en el 12 % del queso salado, y un 2,5 % de la materia seca en el secado del suero. Las expulsiones de la desnatadora de suero no se han estimado. Salvo el de los finos, son valores supuestos para el ejemplo, sin una fuente que los respalde.
+
+Para tener el mismo litro de leche en cuba hay que recibir 1051,00 g. Las pérdidas suman 25,01 g y el queso curado baja de 103,58 a 101,22 g. La grasa del queso curado es el 81,6 % de la grasa de la leche recibida, frente al 85,1 % del ejemplo sin pérdidas.
+
+::: {.content-visible when-format="html"}
+```{mermaid}
+%%| label: fig-balance-perdidas
+%%| fig-width: 6
+%%| fig-cap: "Balance de materia por etapas con pérdidas, para el litro de leche en cuba y la composición del apartado de balance por etapas del capítulo 1. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso. Los valores de las pérdidas son supuestos del ejemplo (véase el texto). Elaboración propia."
+flowchart TD
+  LRE(["Leche recibida<br/>1051,00 g"]) --> E0["0. Recepción y preparación"]
+  E0 --> L(["Leche en cuba<br/>1029,98 g"])
+  E0 -.-> P0(["Pérdidas<br/>21,02 g"])
+  S(["Sal<br/>1,77 g"]) --> E1
+  L --> E1
+  E1["1. Fabricación y salado"] --> SU(["Suero<br/>914,04 g"])
+  E1 --> QS(["Queso salado<br/>116,35 g"])
+  E1 -.-> P1(["Finos no recuperados<br/>1,36 g"])
+  QS --> E2["2. Maduración"]
+  E2 --> QC(["Queso curado<br/>101,22 g"])
+  E2 --> M(["Merma de maduración<br/>13,96 g"])
+  E2 -.-> P2(["Pérdidas<br/>1,16 g"])
+  SU --> E3["3. Desnatado del suero"]
+  E3 --> N(["Nata de suero<br/>22,87 g"])
+  E3 --> SD(["Suero desnatado<br/>891,17 g"])
+  E3 -.-> P3(["Expulsiones<br/>sin estimar"])
+  SD --> E4["4. Secado del suero"]
+  E4 --> SP(["Suero en polvo<br/>59,45 g"])
+  E4 --> AE(["Agua evaporada<br/>830,26 g"])
+  E4 -.-> P4(["Pérdidas<br/>1,46 g"])
+  classDef etapa fill:#ffffff,stroke:#333333,stroke-width:2px
+  classDef final fill:#d9ead3,stroke:#38761d
+  classDef perdida fill:#eeeeee,stroke:#999999
+  classDef perdproc fill:#ffffff,stroke:#999999,stroke-dasharray:4 3
+  class E0,E1,E2,E3,E4 etapa
+  class QC,N,SP final
+  class M,AE perdida
+  class P0,P1,P2,P3,P4 perdproc
+```
+
+:::
+
+::: {.content-visible unless-format="html"}
+![Balance de materia por etapas con pérdidas, para el litro de leche en cuba y la composición del apartado de balance por etapas del capítulo 1. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso. Los valores de las pérdidas son supuestos del ejemplo (véase el texto). Elaboración propia.](imagenes/011/balance_perdidas_etapas.svg){#fig-balance-perdidas width=15cm}
+:::
+
 ::: {.callout-tip}
 ## Resumen
 

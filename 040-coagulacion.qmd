@@ -37,9 +37,13 @@ La tabla corrige una idea extendida: el gel láctico no desuera mal por ser poco
 
 ![Gel láctico (cuajada ácida, desmineralizada): granuloso y friable, sin cohesión.](imagenes/004/foto_gel_lactico.jpg){#fig-gel-lactico}
 
-![Gel de cuajo en la prueba de corte: el gel se abre con una rotura limpia y deja ver suero claro.](imagenes/004/foto_prueba_corte.jpg){#fig-gel-cuajo}
+<!-- Origen de prueba_corte_usda.jpg: Wikimedia Commons, File:20130911-OC-RBN-3844_(9736714198).jpg
+     https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3844_(9736714198).jpg
+     Bob Nichols, USDA Office of Communications. Dominio público. Resolución original. -->
 
-Aspecto del gel láctico y del gel de cuajo. Fuente de las fotografías: pendiente.
+![Gel de cuajo en la prueba de corte con el dedo: el gel se abre con bordes netos. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/004/prueba_corte_usda.jpg){#fig-gel-cuajo}
+
+Aspecto del gel láctico y del gel de cuajo. Fuente de la fotografía del gel láctico: pendiente.
 :::
 
 En la práctica casi todos los quesos son de coagulación mixta, porque la acidificación empieza antes o durante la acción del cuajo. Lo que varía es el **peso relativo** de cada agente. Mietton et al. [@Mietton1994, tabla 15] distinguen cinco tipos de gel:
@@ -122,7 +126,7 @@ El momento de cortar el gel es una de las decisiones de control más importantes
 - **Si se corta demasiado pronto**, el gel es demasiado blando: se rompe en partículas finas (menores de 1 mm) que se pierden con el suero y retiene mal la grasa.
 - **Si se corta demasiado tarde**, el gel es demasiado rígido: también se fragmenta al cortarlo, desuera peor y el queso puede quedar con una humedad distinta de la prevista.
 
-Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla. Como orientación, Walstra et al. [@Walstra2006] sitúan el inicio del corte cuando el módulo elástico del gel ronda los 30 Pa.
+Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un dedo o un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla. Como orientación, Walstra et al. [@Walstra2006] sitúan el inicio del corte cuando el módulo elástico del gel ronda los 30 Pa.
 
 ## Medida de la coagulación {#sec-medida-coagulacion}
 

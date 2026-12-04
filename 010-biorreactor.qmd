@@ -27,9 +27,14 @@ La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Sch
 
 En su forma más simple, el proceso transforma leche en queso y suero:
 
-$$ \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow\; \text{Queso} + \text{Suero} + \text{Merma de maduración} $$
+$$
+\begin{aligned}
+& \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow \\
+& \qquad \text{Queso} + \text{Suero} + \text{Merma de maduración} + \text{Pérdidas}
+\end{aligned}
+$$
 
-La merma de maduración es el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (@sec-afinado-camembert).
+La merma de maduración es el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (@sec-afinado-camembert). Las pérdidas son la materia que sale del proceso sin llegar a ningún producto (leche derramada, finos de cuajada arrastrados con el suero, queso defectuoso); el capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) explica cómo se calculan.
 
 La cantidad de queso que se obtiene de una cantidad de leche depende de tres factores:
 
@@ -37,25 +42,23 @@ La cantidad de queso que se obtiene de una cantidad de leche depende de tres fac
 - la **eficacia de recuperación** de esos componentes en la cuajada;
 - la **humedad** del queso.
 
-La @fig-composicion muestra el resultado de ese reparto para un litro de leche de oveja: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.
+La @fig-composicion muestra el resultado de ese reparto para un litro de leche de vaca: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.
 
-![Composición del queso y del suero obtenidos a partir de 1 L de leche de oveja. Elaboración propia.](imagenes/001/composicion_leche_queso_suero.svg){#fig-composicion width=80%}
+![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. Elaboración propia.](imagenes/001/composicion_leche_queso_suero.svg){#fig-composicion width=80%}
 
-Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento.
+Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento. El apartado [Balance de materia por etapas](#sec-balance-etapas), al final de este capítulo, sigue ese litro de leche hasta los productos finales.
 
 ## Variables de estado y variables de control
 
 Desde el punto de vista del técnico, interesan dos tipos de variables:
 
 **Variables de estado** del producto:
-
 - **pH**, que resulta de la fermentación láctica;
 - **extracto seco** (o su complemento, la humedad), que resulta del desuerado;
 - **contenido mineral**, en particular el calcio, que depende de la relación entre los dos anteriores;
 - **contenido de sal**.
 
 **Variables de control** del proceso:
-
 - temperatura en cada etapa;
 - tipo y dosis de fermento;
 - tipo y dosis de coagulante;
@@ -111,6 +114,89 @@ El diagrama se organiza en cinco bloques:
 5. **Tratamiento del suero.** El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.
 
 Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en [La leche: el sustrato](#sec-leche), la cuba en [La coagulación](#sec-coagulacion) y [El desuerado](#sec-desuerado), el saladero en [El salado](#sec-salado) y la cámara en [La maduración](#sec-maduracion). El capítulo [Equipos y líneas de proceso](#sec-equipos) describe los equipos, y el capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) usa el mismo esquema para plantear el balance de materia.
+
+## Balance de materia por etapas {#sec-balance-etapas}
+
+La @fig-flujo-balance sigue el litro de leche de vaca de la @fig-composicion a lo largo de cuatro etapas. Lo que sale de una etapa entra en la siguiente, hasta llegar a los productos finales (queso curado, nata de suero y suero en polvo) y a las dos pérdidas de agua (la merma de maduración y el agua evaporada en el secado del suero).
+
+Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería de la @fig-pfd vuelva al colector de estandarización; del mismo modo, el suero desnatado se sigue hasta su secado.
+
+::: {.content-visible when-format="html"}
+```{mermaid}
+%%| label: fig-flujo-balance
+%%| fig-width: 5.5
+%%| fig-cap: "Flujo de materia de un lote tipo de queso de vaca, referido a 1 L de leche. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso, nulas en este ejemplo (el capítulo de economía del proceso las estima). Las del secado se muestran aparte porque el secado del suero suele hacerse fuera de la quesería. Elaboración propia."
+flowchart TD
+  S(["Sal<br/>1,77 g"]) --> E1
+  L(["Leche<br/>1029,98 g"]) --> E1
+  E1["1. Fabricación y salado"] --> SU(["Suero<br/>914,04 g"])
+  E1 --> QS(["Queso salado<br/>117,71 g"])
+  QS --> E2["2. Maduración"]
+  E2 --> QC(["Queso curado<br/>103,58 g"])
+  E2 --> M(["Merma de maduración<br/>14,12 g"])
+  SU --> E3["3. Desnatado del suero"]
+  E3 --> N(["Nata de suero<br/>22,87 g"])
+  E3 --> SD(["Suero desnatado<br/>891,17 g"])
+  SD --> E4["4. Secado del suero"]
+  E4 --> AE(["Agua evaporada<br/>830,20 g"])
+  E4 --> SP(["Suero en polvo<br/>60,97 g"])
+  E1 -.-> PQ(["Pérdidas en la quesería<br/>0 g (caso ideal)"])
+  E2 -.-> PQ
+  E3 -.-> PQ
+  E4 -.-> PS(["Pérdidas en el secado<br/>0 g (caso ideal)"])
+  PQ ~~~ PS
+  classDef etapa fill:#ffffff,stroke:#333333,stroke-width:2px
+  classDef final fill:#d9ead3,stroke:#38761d
+  classDef perdida fill:#eeeeee,stroke:#999999
+  classDef perdproc fill:#ffffff,stroke:#999999,stroke-dasharray:4 3
+  class E1,E2,E3,E4 etapa
+  class QC,N,SP final
+  class M,AE perdida
+  class PQ,PS perdproc
+```
+:::
+
+::: {.content-visible unless-format="html"}
+![Flujo de materia de un lote tipo de queso de vaca, referido a 1 L de leche. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso, nulas en este ejemplo (el capítulo de economía del proceso las estima). Las del secado se muestran aparte porque el secado del suero suele hacerse fuera de la quesería. Elaboración propia.](imagenes/001/balance_flujo_materia.svg){#fig-flujo-balance width=14cm}
+:::
+
+La @tbl-balance-global desglosa cada corriente en sus componentes, etapa por etapa. Una corriente intermedia aparece dos veces: como salida de la etapa que la produce y como entrada de la que la recibe. En cada etapa la masa que entra es igual a la que sale, y en el conjunto la suma de las entradas coincide con la de los productos finales y las pérdidas.
+
+```{=typst}
+#[
+#set text(size: 8.5pt)
+#show table: set text(size: 8pt, font: ("Arial", "Liberation Sans", "DejaVu Sans"))
+#show table: set par(justify: false)
+#show figure: set block(breakable: true)
+```
+
+| Corriente | Agua | MG | Proteína | Lactosa | Minerales | NaCl | Total |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| **1. Fabricación y salado** | | | | | | | |
+| Entra: leche | 902,18 | 38,73 | 33,58 | 48,00 | 7,50 | 0,00 | 1029,98 |
+| Entra: sal | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 1,77 | 1,77 |
+| Sale: queso salado (a la etapa 2) | 52,97 | 32,96 | 26,70 | 1,51 | 1,81 | 1,77 | 117,71 |
+| Sale: suero (a la etapa 3) | 849,21 | 5,77 | 6,88 | 46,49 | 5,69 | 0,00 | 914,04 |
+| **2. Maduración** | | | | | | | |
+| Entra: queso salado | 52,97 | 32,96 | 26,70 | 1,51 | 1,81 | 1,77 | 117,71 |
+| Sale: queso curado (producto final) | 38,84 | 32,96 | 26,70 | 1,51 | 1,81 | 1,77 | 103,58 |
+| Sale: merma de maduración (pérdida) | 14,12 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 14,12 |
+| **3. Desnatado del suero** | | | | | | | |
+| Entra: suero | 849,21 | 5,77 | 6,88 | 46,49 | 5,69 | 0,00 | 914,04 |
+| Sale: nata de suero (producto final) | 16,57 | 5,15 | 0,13 | 0,91 | 0,11 | 0,00 | 22,87 |
+| Sale: suero desnatado (a la etapa 4) | 832,64 | 0,62 | 6,75 | 45,59 | 5,58 | 0,00 | 891,17 |
+| **4. Secado del suero** | | | | | | | |
+| Entra: suero desnatado | 832,64 | 0,62 | 6,75 | 45,59 | 5,58 | 0,00 | 891,17 |
+| Sale: suero en polvo (producto final) | 2,44 | 0,62 | 6,75 | 45,59 | 5,58 | 0,00 | 60,97 |
+| Sale: agua evaporada (pérdida) | 830,20 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 830,20 |
+| **Balance global** | | | | | | | |
+| Entradas (leche y sal) | 902,18 | 38,73 | 33,58 | 48,00 | 7,50 | 1,77 | 1031,75 |
+| Productos finales y pérdidas | 902,18 | 38,73 | 33,58 | 48,00 | 7,50 | 1,77 | 1031,75 |
+: Balance de materia (g) por etapas de un lote tipo de queso de vaca, referido a 1 L de leche. MG: materia grasa; lactosa: lactosa y lactato; minerales: sales minerales y otros componentes. Las diferencias de 0,01 g se deben al redondeo. Elaboración propia. {#tbl-balance-global tbl-colwidths="[37,9,7,10,10,11,6,10]"}
+
+```{=typst}
+]
+```
 
 ::: {.callout-tip}
 ## Resumen

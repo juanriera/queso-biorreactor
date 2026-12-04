@@ -94,6 +94,9 @@ div.csl-indent {
     "search-label": "Buscar"
   }
 }</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -311,6 +314,7 @@ window.Quarto = {
   <li><a href="#interpretación" id="toc-interpretación" class="nav-link" data-scroll-target="#interpretación">Interpretación</a></li>
   </ul></li>
   <li><a href="#sec-rendimientos-biblio" id="toc-sec-rendimientos-biblio" class="nav-link" data-scroll-target="#sec-rendimientos-biblio"><span class="header-section-number">12.6</span> Rendimientos y coeficientes de recuperación en la bibliografía</a></li>
+  <li><a href="#sec-balance-perdidas" id="toc-sec-balance-perdidas" class="nav-link" data-scroll-target="#sec-balance-perdidas"><span class="header-section-number">12.7</span> El balance por etapas con pérdidas</a></li>
   </ul>
 </nav>
     </div>
@@ -1309,6 +1313,56 @@ Tabla&nbsp;12.13: Rendimientos y coeficientes de recuperación medios. MAT: mate
 <li>El rendimiento en kilos por 100 kg de leche varía de 8,5 a 45 según la tecnología, sobre todo por la humedad del queso. Es otra forma de ver por qué no sirve para comparar fabricaciones.</li>
 </ul>
 <p>En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el <strong>estándar técnico propio</strong>, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición. Walstra et al.<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">4</a></sup></span> llegan a la misma conclusión: los parámetros de cualquier fórmula de rendimiento dependen mucho del tipo de queso y del proceso, y recomiendan controlar el rendimiento comparándolo con una referencia construida con las fabricaciones anteriores de la propia quesería.</p>
+</section>
+<section id="sec-balance-perdidas" class="level2" data-number="12.7">
+<h2 data-number="12.7" class="anchored" data-anchor-id="sec-balance-perdidas"><span class="header-section-number">12.7</span> El balance por etapas con pérdidas</h2>
+<p>La <a href="#fig-balance-perdidas" class="quarto-xref">Figura&nbsp;<span>12.2</span></a> vuelve al litro de leche de vaca del apartado <a href="010-biorreactor.html#sec-balance-etapas">Balance de materia por etapas</a>, con la misma composición, pero añade las pérdidas que allí se consideraban nulas. Se han supuesto una pérdida del 2 % en el balance líquido, entre la leche recibida y la leche en cuba; unos finos no recuperados equivalentes al 1 % de la grasa en cuba, el extremo inferior del intervalo habitual<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>; un 1 % de pérdidas físicas en la maduración (cepillado, muestreo y manipulación), además de la merma, que se mantiene en el 12 % del queso salado, y un 2,5 % de la materia seca en el secado del suero. Las expulsiones de la desnatadora de suero no se han estimado. Salvo el de los finos, son valores supuestos para el ejemplo, sin una fuente que los respalde.</p>
+<p>Para tener el mismo litro de leche en cuba hay que recibir 1051,00 g. Las pérdidas suman 25,01 g y el queso curado baja de 103,58 a 101,22 g. La grasa del queso curado es el 81,6 % de la grasa de la leche recibida, frente al 85,1 % del ejemplo sin pérdidas.</p>
+<div class="cell" data-fig-width="6" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-balance-perdidas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-balance-perdidas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+<pre class="mermaid mermaid-js" data-label="fig-balance-perdidas">flowchart TD
+  LRE(["Leche recibida&lt;br/&gt;1051,00 g"]) --&gt; E0["0. Recepción y preparación"]
+  E0 --&gt; L(["Leche en cuba&lt;br/&gt;1029,98 g"])
+  E0 -.-&gt; P0(["Pérdidas&lt;br/&gt;21,02 g"])
+  S(["Sal&lt;br/&gt;1,77 g"]) --&gt; E1
+  L --&gt; E1
+  E1["1. Fabricación y salado"] --&gt; SU(["Suero&lt;br/&gt;914,04 g"])
+  E1 --&gt; QS(["Queso salado&lt;br/&gt;116,35 g"])
+  E1 -.-&gt; P1(["Finos no recuperados&lt;br/&gt;1,36 g"])
+  QS --&gt; E2["2. Maduración"]
+  E2 --&gt; QC(["Queso curado&lt;br/&gt;101,22 g"])
+  E2 --&gt; M(["Merma de maduración&lt;br/&gt;13,96 g"])
+  E2 -.-&gt; P2(["Pérdidas&lt;br/&gt;1,16 g"])
+  SU --&gt; E3["3. Desnatado del suero"]
+  E3 --&gt; N(["Nata de suero&lt;br/&gt;22,87 g"])
+  E3 --&gt; SD(["Suero desnatado&lt;br/&gt;891,17 g"])
+  E3 -.-&gt; P3(["Expulsiones&lt;br/&gt;sin estimar"])
+  SD --&gt; E4["4. Secado del suero"]
+  E4 --&gt; SP(["Suero en polvo&lt;br/&gt;59,45 g"])
+  E4 --&gt; AE(["Agua evaporada&lt;br/&gt;830,26 g"])
+  E4 -.-&gt; P4(["Pérdidas&lt;br/&gt;1,46 g"])
+  classDef etapa fill:#ffffff,stroke:#333333,stroke-width:2px
+  classDef final fill:#d9ead3,stroke:#38761d
+  classDef perdida fill:#eeeeee,stroke:#999999
+  classDef perdproc fill:#ffffff,stroke:#999999,stroke-dasharray:4 3
+  class E0,E1,E2,E3,E4 etapa
+  class QC,N,SP final
+  class M,AE perdida
+  class P0,P1,P2,P3,P4 perdproc
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-balance-perdidas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;12.2: Balance de materia por etapas con pérdidas, para el litro de leche en cuba y la composición del apartado de balance por etapas del capítulo 1. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso. Los valores de las pérdidas son supuestos del ejemplo (véase el texto). Elaboración propia.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">

@@ -94,6 +94,9 @@ div.csl-indent {
     "search-label": "Buscar"
   }
 }</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -286,6 +289,7 @@ window.Quarto = {
   <li><a href="#variables-de-estado-y-variables-de-control" id="toc-variables-de-estado-y-variables-de-control" class="nav-link" data-scroll-target="#variables-de-estado-y-variables-de-control"><span class="header-section-number">1.3</span> Variables de estado y variables de control</a></li>
   <li><a href="#las-etapas-del-proceso" id="toc-las-etapas-del-proceso" class="nav-link" data-scroll-target="#las-etapas-del-proceso"><span class="header-section-number">1.4</span> Las etapas del proceso</a></li>
   <li><a href="#sec-pfd" id="toc-sec-pfd" class="nav-link" data-scroll-target="#sec-pfd"><span class="header-section-number">1.5</span> Diagrama de flujo de una quesería</a></li>
+  <li><a href="#sec-balance-etapas" id="toc-sec-balance-etapas" class="nav-link" data-scroll-target="#sec-balance-etapas"><span class="header-section-number">1.6</span> Balance de materia por etapas</a></li>
   </ul>
 </nav>
     </div>
@@ -344,46 +348,37 @@ window.Quarto = {
 <section id="balance-global" class="level2" data-number="1.2">
 <h2 data-number="1.2" class="anchored" data-anchor-id="balance-global"><span class="header-section-number">1.2</span> Balance global</h2>
 <p>En su forma más simple, el proceso transforma leche en queso y suero:</p>
-<p><span class="math display">\[ \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow\; \text{Queso} + \text{Suero} + \text{Merma de maduración} \]</span></p>
-<p>La merma de maduración es el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (<a href="090-maduracion.html#sec-afinado-camembert" class="quarto-xref"><span>Sección 9.7</span></a>).</p>
+<p><span class="math display">\[
+\begin{aligned}
+&amp; \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow \\
+&amp; \qquad \text{Queso} + \text{Suero} + \text{Merma de maduración} + \text{Pérdidas}
+\end{aligned}
+\]</span></p>
+<p>La merma de maduración es el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (<a href="090-maduracion.html#sec-afinado-camembert" class="quarto-xref"><span>Sección 9.7</span></a>). Las pérdidas son la materia que sale del proceso sin llegar a ningún producto (leche derramada, finos de cuajada arrastrados con el suero, queso defectuoso); el capítulo <a href="110-economia.html">Economía del proceso: precio, balance y rendimiento</a> explica cómo se calculan.</p>
 <p>La cantidad de queso que se obtiene de una cantidad de leche depende de tres factores:</p>
 <ul>
 <li>la <strong>composición de la leche</strong>, sobre todo su contenido en caseína y grasa;</li>
 <li>la <strong>eficacia de recuperación</strong> de esos componentes en la cuajada;</li>
 <li>la <strong>humedad</strong> del queso.</li>
 </ul>
-<p>La <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.1</span></a> muestra el resultado de ese reparto para un litro de leche de oveja: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.</p>
+<p>La <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.1</span></a> muestra el resultado de ese reparto para un litro de leche de vaca: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.</p>
 <div id="fig-composicion" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="imagenes/001/composicion_leche_queso_suero.svg" class="img-fluid figure-img" style="width:80.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.1: Composición del queso y del suero obtenidos a partir de 1 L de leche de oveja. Elaboración propia.
+Figura&nbsp;1.1: Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. Elaboración propia.
 </figcaption>
 </figure>
 </div>
-<p>Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la <strong>fracción de la proteína y de la grasa de la leche que se recupera en el queso</strong>. El capítulo <a href="110-economia.html">Economía del proceso: precio, balance y rendimiento</a> desarrolla el balance y esta forma de medir el rendimiento.</p>
+<p>Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la <strong>fracción de la proteína y de la grasa de la leche que se recupera en el queso</strong>. El capítulo <a href="110-economia.html">Economía del proceso: precio, balance y rendimiento</a> desarrolla el balance y esta forma de medir el rendimiento. El apartado <a href="#sec-balance-etapas">Balance de materia por etapas</a>, al final de este capítulo, sigue ese litro de leche hasta los productos finales.</p>
 </section>
 <section id="variables-de-estado-y-variables-de-control" class="level2" data-number="1.3">
 <h2 data-number="1.3" class="anchored" data-anchor-id="variables-de-estado-y-variables-de-control"><span class="header-section-number">1.3</span> Variables de estado y variables de control</h2>
 <p>Desde el punto de vista del técnico, interesan dos tipos de variables:</p>
-<p><strong>Variables de estado</strong> del producto:</p>
-<ul>
-<li><strong>pH</strong>, que resulta de la fermentación láctica;</li>
-<li><strong>extracto seco</strong> (o su complemento, la humedad), que resulta del desuerado;</li>
-<li><strong>contenido mineral</strong>, en particular el calcio, que depende de la relación entre los dos anteriores;</li>
-<li><strong>contenido de sal</strong>.</li>
-</ul>
-<p><strong>Variables de control</strong> del proceso:</p>
-<ul>
-<li>temperatura en cada etapa;</li>
-<li>tipo y dosis de fermento;</li>
-<li>tipo y dosis de coagulante;</li>
-<li>tiempos de cada operación;</li>
-<li>acciones mecánicas: corte, agitación, prensado;</li>
-<li>condiciones de salado y de maduración.</li>
-</ul>
+<p><strong>Variables de estado</strong> del producto: - <strong>pH</strong>, que resulta de la fermentación láctica; - <strong>extracto seco</strong> (o su complemento, la humedad), que resulta del desuerado; - <strong>contenido mineral</strong>, en particular el calcio, que depende de la relación entre los dos anteriores; - <strong>contenido de sal</strong>.</p>
+<p><strong>Variables de control</strong> del proceso: - temperatura en cada etapa; - tipo y dosis de fermento; - tipo y dosis de coagulante; - tiempos de cada operación; - acciones mecánicas: corte, agitación, prensado; - condiciones de salado y de maduración.</p>
 <p>La idea central del curso es que el quesero <strong>no controla el pH y la humedad por separado</strong>. Controla la velocidad relativa de dos procesos simultáneos, la acidificación y el desuerado, y esa relación determina el tipo de queso. El capítulo <a href="050-mietton.html">El mapa tecnológico del queso</a> desarrolla esta idea con una herramienta gráfica.</p>
 </section>
 <section id="las-etapas-del-proceso" class="level2" data-number="1.4">
@@ -481,6 +476,290 @@ Figura&nbsp;1.2: Diagrama de flujo de proceso de una quesería de pasta prensada
 <li><strong>Tratamiento del suero.</strong> El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.</li>
 </ol>
 <p>Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en <a href="020-leche.html">La leche: el sustrato</a>, la cuba en <a href="040-coagulacion.html">La coagulación</a> y <a href="060-desuerado.html">El desuerado</a>, el saladero en <a href="080-salado.html">El salado</a> y la cámara en <a href="090-maduracion.html">La maduración</a>. El capítulo <a href="100-equipos.html">Equipos y líneas de proceso</a> describe los equipos, y el capítulo <a href="110-economia.html">Economía del proceso: precio, balance y rendimiento</a> usa el mismo esquema para plantear el balance de materia.</p>
+</section>
+<section id="sec-balance-etapas" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="sec-balance-etapas"><span class="header-section-number">1.6</span> Balance de materia por etapas</h2>
+<p>La <a href="#fig-flujo-balance" class="quarto-xref">Figura&nbsp;<span>1.3</span></a> sigue el litro de leche de vaca de la <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.1</span></a> a lo largo de cuatro etapas. Lo que sale de una etapa entra en la siguiente, hasta llegar a los productos finales (queso curado, nata de suero y suero en polvo) y a las dos pérdidas de agua (la merma de maduración y el agua evaporada en el secado del suero).</p>
+<p>Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería de la <a href="#fig-pfd" class="quarto-xref">Figura&nbsp;<span>1.2</span></a> vuelva al colector de estandarización; del mismo modo, el suero desnatado se sigue hasta su secado.</p>
+<div class="cell" data-fig-width="5.5" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-flujo-balance" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-flujo-balance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+<pre class="mermaid mermaid-js" data-label="fig-flujo-balance">flowchart TD
+  S(["Sal&lt;br/&gt;1,77 g"]) --&gt; E1
+  L(["Leche&lt;br/&gt;1029,98 g"]) --&gt; E1
+  E1["1. Fabricación y salado"] --&gt; SU(["Suero&lt;br/&gt;914,04 g"])
+  E1 --&gt; QS(["Queso salado&lt;br/&gt;117,71 g"])
+  QS --&gt; E2["2. Maduración"]
+  E2 --&gt; QC(["Queso curado&lt;br/&gt;103,58 g"])
+  E2 --&gt; M(["Merma de maduración&lt;br/&gt;14,12 g"])
+  SU --&gt; E3["3. Desnatado del suero"]
+  E3 --&gt; N(["Nata de suero&lt;br/&gt;22,87 g"])
+  E3 --&gt; SD(["Suero desnatado&lt;br/&gt;891,17 g"])
+  SD --&gt; E4["4. Secado del suero"]
+  E4 --&gt; AE(["Agua evaporada&lt;br/&gt;830,20 g"])
+  E4 --&gt; SP(["Suero en polvo&lt;br/&gt;60,97 g"])
+  E1 -.-&gt; PQ(["Pérdidas en la quesería&lt;br/&gt;0 g (caso ideal)"])
+  E2 -.-&gt; PQ
+  E3 -.-&gt; PQ
+  E4 -.-&gt; PS(["Pérdidas en el secado&lt;br/&gt;0 g (caso ideal)"])
+  PQ ~~~ PS
+  classDef etapa fill:#ffffff,stroke:#333333,stroke-width:2px
+  classDef final fill:#d9ead3,stroke:#38761d
+  classDef perdida fill:#eeeeee,stroke:#999999
+  classDef perdproc fill:#ffffff,stroke:#999999,stroke-dasharray:4 3
+  class E1,E2,E3,E4 etapa
+  class QC,N,SP final
+  class M,AE perdida
+  class PQ,PS perdproc
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-flujo-balance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.3: Flujo de materia de un lote tipo de queso de vaca, referido a 1 L de leche. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso, nulas en este ejemplo (el capítulo de economía del proceso las estima). Las del secado se muestran aparte porque el secado del suero suele hacerse fuera de la quesería. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>La <a href="#tbl-balance-global" class="quarto-xref">Tabla&nbsp;<span>1.2</span></a> desglosa cada corriente en sus componentes, etapa por etapa. Una corriente intermedia aparece dos veces: como salida de la etapa que la produce y como entrada de la que la recibe. En cada etapa la masa que entra es igual a la que sale, y en el conjunto la suma de las entradas coincide con la de los productos finales y las pérdidas.</p>
+<div id="tbl-balance-global" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-colwidths="[37,9,7,10,10,11,6,10]">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-balance-global-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;1.2: Balance de materia (g) por etapas de un lote tipo de queso de vaca, referido a 1 L de leche. MG: materia grasa; lactosa: lactosa y lactato; minerales: sales minerales y otros componentes. Las diferencias de 0,01 g se deben al redondeo. Elaboración propia.
+</figcaption>
+<div aria-describedby="tbl-balance-global-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 9%">
+<col style="width: 7%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 11%">
+<col style="width: 6%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Corriente</th>
+<th style="text-align: right;">Agua</th>
+<th style="text-align: right;">MG</th>
+<th style="text-align: right;">Proteína</th>
+<th style="text-align: right;">Lactosa</th>
+<th style="text-align: right;">Minerales</th>
+<th style="text-align: right;">NaCl</th>
+<th style="text-align: right;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Fabricación y salado</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Entra: leche</td>
+<td style="text-align: right;">902,18</td>
+<td style="text-align: right;">38,73</td>
+<td style="text-align: right;">33,58</td>
+<td style="text-align: right;">48,00</td>
+<td style="text-align: right;">7,50</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">1029,98</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Entra: sal</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">1,77</td>
+<td style="text-align: right;">1,77</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sale: queso salado (a la etapa 2)</td>
+<td style="text-align: right;">52,97</td>
+<td style="text-align: right;">32,96</td>
+<td style="text-align: right;">26,70</td>
+<td style="text-align: right;">1,51</td>
+<td style="text-align: right;">1,81</td>
+<td style="text-align: right;">1,77</td>
+<td style="text-align: right;">117,71</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sale: suero (a la etapa 3)</td>
+<td style="text-align: right;">849,21</td>
+<td style="text-align: right;">5,77</td>
+<td style="text-align: right;">6,88</td>
+<td style="text-align: right;">46,49</td>
+<td style="text-align: right;">5,69</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">914,04</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Maduración</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Entra: queso salado</td>
+<td style="text-align: right;">52,97</td>
+<td style="text-align: right;">32,96</td>
+<td style="text-align: right;">26,70</td>
+<td style="text-align: right;">1,51</td>
+<td style="text-align: right;">1,81</td>
+<td style="text-align: right;">1,77</td>
+<td style="text-align: right;">117,71</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sale: queso curado (producto final)</td>
+<td style="text-align: right;">38,84</td>
+<td style="text-align: right;">32,96</td>
+<td style="text-align: right;">26,70</td>
+<td style="text-align: right;">1,51</td>
+<td style="text-align: right;">1,81</td>
+<td style="text-align: right;">1,77</td>
+<td style="text-align: right;">103,58</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sale: merma de maduración (pérdida)</td>
+<td style="text-align: right;">14,12</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">14,12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>3. Desnatado del suero</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Entra: suero</td>
+<td style="text-align: right;">849,21</td>
+<td style="text-align: right;">5,77</td>
+<td style="text-align: right;">6,88</td>
+<td style="text-align: right;">46,49</td>
+<td style="text-align: right;">5,69</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">914,04</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sale: nata de suero (producto final)</td>
+<td style="text-align: right;">16,57</td>
+<td style="text-align: right;">5,15</td>
+<td style="text-align: right;">0,13</td>
+<td style="text-align: right;">0,91</td>
+<td style="text-align: right;">0,11</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">22,87</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sale: suero desnatado (a la etapa 4)</td>
+<td style="text-align: right;">832,64</td>
+<td style="text-align: right;">0,62</td>
+<td style="text-align: right;">6,75</td>
+<td style="text-align: right;">45,59</td>
+<td style="text-align: right;">5,58</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">891,17</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Secado del suero</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Entra: suero desnatado</td>
+<td style="text-align: right;">832,64</td>
+<td style="text-align: right;">0,62</td>
+<td style="text-align: right;">6,75</td>
+<td style="text-align: right;">45,59</td>
+<td style="text-align: right;">5,58</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">891,17</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sale: suero en polvo (producto final)</td>
+<td style="text-align: right;">2,44</td>
+<td style="text-align: right;">0,62</td>
+<td style="text-align: right;">6,75</td>
+<td style="text-align: right;">45,59</td>
+<td style="text-align: right;">5,58</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">60,97</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Sale: agua evaporada (pérdida)</td>
+<td style="text-align: right;">830,20</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">830,20</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Balance global</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Entradas (leche y sal)</td>
+<td style="text-align: right;">902,18</td>
+<td style="text-align: right;">38,73</td>
+<td style="text-align: right;">33,58</td>
+<td style="text-align: right;">48,00</td>
+<td style="text-align: right;">7,50</td>
+<td style="text-align: right;">1,77</td>
+<td style="text-align: right;">1031,75</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Productos finales y pérdidas</td>
+<td style="text-align: right;">902,18</td>
+<td style="text-align: right;">38,73</td>
+<td style="text-align: right;">33,58</td>
+<td style="text-align: right;">48,00</td>
+<td style="text-align: right;">7,50</td>
+<td style="text-align: right;">1,77</td>
+<td style="text-align: right;">1031,75</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">

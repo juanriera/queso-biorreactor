@@ -20,6 +20,14 @@ La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. Algunos quesos 
 
 En el salado en salmuera hay que controlar la concentración, la temperatura, el pH, el contenido de calcio y la calidad microbiológica del baño, porque la salmuera se reutiliza durante años. Valores habituales son un 18–25 % de NaCl, un 0,2 % de CaCl₂ para evitar que el queso pierda calcio y una temperatura de 10–14 °C [@Legg2017; @Fox2017]. Sobre el pH las fuentes no coinciden: Legg et al. [@Legg2017] y Fox et al. [@Fox2017] lo sitúan próximo al del queso (≈ 5,2–5,3), y Tetra Pak [@TetraPak2025], en 4,6–4,8, siempre por debajo del pH final del queso. Hill y Ferrer [@HillFerrer2021, cap. 13] coinciden con los primeros: recomiendan ajustar la salmuera al pH del queso, normalmente a 5,2–5,6, porque un pH demasiado alto favorece la formación de caseinato sódico, que retiene agua y deja la superficie blanda y viscosa, y uno demasiado bajo limita el intercambio Ca/Na y endurece la corteza. Para el cloruro cálcico de la salmuera nueva dan un 0,1 %, de modo que el intervalo habitual puede situarse en el 0,1–0,2 %. La salmuera se diluye con el suero que sale del queso y se contamina con partículas, proteínas y bacterias; por eso se corrige su concentración y se filtra o se pasteuriza. Una salmuera demasiado diluida (menos del 10 %) y sin calcio produce el efecto contrario al buscado: la proteína de la superficie se hidrata, la humedad junto a la corteza aumenta y la corteza queda blanda [@Fox2017].
 
+En los quesos grandes, las piezas permanecen en el saladero durante días; en los saladeros superficiales flotan en la salmuera (@fig-salmuera), y en los profundos se mantienen sumergidas en jaulas o estanterías (véase [Equipos y líneas de proceso](#sec-equipos)).
+
+<!-- Origen de salado_salmuera_parmigiano.jpg: Wikimedia Commons, File:Parmigiano_reggiano_5.JPG
+     https://commons.wikimedia.org/wiki/File:Parmigiano_reggiano_5.JPG
+     Autor: Pramzan. Licencia CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Sin modificar. -->
+
+![Quesos Parmigiano Reggiano flotando en el saladero de salmuera. Foto: Pramzan, CC BY-SA 3.0, vía Wikimedia Commons.](imagenes/008/salado_salmuera_parmigiano.jpg){#fig-salmuera width=70%}
+
 ## Funciones de la sal
 
 Según Mietton et al. [@Mietton1994], el salado:

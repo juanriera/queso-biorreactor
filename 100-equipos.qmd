@@ -68,10 +68,13 @@ Para algunos quesos se han desarrollado sistemas que hacen continua la coagulaci
 
 ## Moldeo y desuerado en molde
 
-Es la zona gris clara del mapa (@fig-moldeo-cuba). Las soluciones dependen de cuánto suero ha perdido ya la cuajada al salir de la cuba.
+Es la zona gris clara del mapa. Las soluciones dependen de cuánto suero ha perdido ya la cuajada al salir de la cuba. En la forma más sencilla, el moldeo se hace a mano: los granos se reparten con parte del suero en moldes perforados, donde siguen desuerando (@fig-moldeo-cuba).
 
+<!-- Origen de moldeo_manual_usda.jpg: Wikimedia Commons, File:20130911-OC-RBN-3912_(9733480477).jpg
+     https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3912_(9733480477).jpg
+     Bob Nichols, USDA Office of Communications. Dominio público. Resolución original. -->
 
-![Llenado de moldes desde la cuba. Fuente: pendiente.](imagenes/010/foto_moldeo_cuba.jpg){#fig-moldeo-cuba width=70%}
+![Moldeo manual: los granos de cuajada se reparten con parte del suero en moldes cilíndricos perforados. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/010/moldeo_manual_usda.jpg){#fig-moldeo-cuba width=55%}
 
 ### Pastas prensadas: preprensado y prensado
 
