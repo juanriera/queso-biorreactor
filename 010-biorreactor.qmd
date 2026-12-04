@@ -27,7 +27,9 @@ La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Sch
 
 En su forma más simple, el proceso transforma leche en queso y suero:
 
-$$ \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow\; \text{Queso} + \text{Suero} + \text{Salmuera agotada} + \text{Agua evaporada} $$
+$$ \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow\; \text{Queso} + \text{Suero} + \text{Merma de maduración} $$
+
+La merma de maduración es el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (@sec-afinado-camembert).
 
 La cantidad de queso que se obtiene de una cantidad de leche depende de tres factores:
 
@@ -46,12 +48,14 @@ Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de lech
 Desde el punto de vista del técnico, interesan dos tipos de variables:
 
 **Variables de estado** del producto:
+
 - **pH**, que resulta de la fermentación láctica;
 - **extracto seco** (o su complemento, la humedad), que resulta del desuerado;
 - **contenido mineral**, en particular el calcio, que depende de la relación entre los dos anteriores;
 - **contenido de sal**.
 
 **Variables de control** del proceso:
+
 - temperatura en cada etapa;
 - tipo y dosis de fermento;
 - tipo y dosis de coagulante;
