@@ -104,6 +104,10 @@ Para evaluar la actividad de agua de un queso, además de su HFD hay que determi
 
 ![Relación entre la humedad y la actividad de agua en distintos tipos de queso. Elaboración propia a partir de Mietton et al. [@Mietton1994] (datos de Ruegg y Blanc, 1977).](imagenes/008/humedad_aw_quesos.svg){#fig-humedad-aw width=100%}
 
+El ábaco de la @fig-abaco-aw resuelve esa ecuación de forma gráfica: una recta que une la humedad del queso con su contenido de sal corta el eje central en la a~w~. Por ejemplo, un queso con un 45 % de humedad y un 2 % de sal (4,4 g de NaCl por 100 g de humedad) tiene una a~w~ de 0,975. Como la ecuación, el ábaco solo tiene en cuenta la sal, de modo que sirve para quesos jóvenes; en los madurados, los solutos que acumula la maduración bajan la a~w~ por debajo del valor que indica.
+
+![Ábaco para estimar la actividad de agua de un queso joven a partir de su humedad y su contenido de sal, según a~w~ ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad. La línea discontinua corresponde al ejemplo del texto. Elaboración propia a partir de la ecuación de Marcos (1993), citada por Fox et al. [@Fox2017].](imagenes/008/abaco_aw_humedad_sal.svg){#fig-abaco-aw width=85%}
+
 La actividad de agua condiciona todas las reacciones de la maduración (@fig-aw-reacciones). Por debajo de ciertos umbrales se detienen, en este orden, el crecimiento de las bacterias, el de las levaduras y el de los mohos; las actividades enzimáticas se mantienen hasta valores más bajos [@Mietton1994, figura 29]. Los valores mínimos de a~w~ para algunos microorganismos lácticos son:
 
 
