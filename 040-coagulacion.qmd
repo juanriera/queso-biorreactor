@@ -31,20 +31,13 @@ Según el agente que desestabiliza las micelas, se distinguen dos geles extremos
 
 : Propiedades comparadas del gel láctico y del gel de cuajo. {#tbl-geles}
 
-La tabla corrige una idea extendida: el gel láctico no desuera mal por ser poco permeable, sino porque **apenas se contrae**. Es un gel rígido pero friable, sin elasticidad, que deja pasar el suero con facilidad pero no lo expulsa. El gel de cuajo, en cambio, es blando y elástico, pero muy contráctil: si se corta y se agita, expulsa el suero activamente. La «firmeza» de la tabla se refiere a la rigidez del gel formado, no a la firmeza al corte que se mide en la cuba (@sec-corte).
-
-::: {#fig-geles layout-ncol=2}
-
-![Gel láctico (cuajada ácida, desmineralizada): granuloso y friable, sin cohesión.](imagenes/004/foto_gel_lactico.jpg){#fig-gel-lactico}
+La tabla corrige una idea extendida: el gel láctico no desuera mal por ser poco permeable, sino porque **apenas se contrae**. Es un gel rígido pero friable, sin elasticidad, que deja pasar el suero con facilidad pero no lo expulsa. El gel de cuajo, en cambio, es blando y elástico, pero muy contráctil: si se corta y se agita, expulsa el suero activamente (@fig-gel-cuajo). La «firmeza» de la tabla se refiere a la rigidez del gel formado, no a la firmeza al corte que se mide en la cuba (@sec-corte).
 
 <!-- Origen de prueba_corte_usda.jpg: Wikimedia Commons, File:20130911-OC-RBN-3844_(9736714198).jpg
      https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3844_(9736714198).jpg
      Bob Nichols, USDA Office of Communications. Dominio público. Resolución original. -->
 
-![Gel de cuajo en la prueba de corte con el dedo: el gel se abre con bordes netos. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/004/prueba_corte_usda.jpg){#fig-gel-cuajo}
-
-Aspecto del gel láctico y del gel de cuajo. Fuente de la fotografía del gel láctico: pendiente.
-:::
+![Gel de cuajo en la prueba de corte con el dedo: el gel se abre con bordes netos. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/004/prueba_corte_usda.jpg){#fig-gel-cuajo width=70%}
 
 En la práctica casi todos los quesos son de coagulación mixta, porque la acidificación empieza antes o durante la acción del cuajo. Lo que varía es el **peso relativo** de cada agente. Mietton et al. [@Mietton1994, tabla 15] distinguen cinco tipos de gel:
 

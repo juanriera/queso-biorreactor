@@ -119,7 +119,7 @@ Cada bloque reaparece en los capítulos siguientes: la preparación de la leche 
 
 La @fig-flujo-balance sigue el litro de leche de vaca de la @fig-composicion a lo largo de cuatro etapas. Lo que sale de una etapa entra en la siguiente, hasta llegar a los productos finales (queso curado, nata de suero y suero en polvo) y a las dos pérdidas de agua (la merma de maduración y el agua evaporada en el secado del suero).
 
-Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería de la @fig-pfd vuelva al colector de estandarización; del mismo modo, el suero desnatado se sigue hasta su secado.
+Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería de la @fig-pfd vuelva al colector de estandarización; del mismo modo, el suero desnatado se sigue hasta su secado. El balance recoge así el destino más sencillo del suero, el suero en polvo. Hoy una parte importante del suero se fracciona por membranas para obtener concentrados de proteína, lactosa y permeado, como se explica en el capítulo [El suero: de residuo a materia prima](#sec-suero); esas rutas no se incluyen aquí para no complicar el diagrama.
 
 ::: {.content-visible when-format="html"}
 ```{mermaid}
