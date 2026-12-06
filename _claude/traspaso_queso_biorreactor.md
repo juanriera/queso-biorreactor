@@ -69,6 +69,10 @@ Las carpetas de imágenes no siguen el número de capítulo: `imagenes/010/` es 
   - cap. 11: `imagenes/010/moldeo_manual_usda.jpg` (USDA, dominio público), con la etiqueta `#fig-moldeo-cuba` conservada.
 - **Tesis de Arroyo (Cabrales, curso 1969-70):** revisada; no se incluye en el libro (demasiado particular). Útil para Vadequesum o el artículo del Gamonéu; antes de citarla, confirmar año de lectura y si se publicó (posible libro de 1974, Santander). Las imágenes generadas con Gemini a partir de ella no se usan.
 
+- **Referencias (6 de diciembre):** última referencia del apéndice C actualizada a *Cheese* 5.ª ed. (2025); nueva entrada `McSweeney2025Cheese` en `referencias.bib`. Editores según la página de Elsevier: McSweeney, Cotter, Everett y Govindasamy-Lucey (Fox no figura); publicada el 20 de junio de 2025; ISBN 978-0-443-15956-5 (impreso). El sello (Academic Press) y la ciudad no constan en esa página: sin verificar.
+- **Cap. 1 y 12:** frase que advierte de que el balance lleva el suero hasta suero en polvo, sin las rutas de fraccionamiento del cap. 10 (`#sec-suero`).
+- **Cap. 8:** nuevo ábaco `@fig-abaco-aw` (`imagenes/008/abaco_aw_humedad_sal.svg`), elaboración propia a partir de la ecuación de Marcos (1993) citada por Fox; escalas 35–60 % de humedad y 0–4 % de sal, sin comprobar el intervalo de validez original de la ecuación.
+
 ## Pendiente
 
 0. **Para cerrar la subida del 4 de diciembre** (en la carpeta del repositorio):
