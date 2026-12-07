@@ -1,7 +1,7 @@
 project:
   type: book
   output-dir: docs
-date-modified: 2026-11-22
+date-modified: last-modified
 book:
   title: "El queso como biorreactor"
   subtitle: "Introducción a la tecnología quesera"
