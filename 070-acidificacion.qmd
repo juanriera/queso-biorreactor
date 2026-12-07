@@ -11,7 +11,7 @@
 
 ## La curva de acidificación
 
-El pH desciende desde el valor de la leche (en torno a 6,6–6,8) hasta un valor final que depende de la tecnología: entre 5,1 y 5,4 en las pastas prensadas, y entre 4,6 y 4,9 en las pastas blandas o los azules [@Riera2026curvas]. La evolución del pH en función del tiempo tiene forma de **sigmoide invertida**: una fase inicial en la que el pH apenas cambia, un tramo de descenso rápido y una estabilización (el «talón») cuando la fermentación se frena por el pH bajo, por la acumulación de ácido láctico o por el agotamiento de la lactosa.
+El pH desciende desde el valor de la leche (en torno a 6,6–6,8) hasta un valor final que depende de la tecnología: entre 5,0 y 5,3 en la mayoría de los quesos de pasta dura, y en torno a 4,6 en los de coagulación ácida y en algunos de cuajada enzimática, como el Camembert [@Fox2017]. La evolución del pH en función del tiempo tiene forma de **sigmoide invertida**: una fase inicial en la que el pH apenas cambia, un tramo de descenso rápido y una estabilización (el «talón») cuando la fermentación se frena por el pH bajo, por la acumulación de ácido láctico o por el agotamiento de la lactosa.
 
 Esta curva controla tres procesos con consecuencias directas sobre el queso:
 
@@ -42,7 +42,7 @@ $$ V_{max} = \frac{r\,(A - K)}{4} $$
 
 En el modelo logístico, $t_i$ está siempre en el 50 % del descenso total: la curva es simétrica respecto a su punto de inflexión.
 
-Como referencia para una pasta prensada, Riera [@Riera2026curvas] considera correcto un $K$ entre 5,25 y 5,35. Por encima de 5,35 la acidificación es incompleta; por debajo de 5,25 hay sobreacidificación. Un $K$ alto con una $V_{max}$ baja puede indicar un bloqueo por bacteriófagos, inhibidores (antibióticos, restos de detergentes) o flora competidora. Pero un $K$ alto también puede deberse a una capacidad tampón elevada (leche ultrafiltrada, alto contenido de caseína o de calcio). Para distinguir las dos causas hay que comparar $K$ con la cantidad de ácido láctico producida.
+El valor de referencia de $K$ depende de la tecnología. Como orientación, Gaüzère [@Gauzere2012] da un pH al desmoldeo de 5,15–5,25 en el Saint-Paulin y en los quesos de tipo holandés, y de 5,25–5,30 en el Cheddar. Un $K$ alto no indica por sí solo una acidificación deficiente: con una capacidad tampón mayor, el pH baja menos aunque se produzca más ácido láctico [@Mietton1994]. Para interpretarlo hay que compararlo con la acidez producida.
 
 ### Modelo de Gompertz invertido (4 parámetros)
 
@@ -62,9 +62,9 @@ El quinto parámetro, $\nu$, controla la **asimetría** de la curva, es decir, l
 
 - $\nu \to 0$: el modelo converge al de Gompertz (63,2 % completado en $t_i$).
 - $\nu = 1$: el modelo es el logístico (50 %, simétrico).
-- $\nu > 1$: menos del 50 % del descenso se ha completado en $t_i$; el arranque es rápido y la cola de inhibición es larga. Riera [@Riera2026curvas] indica que es el perfil más habitual en las cepas lácticas.
+- $\nu > 1$: menos del 50 % del descenso se ha completado en $t_i$; el arranque es rápido y la cola de inhibición es larga.
 
-El parámetro $\nu$ es una **característica de la cepa**: en las curvas de la tabla de este capítulo el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un $\nu$ similar. Con tres temperaturas por cepa no puede saberse si esa variación sigue una tendencia. El modelo necesita datos densos (12 o más puntos bien distribuidos); con menos de 10 puntos, la estimación de $\nu$ es inestable.
+El parámetro $\nu$ es una **característica de la cepa**: en las curvas de la tabla de este capítulo el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un $\nu$ similar. Con tres temperaturas por cepa no puede saberse si esa variación sigue una tendencia. Para estimar $\nu$ con precisión, los datos tienen que cubrir bien el arranque, el descenso y el talón de la curva.
 
 La @fig-modelos-acidificacion compara los tres modelos con curvas simuladas.
 
@@ -98,14 +98,7 @@ En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades
 
 ### Qué modelo usar
 
-| Datos disponibles | Modelo recomendado |
-|:---|:---|
-| Menos de 10 puntos | Logístico |
-| 6–10 puntos bien distribuidos | Logístico como referencia; Richards solo si el arranque, la caída y el talón están bien cubiertos |
-| Más de 10–12 puntos con buena cobertura | Richards; $\nu$ aporta información sobre la cepa |
-| Control en planta (6–8 medidas manuales) | Logístico: permite estimar $K$ y $t_i$ en tiempo real y anticipar si el lote alcanzará el pH objetivo |
-
-*Según Riera [@Riera2026curvas].*
+El modelo de Richards tiene un parámetro más que el logístico y el de Gompertz, y solo se estima bien si los datos cubren el arranque, el descenso y el talón de la curva. Con pocas medidas, como en el control manual en planta, el modelo logístico es más estable y basta para estimar $K$ y $t_i$.
 
 ## Efecto de las variables de proceso
 
@@ -113,8 +106,8 @@ En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades
 |:---|:---|
 | **Temperatura** | Hasta el óptimo de la cepa, aumentarla incrementa $r$, adelanta $t_i$ y eleva $V_{max}$; por encima del óptimo la acidificación se frena (MA11 a 37 °C en la tabla anterior) |
 | **Dosis de siembra** | Desplaza $t_i$ sin cambiar $r$ ni $V_{max}$: duplicar la dosis adelanta la curva un tiempo de generación (@fig-dosis-acidificacion). En planta, ese adelanto se mide mejor como el tiempo hasta un descenso dado de pH (los fabricantes de fermentos usan, por ejemplo, el tiempo para bajar 0,9 unidades) |
-| **Capacidad tampón** | Proteínas, calcio coloidal y fosfatos frenan el descenso del pH. Cuando la actividad acidificante supera la capacidad tampón, $K$ desciende |
-| **Formato del fermento** | Los fermentos de siembra directa (DVS) suelen presentar una fase de latencia inicial, con un $t_i$ más tardío que el del fermento madre de la misma cepa [@McSweeney2007] |
+| **Capacidad tampón** | Una capacidad tampón mayor (más proteína y minerales, como en la leche concentrada por ultrafiltración) frena el descenso del pH, aunque se produzca más ácido láctico [@Mietton1994] |
+| **Formato del fermento** | Con fermentos concentrados de siembra directa, si no se toman medidas (subir 1–2 °C la temperatura de cuajado, madurar la leche o ajustar su pH de cuajado), la acidificación va retrasada respecto a la sinéresis [@Mietton1994] |
 
 ![Efecto de la dosis de siembra sobre la curva de acidificación, simulado con el modelo logístico y un tiempo de generación de 1 h. Las tres curvas tienen la misma $V_{max}$ y están separadas un tiempo de generación. Elaboración propia a partir de Mietton et al. [@Mietton1994].](imagenes/007/10-dosis-logistica.png){#fig-dosis-acidificacion}
 
@@ -124,7 +117,7 @@ En los quesos de cuajada enzimática, el efecto de la dosis se manifiesta sobre 
 
 ### Perfiles de pH de algunas tecnologías
 
-La @tbl-perfiles-ph recoge perfiles típicos de pH a lo largo de la fabricación de cuatro quesos, todos a partir de leche a pH 6,60 en el momento de la siembra. El Emmental y el Gouda, desuerados a pH alto, llegan al desmoldeo hacia pH 5,3–5,4; el Feta, con un corte más tardío y una acidificación más intensa, desmoldea a pH 4,6, y el Cottage, de coagulación ácida, se corta ya a pH 4,8. El Emmental tarda unas 16 horas en acercarse a pH 5,3: la acidificación lenta al principio, con poco fermento, conserva el calcio que necesita una pasta elástica capaz de formar ojos.
+La @tbl-perfiles-ph recoge perfiles típicos de pH a lo largo de la fabricación de cuatro quesos, todos a partir de leche a pH 6,60 en el momento de la siembra. El Emmental y el Gouda, desuerados a pH alto, llegan al desmoldeo hacia pH 5,3–5,4; el Feta, con un corte más tardío y una acidificación más intensa, desmoldea a pH 4,6, y el Cottage, de coagulación ácida, se corta ya a pH 4,8. La duración de la acidificación es característica de cada variedad: de 5 a 6 h en el Cheddar y el Cottage, y de 10 a 12 h en los tipos holandés y suizo [@Fox2017].
 
 | Queso | Cuajo (min) | Corte (min) | pH corte | Desuerado (min) | pH desuerado | Desmoldeo (h) | pH desmoldeo | pH mín. (1 sem.) |
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -137,15 +130,10 @@ La @tbl-perfiles-ph recoge perfiles típicos de pH a lo largo de la fabricación
 
 ## Acidificación, desmineralización y textura
 
-La relación entre la acidificación y el contenido mineral del queso tiene dos componentes:
+La mineralización del queso depende de dos aspectos de la acidificación:
 
-1. **El nivel de pH alcanzado.** Riera [@Riera2026curvas] señala que la desmineralización depende sobre todo de $K$. Un $K$ bajo produce más desmineralización y una textura más corta y friable; un $K$ alto conserva más calcio y da una textura más elástica.
-2. **El momento en que se alcanza ese pH respecto al desuerado.** Es la aportación del mapa de Mietton (capítulo [El mapa tecnológico del queso](#sec-mietton)): el calcio solubilizado solo sale del queso mientras sale suero. Por eso la mineralización final depende del pH al desmoldeo. Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.
-
-La **velocidad** de acidificación interviene de dos maneras:
-
-- **Respecto al desuerado.** Mietton et al. [@Mietton1994] establecen que, a igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada (más desmineralizada) y ralentizarla refuerza el carácter enzimático (capítulo [El mapa tecnológico del queso](#sec-mietton)). Es un efecto sobre la **mineralización**, a través del momento en que se alcanza cada pH mientras sale suero. Los mismos autores afirman que la velocidad y el grado de acidificación del gel determinan la intensidad de su desmineralización.
-- **Sobre la textura, a $K$ constante.** La dirección exacta de ese efecto no está establecida [@Riera2026curvas]. Lo que sí se sabe es que $r$ y $V_{max}$ determinan el estado de la cuajada durante el moldeo y el prensado.
+1. **El pH alcanzado mientras sale suero.** El calcio solubilizado solo abandona el queso con el suero: cuanto más bajo es el pH al separar la cuajada del suero, menos fosfato cálcico conserva el queso [@Fagan2017]. En el mapa de Mietton se expresa como la dependencia del pH al desmoldeo (capítulo [El mapa tecnológico del queso](#sec-mietton)). Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.
+2. **La velocidad de acidificación.** Determina cuánto fosfato cálcico coloidal se disuelve y, a través de ello, influye en la textura del queso [@Fox2017]. A igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada, más desmineralizada, y ralentizarla refuerza el carácter enzimático [@Mietton1994].
 
 La relación general entre mineralización y textura es la siguiente:
 
@@ -156,11 +144,11 @@ En los quesos azules y las pastas blandas enmohecidas, la acción de *Penicilliu
 
 ## Los parámetros de acidificación como herramienta de control
 
-Riera [@Riera2026curvas] propone varias aplicaciones prácticas:
+Los parámetros del ajuste tienen varias aplicaciones prácticas:
 
 - **Hoja de parámetros por fabricación.** Cada lote se resume en $A$, $K$, $t_i$ y $V_{max}$ (y $\nu$ si los datos lo permiten). El histórico permite analizar tendencias, detectar anomalías y relacionar la acidificación con las características del producto.
 - **Límites operativos.** Un intervalo admisible para $K$; umbrales para $V_{max}$ (demasiado lenta compromete la seguridad, demasiado rápida la textura); una ventana para $t_i$ compatible con la planificación; un valor de referencia de $A$ para la leche.
-- **Sustitución de cepas.** $K$ es el criterio principal: una diferencia de 0,1–0,2 unidades es relevante. $t_i$ y $V_{max}$ determinan la compatibilidad con la planificación y pueden ajustarse con la temperatura o la dosis. $\nu$ no se puede corregir con el proceso. El procedimiento propuesto consiste en al menos tres fabricaciones paralelas (referencia y candidato) en condiciones idénticas, ajuste del modelo y comparación de los parámetros con sus intervalos de confianza. El mismo procedimiento sirve para un cambio de formato del fermento (liofilizado frente a congelado, DVS frente a fermento madre).
+- **Sustitución de cepas.** $t_i$ y $V_{max}$ determinan la compatibilidad con la planificación y pueden ajustarse con la temperatura o la dosis. El procedimiento propuesto consiste en al menos tres fabricaciones paralelas (referencia y candidato), ajuste del modelo y comparación de los parámetros con sus intervalos de confianza. Para atribuir las diferencias solo al fermento, la leche debe tener una composición estandarizada (capacidad tampón constante) y las condiciones deben reproducir las de fabricación [@Mietton1994]. El mismo procedimiento sirve para un cambio de formato del fermento (liofilizado frente a congelado, DVS frente a fermento madre).
 
 ## Riesgos de una acidificación mal controlada
 
@@ -171,5 +159,5 @@ Riera [@Riera2026curvas] propone varias aplicaciones prácticas:
 ::: {.callout-tip}
 ## Resumen
 
-La curva de acidificación es una sigmoide invertida que puede reducirse a cuatro o cinco parámetros: $A$, $K$, $t_i$, $V_{max}$ y, con datos densos, $\nu$. El modelo logístico es la referencia con pocos datos; el de Richards es el mejor con datos densos. La temperatura modifica $r$, $t_i$ y $V_{max}$; la dosis desplaza la curva en el tiempo sin cambiar su $V_{max}$. $K$ fija la desmineralización total, y el pH al desmoldeo determina cuánto calcio conserva el queso; el efecto de la velocidad sobre la textura, a $K$ constante, no está establecido.
+La curva de acidificación es una sigmoide invertida que puede reducirse a cuatro o cinco parámetros: $A$, $K$, $t_i$, $V_{max}$ y, con datos densos, $\nu$. El modelo logístico es la referencia con pocos datos; el de Richards es el mejor con datos densos. La temperatura modifica $r$, $t_i$ y $V_{max}$; la dosis desplaza la curva en el tiempo sin cambiar su $V_{max}$. La mineralización del queso depende del pH alcanzado mientras sale suero y de la velocidad de acidificación.
 :::

@@ -346,7 +346,7 @@ window.Quarto = {
 </div>
 <section id="la-curva-de-acidificación" class="level2" data-number="7.1">
 <h2 data-number="7.1" class="anchored" data-anchor-id="la-curva-de-acidificación"><span class="header-section-number">7.1</span> La curva de acidificación</h2>
-<p>El pH desciende desde el valor de la leche (en torno a 6,6–6,8) hasta un valor final que depende de la tecnología: entre 5,1 y 5,4 en las pastas prensadas, y entre 4,6 y 4,9 en las pastas blandas o los azules<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span>. La evolución del pH en función del tiempo tiene forma de <strong>sigmoide invertida</strong>: una fase inicial en la que el pH apenas cambia, un tramo de descenso rápido y una estabilización (el «talón») cuando la fermentación se frena por el pH bajo, por la acumulación de ácido láctico o por el agotamiento de la lactosa.</p>
+<p>El pH desciende desde el valor de la leche (en torno a 6,6–6,8) hasta un valor final que depende de la tecnología: entre 5,0 y 5,3 en la mayoría de los quesos de pasta dura, y en torno a 4,6 en los de coagulación ácida y en algunos de cuajada enzimática, como el Camembert<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">1</a></sup></span>. La evolución del pH en función del tiempo tiene forma de <strong>sigmoide invertida</strong>: una fase inicial en la que el pH apenas cambia, un tramo de descenso rápido y una estabilización (el «talón») cuando la fermentación se frena por el pH bajo, por la acumulación de ácido láctico o por el agotamiento de la lactosa.</p>
 <p>Esta curva controla tres procesos con consecuencias directas sobre el queso:</p>
 <ul>
 <li><strong>La desmineralización de la cuajada</strong>, es decir, la solubilización del fosfato cálcico coloidal (capítulos <a href="020-leche.html">La leche: el sustrato</a> y <a href="050-mietton.html">El mapa tecnológico del queso</a>).</li>
@@ -400,7 +400,7 @@ window.Quarto = {
 <p>La <strong>velocidad máxima de acidificación</strong> se obtiene de los parámetros:</p>
 <p><span class="math display">\[ V_{max} = \frac{r\,(A - K)}{4} \]</span></p>
 <p>En el modelo logístico, <span class="math inline">\(t_i\)</span> está siempre en el 50 % del descenso total: la curva es simétrica respecto a su punto de inflexión.</p>
-<p>Como referencia para una pasta prensada, Riera<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span> considera correcto un <span class="math inline">\(K\)</span> entre 5,25 y 5,35. Por encima de 5,35 la acidificación es incompleta; por debajo de 5,25 hay sobreacidificación. Un <span class="math inline">\(K\)</span> alto con una <span class="math inline">\(V_{max}\)</span> baja puede indicar un bloqueo por bacteriófagos, inhibidores (antibióticos, restos de detergentes) o flora competidora. Pero un <span class="math inline">\(K\)</span> alto también puede deberse a una capacidad tampón elevada (leche ultrafiltrada, alto contenido de caseína o de calcio). Para distinguir las dos causas hay que comparar <span class="math inline">\(K\)</span> con la cantidad de ácido láctico producida.</p>
+<p>El valor de referencia de <span class="math inline">\(K\)</span> depende de la tecnología. Como orientación, Gaüzère<span class="citation" data-cites="Gauzere2012"><sup><a href="920-referencias.html#ref-Gauzere2012" role="doc-biblioref">3</a></sup></span> da un pH al desmoldeo de 5,15–5,25 en el Saint-Paulin y en los quesos de tipo holandés, y de 5,25–5,30 en el Cheddar. Un <span class="math inline">\(K\)</span> alto no indica por sí solo una acidificación deficiente: con una capacidad tampón mayor, el pH baja menos aunque se produzca más ácido láctico<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>. Para interpretarlo hay que compararlo con la acidez producida.</p>
 </section>
 <section id="modelo-de-gompertz-invertido-4-parámetros" class="level3">
 <h3 class="anchored" data-anchor-id="modelo-de-gompertz-invertido-4-parámetros">Modelo de Gompertz invertido (4 parámetros)</h3>
@@ -416,9 +416,9 @@ window.Quarto = {
 <ul>
 <li><span class="math inline">\(\nu \to 0\)</span>: el modelo converge al de Gompertz (63,2 % completado en <span class="math inline">\(t_i\)</span>).</li>
 <li><span class="math inline">\(\nu = 1\)</span>: el modelo es el logístico (50 %, simétrico).</li>
-<li><span class="math inline">\(\nu &gt; 1\)</span>: menos del 50 % del descenso se ha completado en <span class="math inline">\(t_i\)</span>; el arranque es rápido y la cola de inhibición es larga. Riera<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span> indica que es el perfil más habitual en las cepas lácticas.</li>
+<li><span class="math inline">\(\nu &gt; 1\)</span>: menos del 50 % del descenso se ha completado en <span class="math inline">\(t_i\)</span>; el arranque es rápido y la cola de inhibición es larga.</li>
 </ul>
-<p>El parámetro <span class="math inline">\(\nu\)</span> es una <strong>característica de la cepa</strong>: en las curvas de la tabla de este capítulo el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un <span class="math inline">\(\nu\)</span> similar. Con tres temperaturas por cepa no puede saberse si esa variación sigue una tendencia. El modelo necesita datos densos (12 o más puntos bien distribuidos); con menos de 10 puntos, la estimación de <span class="math inline">\(\nu\)</span> es inestable.</p>
+<p>El parámetro <span class="math inline">\(\nu\)</span> es una <strong>característica de la cepa</strong>: en las curvas de la tabla de este capítulo el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un <span class="math inline">\(\nu\)</span> similar. Con tres temperaturas por cepa no puede saberse si esa variación sigue una tendencia. Para estimar <span class="math inline">\(\nu\)</span> con precisión, los datos tienen que cubrir bien el arranque, el descenso y el talón de la curva.</p>
 <p>La <a href="#fig-modelos-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.1</span></a> compara los tres modelos con curvas simuladas.</p>
 <div id="fig-modelos-acidificacion" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
@@ -472,7 +472,7 @@ Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elabor
 </section>
 <section id="comparación-con-datos-reales" class="level3">
 <h3 class="anchored" data-anchor-id="comparación-con-datos-reales">Comparación con datos reales</h3>
-<p>Los modelos se han ajustado a las curvas de dos fermentos comerciales de Danisco (MA11, mesófilo, y TA050, termófilo) a tres temperaturas, publicadas por Gaüzère<span class="citation" data-cites="Gauzere2012"><sup><a href="920-referencias.html#ref-Gauzere2012" role="doc-biblioref">3</a></sup></span> y digitalizadas con 80–90 puntos por curva. El ajuste se hizo por regresión no lineal sobre los datos originales, sin linealizar las ecuaciones: las transformaciones que convierten una curva en una recta deforman el error de las medidas y dan estimaciones menos precisas<span class="citation" data-cites="Charles2021"><sup><a href="920-referencias.html#ref-Charles2021" role="doc-biblioref">4</a></sup></span>. El modelo de Richards fue el mejor según el criterio de información de Akaike (AIC) en los seis casos; el logístico superó al de Gompertz en cinco de seis.</p>
+<p>Los modelos se han ajustado a las curvas de dos fermentos comerciales de Danisco (MA11, mesófilo, y TA050, termófilo) a tres temperaturas, publicadas por Gaüzère<span class="citation" data-cites="Gauzere2012"><sup><a href="920-referencias.html#ref-Gauzere2012" role="doc-biblioref">3</a></sup></span> y digitalizadas con 80–90 puntos por curva. El ajuste se hizo por regresión no lineal sobre los datos originales, sin linealizar las ecuaciones: las transformaciones que convierten una curva en una recta deforman el error de las medidas y dan estimaciones menos precisas<span class="citation" data-cites="Charles2021"><sup><a href="920-referencias.html#ref-Charles2021" role="doc-biblioref">5</a></sup></span>. El modelo de Richards fue el mejor según el criterio de información de Akaike (AIC) en los seis casos; el logístico superó al de Gompertz en cinco de seis.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 16%">
@@ -548,37 +548,7 @@ Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elabor
 </section>
 <section id="qué-modelo-usar" class="level3">
 <h3 class="anchored" data-anchor-id="qué-modelo-usar">Qué modelo usar</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Datos disponibles</th>
-<th style="text-align: left;">Modelo recomendado</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Menos de 10 puntos</td>
-<td style="text-align: left;">Logístico</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">6–10 puntos bien distribuidos</td>
-<td style="text-align: left;">Logístico como referencia; Richards solo si el arranque, la caída y el talón están bien cubiertos</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Más de 10–12 puntos con buena cobertura</td>
-<td style="text-align: left;">Richards; <span class="math inline">\(\nu\)</span> aporta información sobre la cepa</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Control en planta (6–8 medidas manuales)</td>
-<td style="text-align: left;">Logístico: permite estimar <span class="math inline">\(K\)</span> y <span class="math inline">\(t_i\)</span> en tiempo real y anticipar si el lote alcanzará el pH objetivo</td>
-</tr>
-</tbody>
-</table>
-<p><em>Según Riera<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span>.</em></p>
+<p>El modelo de Richards tiene un parámetro más que el logístico y el de Gompertz, y solo se estima bien si los datos cubren el arranque, el descenso y el talón de la curva. Con pocas medidas, como en el control manual en planta, el modelo logístico es más estable y basta para estimar <span class="math inline">\(K\)</span> y <span class="math inline">\(t_i\)</span>.</p>
 </section>
 </section>
 <section id="efecto-de-las-variables-de-proceso" class="level2" data-number="7.3">
@@ -605,11 +575,11 @@ Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elabor
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Capacidad tampón</strong></td>
-<td style="text-align: left;">Proteínas, calcio coloidal y fosfatos frenan el descenso del pH. Cuando la actividad acidificante supera la capacidad tampón, <span class="math inline">\(K\)</span> desciende</td>
+<td style="text-align: left;">Una capacidad tampón mayor (más proteína y minerales, como en la leche concentrada por ultrafiltración) frena el descenso del pH, aunque se produzca más ácido láctico<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Formato del fermento</strong></td>
-<td style="text-align: left;">Los fermentos de siembra directa (DVS) suelen presentar una fase de latencia inicial, con un <span class="math inline">\(t_i\)</span> más tardío que el del fermento madre de la misma cepa<span class="citation" data-cites="McSweeney2007"><sup><a href="920-referencias.html#ref-McSweeney2007" role="doc-biblioref">5</a></sup></span></td>
+<td style="text-align: left;">Con fermentos concentrados de siembra directa, si no se toman medidas (subir 1–2 °C la temperatura de cuajado, madurar la leche o ajustar su pH de cuajado), la acidificación va retrasada respecto a la sinéresis<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span></td>
 </tr>
 </tbody>
 </table>
@@ -619,19 +589,19 @@ Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elabor
 <img src="imagenes/007/10-dosis-logistica.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-dosis-acidificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;7.2: Efecto de la dosis de siembra sobre la curva de acidificación, simulado con el modelo logístico y un tiempo de generación de 1 h. Las tres curvas tienen la misma <span class="math inline">\(V_{max}\)</span> y están separadas un tiempo de generación. Elaboración propia a partir de Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">6</a></sup></span>.
+Figura&nbsp;7.2: Efecto de la dosis de siembra sobre la curva de acidificación, simulado con el modelo logístico y un tiempo de generación de 1 h. Las tres curvas tienen la misma <span class="math inline">\(V_{max}\)</span> y están separadas un tiempo de generación. Elaboración propia a partir de Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>.
 </figcaption>
 </figure>
 </div>
-<p>La producción de ácido está ligada al crecimiento y al mantenimiento celular, como describe la ecuación de Luedeking–Piret (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>). Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">6</a></sup></span> distinguen tres situaciones según el orden de magnitud de la siembra. Entre 5·10<sup>6</sup> y 5·10<sup>7</sup> células/ml, el intervalo habitual en quesería, la curva es de dominante exponencial y la dosis solo la desplaza en el tiempo: duplicarla adelanta la curva un tiempo de generación, que en los fermentos mesófilos es de alrededor de 1 h a 32–35 °C, 2 h a 25–28 °C y 4 h a 20–23 °C, y de media hora en los termófilos a 40–45 °C (<a href="#fig-dosis-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.2</span></a>). Con siembras de 10<sup>9</sup>–10<sup>10</sup> células/ml domina el término de mantenimiento y la curva se hace casi lineal; por eso los autores sitúan la dosis máxima de un fermento mesófilo en unas 2·10<sup>8</sup> células/ml. Por debajo de 10<sup>6</sup> células/ml la curva sigue siendo exponencial, pero su pendiente inicial es menor, lo que atribuyen a la dilución de los factores que estimulan el crecimiento.</p>
-<p>En los quesos de cuajada enzimática, el efecto de la dosis se manifiesta sobre todo durante el desuerado en molde: con el mismo trabajo en cuba, una dosis mayor da un queso más desuerado y más desmineralizado, con un pH final más bajo<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">6</a></sup></span>.</p>
+<p>La producción de ácido está ligada al crecimiento y al mantenimiento celular, como describe la ecuación de Luedeking–Piret (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>). Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span> distinguen tres situaciones según el orden de magnitud de la siembra. Entre 5·10<sup>6</sup> y 5·10<sup>7</sup> células/ml, el intervalo habitual en quesería, la curva es de dominante exponencial y la dosis solo la desplaza en el tiempo: duplicarla adelanta la curva un tiempo de generación, que en los fermentos mesófilos es de alrededor de 1 h a 32–35 °C, 2 h a 25–28 °C y 4 h a 20–23 °C, y de media hora en los termófilos a 40–45 °C (<a href="#fig-dosis-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.2</span></a>). Con siembras de 10<sup>9</sup>–10<sup>10</sup> células/ml domina el término de mantenimiento y la curva se hace casi lineal; por eso los autores sitúan la dosis máxima de un fermento mesófilo en unas 2·10<sup>8</sup> células/ml. Por debajo de 10<sup>6</sup> células/ml la curva sigue siendo exponencial, pero su pendiente inicial es menor, lo que atribuyen a la dilución de los factores que estimulan el crecimiento.</p>
+<p>En los quesos de cuajada enzimática, el efecto de la dosis se manifiesta sobre todo durante el desuerado en molde: con el mismo trabajo en cuba, una dosis mayor da un queso más desuerado y más desmineralizado, con un pH final más bajo<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>.</p>
 <section id="perfiles-de-ph-de-algunas-tecnologías" class="level3">
 <h3 class="anchored" data-anchor-id="perfiles-de-ph-de-algunas-tecnologías">Perfiles de pH de algunas tecnologías</h3>
-<p>La <a href="#tbl-perfiles-ph" class="quarto-xref">Tabla&nbsp;<span>7.1</span></a> recoge perfiles típicos de pH a lo largo de la fabricación de cuatro quesos, todos a partir de leche a pH 6,60 en el momento de la siembra. El Emmental y el Gouda, desuerados a pH alto, llegan al desmoldeo hacia pH 5,3–5,4; el Feta, con un corte más tardío y una acidificación más intensa, desmoldea a pH 4,6, y el Cottage, de coagulación ácida, se corta ya a pH 4,8. El Emmental tarda unas 16 horas en acercarse a pH 5,3: la acidificación lenta al principio, con poco fermento, conserva el calcio que necesita una pasta elástica capaz de formar ojos.</p>
+<p>La <a href="#tbl-perfiles-ph" class="quarto-xref">Tabla&nbsp;<span>7.1</span></a> recoge perfiles típicos de pH a lo largo de la fabricación de cuatro quesos, todos a partir de leche a pH 6,60 en el momento de la siembra. El Emmental y el Gouda, desuerados a pH alto, llegan al desmoldeo hacia pH 5,3–5,4; el Feta, con un corte más tardío y una acidificación más intensa, desmoldea a pH 4,6, y el Cottage, de coagulación ácida, se corta ya a pH 4,8. La duración de la acidificación es característica de cada variedad: de 5 a 6 h en el Cheddar y el Cottage, y de 10 a 12 h en los tipos holandés y suizo<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">1</a></sup></span>.</p>
 <div id="tbl-perfiles-ph" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-perfiles-ph-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el Gouda, el desuerado es el primer desuerado, al que sigue el lavado; en el Cottage, el cuajo se añade en pequeña cantidad y el coagulante principal es el ácido láctico. Fuente: Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">7</a>, tabla 15.1</sup></span>.
+Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el Gouda, el desuerado es el primer desuerado, al que sigue el lavado; en el Cottage, el cuajo se añade en pequeña cantidad y el coagulante principal es el ácido láctico. Fuente: Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">6</a>, tabla 15.1</sup></span>.
 </figcaption>
 <div aria-describedby="tbl-perfiles-ph-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -713,16 +683,11 @@ Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el
 </section>
 <section id="acidificación-desmineralización-y-textura" class="level2" data-number="7.4">
 <h2 data-number="7.4" class="anchored" data-anchor-id="acidificación-desmineralización-y-textura"><span class="header-section-number">7.4</span> Acidificación, desmineralización y textura</h2>
-<p>La relación entre la acidificación y el contenido mineral del queso tiene dos componentes:</p>
+<p>La mineralización del queso depende de dos aspectos de la acidificación:</p>
 <ol type="1">
-<li><strong>El nivel de pH alcanzado.</strong> Riera<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span> señala que la desmineralización depende sobre todo de <span class="math inline">\(K\)</span>. Un <span class="math inline">\(K\)</span> bajo produce más desmineralización y una textura más corta y friable; un <span class="math inline">\(K\)</span> alto conserva más calcio y da una textura más elástica.</li>
-<li><strong>El momento en que se alcanza ese pH respecto al desuerado.</strong> Es la aportación del mapa de Mietton (capítulo <a href="050-mietton.html">El mapa tecnológico del queso</a>): el calcio solubilizado solo sale del queso mientras sale suero. Por eso la mineralización final depende del pH al desmoldeo. Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.</li>
+<li><strong>El pH alcanzado mientras sale suero.</strong> El calcio solubilizado solo abandona el queso con el suero: cuanto más bajo es el pH al separar la cuajada del suero, menos fosfato cálcico conserva el queso<span class="citation" data-cites="Fagan2017"><sup><a href="920-referencias.html#ref-Fagan2017" role="doc-biblioref">7</a></sup></span>. En el mapa de Mietton se expresa como la dependencia del pH al desmoldeo (capítulo <a href="050-mietton.html">El mapa tecnológico del queso</a>). Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.</li>
+<li><strong>La velocidad de acidificación.</strong> Determina cuánto fosfato cálcico coloidal se disuelve y, a través de ello, influye en la textura del queso<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">1</a></sup></span>. A igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada, más desmineralizada, y ralentizarla refuerza el carácter enzimático<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>.</li>
 </ol>
-<p>La <strong>velocidad</strong> de acidificación interviene de dos maneras:</p>
-<ul>
-<li><strong>Respecto al desuerado.</strong> Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">6</a></sup></span> establecen que, a igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada (más desmineralizada) y ralentizarla refuerza el carácter enzimático (capítulo <a href="050-mietton.html">El mapa tecnológico del queso</a>). Es un efecto sobre la <strong>mineralización</strong>, a través del momento en que se alcanza cada pH mientras sale suero. Los mismos autores afirman que la velocidad y el grado de acidificación del gel determinan la intensidad de su desmineralización.</li>
-<li><strong>Sobre la textura, a <span class="math inline">\(K\)</span> constante.</strong> La dirección exacta de ese efecto no está establecida<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span>. Lo que sí se sabe es que <span class="math inline">\(r\)</span> y <span class="math inline">\(V_{max}\)</span> determinan el estado de la cuajada durante el moldeo y el prensado.</li>
-</ul>
 <p>La relación general entre mineralización y textura es la siguiente:</p>
 <ul>
 <li><strong>Cuajadas muy mineralizadas y de pH relativamente alto</strong> (pastas prensadas cocidas): pasta elástica y cohesiva.</li>
@@ -732,11 +697,11 @@ Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el
 </section>
 <section id="los-parámetros-de-acidificación-como-herramienta-de-control" class="level2" data-number="7.5">
 <h2 data-number="7.5" class="anchored" data-anchor-id="los-parámetros-de-acidificación-como-herramienta-de-control"><span class="header-section-number">7.5</span> Los parámetros de acidificación como herramienta de control</h2>
-<p>Riera<span class="citation" data-cites="Riera2026curvas"><sup><a href="920-referencias.html#ref-Riera2026curvas" role="doc-biblioref">1</a></sup></span> propone varias aplicaciones prácticas:</p>
+<p>Los parámetros del ajuste tienen varias aplicaciones prácticas:</p>
 <ul>
 <li><strong>Hoja de parámetros por fabricación.</strong> Cada lote se resume en <span class="math inline">\(A\)</span>, <span class="math inline">\(K\)</span>, <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span> (y <span class="math inline">\(\nu\)</span> si los datos lo permiten). El histórico permite analizar tendencias, detectar anomalías y relacionar la acidificación con las características del producto.</li>
 <li><strong>Límites operativos.</strong> Un intervalo admisible para <span class="math inline">\(K\)</span>; umbrales para <span class="math inline">\(V_{max}\)</span> (demasiado lenta compromete la seguridad, demasiado rápida la textura); una ventana para <span class="math inline">\(t_i\)</span> compatible con la planificación; un valor de referencia de <span class="math inline">\(A\)</span> para la leche.</li>
-<li><strong>Sustitución de cepas.</strong> <span class="math inline">\(K\)</span> es el criterio principal: una diferencia de 0,1–0,2 unidades es relevante. <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span> determinan la compatibilidad con la planificación y pueden ajustarse con la temperatura o la dosis. <span class="math inline">\(\nu\)</span> no se puede corregir con el proceso. El procedimiento propuesto consiste en al menos tres fabricaciones paralelas (referencia y candidato) en condiciones idénticas, ajuste del modelo y comparación de los parámetros con sus intervalos de confianza. El mismo procedimiento sirve para un cambio de formato del fermento (liofilizado frente a congelado, DVS frente a fermento madre).</li>
+<li><strong>Sustitución de cepas.</strong> <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span> determinan la compatibilidad con la planificación y pueden ajustarse con la temperatura o la dosis. El procedimiento propuesto consiste en al menos tres fabricaciones paralelas (referencia y candidato), ajuste del modelo y comparación de los parámetros con sus intervalos de confianza. Para atribuir las diferencias solo al fermento, la leche debe tener una composición estandarizada (capacidad tampón constante) y las condiciones deben reproducir las de fabricación<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>. El mismo procedimiento sirve para un cambio de formato del fermento (liofilizado frente a congelado, DVS frente a fermento madre).</li>
 </ul>
 </section>
 <section id="riesgos-de-una-acidificación-mal-controlada" class="level2" data-number="7.6">
@@ -744,7 +709,7 @@ Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el
 <ul>
 <li><strong>Acidificación demasiado lenta.</strong> La cuajada permanece mucho tiempo a pH alto, favorable al crecimiento de microorganismos indeseables. Es un riesgo para la seguridad y la calidad.</li>
 <li><strong>Acidificación excesiva.</strong> Cuajadas demasiado ácidas y desmineralizadas, quebradizas, con sabores ácidos o amargos.</li>
-<li><strong>Acidificación detenida.</strong> Por bacteriófagos o por inhibidores en la leche. Compromete el lote. La forma de la curva orienta el diagnóstico: con fagos la acidificación arranca con normalidad y se frena o se detiene más tarde; con antibióticos es lenta o nula desde el principio<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">7</a></sup></span>.</li>
+<li><strong>Acidificación detenida.</strong> Por bacteriófagos o por inhibidores en la leche. Compromete el lote. La forma de la curva orienta el diagnóstico: con fagos la acidificación arranca con normalidad y se frena o se detiene más tarde; con antibióticos es lenta o nula desde el principio<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">6</a></sup></span>.</li>
 </ul>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -756,14 +721,14 @@ Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>La curva de acidificación es una sigmoide invertida que puede reducirse a cuatro o cinco parámetros: <span class="math inline">\(A\)</span>, <span class="math inline">\(K\)</span>, <span class="math inline">\(t_i\)</span>, <span class="math inline">\(V_{max}\)</span> y, con datos densos, <span class="math inline">\(\nu\)</span>. El modelo logístico es la referencia con pocos datos; el de Richards es el mejor con datos densos. La temperatura modifica <span class="math inline">\(r\)</span>, <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span>; la dosis desplaza la curva en el tiempo sin cambiar su <span class="math inline">\(V_{max}\)</span>. <span class="math inline">\(K\)</span> fija la desmineralización total, y el pH al desmoldeo determina cuánto calcio conserva el queso; el efecto de la velocidad sobre la textura, a <span class="math inline">\(K\)</span> constante, no está establecido.</p>
+<p>La curva de acidificación es una sigmoide invertida que puede reducirse a cuatro o cinco parámetros: <span class="math inline">\(A\)</span>, <span class="math inline">\(K\)</span>, <span class="math inline">\(t_i\)</span>, <span class="math inline">\(V_{max}\)</span> y, con datos densos, <span class="math inline">\(\nu\)</span>. El modelo logístico es la referencia con pocos datos; el de Richards es el mejor con datos densos. La temperatura modifica <span class="math inline">\(r\)</span>, <span class="math inline">\(t_i\)</span> y <span class="math inline">\(V_{max}\)</span>; la dosis desplaza la curva en el tiempo sin cambiar su <span class="math inline">\(V_{max}\)</span>. La mineralización del queso depende del pH alcanzado mientras sale suero y de la velocidad de acidificación.</p>
 </div>
 </div>
 
 
 <div id="refs" class="references csl-bib-body" role="list" style="display: none">
-<div id="ref-Riera2026curvas" class="csl-entry" role="listitem">
-<div class="csl-left-margin">1. </div><div class="csl-right-inline">Riera J. Modelizar la curva de acidificación del queso: qué nos dice el pH cuando aprendemos a escucharlo [Internet]. La Talamera; 2026. Disponible en: <a href="https://talamera.com/posts/2026-04-11_curvas-ph/">https://talamera.com/posts/2026-04-11_curvas-ph/</a></div>
+<div id="ref-Fox2017" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Fox PF, Guinee TP, Cogan TM, McSweeney PLH. <a href="https://doi.org/10.1007/978-1-4899-7681-9">Fundamentals of Cheese Science</a>. 2.ª ed. New York: Springer; 2017. </div>
 </div>
 <div id="ref-Zwietering1990" class="csl-entry" role="listitem">
 <div class="csl-left-margin">2. </div><div class="csl-right-inline"><span class="nocase">Zwietering MH, Jongenburger I, Rombouts FM, van ’t Riet K</span>. Modeling of the bacterial growth curve. Applied and Environmental Microbiology. 1990;56(6):1875-81. </div>
@@ -771,17 +736,17 @@ Tabla&nbsp;7.1: Perfiles de pH frente al tiempo, contado desde la siembra. En el
 <div id="ref-Gauzere2012" class="csl-entry" role="listitem">
 <div class="csl-left-margin">3. </div><div class="csl-right-inline">Gaüzère Y. Technologie des p<span>â</span>tes press<span>é</span>es non cuites et ma<span>ı̂</span>trise. Presentaci<span>ó</span>n, Aspet, 3 de octubre de 2012. Diapositivas 33 y 34: curvas de acidificaci<span>ó</span>n de Danisco; 2012. </div>
 </div>
-<div id="ref-Charles2021" class="csl-entry" role="listitem">
-<div class="csl-left-margin">4. </div><div class="csl-right-inline">Charles S, Lopes C, Lobry JR, Charles H. Bior<span>é</span>acteur &amp; Mod<span>é</span>lisation. Curso INSA P2i-1, Universit<span>é</span> Lyon 1; 2021. </div>
-</div>
-<div id="ref-McSweeney2007" class="csl-entry" role="listitem">
-<div class="csl-left-margin">5. </div><div class="csl-right-inline">McSweeney PLH, editor. Cheese Problems Solved. Cambridge: Woodhead Publishing; 2007. </div>
-</div>
 <div id="ref-Mietton1994" class="csl-entry" role="listitem">
-<div class="csl-left-margin">6. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>
+<div class="csl-left-margin">4. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>
+</div>
+<div id="ref-Charles2021" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">Charles S, Lopes C, Lobry JR, Charles H. Bior<span>é</span>acteur &amp; Mod<span>é</span>lisation. Curso INSA P2i-1, Universit<span>é</span> Lyon 1; 2021. </div>
 </div>
 <div id="ref-HillFerrer2021" class="csl-entry" role="listitem">
-<div class="csl-left-margin">7. </div><div class="csl-right-inline">Hill A, Ferrer MA. Cheese making technology e-book [Internet]. University of Guelph; 2021. Disponible en: <a href="https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/">https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/</a></div>
+<div class="csl-left-margin">6. </div><div class="csl-right-inline">Hill A, Ferrer MA. Cheese making technology e-book [Internet]. University of Guelph; 2021. Disponible en: <a href="https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/">https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/</a></div>
+</div>
+<div id="ref-Fagan2017" class="csl-entry" role="listitem">
+<div class="csl-left-margin">7. </div><div class="csl-right-inline">Fagan CC, O’Callaghan DJ, Mateo MJ, Dejmek P. <a href="https://doi.org/10.1016/B978-0-12-417012-4.00006-5">The syneresis of rennet-coagulated curd</a>. En: McSweeney PLH, Fox PF, Cotter PD, Everett DW, editores. Cheese: Chemistry, Physics and Microbiology. 4.ª ed. Academic Press; 2017. p. 145-77. </div>
 </div>
 </div>
 </section>
