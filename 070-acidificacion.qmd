@@ -21,9 +21,9 @@ Esta curva controla tres procesos con consecuencias directas sobre el queso:
 
 ## Modelos sigmoides y sus parámetros
 
-Reducir una curva de 10 o 20 medidas a cuatro o cinco parámetros con significado tecnológico permite comparar fabricaciones, cepas o condiciones de proceso. Se usan cuatro modelos de complejidad creciente [@Riera2026curvas].
+Reducir una curva de 10 o 20 medidas a cuatro o cinco parámetros con significado tecnológico permite comparar fabricaciones, cepas o condiciones de proceso. Se usan tres modelos de complejidad creciente [@Zwietering1990].
 
-Son modelos **empíricos**: describen directamente la evolución del pH frente al tiempo, que es lo que se mide en la quesería, sin representar el mecanismo que la produce. Gompertz y Baranyi se formularon para curvas de crecimiento microbiano; aquí se aprovecha solo su forma sigmoide. No compiten con la ecuación de **Luedeking–Piret** (capítulo [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores)), que es un modelo **cinético**: relaciona la producción de ácido láctico con el crecimiento y la biomasa del fermento y explica por qué la curva tiene forma sigmoide. Para predecir el pH con ella harían falta además un modelo de crecimiento de la biomasa, la relación entre el ácido producido y el pH (la curva de capacidad tampón de la leche, que no es lineal) y un término de inhibición por el pH o el lactato, y habría que medir la biomasa. Los modelos sigmoides sirven para describir y controlar la acidificación; Luedeking–Piret, para interpretarla.
+Son modelos **empíricos**: describen directamente la evolución del pH frente al tiempo, que es lo que se mide en la quesería, sin representar el mecanismo que la produce. El modelo de Gompertz se formuló para curvas de crecimiento microbiano; aquí se aprovecha solo su forma sigmoide. No compiten con la ecuación de **Luedeking–Piret** (capítulo [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores)), que es un modelo **cinético**: relaciona la producción de ácido láctico con el crecimiento y la biomasa del fermento y explica por qué la curva tiene forma sigmoide. Para predecir el pH con ella harían falta además un modelo de crecimiento de la biomasa, la relación entre el ácido producido y el pH (la curva de capacidad tampón de la leche, que no es lineal) y un término de inhibición por el pH o el lactato, y habría que medir la biomasa. Los modelos sigmoides sirven para describir y controlar la acidificación; Luedeking–Piret, para interpretarla.
 
 ### Modelo logístico (4 parámetros)
 
@@ -64,17 +64,9 @@ El quinto parámetro, $\nu$, controla la **asimetría** de la curva, es decir, l
 - $\nu = 1$: el modelo es el logístico (50 %, simétrico).
 - $\nu > 1$: menos del 50 % del descenso se ha completado en $t_i$; el arranque es rápido y la cola de inhibición es larga. Riera [@Riera2026curvas] indica que es el perfil más habitual en las cepas lácticas.
 
-Según el mismo trabajo, $\nu$ es una **característica intrínseca de la cepa**, independiente de las condiciones de proceso: dos lotes del mismo fermento a distinta temperatura tienen $t_i$ y $V_{max}$ distintos, pero un $\nu$ similar. El modelo necesita datos densos (12 o más puntos bien distribuidos); con menos de 10 puntos, la estimación de $\nu$ es inestable.
+El parámetro $\nu$ es una **característica de la cepa**: en las curvas de la tabla de este capítulo el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un $\nu$ similar. Con tres temperaturas por cepa no puede saberse si esa variación sigue una tendencia. El modelo necesita datos densos (12 o más puntos bien distribuidos); con menos de 10 puntos, la estimación de $\nu$ es inestable.
 
-### Modelo de Baranyi (5 parámetros, con fase de latencia)
-
-$$ \mathrm{pH}(t) = K + \frac{A - K}{1 + \exp\bigl(r\,(F(t) - t_0)\bigr)} $$
-
-donde $F(t)$ es un «tiempo fisiológico» que incorpora una fase de latencia mediante un parámetro adimensional $h_0$ [@Baranyi1994], relacionado con la duración de la latencia, $\lambda$ (en horas), que usan otros autores. En la formulación original del modelo, para el crecimiento bacteriano, $\lambda = h_0/\mu_{max}$, donde $\mu_{max}$ es la velocidad específica máxima de crecimiento. Con $h_0 = 0$, $F(t) = t$ y el modelo se reduce al logístico. La $V_{max}$ es la misma que en el modelo logístico y no depende de $h_0$.
-
-El modelo exige muchos puntos en la fase de latencia, precisamente donde los cambios de pH son pequeños (±0,01–0,02) y pueden quedar por debajo del error de un pHmetro de producción. Con datos escasos puede no converger.
-
-La @fig-modelos-acidificacion compara los cuatro modelos con curvas simuladas.
+La @fig-modelos-acidificacion compara los tres modelos con curvas simuladas.
 
 ::: {#fig-modelos-acidificacion layout-ncol=2}
 
@@ -84,27 +76,25 @@ La @fig-modelos-acidificacion compara los cuatro modelos con curvas simuladas.
 
 ![Richards: efecto de $\nu$ (0,5; 1,0; 1,5).](imagenes/007/03-mod-richards-nu.png){#fig-mod-richards}
 
-![Baranyi: la dosis de fermento modifica la latencia (λ), no la $V_{max}$.](imagenes/007/09-baranyi-dosis-v4.png){#fig-mod-baranyi}
-
-Curvas de acidificación simuladas con los cuatro modelos. Fuente: Riera [@Riera2026curvas].
+Curvas de acidificación simuladas con los tres modelos. Elaboración propia.
 :::
 
 ### Comparación con datos reales
 
-Riera [@Riera2026curvas] ajustó los cuatro modelos a curvas de dos fermentos comerciales (MA11, mesófilo, y TA050, termófilo) a tres temperaturas, digitalizadas de sus fichas técnicas públicas, con 80–90 puntos por curva. El modelo de Richards fue el mejor según el criterio de información de Akaike (AIC) en los seis casos; el logístico superó al de Gompertz en cinco de seis. El modelo de Baranyi no mejoró de forma consistente al de Richards, lo que sugiere que en estos datos la asimetría ($\nu$) aporta más información que la latencia ($h_0$).
+Los modelos se han ajustado a las curvas de dos fermentos comerciales de Danisco (MA11, mesófilo, y TA050, termófilo) a tres temperaturas, publicadas por Gaüzère [@Gauzere2012] y digitalizadas con 80–90 puntos por curva. El ajuste se hizo por regresión no lineal sobre los datos originales, sin linealizar las ecuaciones: las transformaciones que convierten una curva en una recta deforman el error de las medidas y dan estimaciones menos precisas [@Charles2021]. El modelo de Richards fue el mejor según el criterio de información de Akaike (AIC) en los seis casos; el logístico superó al de Gompertz en cinco de seis.
 
 | Cepa | T (°C) | $K$ (logístico) | $r$ (logístico, h⁻¹) | $V_{max}$ (logístico, pH/h) | $\nu$ (Richards) |
 |:---|---:|---:|---:|---:|---:|
-| MA11 | 25 | 4,414 | 0,947 | 0,557 | 1,453 |
-| MA11 | 32 | 4,449 | 0,763 | 0,431 | 1,342 |
-| MA11 | 37 | 4,402 | 0,735 | 0,427 | 0,356 |
+| MA11 | 25 | 4,402 | 0,735 | 0,427 | 0,356 |
+| MA11 | 32 | 4,414 | 0,947 | 0,557 | 1,453 |
+| MA11 | 37 | 4,449 | 0,763 | 0,431 | 1,342 |
 | TA050 | 32 | 5,581 | 0,486 | 0,140 | 3,296 |
 | TA050 | 37 | 5,163 | 0,449 | 0,183 | 5,968 |
 | TA050 | 40 | 4,975 | 0,460 | 0,224 | 6,549 |
 
-*Fuente: Riera [@Riera2026curvas], a partir de fichas técnicas de Danisco/IFF.*
+*Elaboración propia a partir de las curvas de Danisco publicadas por Gaüzère [@Gauzere2012].*
 
-En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades de diferencia entre 32 y 40 °C.
+En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades de diferencia entre 32 y 40 °C. En el MA11, la velocidad máxima se alcanza a 32 °C y disminuye tanto a 25 °C como a 37 °C, como corresponde a un fermento mesófilo con su óptimo en torno a 30 °C.
 
 ### Qué modelo usar
 
@@ -121,8 +111,8 @@ En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades
 
 | Variable | Efecto sobre la curva |
 |:---|:---|
-| **Temperatura** | Aumentarla incrementa $r$, adelanta $t_i$ y eleva $V_{max}$ |
-| **Dosis de siembra** | Según la observación de Mietton et al. [@Mietton1994], $V_{max}$ se mantiene aproximadamente constante al variar la dosis. Duplicar la dosis equivale a ganar aproximadamente un tiempo de generación: adelanta el máximo sin cambiar su intensidad. La dosis afecta sobre todo a la fase de latencia. Una dosis mayor también puede bajar $K$ |
+| **Temperatura** | Hasta el óptimo de la cepa, aumentarla incrementa $r$, adelanta $t_i$ y eleva $V_{max}$; por encima del óptimo la acidificación se frena (MA11 a 37 °C en la tabla anterior) |
+| **Dosis de siembra** | Según la observación de Mietton et al. [@Mietton1994], $V_{max}$ se mantiene aproximadamente constante al variar la dosis. Duplicar la dosis equivale a ganar aproximadamente un tiempo de generación: adelanta el máximo sin cambiar su intensidad. La dosis afecta sobre todo al momento en que empieza el descenso: desplaza $t_i$ sin cambiar la forma de la curva. En planta, ese arranque se mide mejor como el tiempo hasta un descenso dado de pH (los fabricantes de fermentos usan, por ejemplo, el tiempo para bajar 0,9 unidades). Una dosis mayor también puede bajar $K$ |
 | **Capacidad tampón** | Proteínas, calcio coloidal y fosfatos frenan el descenso del pH. Cuando la actividad acidificante supera la capacidad tampón, $K$ desciende |
 | **Formato del fermento** | Los fermentos de siembra directa (DVS) suelen presentar una fase de latencia inicial, con un $t_i$ más tardío que el del fermento madre de la misma cepa [@McSweeney2007] |
 
