@@ -1,6 +1,6 @@
 # Presentación {.unnumbered}
 
-Este texto es el soporte documental de una formación universitaria en tecnología quesera, pero no se limita a lo que se expone en clase. Está pensado para que el contenido quede cerrado: cada capítulo puede leerse de forma independiente, y los conceptos que se introducen en uno se retoman en los siguientes.
+Este texto es el soporte documental de una formación universitaria en tecnología quesera y amplía los contenidos que se exponen en clase.
 
 Se da por supuesto que el lector maneja balances de materia, cinética química y enzimática, fenómenos de transporte y control de procesos. Lo que se presenta aquí es cómo se aplican esas herramientas a un sistema concreto: la transformación de la leche en queso.
 
