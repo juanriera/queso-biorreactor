@@ -2,6 +2,8 @@
 /.quarto/
 *_files/
 /_documentos/
+/_claude/
+/_guion_clase/
 documento-typst.typ
 
 # R y RStudio
