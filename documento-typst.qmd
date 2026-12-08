@@ -15,6 +15,11 @@ format:
         #set document(title: "El queso como biorreactor. Introducción a la tecnología quesera", author: "Juan Riera")
         #show table.cell: set par(justify: false)
         #set table(column-gutter: 0.6em)
+        #let callout(body: [], title: "Callout", background_color: rgb("#dddddd"), icon: none, icon_color: black, body_background_color: white) = {
+          block(breakable: true, fill: background_color, stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"), width: 100%, radius: 2pt,
+            block(inset: 1pt, width: 100%, below: 0pt, block(fill: background_color, width: 100%, inset: 8pt)[#text(icon_color, weight: 900)[#icon] #title]) +
+            if(body != []){ block(inset: 1pt, width: 100%, block(fill: body_background_color, width: 100%, inset: 8pt, body)) })
+        }
 bibliography: referencias.bib
 csl: estilos/vancouver-superscript.csl
 ---
