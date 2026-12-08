@@ -8,7 +8,7 @@
 - Distinguir las etapas de desuerado en cuba, en molde y de oreo.
 - Relacionar el pH al desmoldeo con la mineralización del queso.
 - Usar la figura para reconstruir la tecnología de un queso a partir de su análisis.
-- Conocer la clasificación oficial de los quesos y relacionarla con su clasificación tecnológica.
+- Conocer la clasificación oficial de los quesos y relacionarla con su clasificación tecnológica y con la clasificación por familias.
 :::
 
 ## El planteamiento {#sec-mietton-planteamiento}
@@ -338,7 +338,9 @@ La figura se lee de arriba abajo, siguiendo el orden de la fabricación:
 
 La última fila conecta esta clasificación con el mapa de Mietton. Cuanto más se favorece el desuerado frente a la acidificación, más seco y más mineralizado sale el queso; las ramas de la figura son, en la práctica, grupos de trayectorias en el plano pH–extracto seco. Por eso el análisis de un queso (HFD y Ca/ESD) permite situarlo en su familia tecnológica, como se ha visto en el apartado anterior.
 
-Almena-Aliste y Mietton [@AlmenaAliste2014] proponen además una clasificación global que amplía la de Lenoir. Agrupa los productos en tres grandes conjuntos: *Lacticinia*, los obtenidos por coagulación ácida de leche, nata, suero o mazada, con o sin calentamiento; *Formatica*, los quesos de coagulación por cuajo; y *Miscellanea*, que reúne los quesos fundidos, ahumados, rallados o en salmuera, los que llevan ingredientes no lácteos y los análogos. Cada conjunto se divide en clases y familias que integran la materia prima, la coagulación, las operaciones principales y la textura del queso.
+Almena-Aliste y Mietton [@AlmenaAliste2014] señalan que, aplicada fuera de Francia, la clasificación de Lenoir es incompleta: no contempla la coagulación por calor y ácido ni otras materias primas que la leche (suero, nata o calostro), carece de la categoría de pasta hilada y encaja mal los quesos lácticos de maduración corta, como los de tipo Chaource o Époisses. Por eso proponen ampliarla.
+
+Almena-Aliste y Mietton [@AlmenaAliste2014] presentan también la clasificación de Ottogalli, una de las más completas propuestas hasta ahora [@Fox2017, cap. 3]. Se basa sobre todo en criterios microbiológicos, aunque integra también características tecnológicas, químicas y sensoriales, y agrupa los productos en tres grandes conjuntos: *Lacticinia*, los obtenidos por coagulación ácida de leche, nata, suero o mazada, con o sin calentamiento; *Formatica*, los quesos de coagulación por cuajo; y *Miscellanea*, que reúne los quesos fundidos, ahumados, rallados o en salmuera, los que llevan ingredientes no lácteos, los análogos y los elaborados por ultrafiltración. Cada conjunto se divide en clases y familias; en el de *Formatica*, las clases se distinguen esencialmente por el contenido de humedad y la duración de la maduración [@Fox2017, cap. 3]. Almena-Aliste y Mietton adaptan este esquema para clasificar los quesos artesanos de Vermont.
 
 Walstra et al. [@Walstra2006] usan otro indicador para ordenar los quesos: la **relación agua/proteína** ($A/P$). Señalan que determina sobre todo la vida útil, y también, en gran medida, el tamaño del queso, porque un queso grande queda inevitablemente más seco. Distinguen los quesos frescos ($A/P \approx 4$ o más, se conservan hasta una semana), los blandos (≈ 2,5, en torno a un mes), los semiduros (1,5–2, varios meses) y los duros (menos de 1,2, varios años).
 
@@ -357,8 +359,32 @@ $$ \text{HFD} = \frac{f\,(A/P)}{1 + f\,(A/P)} $$
 
 Las correspondencias con los límites del Codex (@tbl-codex-consistencia) son razonables, lo que confirma que la humedad referida a la materia no grasa es el criterio de fondo de todas estas clasificaciones.
 
+## Las familias de quesos {#sec-familias-quesos}
+
+En la bibliografía anglosajona es habitual otra forma de ordenar los quesos: por familias. Fox et al. [@Fox2017, cap. 3] los agrupan primero en cuatro superfamilias según el modo de coagulación de la leche:
+
+- por cuajo, que reúne la mayoría de las variedades de importancia internacional y en torno al 75 % de la producción mundial;
+- ácida (Cottage, Quark);
+- por calor y ácido (Ricotta);
+- por concentración y cristalización, con la que se elaboran en Noruega «quesos de suero» como el Mysost.
+
+Los quesos de cuajo se dividen después en grupos relativamente homogéneos según el agente principal de la maduración o una tecnología característica. La @fig-familias-quesos reproduce el esquema en la versión de Mayo et al. [@Mayo2021], que incorpora ejemplos de quesos españoles.
+
+![Clasificación de los quesos por familias. Primero según el modo de coagulación y, en los quesos de cuajo, según el agente principal de la maduración y la consistencia o una tecnología característica. Adaptada de Mayo et al. [@Mayo2021], figura 1 (CC BY 4.0), con las ramas de coagulación por calor y ácido y por concentración y cristalización y los mecanismos de formación de ojos tomados de Fox et al. [@Fox2017, fig. 3.1].](imagenes/005/familias_quesos_fox.svg){#fig-familias-quesos width=100%}
+
+El grupo más diverso es el de maduración interna por bacterias, que reúne la mayoría de los quesos duros y semiduros y se subdivide por el contenido de humedad y por la presencia de ojos. Los ojos del Emmental proceden del CO₂ de la fermentación del lactato por *Propionibacterium freudenreichii*; los del Edam y el Gouda, del CO₂ de la fermentación del citrato por un componente del fermento. Fox et al. advierten que el término «maduración interna por bacterias» puede inducir a error, porque las enzimas propias de la leche y el coagulante residual también intervienen en la maduración de estos quesos [@Fox2017, cap. 3].
+
+Los propios autores señalan las incoherencias del esquema [@Fox2017, cap. 3]:
+
+- agrupa quesos elaborados con leche de distintas especies: el Roquefort, de oveja, y el Gorgonzola, de vaca, son ambos azules;
+- la división entre quesos duros y semiduros es bastante arbitraria;
+- algunos quesos cruzan categorías: el Gruyère se clasifica entre los quesos con ojos, pero también desarrolla flora de superficie, y algunos quesos de flora de superficie, como el Havarti o el Port du Salut, se fabrican a menudo sin ella y son en la práctica quesos blandos de maduración interna;
+- la pasta hilada y los quesos madurados en salmuera forman familias propias por su tecnología (el hilado y la maduración bajo salmuera), aunque los maduran los mismos agentes que a los quesos de maduración interna por bacterias.
+
+Fox et al. concluyen que ningún esquema de clasificación es del todo satisfactorio ni está aceptado universalmente. La clasificación por familias mezcla en un mismo árbol criterios de naturaleza distinta (el modo de coagulación, el agente de maduración, la consistencia, la presencia de ojos y una tecnología concreta); la de Lenoir sigue el orden de las operaciones, y la del Codex se limita a la composición. Cada una responde a una finalidad distinta, y conviene saber cuál se está usando en cada caso.
+
 ::: {.callout-tip}
 ## Resumen
 
-La posición y la intensidad relativas de la acidificación y del desuerado distinguen las cuajadas láctica, enzimática y mixta. Cada tecnología quesera es una trayectoria en el plano pH–ESD, cuya forma depende de la relación entre la velocidad de acidificación y la de desuerado. El proceso se divide en desuerado en cuba, desuerado en molde y oreo; el moldeo y el desmoldeo son los puntos de cambio. El pH al desmoldeo fija la mineralización del queso (Ca/ESD), que condiciona su textura y su evolución. El grado de desuerado se mide con H₂O/ESD o HFD, y la mineralización con Ca/ESD y Ca/P, porque son independientes de la grasa. La clasificación oficial del Codex designa los quesos por su HFD y su grasa sobre el extracto seco, mientras que la clasificación tecnológica de Lenoir los ordena por la coagulación, el desuerado y la maduración; ambas se relacionan a través del contenido de agua y de calcio del queso.
+La posición y la intensidad relativas de la acidificación y del desuerado distinguen las cuajadas láctica, enzimática y mixta. Cada tecnología quesera es una trayectoria en el plano pH–ESD, cuya forma depende de la relación entre la velocidad de acidificación y la de desuerado. El proceso se divide en desuerado en cuba, desuerado en molde y oreo; el moldeo y el desmoldeo son los puntos de cambio. El pH al desmoldeo fija la mineralización del queso (Ca/ESD), que condiciona su textura y su evolución. El grado de desuerado se mide con H₂O/ESD o HFD, y la mineralización con Ca/ESD y Ca/P, porque son independientes de la grasa. La clasificación oficial del Codex designa los quesos por su HFD y su grasa sobre el extracto seco, mientras que la clasificación tecnológica de Lenoir los ordena por la coagulación, el desuerado y la maduración; ambas se relacionan a través del contenido de agua y de calcio del queso. La clasificación por familias de Fox et al. combina el modo de coagulación con el agente de maduración y la consistencia; como las demás, tiene incoherencias, y ninguna es del todo satisfactoria.
 :::
