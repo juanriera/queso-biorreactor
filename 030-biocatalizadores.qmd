@@ -31,7 +31,7 @@ Los fermentos lácticos son cultivos de bacterias que transforman la lactosa en 
 | **Mesófilos** | *Lactococcus lactis* (subespecies *lactis* y *cremoris*), *Leuconostoc* | 30–35 | Quesos frescos, pastas blandas, pastas prensadas no cocidas |
 | **Termófilos** | *Streptococcus thermophilus*, *Lactobacillus delbrueckii*, *Lactobacillus helveticus* | 39–50 | Pastas prensadas cocidas, pasta hilada, yogur |
 
-*Fuente de las temperaturas: Hill y Ferrer [@HillFerrer2021, cap. 12]. Los mesófilos apenas acidifican por debajo de 20 °C y se inhiben por encima de 39 °C; los termófilos resisten 55 °C o más. En los fermentos termófilos mixtos, los cocos (*S. thermophilus*, óptimo hacia 46 °C) y los bacilos (óptimo hacia 39 °C) crecen en protocooperación: los bacilos liberan aminoácidos y péptidos que estimulan a los cocos, y estos producen ácido fórmico, que necesitan los bacilos.*
+*Fuente de las temperaturas: Hill y Ferrer [@HillFerrer2021, cap. 12]. Los mesófilos apenas acidifican por debajo de 20 °C y se inhiben por encima de 39 °C; los termófilos resisten 55 °C o más. En los fermentos termófilos mixtos, los cocos (*S. thermophilus*, óptimo hacia 46 °C) y los bacilos (óptimo hacia 39 °C) crecen en protocooperación: los bacilos liberan aminoácidos y péptidos que estimulan a los cocos, y estos producen ácido fórmico y CO₂, que necesitan los bacilos [@Mayo2021].*
 
 Según su metabolismo, son:
 
@@ -46,13 +46,15 @@ Las bacterias lácticas necesitan varios aminoácidos y vitaminas que no pueden 
 
 ## Cinética de los fermentos
 
-El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria. La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de **Luedeking–Piret**, formulada precisamente para la fermentación láctica [@Luedeking1959]:
+El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria. En la fase exponencial, la biomasa crece en proporción a la que ya hay, $dX/dt = \mu X$, de modo que $X = X_0\,e^{\mu t}$, donde $\mu$ es la **velocidad específica de crecimiento** (h^−1^). El crecimiento se expresa también con el **tiempo de duplicación**, $t_d = \ln 2/\mu$, que solo tiene sentido mientras $\mu$ es constante [@Doran2013, sección 12.8.1]. En quesería se le llama tiempo de generación: duplicar la dosis de siembra adelanta la curva de acidificación ese mismo tiempo (capítulo [La acidificación](#sec-acidificacion)).
+
+La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de **Luedeking–Piret**, formulada precisamente para la fermentación láctica [@Luedeking1959]:
 
 $$ \frac{dP}{dt} = \alpha \frac{dX}{dt} + \beta X $$
 
 donde $P$ es la concentración de producto (ácido láctico), $X$ la biomasa, $\alpha$ el coeficiente asociado al crecimiento y $\beta$ el asociado al mantenimiento celular.
 
-Dividiendo por $X$ se obtiene la velocidad específica de producción, $q_P = \alpha\,\mu + \beta$, donde $\mu$ es la velocidad específica de crecimiento. El ácido láctico es un producto de **asociación mixta**: una parte se forma mientras las células crecen y otra durante el crecimiento lento y la fase estacionaria [@ShulerKargi2002, pp. 167–168]. El término $\beta X$ corresponde al **mantenimiento**, la energía que las células consumen para seguir vivas sin crecer [@Doran2013, sección 12.14]; por eso puede seguir formándose ácido cuando el crecimiento ya se ha frenado. Mietton et al. [@Mietton1994] usan esta ecuación para explicar el efecto de la dosis de siembra (capítulo [La acidificación](#sec-acidificacion)).
+Dividiendo por $X$ se obtiene la velocidad específica de producción, $q_P = \alpha\,\mu + \beta$. El ácido láctico es un producto de **asociación mixta**: una parte se forma mientras las células crecen y otra durante el crecimiento lento y la fase estacionaria [@ShulerKargi2002, pp. 167–168]. El término $\beta X$ corresponde al **mantenimiento**, la energía que las células consumen para seguir vivas sin crecer [@Doran2013, sección 12.14]; por eso puede seguir formándose ácido cuando el crecimiento ya se ha frenado. Mietton et al. [@Mietton1994] usan esta ecuación para explicar el efecto de la dosis de siembra (capítulo [La acidificación](#sec-acidificacion)).
 
 La fermentación es poco eficiente: produce 4 mol de ATP por mol de lactosa, frente a unos 76 por respiración. Para obtener la energía que necesitan, las bacterias fermentan mucho azúcar y producen grandes cantidades de ácido láctico [@Fox2017, p. 151].
 

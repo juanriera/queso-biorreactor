@@ -303,7 +303,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">30 de noviembre de 2026</p>
+      <p class="date-modified">8 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -410,19 +410,24 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p><em>Fuente de las temperaturas: Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">1</a></sup></span>. Los mesófilos apenas acidifican por debajo de 20 °C y se inhiben por encima de 39 °C; los termófilos resisten 55 °C o más. En los fermentos termófilos mixtos, los cocos (</em>S. thermophilus<em>, óptimo hacia 46 °C) y los bacilos (óptimo hacia 39 °C) crecen en protocooperación: los bacilos liberan aminoácidos y péptidos que estimulan a los cocos, y estos producen ácido fórmico, que necesitan los bacilos.</em></p>
+<p><em>Fuente de las temperaturas: Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">1</a></sup></span>. Los mesófilos apenas acidifican por debajo de 20 °C y se inhiben por encima de 39 °C; los termófilos resisten 55 °C o más. En los fermentos termófilos mixtos, los cocos (</em>S. thermophilus<em>, óptimo hacia 46 °C) y los bacilos (óptimo hacia 39 °C) crecen en protocooperación: los bacilos liberan aminoácidos y péptidos que estimulan a los cocos, y estos producen ácido fórmico y CO₂, que necesitan los bacilos<span class="citation" data-cites="Mayo2021"><sup><a href="920-referencias.html#ref-Mayo2021" role="doc-biblioref">2</a></sup></span>.</em></p>
 <p>Según su metabolismo, son:</p>
 <ul>
 <li><strong>Homofermentativos</strong>: producen casi exclusivamente ácido láctico.</li>
 <li><strong>Heterofermentativos</strong>: producen además CO₂, etanol o acetato, y en algunos casos compuestos aromáticos como el diacetilo (a partir del citrato).</li>
 </ul>
-<p>Pueden emplearse <strong>cultivos definidos</strong>, con cepas seleccionadas y conocidas, o <strong>cultivos mixtos</strong>, con una composición más compleja. Una amenaza importante para los fermentos son los <strong>bacteriófagos</strong>, virus que infectan las bacterias lácticas y pueden detener la acidificación. Su control se basa en la rotación de cepas, la higiene y el diseño de las instalaciones.</p>
+<p>Por cada mol de lactosa, <em>Lactococcus</em> produce 4 mol de lactato; <em>Leuconostoc</em>, 2 de lactato, 2 de etanol y 2 de CO₂; <em>S. thermophilus</em> y <em>Lb. delbrueckii</em> fermentan solo la glucosa y expulsan la galactosa, con 2 mol de lactato<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a>, tabla 6.4</sup></span>.</p>
+<p>Pueden emplearse <strong>cultivos definidos</strong>, con cepas seleccionadas y conocidas, o <strong>cultivos mixtos</strong>, con una composición más compleja. Los <strong>bacteriófagos</strong>, virus que infectan las bacterias lácticas, son la causa más importante de acidificación lenta; las otras son los residuos de antibióticos, las bacteriocinas y los inhibidores naturales de la leche<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>. El control de los fagos se basa en producir el fermento libre de fagos, separar la sala de fermentos de las zonas de fabricación y de suero, usar cubas cerradas, limpiar y desinfectar entre fabricaciones y rotar cultivos de cepas sin relación fágica<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>.</p>
+<p>Las bacterias lácticas necesitan varios aminoácidos y vitaminas que no pueden sintetizar. Los aminoácidos y péptidos libres de la leche (unos 100 mg/l) solo alcanzan para un 25 % de la población máxima de un cultivo, en torno a 10<sup>9</sup> ufc/ml; por eso los fermentos tienen un sistema proteolítico, con una proteinasa anclada a la pared celular que hidroliza la caseína<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>.</p>
 </section>
 <section id="cinética-de-los-fermentos" class="level2" data-number="3.3">
 <h2 data-number="3.3" class="anchored" data-anchor-id="cinética-de-los-fermentos"><span class="header-section-number">3.3</span> Cinética de los fermentos</h2>
-<p>El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria. La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de <strong>Luedeking–Piret</strong>:</p>
+<p>El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria. En la fase exponencial, la biomasa crece en proporción a la que ya hay, <span class="math inline">\(dX/dt = \mu X\)</span>, de modo que <span class="math inline">\(X = X_0\,e^{\mu t}\)</span>, donde <span class="math inline">\(\mu\)</span> es la <strong>velocidad específica de crecimiento</strong> (h<sup>−1</sup>). El crecimiento se expresa también con el <strong>tiempo de duplicación</strong>, <span class="math inline">\(t_d = \ln 2/\mu\)</span>, que solo tiene sentido mientras <span class="math inline">\(\mu\)</span> es constante<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">4</a></sup></span>. En quesería se le llama tiempo de generación: duplicar la dosis de siembra adelanta la curva de acidificación ese mismo tiempo (capítulo <a href="070-acidificacion.html">La acidificación</a>).</p>
+<p>La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de <strong>Luedeking–Piret</strong>, formulada precisamente para la fermentación láctica<span class="citation" data-cites="Luedeking1959"><sup><a href="920-referencias.html#ref-Luedeking1959" role="doc-biblioref">5</a></sup></span>:</p>
 <p><span class="math display">\[ \frac{dP}{dt} = \alpha \frac{dX}{dt} + \beta X \]</span></p>
 <p>donde <span class="math inline">\(P\)</span> es la concentración de producto (ácido láctico), <span class="math inline">\(X\)</span> la biomasa, <span class="math inline">\(\alpha\)</span> el coeficiente asociado al crecimiento y <span class="math inline">\(\beta\)</span> el asociado al mantenimiento celular.</p>
+<p>Dividiendo por <span class="math inline">\(X\)</span> se obtiene la velocidad específica de producción, <span class="math inline">\(q_P = \alpha\,\mu + \beta\)</span>. El ácido láctico es un producto de <strong>asociación mixta</strong>: una parte se forma mientras las células crecen y otra durante el crecimiento lento y la fase estacionaria<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">6</a></sup></span>. El término <span class="math inline">\(\beta X\)</span> corresponde al <strong>mantenimiento</strong>, la energía que las células consumen para seguir vivas sin crecer<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">4</a></sup></span>; por eso puede seguir formándose ácido cuando el crecimiento ya se ha frenado. Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">7</a></sup></span> usan esta ecuación para explicar el efecto de la dosis de siembra (capítulo <a href="070-acidificacion.html">La acidificación</a>).</p>
+<p>La fermentación es poco eficiente: produce 4 mol de ATP por mol de lactosa, frente a unos 76 por respiración. Para obtener la energía que necesitan, las bacterias fermentan mucho azúcar y producen grandes cantidades de ácido láctico<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>.</p>
 <p>La curva de pH en función del tiempo tiene forma sigmoide. Su forma depende de:</p>
 <ul>
 <li>la <strong>dosis de siembra</strong>: con dosis más altas, la acidificación empieza antes;</li>
@@ -441,7 +446,7 @@ window.Quarto = {
 <li><strong>Mohos</strong>: <em>Penicillium camemberti</em> en la superficie de las pastas blandas enmohecidas; <em>Penicillium roqueforti</em> en el interior de los quesos azules.</li>
 <li><strong>Levaduras</strong> y <strong>bacterias de superficie</strong> (corinebacterias, <em>Brevibacterium</em>): forman la corteza lavada de algunos quesos.</li>
 </ul>
-<p>En los quesos tradicionales de leche cruda, la flora secundaria es mucho más diversa que la de cualquier fermento comercial. En dieciséis quesos de Cabrales de larga maduración se identificaron 52 especies de bacterias y 43 de hongos: junto a <em>P. roqueforti</em> y la levadura <em>Debaryomyces hansenii</em>, presentes en todos ellos, aparecían bacterias halotolerantes (<em>Tetragenococcus</em>, <em>Staphylococcus equorum</em>), corineformes y otras levaduras (<em>Geotrichum candidum</em>, <em>Kluyveromyces</em>)<span class="citation" data-cites="Rodriguez2025Cabrales"><sup><a href="920-referencias.html#ref-Rodriguez2025Cabrales" role="doc-biblioref">2</a></sup></span>. El capítulo <a href="090-maduracion.html">La maduración</a> vuelve sobre este ejemplo.</p>
+<p>En los quesos tradicionales de leche cruda, la flora secundaria es mucho más diversa que la de cualquier fermento comercial. En dieciséis quesos de Cabrales de larga maduración se identificaron 52 especies de bacterias y 43 de hongos: junto a <em>P. roqueforti</em> y la levadura <em>Debaryomyces hansenii</em>, presentes en todos ellos, aparecían bacterias halotolerantes (<em>Tetragenococcus</em>, <em>Staphylococcus equorum</em>), corineformes y otras levaduras (<em>Geotrichum candidum</em>, <em>Kluyveromyces</em>)<span class="citation" data-cites="Rodriguez2025Cabrales"><sup><a href="920-referencias.html#ref-Rodriguez2025Cabrales" role="doc-biblioref">8</a></sup></span>. El capítulo <a href="090-maduracion.html">La maduración</a> vuelve sobre este ejemplo.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -461,8 +466,26 @@ window.Quarto = {
 <div id="ref-HillFerrer2021" class="csl-entry" role="listitem">
 <div class="csl-left-margin">1. </div><div class="csl-right-inline">Hill A, Ferrer MA. Cheese making technology e-book [Internet]. University of Guelph; 2021. Disponible en: <a href="https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/">https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/</a></div>
 </div>
+<div id="ref-Mayo2021" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Mayo B, Rodríguez J, Vázquez L, Flórez AB. <a href="https://doi.org/10.3390/foods10030602">Microbial interactions within the cheese ecosystem and their application to improve quality and safety</a>. Foods. 2021;10(3):602. </div>
+</div>
+<div id="ref-Fox2017" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Fox PF, Guinee TP, Cogan TM, McSweeney PLH. <a href="https://doi.org/10.1007/978-1-4899-7681-9">Fundamentals of Cheese Science</a>. 2.ª ed. New York: Springer; 2017. </div>
+</div>
+<div id="ref-Doran2013" class="csl-entry" role="listitem">
+<div class="csl-left-margin">4. </div><div class="csl-right-inline">Doran PM. Bioprocess Engineering Principles. 2.ª ed. Waltham: Academic Press; 2013. </div>
+</div>
+<div id="ref-Luedeking1959" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">Luedeking R, Piret EL. <a href="https://doi.org/10.1002/jbmte.390010406">A kinetic study of the lactic acid fermentation. Batch process at controlled pH</a>. Journal of Biochemical and Microbiological Technology and Engineering. 1959;1(4):393-412. </div>
+</div>
+<div id="ref-ShulerKargi2002" class="csl-entry" role="listitem">
+<div class="csl-left-margin">6. </div><div class="csl-right-inline">Shuler ML, Kargi F. Bioprocess Engineering: Basic Concepts. 2.ª ed. Upper Saddle River: Prentice Hall; 2002. </div>
+</div>
+<div id="ref-Mietton1994" class="csl-entry" role="listitem">
+<div class="csl-left-margin">7. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>
+</div>
 <div id="ref-Rodriguez2025Cabrales" class="csl-entry" role="listitem">
-<div class="csl-left-margin">2. </div><div class="csl-right-inline">Rodríguez J, Suárez PR, Das S, Vázquez L, Lama S, Flórez AB, et&nbsp;al. <a href="https://doi.org/10.3390/foods14132366">Microbial and Biochemical Analyses of High-Quality, Long-Ripened, Blue-Veined <span>Cabrales</span> Cheese</a>. Foods. 2025;14(13):2366. </div>
+<div class="csl-left-margin">8. </div><div class="csl-right-inline">Rodríguez J, Suárez PR, Das S, Vázquez L, Lama S, Flórez AB, et&nbsp;al. <a href="https://doi.org/10.3390/foods14132366">Microbial and Biochemical Analyses of High-Quality, Long-Ripened, Blue-Veined <span>Cabrales</span> Cheese</a>. Foods. 2025;14(13):2366. </div>
 </div>
 </div>
 </section>

@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - datos/balance_general_proceso.xlsx
 date-modified: last-modified
 book:
   title: "El queso como biorreactor"

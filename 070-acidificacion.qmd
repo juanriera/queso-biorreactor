@@ -135,12 +135,12 @@ La mineralización del queso depende de dos aspectos de la acidificación:
 1. **El pH alcanzado mientras sale suero.** El calcio solubilizado solo abandona el queso con el suero: cuanto más bajo es el pH al separar la cuajada del suero, menos fosfato cálcico conserva el queso [@Fagan2017]. En el mapa de Mietton se expresa como la dependencia del pH al desmoldeo (capítulo [El mapa tecnológico del queso](#sec-mietton)). Un queso que se acidifica después del desmoldeo puede llegar a un pH bajo y conservar su calcio: el calcio se redistribuye entre las formas coloidal y soluble, pero no abandona el queso.
 2. **La velocidad de acidificación.** Determina cuánto fosfato cálcico coloidal se disuelve y, a través de ello, influye en la textura del queso [@Fox2017]. A igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico de la cuajada, más desmineralizada, y ralentizarla refuerza el carácter enzimático [@Mietton1994].
 
-La relación general entre mineralización y textura es la siguiente:
+Mietton et al. resumen la relación entre mineralización y textura comparando las dos cuajadas extremas [@Mietton1994, tabla 16]:
 
-- **Cuajadas muy mineralizadas y de pH relativamente alto** (pastas prensadas cocidas): pasta elástica y cohesiva.
-- **Cuajadas desmineralizadas y de pH bajo** (quesos frescos lácticos, pastas blandas tradicionales al desmoldeo): pasta friable, quebradiza o untuosa según la humedad.
+- **Cuajada enzimática**, muy mineralizada (Ca/ESD > 2,5 %) y de pH alto (> 5,15): pasta ligada, elástica y sólida.
+- **Cuajada láctica**, poco mineralizada (Ca/ESD < 0,4 %) y de pH bajo (< 4,6): pasta plástica y frágil.
 
-En los quesos azules y las pastas blandas enmohecidas, la acción de *Penicillium* eleva después el pH por liberación de amoníaco (capítulo [La maduración](#sec-maduracion)).
+Entre ambas se sitúan las cuajadas mixtas (capítulo [El mapa tecnológico del queso](#sec-mietton)). En las pastas blandas con moho en superficie, el consumo de lactato por la flora de maduración eleva después el pH (capítulo [La maduración](#sec-maduracion)).
 
 ## Los parámetros de acidificación como herramienta de control
 
@@ -152,9 +152,9 @@ Los parámetros del ajuste tienen varias aplicaciones prácticas:
 
 ## Riesgos de una acidificación mal controlada
 
-- **Acidificación demasiado lenta.** La cuajada permanece mucho tiempo a pH alto, favorable al crecimiento de microorganismos indeseables. Es un riesgo para la seguridad y la calidad.
-- **Acidificación excesiva.** Cuajadas demasiado ácidas y desmineralizadas, quebradizas, con sabores ácidos o amargos.
-- **Acidificación detenida.** Por bacteriófagos o por inhibidores en la leche. Compromete el lote. La forma de la curva orienta el diagnóstico: con fagos la acidificación arranca con normalidad y se frena o se detiene más tarde; con antibióticos es lenta o nula desde el principio [@HillFerrer2021, cap. 12].
+- **Acidificación demasiado lenta.** Es una causa importante de quesos de mala calidad [@Fox2017, p. 160].
+- **Acidificación excesiva.** Lleva la cuajada hacia el extremo láctico: más desmineralizada y con una pasta más frágil [@Mietton1994, tabla 16].
+- **Acidificación detenida.** Por bacteriófagos, la causa más importante, o por inhibidores en la leche [@Fox2017, p. 160]. Compromete el lote. La forma de la curva orienta el diagnóstico: con fagos la acidificación arranca con normalidad y se frena o se detiene más tarde; con antibióticos es lenta o nula desde el principio [@HillFerrer2021, cap. 12].
 
 ::: {.callout-tip}
 ## Resumen

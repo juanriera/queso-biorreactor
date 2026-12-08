@@ -3,13 +3,13 @@
 ::: {.callout-note}
 ## Objetivos del capítulo
 
-- Distinguir la coagulación enzimática, la ácida y la mixta, y las propiedades de cada gel.
+- Distinguir la coagulación enzimática y la ácida, los geles mixtos que resultan de combinarlas y las propiedades de cada gel.
 - Describir las fases de la coagulación enzimática y su cinética.
 - Conocer los factores que controlan la coagulación.
 - Entender el punto de corte como decisión de control y los métodos para medir la coagulación.
 :::
 
-## Tres modos de coagulación
+## Dos modos de coagulación
 
 Según el agente que desestabiliza las micelas, se distinguen dos geles extremos, el gel de cuajo y el gel láctico, y toda una gama de geles mixtos. Sus propiedades son muy distintas [@Mietton1994, tabla 14]:
 
@@ -57,7 +57,7 @@ Incluso en los quesos frescos de cuajada láctica se añade una pequeña dosis d
 
 ### Acción de la quimosina sobre la micela {#sec-accion-quimosina}
 
-![Estructura de la κ-caseína bovina y su hidrólisis por la quimosina. Elaboración propia. Sitios de glicosilación según Pisano et al. [@Pisano1994].](imagenes/004/kappa_caseina.svg){#fig-kappa}
+![Estructura de la κ-caseína bovina y su hidrólisis por la quimosina. Elaboración propia. Sitios de glicosilación según Pisano et al. [@Pisano1994] y de fosforilación según Minkiewicz et al. [@Minkiewicz1996].](imagenes/004/kappa_caseina.svg){#fig-kappa}
 
 La @fig-kappa muestra la molécula de κ-caseína y el enlace que rompe la quimosina; la @fig-quimosina, el efecto de esa hidrólisis sobre las micelas.
 
