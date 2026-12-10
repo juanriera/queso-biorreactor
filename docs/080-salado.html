@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8&nbsp; El salado – El queso como biorreactor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./090-maduracion.html" rel="next">
+<link href="./070-acidificacion.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./080-salado.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El salado</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">El queso como biorreactor</a> 
+        <div class="sidebar-tools-main">
+    <a href="./queso-biorreactor.pdf" title="Descargar en PDF" class="quarto-navigation-tool px-1" aria-label="Descargar en PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./010-biorreactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">El queso como biorreactor</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./020-leche.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">La leche: el sustrato</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./030-biocatalizadores.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Los biocatalizadores: coagulantes y fermentos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./040-coagulacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">La coagulación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./050-mietton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">El mapa tecnológico del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./060-desuerado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">El desuerado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./070-acidificacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">La acidificación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./080-salado.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El salado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./090-maduracion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">La maduración</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./095-suero.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./100-equipos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./110-economia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-glosario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./910-cuestiones.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#contenido-de-sal-y-métodos-de-salado" id="toc-contenido-de-sal-y-métodos-de-salado" class="nav-link active" data-scroll-target="#contenido-de-sal-y-métodos-de-salado"><span class="header-section-number">8.1</span> Contenido de sal y métodos de salado</a></li>
+  <li><a href="#funciones-de-la-sal" id="toc-funciones-de-la-sal" class="nav-link" data-scroll-target="#funciones-de-la-sal"><span class="header-section-number">8.2</span> Funciones de la sal</a></li>
+  <li><a href="#los-intercambios-entre-el-queso-y-la-salmuera" id="toc-los-intercambios-entre-el-queso-y-la-salmuera" class="nav-link" data-scroll-target="#los-intercambios-entre-el-queso-y-la-salmuera"><span class="header-section-number">8.3</span> Los intercambios entre el queso y la salmuera</a></li>
+  <li><a href="#el-salado-como-transferencia-de-materia" id="toc-el-salado-como-transferencia-de-materia" class="nav-link" data-scroll-target="#el-salado-como-transferencia-de-materia"><span class="header-section-number">8.4</span> El salado como transferencia de materia</a></li>
+  <li><a href="#sal-actividad-de-agua-y-microorganismos" id="toc-sal-actividad-de-agua-y-microorganismos" class="nav-link" data-scroll-target="#sal-actividad-de-agua-y-microorganismos"><span class="header-section-number">8.5</span> Sal, actividad de agua y microorganismos</a>
+  <ul class="collapse">
+  <li><a href="#es-la-hfd-un-estimador-fiable-de-la-actividad-de-agua" id="toc-es-la-hfd-un-estimador-fiable-de-la-actividad-de-agua" class="nav-link" data-scroll-target="#es-la-hfd-un-estimador-fiable-de-la-actividad-de-agua">¿Es la HFD un estimador fiable de la actividad de agua?</a></li>
+  </ul></li>
+  <li><a href="#el-momento-del-salado" id="toc-el-momento-del-salado" class="nav-link" data-scroll-target="#el-momento-del-salado"><span class="header-section-number">8.6</span> El momento del salado</a></li>
+  <li><a href="#factores-que-afectan-al-salado" id="toc-factores-que-afectan-al-salado" class="nav-link" data-scroll-target="#factores-que-afectan-al-salado"><span class="header-section-number">8.7</span> Factores que afectan al salado</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-salado" class="quarto-section-identifier"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">El salado</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de última modificación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">5 de diciembre de 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Objetivos del capítulo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Conocer las funciones de la sal en el queso y los intercambios que se producen durante el salado.</li>
+<li>Describir el salado como un proceso de transferencia de materia.</li>
+<li>Relacionar el salado con la actividad de agua, la mineralización y la acidificación.</li>
+</ul>
+</div>
+</div>
+<section id="contenido-de-sal-y-métodos-de-salado" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="contenido-de-sal-y-métodos-de-salado"><span class="header-section-number">8.1</span> Contenido de sal y métodos de salado</h2>
+<p>La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. Algunos quesos orientales tipo Feta, conservados en salmuera, llegan al 8–15 % y se suelen desalar antes de consumirlos<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Método</th>
+<th style="text-align: left;">Descripción</th>
+<th style="text-align: left;">Uso típico</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>En seco</strong></td>
+<td style="text-align: left;">Se espolvorea a mano o a máquina, o se frota, sobre la superficie del queso</td>
+<td style="text-align: left;">Pastas blandas, quesos tradicionales, azules</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>En salmuera</strong></td>
+<td style="text-align: left;">Se sumerge el queso en un baño de salmuera a temperatura controlada</td>
+<td style="text-align: left;">La mayoría de las pastas prensadas y muchas pastas blandas</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>En la leche</strong></td>
+<td style="text-align: left;">Se añade sal a la leche antes del cuajado</td>
+<td style="text-align: left;">Tecnología Domiati, prequesos por ultrafiltración</td>
+</tr>
+</tbody>
+</table>
+<p>En el salado en salmuera hay que controlar la concentración, la temperatura, el pH, el contenido de calcio y la calidad microbiológica del baño, porque la salmuera se reutiliza durante años. Valores habituales son un 18–25 % de NaCl, un 0,2 % de CaCl₂ para evitar que el queso pierda calcio y una temperatura de 10–14 °C<span class="citation" data-cites="Legg2017 Fox2017"><sup><a href="920-referencias.html#ref-Legg2017" role="doc-biblioref">2</a>,<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>. Sobre el pH las fuentes no coinciden: Legg et al.<span class="citation" data-cites="Legg2017"><sup><a href="920-referencias.html#ref-Legg2017" role="doc-biblioref">2</a></sup></span> y Fox et al.<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span> lo sitúan próximo al del queso (≈ 5,2–5,3), y Tetra Pak<span class="citation" data-cites="TetraPak2025"><sup><a href="920-referencias.html#ref-TetraPak2025" role="doc-biblioref">4</a></sup></span>, en 4,6–4,8, siempre por debajo del pH final del queso. Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">5</a></sup></span> coinciden con los primeros: recomiendan ajustar la salmuera al pH del queso, normalmente a 5,2–5,6, porque un pH demasiado alto favorece la formación de caseinato sódico, que retiene agua y deja la superficie blanda y viscosa, y uno demasiado bajo limita el intercambio Ca/Na y endurece la corteza. Para el cloruro cálcico de la salmuera nueva dan un 0,1 %, de modo que el intervalo habitual puede situarse en el 0,1–0,2 %. La salmuera se diluye con el suero que sale del queso y se contamina con partículas, proteínas y bacterias; por eso se corrige su concentración y se filtra o se pasteuriza. Una salmuera demasiado diluida (menos del 10 %) y sin calcio produce el efecto contrario al buscado: la proteína de la superficie se hidrata, la humedad junto a la corteza aumenta y la corteza queda blanda<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>.</p>
+<p>En los quesos grandes, las piezas permanecen en el saladero durante días; en los saladeros superficiales flotan en la salmuera (<a href="#fig-salmuera" class="quarto-xref">Figura&nbsp;<span>8.1</span></a>), y en los profundos se mantienen sumergidas en jaulas o estanterías (véase <a href="100-equipos.html">Equipos y líneas de proceso</a>).</p>
+<!-- Origen de salado_salmuera_parmigiano.jpg: Wikimedia Commons, File:Parmigiano_reggiano_5.JPG
+     https://commons.wikimedia.org/wiki/File:Parmigiano_reggiano_5.JPG
+     Autor: Pramzan. Licencia CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Sin modificar. -->
+<div id="fig-salmuera" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-salmuera-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/008/salado_salmuera_parmigiano.jpg" class="img-fluid figure-img" style="width:70.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-salmuera-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;8.1: Quesos Parmigiano Reggiano flotando en el saladero de salmuera. Foto: Pramzan, CC BY-SA 3.0, vía Wikimedia Commons.
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="funciones-de-la-sal" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="funciones-de-la-sal"><span class="header-section-number">8.2</span> Funciones de la sal</h2>
+<p>Según Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>, el salado:</p>
+<ul>
+<li><strong>completa el desuerado</strong>, con una pérdida de peso del 0,5 al 2 % según el tipo de cuajada;</li>
+<li><strong>contribuye a descalcificar</strong> la cuajada;</li>
+<li><strong>aporta sabor</strong>;</li>
+<li>sobre todo, <strong>contribuye a la conservación</strong>, porque reduce la actividad de agua. Según su intensidad, hace el medio más o menos selectivo para las actividades químicas, enzimáticas y microbianas de la maduración.</li>
+</ul>
+<p>A estas funciones se añaden el control de la actividad de los fermentos y de la flora secundaria, y el efecto sobre la hidratación de la caseína y la textura.</p>
+</section>
+<section id="los-intercambios-entre-el-queso-y-la-salmuera" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="los-intercambios-entre-el-queso-y-la-salmuera"><span class="header-section-number">8.3</span> Los intercambios entre el queso y la salmuera</h2>
+<p>El salado en salmuera no es un simple paso de sal hacia el queso. Es un <strong>intercambio en las dos direcciones</strong> a través de la superficie<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>:</p>
+<ul>
+<li><strong>Del queso a la salmuera</strong> salen agua, y también parte del extracto seco: grasa, materias nitrogenadas (finos de caseína y nitrógeno soluble), lactosa, ácido láctico y sales minerales. Estos componentes se acumulan en la salmuera y la «tamponan».</li>
+<li><strong>De la salmuera al queso</strong> entra NaCl.</li>
+<li><strong>En las dos direcciones</strong> pasan microorganismos.</li>
+</ul>
+<p>Como los intercambios ocurren por la superficie, dependen de la <strong>relación superficie/volumen</strong> del queso, de la <strong>permeabilidad</strong> de la cuajada, de la <strong>agitación</strong> de la salmuera y de su <strong>temperatura</strong>.</p>
+<p>Un ejemplo cuantitativo: un queso tipo Camembert de 1 kg, sumergido 35 minutos en una salmuera de 265 g de sal por litro a 14 °C:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Componente</th>
+<th style="text-align: left;">Sentido</th>
+<th style="text-align: right;">Cantidad (mg)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: left;">Salmuera → queso</td>
+<td style="text-align: right;">16 000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lactosa</td>
+<td style="text-align: left;">Queso → salmuera</td>
+<td style="text-align: right;">720</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ca²⁺</td>
+<td style="text-align: left;">Queso → salmuera</td>
+<td style="text-align: right;">180</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">K⁺</td>
+<td style="text-align: left;">Queso → salmuera</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Nitrógeno total</td>
+<td style="text-align: left;">Queso → salmuera</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Nitrógeno no proteico</td>
+<td style="text-align: left;">Queso → salmuera</td>
+<td style="text-align: right;">38</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Mg²⁺</td>
+<td style="text-align: left;">Queso → salmuera</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table>
+<p><em>Fuente: datos citados por Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>, tabla 22.</em></p>
+<p>Como referencia de condiciones de trabajo, en la fabricación piloto de Camembert de Sicard<span class="citation" data-cites="Sicard2010"><sup><a href="920-referencias.html#ref-Sicard2010" role="doc-biblioref">6</a></sup></span> los quesos, de unos 300 g, se sumergen 25 min en una salmuera de 300 g/L de NaCl, a pH 5,5 y 14 °C, y alcanzan un contenido medio de sal del 1,7 %.</p>
+</section>
+<section id="el-salado-como-transferencia-de-materia" class="level2" data-number="8.4">
+<h2 data-number="8.4" class="anchored" data-anchor-id="el-salado-como-transferencia-de-materia"><span class="header-section-number">8.4</span> El salado como transferencia de materia</h2>
+<p>La entrada de sal y la salida de agua son un proceso de <strong>difusión en contracorriente</strong>. Si la sal no se incorpora a la masa antes del moldeo, la toma de sal da lugar a un <strong>gradiente de concentración</strong> que tiende al equilibrio con más o menos lentitud según el tipo de cuajada<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Queso y método</th>
+<th style="text-align: left;">Tiempo hasta el equilibrio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Camembert salado en seco</td>
+<td style="text-align: left;">≈ 3 días</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Camembert salado en salmuera</td>
+<td style="text-align: left;">≈ 7–8 días</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Roquefort</td>
+<td style="text-align: left;">≈ 15 semanas</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Quesos grandes tipo Gruyère</td>
+<td style="text-align: left;">No llega a alcanzarse</td>
+</tr>
+</tbody>
+</table>
+<p>En las pastas blandas, el salado en seco y en salmuera dan perfiles distintos durante los primeros días. Según datos citados por Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>, en el salado en salmuera la superficie llega a ≈ 2,7 % de NaCl el primer día y cae rápidamente, mientras que en seco el máximo superficial es algo mayor y baja más despacio. Hacia los 8 días, superficie y centro convergen en torno al 1,6–1,75 % en ambos casos.</p>
+<p>Para un queso de geometría sencilla, la penetración de la sal puede describirse con la segunda ley de Fick:</p>
+<p><span class="math display">\[ \frac{\partial C}{\partial t} = D^{*}\,\frac{\partial^2 C}{\partial x^2} \]</span></p>
+<p>donde <span class="math inline">\(C\)</span> es la concentración de sal en la fase acuosa del queso y <span class="math inline">\(D^{*}\)</span> un <strong>coeficiente de difusión aparente (seudodifusión)</strong>, mucho menor que el de la sal en agua libre porque la red de caseína y los glóbulos de grasa obstaculizan el movimiento de los iones. Depende de la humedad, la grasa, la temperatura y el pH del queso. En la humedad del queso, a 12 °C, <span class="math inline">\(D^{*}\)</span> vale 0,1–0,3 cm²/día, frente a 1,0 cm²/día para la sal en agua<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>. Aumenta casi linealmente con la humedad del queso: de unos 0,14 cm²/día en un Emmental (≈ 37 % de humedad) a unos 0,22 cm²/día en un queso azul (≈ 50 %). En cambio, apenas depende de la concentración de la salmuera.</p>
+<p>Una consecuencia de la ley de Fick es que la profundidad de penetración crece con la raíz cuadrada del tiempo:</p>
+<p><span class="math display">\[ x \propto \sqrt{D^{*}\,t} \]</span></p>
+<p>Por eso el tiempo para alcanzar un perfil de sal dado crece aproximadamente con el cuadrado del espesor del queso. Es coherente con los tiempos de la tabla anterior: de días en un Camembert a semanas o meses en quesos grandes.</p>
+<p>Para una superficie plana en contacto con la salmuera, la integración de la ley de Fick da la sal absorbida por unidad de superficie<span class="citation" data-cites="Geurts1972"><sup><a href="920-referencias.html#ref-Geurts1972" role="doc-biblioref">7</a></sup></span>:</p>
+<p><span class="math display">\[ M_t = 2\,(C' - C_0)\,\sqrt{\frac{D^{*}\,t}{\pi}}\;A \]</span></p>
+<p>donde <span class="math inline">\(M_t\)</span> es la sal absorbida (g/cm²) en el tiempo <span class="math inline">\(t\)</span> (días), <span class="math inline">\(C'\)</span> la concentración de sal en la salmuera y <span class="math inline">\(C_0\)</span> la inicial en la humedad del queso (g/mL), y <span class="math inline">\(A\)</span> el contenido de humedad del queso expresado como fracción. Para un queso entero de superficie <span class="math inline">\(S\)</span> (cm²) y peso <span class="math inline">\(G\)</span> (g), el contenido de sal en % es aproximadamente <span class="math inline">\(100\,M_t\,S/G\)</span>, si la curvatura es pequeña. En superficies curvas la proporcionalidad con <span class="math inline">\(\sqrt{t}\)</span> se pierde con el tiempo; a igual volumen y composición, la absorción es más rápida en un queso de forma rectangular que en uno cilíndrico, y en este que en uno esférico<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>.</p>
+<p>La entrada de sal y la salida de agua están ligadas: en el salado en salmuera el queso pierde en torno a 2 g de agua por cada gramo de sal que absorbe<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>. Por eso el salado no debe usarse para corregir la humedad del queso.</p>
+</section>
+<section id="sal-actividad-de-agua-y-microorganismos" class="level2" data-number="8.5">
+<h2 data-number="8.5" class="anchored" data-anchor-id="sal-actividad-de-agua-y-microorganismos"><span class="header-section-number">8.5</span> Sal, actividad de agua y microorganismos</h2>
+<p>Para evaluar la actividad de agua de un queso, además de su HFD hay que determinar su relación <strong>NaCl/H₂O</strong>, que también representa bien la percepción del sabor salado<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>. En quesos jóvenes, la a<sub>w</sub> puede estimarse casi solo con la sal en la fase acuosa: a<sub>w</sub> ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad (Marcos, 1993, citado por Fox et al.<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>). La a<sub>w</sub> de los quesos va desde valores próximos a 0,99 en los frescos hasta por debajo de 0,90 en los duros de larga maduración: según Hill y Ferrer, el Cheddar pasa de 0,98 recién elaborado a valores que pueden bajar hasta 0,88 en el madurado, porque la maduración acumula productos solubles de degradación<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">5</a></sup></span>. Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span> reproducen la relación entre humedad y a<sub>w</sub> de 24 quesos (Ruegg y Blanc, 1977): desde la leche y los quesos frescos (a<sub>w</sub> próxima a 1, humedad del 75–85 %) hasta las pastas duras (a<sub>w</sub> ≈ 0,88–0,90, humedad en torno al 25–32 %) (<a href="#fig-humedad-aw" class="quarto-xref">Figura&nbsp;<span>8.2</span></a>).</p>
+<div id="fig-humedad-aw" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-humedad-aw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/008/humedad_aw_quesos.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-humedad-aw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;8.2: Relación entre la humedad y la actividad de agua en distintos tipos de queso. Elaboración propia a partir de Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span> (datos de Ruegg y Blanc, 1977).
+</figcaption>
+</figure>
+</div>
+<p>El ábaco de la <a href="#fig-abaco-aw" class="quarto-xref">Figura&nbsp;<span>8.3</span></a> resuelve esa ecuación de forma gráfica: una recta que une la humedad del queso con su contenido de sal corta el eje central en la a<sub>w</sub>. Por ejemplo, un queso con un 45 % de humedad y un 2 % de sal (4,4 g de NaCl por 100 g de humedad) tiene una a<sub>w</sub> de 0,975. Como la ecuación, el ábaco solo tiene en cuenta la sal, de modo que sirve para quesos jóvenes; en los madurados, los solutos que acumula la maduración bajan la a<sub>w</sub> por debajo del valor que indica.</p>
+<div id="fig-abaco-aw" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-abaco-aw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/008/abaco_aw_humedad_sal.svg" class="img-fluid figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-abaco-aw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;8.3: Ábaco para estimar la actividad de agua de un queso joven a partir de su humedad y su contenido de sal, según a<sub>w</sub> ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad. La línea discontinua corresponde al ejemplo del texto. Elaboración propia a partir de la ecuación de Marcos (1993), citada por Fox et al.<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>.
+</figcaption>
+</figure>
+</div>
+<p>La actividad de agua condiciona todas las reacciones de la maduración (<a href="#fig-aw-reacciones" class="quarto-xref">Figura&nbsp;<span>8.4</span></a>). Por debajo de ciertos umbrales se detienen, en este orden, el crecimiento de las bacterias, el de las levaduras y el de los mohos; las actividades enzimáticas se mantienen hasta valores más bajos<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>. Los valores mínimos de a<sub>w</sub> para algunos microorganismos lácticos son:</p>
+<div id="fig-aw-reacciones" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-aw-reacciones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/008/aw_velocidad_reacciones.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-aw-reacciones-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;8.4: Velocidad relativa de las reacciones de alteración en función de la actividad de agua. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Microorganismo</th>
+<th style="text-align: right;">Temperatura (°C)</th>
+<th style="text-align: left;">Medio</th>
+<th style="text-align: left;">Depresor</th>
+<th style="text-align: right;">a<sub>w</sub> mínima</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><em>Lactococcus lactis</em></td>
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">Elliker</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,965</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Lactococcus lactis</em></td>
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">Elliker</td>
+<td style="text-align: left;">Glicerol</td>
+<td style="text-align: right;">0,924</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>Streptococcus thermophilus</em></td>
+<td style="text-align: right;">37</td>
+<td style="text-align: left;">Elliker</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,984</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Lactobacillus helveticus</em></td>
+<td style="text-align: right;">37</td>
+<td style="text-align: left;">MRS</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,962</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>Propionibacterium shermanii</em></td>
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">Leche peptonada</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,950</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Micrococcus lactis</em></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: left;">Superficie del queso</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,947–0,975</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>Oospora lactis</em></td>
+<td style="text-align: right;">—</td>
+<td style="text-align: left;">Superficie del queso</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,947–0,975</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><em>Penicillium camemberti</em></td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">Lactosuero gelificado</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,86</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><em>Mucor</em> sp.</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">Lactosuero gelificado</td>
+<td style="text-align: left;">NaCl</td>
+<td style="text-align: right;">0,92</td>
+</tr>
+</tbody>
+</table>
+<p><em>Fuente: datos citados por Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>, tabla 23. Nomenclatura de la fuente.</em></p>
+<p>Los fermentos termófilos (<em>S. thermophilus</em>) son los más sensibles a la sal; los mohos, los más tolerantes. Sin embargo, en los quesos salados en salmuera o en superficie la sal no llega al interior en concentración inhibidora antes de que el fermento termine su trabajo, por agotamiento de la lactosa o por el pH bajo<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">3</a></sup></span>. Por eso la sal favorece selectivamente la flora de maduración de superficie. La heterogeneidad de la actividad de agua entre la superficie y el centro explica, por ejemplo, que las pastas blandas saladas en seco sean menos sensibles a <em>Mucor</em> y que las pastas prensadas cocidas no tengan ojos bajo la corteza<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>.</p>
+<section id="es-la-hfd-un-estimador-fiable-de-la-actividad-de-agua" class="level3">
+<h3 class="anchored" data-anchor-id="es-la-hfd-un-estimador-fiable-de-la-actividad-de-agua">¿Es la HFD un estimador fiable de la actividad de agua?</h3>
+<p>La HFD se usa a menudo como estimador indirecto de la a<sub>w</sub>, y tiene fundamento: la grasa no influye en la actividad de agua<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">8</a></sup></span>, de modo que la humedad que cuenta es la del queso desgrasado, no la humedad total. Dentro de una misma tecnología, con un salado y una maduración parecidos, una HFD mayor significa solutos más diluidos y, por tanto, una a<sub>w</sub> más alta. En ese marco, la HFD sirve para comparar quesos o fabricaciones de un mismo tipo.</p>
+<p>Pero la HFD no basta. La a<sub>w</sub> depende de la cantidad de agua y también de lo que lleva disuelto: la sal y, a medida que avanza la maduración, el lactato, los péptidos y los aminoácidos. Dos quesos con la misma HFD pueden tener actividades de agua distintas si uno tiene el doble de sal en la humedad o está mucho más madurado. Por eso, entre tecnologías distintas, la HFD sola puede llevar a error, y hay que conocer también la relación NaCl/H₂O<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>. La HFD es un estimador necesario, porque fija el agua disponible, pero incompleto.</p>
+<p>Los intervalos por tipo de queso muestran el solapamiento (<a href="#tbl-aw-hfd" class="quarto-xref">Tabla&nbsp;<span>8.1</span></a>): para una misma HFD, la a<sub>w</sub> puede variar varias centésimas.</p>
+<div id="tbl-aw-hfd" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-aw-hfd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;8.1: Intervalos orientativos de HFD y actividad de agua por tipo de queso, según Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">5</a>, tabla 3.1</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-aw-hfd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tipo de queso</th>
+<th style="text-align: left;">Ejemplos</th>
+<th style="text-align: right;">HFD (%)</th>
+<th style="text-align: right;">a<sub>w</sub></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Coagulación ácida</td>
+<td style="text-align: left;">Cottage, Quark, queso crema</td>
+<td style="text-align: right;">72–80</td>
+<td style="text-align: right;">0,980–0,995</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Blandos madurados, muy ácidos</td>
+<td style="text-align: left;">Feta, Camembert, azules</td>
+<td style="text-align: right;">60–70</td>
+<td style="text-align: right;">0,96–0,99</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Semiduros lavados</td>
+<td style="text-align: left;">Gouda, Edam, Havarti</td>
+<td style="text-align: right;">55–65</td>
+<td style="text-align: right;">0,95–0,97</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Duros, baja temperatura de cocción</td>
+<td style="text-align: left;">Cheddar, Provolone</td>
+<td style="text-align: right;">52–60</td>
+<td style="text-align: right;">0,94–0,96</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="el-momento-del-salado" class="level2" data-number="8.6">
+<h2 data-number="8.6" class="anchored" data-anchor-id="el-momento-del-salado"><span class="header-section-number">8.6</span> El momento del salado</h2>
+<p>El momento del salado condiciona la mineralización de la cuajada y el pH al inicio de la maduración, porque frena o detiene la acidificación<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1</a></sup></span>:</p>
+<ul>
+<li><strong>Salado precoz</strong> (sal en la leche, como en la tecnología Domiati). Por un lado desmineraliza la cuajada por intercambio entre calcio y sodio y acentúa su carácter láctico. Por otro, frena mucho el desarrollo bacteriano. En la tecnología Domiati tradicional (Egipto), la leche se sala por encima del 7 %; flocula, se limita la proliferación de microorganismos indeseables y de bacterias lácticas, y la acidificación la hacen bacterias halotolerantes.</li>
+<li><strong>El salado como control del pH.</strong> En el Bleu de Gex, al pasar al saladero el pH se estabiliza en 5,3 para llegar a 4,9–4,95 cuatro días después.</li>
+</ul>
+</section>
+<section id="factores-que-afectan-al-salado" class="level2" data-number="8.7">
+<h2 data-number="8.7" class="anchored" data-anchor-id="factores-que-afectan-al-salado"><span class="header-section-number">8.7</span> Factores que afectan al salado</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Factor</th>
+<th style="text-align: left;">Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Concentración de la salmuera</td>
+<td style="text-align: left;">Aumenta la fuerza impulsora</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Temperatura de la salmuera</td>
+<td style="text-align: left;">Aumenta la velocidad de intercambio</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Agitación de la salmuera</td>
+<td style="text-align: left;">Renueva la salmuera en contacto con la superficie</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Relación superficie/volumen</td>
+<td style="text-align: left;">Los quesos pequeños o planos se salan antes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Permeabilidad de la cuajada</td>
+<td style="text-align: left;">Depende de su humedad y de su estructura</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Grasa</td>
+<td style="text-align: left;">Dificulta la difusión</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Estado de la superficie</td>
+<td style="text-align: left;">Una corteza seca o muy cerrada frena la entrada de sal</td>
+</tr>
+</tbody>
+</table>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resumen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. El salado completa el desuerado, descalcifica, da sabor y, sobre todo, reduce la actividad de agua. Es un intercambio en las dos direcciones por la superficie: entra sal y salen agua, lactosa, minerales y nitrógeno soluble. Puede describirse con la ley de Fick y un coeficiente de difusión aparente; el tiempo hasta el equilibrio va de días a meses según el queso. El momento del salado condiciona la mineralización y el pH al inicio de la maduración.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body" role="list" style="display: none">
+<div id="ref-Mietton1994" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>
+</div>
+<div id="ref-Legg2017" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Legg AK, Carr AJ, Bennett RJ, Johnston KA. <a href="https://doi.org/10.1016/B978-0-12-417012-4.00026-0">General Aspects of Cheese Technology</a>. En: McSweeney PLH, Fox PF, Cotter PD, Everett DW, editores. Cheese: Chemistry, Physics and Microbiology. 4.ª ed. Academic Press; 2017. p. 643-75. </div>
+</div>
+<div id="ref-Fox2017" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Fox PF, Guinee TP, Cogan TM, McSweeney PLH. <a href="https://doi.org/10.1007/978-1-4899-7681-9">Fundamentals of Cheese Science</a>. 2.ª ed. New York: Springer; 2017. </div>
+</div>
+<div id="ref-TetraPak2025" class="csl-entry" role="listitem">
+<div class="csl-left-margin">4. </div><div class="csl-right-inline">Tetra Pak. Dairy Processing Handbook. Chapter 16: Cheese [Internet]. Lund: Tetra Pak Processing Systems AB; 2025. Disponible en: <a href="https://dairyprocessinghandbook.tetrapak.com/chapter/cheese">https://dairyprocessinghandbook.tetrapak.com/chapter/cheese</a></div>
+</div>
+<div id="ref-HillFerrer2021" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">Hill A, Ferrer MA. Cheese making technology e-book [Internet]. University of Guelph; 2021. Disponible en: <a href="https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/">https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/</a></div>
+</div>
+<div id="ref-Sicard2010" class="csl-entry" role="listitem">
+<div class="csl-left-margin">6. </div><div class="csl-right-inline">Sicard M. Méthodes, concepts et outils des systèmes complexes pour maîtriser les procédés alimentaires. Application à l’affinage de camemberts [Internet] [Tesis doctoral]. AgroParisTech; 2010. Disponible en: <a href="https://pastel.hal.science/tel-00450100">https://pastel.hal.science/tel-00450100</a></div>
+</div>
+<div id="ref-Geurts1972" class="csl-entry" role="listitem">
+<div class="csl-left-margin">7. </div><div class="csl-right-inline">Geurts TJ. Diffusie van zout en water bij het zouten van kaas [Internet] [Tesis doctoral]. [Wageningen]: Landbouwhogeschool Wageningen; 1972. Disponible en: <a href="https://edepot.wur.nl/309775">https://edepot.wur.nl/309775</a></div>
+</div>
+<div id="ref-Walstra2006" class="csl-entry" role="listitem">
+<div class="csl-left-margin">8. </div><div class="csl-right-inline">Walstra P, Wouters JTM, Geurts TJ. Dairy Science and Technology. 2.ª ed. Boca Raton: CRC Press, Taylor &amp; Francis; 2006. </div>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./070-acidificacion.html" class="pagination-link" aria-label="La acidificación">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">La acidificación</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./090-maduracion.html" class="pagination-link" aria-label="La maduración">
+        <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">La maduración</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Juan Riera · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://talamera.com">talamera.com</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
