@@ -1,0 +1,172 @@
+# El salado {#sec-salado}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Conocer las funciones de la sal en el queso y los intercambios que se producen durante el salado.
+- Describir el salado como un proceso de transferencia de materia.
+- Relacionar el salado con la actividad de agua, la mineralización y la acidificación.
+:::
+
+## Contenido de sal y métodos de salado
+
+La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. Algunos quesos orientales tipo Feta, conservados en salmuera, llegan al 8–15 % y se suelen desalar antes de consumirlos [@Mietton1994].
+
+| Método | Descripción | Uso típico |
+|:---|:---|:---|
+| **En seco** | Se espolvorea a mano o a máquina, o se frota, sobre la superficie del queso | Pastas blandas, quesos tradicionales, azules |
+| **En salmuera** | Se sumerge el queso en un baño de salmuera a temperatura controlada | La mayoría de las pastas prensadas y muchas pastas blandas |
+| **En la leche** | Se añade sal a la leche antes del cuajado | Tecnología Domiati, prequesos por ultrafiltración |
+
+En el salado en salmuera hay que controlar la concentración, la temperatura, el pH, el contenido de calcio y la calidad microbiológica del baño, porque la salmuera se reutiliza durante años. Valores habituales son un 18–25 % de NaCl, un 0,2 % de CaCl₂ para evitar que el queso pierda calcio y una temperatura de 10–14 °C [@Legg2017; @Fox2017]. Sobre el pH las fuentes no coinciden: Legg et al. [@Legg2017] y Fox et al. [@Fox2017] lo sitúan próximo al del queso (≈ 5,2–5,3), y Tetra Pak [@TetraPak2025], en 4,6–4,8, siempre por debajo del pH final del queso. Hill y Ferrer [@HillFerrer2021, cap. 13] coinciden con los primeros: recomiendan ajustar la salmuera al pH del queso, normalmente a 5,2–5,6, porque un pH demasiado alto favorece la formación de caseinato sódico, que retiene agua y deja la superficie blanda y viscosa, y uno demasiado bajo limita el intercambio Ca/Na y endurece la corteza. Para el cloruro cálcico de la salmuera nueva dan un 0,1 %, de modo que el intervalo habitual puede situarse en el 0,1–0,2 %. La salmuera se diluye con el suero que sale del queso y se contamina con partículas, proteínas y bacterias; por eso se corrige su concentración y se filtra o se pasteuriza. Una salmuera demasiado diluida (menos del 10 %) y sin calcio produce el efecto contrario al buscado: la proteína de la superficie se hidrata, la humedad junto a la corteza aumenta y la corteza queda blanda [@Fox2017].
+
+En los quesos grandes, las piezas permanecen en el saladero durante días; en los saladeros superficiales flotan en la salmuera (@fig-salmuera), y en los profundos se mantienen sumergidas en jaulas o estanterías (véase [Equipos y líneas de proceso](#sec-equipos)).
+
+<!-- Origen de salado_salmuera_parmigiano.jpg: Wikimedia Commons, File:Parmigiano_reggiano_5.JPG
+     https://commons.wikimedia.org/wiki/File:Parmigiano_reggiano_5.JPG
+     Autor: Pramzan. Licencia CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0). Sin modificar. -->
+
+![Quesos Parmigiano Reggiano flotando en el saladero de salmuera. Foto: Pramzan, CC BY-SA 3.0, vía Wikimedia Commons.](imagenes/090/salado_salmuera_parmigiano.jpg){#fig-salmuera width=70%}
+
+## Funciones de la sal
+
+Según Mietton et al. [@Mietton1994], el salado:
+
+- **completa el desuerado**, con una pérdida de peso del 0,5 al 2 % según el tipo de cuajada;
+- **contribuye a descalcificar** la cuajada;
+- **aporta sabor**;
+- sobre todo, **contribuye a la conservación**, porque reduce la actividad de agua. Según su intensidad, hace el medio más o menos selectivo para las actividades químicas, enzimáticas y microbianas de la maduración.
+
+A estas funciones se añaden el control de la actividad de los fermentos y de la flora secundaria, y el efecto sobre la hidratación de la caseína y la textura.
+
+## Los intercambios entre el queso y la salmuera
+
+El salado en salmuera no es un simple paso de sal hacia el queso. Es un **intercambio en las dos direcciones** a través de la superficie [@Mietton1994, figura 28]:
+
+- **Del queso a la salmuera** salen agua, y también parte del extracto seco: grasa, materias nitrogenadas (finos de caseína y nitrógeno soluble), lactosa, ácido láctico y sales minerales. Estos componentes se acumulan en la salmuera y la «tamponan».
+- **De la salmuera al queso** entra NaCl.
+- **En las dos direcciones** pasan microorganismos.
+
+Como los intercambios ocurren por la superficie, dependen de la **relación superficie/volumen** del queso, de la **permeabilidad** de la cuajada, de la **agitación** de la salmuera y de su **temperatura**.
+
+Un ejemplo cuantitativo: un queso tipo Camembert de 1 kg, sumergido 35 minutos en una salmuera de 265 g de sal por litro a 14 °C:
+
+| Componente | Sentido | Cantidad (mg) |
+|:---|:---|---:|
+| NaCl | Salmuera → queso | 16 000 |
+| Lactosa | Queso → salmuera | 720 |
+| Ca²⁺ | Queso → salmuera | 180 |
+| K⁺ | Queso → salmuera | 100 |
+| Nitrógeno total | Queso → salmuera | 58 |
+| Nitrógeno no proteico | Queso → salmuera | 38 |
+| Mg²⁺ | Queso → salmuera | 6 |
+
+*Fuente: datos citados por Mietton et al. [@Mietton1994], tabla 22.*
+
+Como referencia de condiciones de trabajo, en la fabricación piloto de Camembert de Sicard [@Sicard2010] los quesos, de unos 300 g, se sumergen 25 min en una salmuera de 300 g/L de NaCl, a pH 5,5 y 14 °C, y alcanzan un contenido medio de sal del 1,7 %.
+
+## El salado como transferencia de materia
+
+La entrada de sal y la salida de agua son un proceso de **difusión en contracorriente**. Si la sal no se incorpora a la masa antes del moldeo, la toma de sal da lugar a un **gradiente de concentración** que tiende al equilibrio con más o menos lentitud según el tipo de cuajada [@Mietton1994]:
+
+| Queso y método | Tiempo hasta el equilibrio |
+|:---|:---|
+| Camembert salado en seco | ≈ 3 días |
+| Camembert salado en salmuera | ≈ 7–8 días |
+| Roquefort | ≈ 15 semanas |
+| Quesos grandes tipo Gruyère | No llega a alcanzarse |
+
+En las pastas blandas, el salado en seco y en salmuera dan perfiles distintos durante los primeros días. Según datos citados por Mietton et al. [@Mietton1994, figura 30], en el salado en salmuera la superficie llega a ≈ 2,7 % de NaCl el primer día y cae rápidamente, mientras que en seco el máximo superficial es algo mayor y baja más despacio. Hacia los 8 días, superficie y centro convergen en torno al 1,6–1,75 % en ambos casos.
+
+Para un queso de geometría sencilla, la penetración de la sal puede describirse con la segunda ley de Fick:
+
+$$ \frac{\partial C}{\partial t} = D^{*}\,\frac{\partial^2 C}{\partial x^2} $$
+
+donde $C$ es la concentración de sal en la fase acuosa del queso y $D^{*}$ un **coeficiente de difusión aparente (seudodifusión)**, mucho menor que el de la sal en agua libre porque la red de caseína y los glóbulos de grasa obstaculizan el movimiento de los iones. Depende de la humedad, la grasa, la temperatura y el pH del queso. En la humedad del queso, a 12 °C, $D^{*}$ vale 0,1–0,3 cm²/día, frente a 1,0 cm²/día para la sal en agua [@Fox2017]. Aumenta casi linealmente con la humedad del queso: de unos 0,14 cm²/día en un Emmental (≈ 37 % de humedad) a unos 0,22 cm²/día en un queso azul (≈ 50 %). En cambio, apenas depende de la concentración de la salmuera.
+
+Una consecuencia de la ley de Fick es que la profundidad de penetración crece con la raíz cuadrada del tiempo:
+
+$$ x \propto \sqrt{D^{*}\,t} $$
+
+Por eso el tiempo para alcanzar un perfil de sal dado crece aproximadamente con el cuadrado del espesor del queso. Es coherente con los tiempos de la tabla anterior: de días en un Camembert a semanas o meses en quesos grandes.
+
+Para una superficie plana en contacto con la salmuera, la integración de la ley de Fick da la sal absorbida por unidad de superficie [@Geurts1972]:
+
+$$ M_t = 2\,(C' - C_0)\,\sqrt{\frac{D^{*}\,t}{\pi}}\;A $$
+
+donde $M_t$ es la sal absorbida (g/cm²) en el tiempo $t$ (días), $C'$ la concentración de sal en la salmuera y $C_0$ la inicial en la humedad del queso (g/mL), y $A$ el contenido de humedad del queso expresado como fracción. Para un queso entero de superficie $S$ (cm²) y peso $G$ (g), el contenido de sal en % es aproximadamente $100\,M_t\,S/G$, si la curvatura es pequeña. En superficies curvas la proporcionalidad con $\sqrt{t}$ se pierde con el tiempo; a igual volumen y composición, la absorción es más rápida en un queso de forma rectangular que en uno cilíndrico, y en este que en uno esférico [@Fox2017].
+
+La entrada de sal y la salida de agua están ligadas: en el salado en salmuera el queso pierde en torno a 2 g de agua por cada gramo de sal que absorbe [@Fox2017]. Por eso el salado no debe usarse para corregir la humedad del queso.
+
+## Sal, actividad de agua y microorganismos
+
+Para evaluar la actividad de agua de un queso, además de su HFD hay que determinar su relación **NaCl/H₂O**, que también representa bien la percepción del sabor salado [@Mietton1994]. En quesos jóvenes, la a~w~ puede estimarse casi solo con la sal en la fase acuosa: a~w~ ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad (Marcos, 1993, citado por Fox et al. [@Fox2017]). La a~w~ de los quesos va desde valores próximos a 0,99 en los frescos hasta por debajo de 0,90 en los duros de larga maduración: según Hill y Ferrer, el Cheddar pasa de 0,98 recién elaborado a valores que pueden bajar hasta 0,88 en el madurado, porque la maduración acumula productos solubles de degradación [@HillFerrer2021]. Mietton et al. [@Mietton1994] reproducen la relación entre humedad y a~w~ de 24 quesos (Ruegg y Blanc, 1977): desde la leche y los quesos frescos (a~w~ próxima a 1, humedad del 75–85 %) hasta las pastas duras (a~w~ ≈ 0,88–0,90, humedad en torno al 25–32 %) (@fig-humedad-aw).
+
+![Relación entre la humedad y la actividad de agua en distintos tipos de queso. Elaboración propia a partir de Mietton et al. [@Mietton1994] (datos de Ruegg y Blanc, 1977).](imagenes/090/humedad_aw_quesos.svg){#fig-humedad-aw width=100%}
+
+El ábaco de la @fig-abaco-aw resuelve esa ecuación de forma gráfica: una recta que une la humedad del queso con su contenido de sal corta el eje central en la a~w~. Por ejemplo, un queso con un 45 % de humedad y un 2 % de sal (4,4 g de NaCl por 100 g de humedad) tiene una a~w~ de 0,975. Como la ecuación, el ábaco solo tiene en cuenta la sal, de modo que sirve para quesos jóvenes; en los madurados, los solutos que acumula la maduración bajan la a~w~ por debajo del valor que indica.
+
+![Ábaco para estimar la actividad de agua de un queso joven a partir de su humedad y su contenido de sal, según a~w~ ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad. La línea discontinua corresponde al ejemplo del texto. Elaboración propia a partir de la ecuación de Marcos (1993), citada por Fox et al. [@Fox2017].](imagenes/090/abaco_aw_humedad_sal.svg){#fig-abaco-aw width=85%}
+
+La actividad de agua condiciona todas las reacciones de la maduración (@fig-aw-reacciones). Por debajo de ciertos umbrales se detienen, en este orden, el crecimiento de las bacterias, el de las levaduras y el de los mohos; las actividades enzimáticas se mantienen hasta valores más bajos [@Mietton1994, figura 29]. Los valores mínimos de a~w~ para algunos microorganismos lácticos son:
+
+
+![Velocidad relativa de las reacciones de alteración en función de la actividad de agua. Elaboración propia.](imagenes/090/aw_velocidad_reacciones.svg){#fig-aw-reacciones width=80%}
+
+| Microorganismo | Temperatura (°C) | Medio | Depresor | a~w~ mínima |
+|:---|---:|:---|:---|---:|
+| *Lactococcus lactis* | 30 | Elliker | NaCl | 0,965 |
+| *Lactococcus lactis* | 30 | Elliker | Glicerol | 0,924 |
+| *Streptococcus thermophilus* | 37 | Elliker | NaCl | 0,984 |
+| *Lactobacillus helveticus* | 37 | MRS | NaCl | 0,962 |
+| *Propionibacterium shermanii* | 30 | Leche peptonada | NaCl | 0,950 |
+| *Micrococcus lactis* | — | Superficie del queso | NaCl | 0,947–0,975 |
+| *Oospora lactis* | — | Superficie del queso | NaCl | 0,947–0,975 |
+| *Penicillium camemberti* | 24 | Lactosuero gelificado | NaCl | 0,86 |
+| *Mucor* sp. | 24 | Lactosuero gelificado | NaCl | 0,92 |
+
+*Fuente: datos citados por Mietton et al. [@Mietton1994], tabla 23. Nomenclatura de la fuente.*
+
+Los fermentos termófilos (*S. thermophilus*) son los más sensibles a la sal; los mohos, los más tolerantes. Sin embargo, en los quesos salados en salmuera o en superficie la sal no llega al interior en concentración inhibidora antes de que el fermento termine su trabajo, por agotamiento de la lactosa o por el pH bajo [@Fox2017]. Por eso la sal favorece selectivamente la flora de maduración de superficie. La heterogeneidad de la actividad de agua entre la superficie y el centro explica, por ejemplo, que las pastas blandas saladas en seco sean menos sensibles a *Mucor* y que las pastas prensadas cocidas no tengan ojos bajo la corteza [@Mietton1994].
+
+### ¿Es la HFD un estimador fiable de la actividad de agua?
+
+La HFD se usa a menudo como estimador indirecto de la a~w~, y tiene fundamento: la grasa no influye en la actividad de agua [@Walstra2006], de modo que la humedad que cuenta es la del queso desgrasado, no la humedad total. Dentro de una misma tecnología, con un salado y una maduración parecidos, una HFD mayor significa solutos más diluidos y, por tanto, una a~w~ más alta. En ese marco, la HFD sirve para comparar quesos o fabricaciones de un mismo tipo.
+
+Pero la HFD no basta. La a~w~ depende de la cantidad de agua y también de lo que lleva disuelto: la sal y, a medida que avanza la maduración, el lactato, los péptidos y los aminoácidos. Dos quesos con la misma HFD pueden tener actividades de agua distintas si uno tiene el doble de sal en la humedad o está mucho más madurado. Por eso, entre tecnologías distintas, la HFD sola puede llevar a error, y hay que conocer también la relación NaCl/H₂O [@Mietton1994]. La HFD es un estimador necesario, porque fija el agua disponible, pero incompleto.
+
+Los intervalos por tipo de queso muestran el solapamiento (@tbl-aw-hfd): para una misma HFD, la a~w~ puede variar varias centésimas.
+
+| Tipo de queso | Ejemplos | HFD (%) | a~w~ |
+|:---|:---|---:|---:|
+| Coagulación ácida | Cottage, Quark, queso crema | 72–80 | 0,980–0,995 |
+| Blandos madurados, muy ácidos | Feta, Camembert, azules | 60–70 | 0,96–0,99 |
+| Semiduros lavados | Gouda, Edam, Havarti | 55–65 | 0,95–0,97 |
+| Duros, baja temperatura de cocción | Cheddar, Provolone | 52–60 | 0,94–0,96 |
+
+: Intervalos orientativos de HFD y actividad de agua por tipo de queso, según Hill y Ferrer [@HillFerrer2021, tabla 3.1]. {#tbl-aw-hfd}
+
+## El momento del salado
+
+El momento del salado condiciona la mineralización de la cuajada y el pH al inicio de la maduración, porque frena o detiene la acidificación [@Mietton1994]:
+
+- **Salado precoz** (sal en la leche, como en la tecnología Domiati). Por un lado desmineraliza la cuajada por intercambio entre calcio y sodio y acentúa su carácter láctico. Por otro, frena mucho el desarrollo bacteriano. En la tecnología Domiati tradicional (Egipto), la leche se sala por encima del 7 %; flocula, se limita la proliferación de microorganismos indeseables y de bacterias lácticas, y la acidificación la hacen bacterias halotolerantes.
+- **El salado como control del pH.** En el Bleu de Gex, al pasar al saladero el pH se estabiliza en 5,3 para llegar a 4,9–4,95 cuatro días después.
+
+## Factores que afectan al salado
+
+| Factor | Efecto |
+|:---|:---|
+| Concentración de la salmuera | Aumenta la fuerza impulsora |
+| Temperatura de la salmuera | Aumenta la velocidad de intercambio |
+| Agitación de la salmuera | Renueva la salmuera en contacto con la superficie |
+| Relación superficie/volumen | Los quesos pequeños o planos se salan antes |
+| Permeabilidad de la cuajada | Depende de su humedad y de su estructura |
+| Grasa | Dificulta la difusión |
+| Estado de la superficie | Una corteza seca o muy cerrada frena la entrada de sal |
+
+::: {.callout-tip}
+## Resumen
+
+La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. El salado completa el desuerado, descalcifica, da sabor y, sobre todo, reduce la actividad de agua. Es un intercambio en las dos direcciones por la superficie: entra sal y salen agua, lactosa, minerales y nitrógeno soluble. Puede describirse con la ley de Fick y un coeficiente de difusión aparente; el tiempo hasta el equilibrio va de días a meses según el queso. El momento del salado condiciona la mineralización y el pH al inicio de la maduración.
+:::

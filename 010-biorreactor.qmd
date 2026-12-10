@@ -72,11 +72,11 @@ $$
 
 Es la ecuación general de balance aplicada a la masa total de un lote. La @fig-caja-global la representa como lo hacen los textos de ingeniería de bioprocesos: una caja que delimita el sistema, las corrientes que cruzan su frontera y, dentro, lo que se genera y se consume. La masa total se conserva; la lactosa no, porque una parte se transforma en ácido láctico dentro del sistema. Al terminar el lote todo ha salido de la quesería, de modo que la acumulación es nula.
 
-![Balance global de un lote de queso: entradas y salidas que cruzan la frontera del sistema. Elaboración propia, según el esquema de Doran [@Doran2013, sección 4.2].](imagenes/001/caja_balance_global.svg){#fig-caja-global width=85%}
+![Balance global de un lote de queso: entradas y salidas que cruzan la frontera del sistema. Elaboración propia, según el esquema de Doran [@Doran2013, sección 4.2].](imagenes/010/caja_balance_global.svg){#fig-caja-global width=85%}
 
 La @fig-caja-subprocesos divide el sistema en dos subsistemas: la cuba, donde la leche pasa de líquido a gel, y el queso sólido, que agrupa el moldeo, el prensado, el salado y la maduración. La cuajada es la salida del primero y la entrada del segundo. El suero y las pérdidas salen de los dos (en la cuba, por ejemplo, la leche derramada y los finos de cuajada; en el queso sólido, los quesos defectuosos), y la sal y la merma de maduración solo afectan al segundo. El ácido láctico se genera en ambos, porque la acidificación continúa después del moldeo.
 
-![Balance de un lote de queso dividido en dos subsistemas, la cuba y el queso sólido. Trazo discontinuo: el agua de lavado, que solo existe en los quesos de cuajada lavada, y las pérdidas. Elaboración propia.](imagenes/001/caja_balance_subprocesos.svg){#fig-caja-subprocesos width=100%}
+![Balance de un lote de queso dividido en dos subsistemas, la cuba y el queso sólido. Trazo discontinuo: el agua de lavado, que solo existe en los quesos de cuajada lavada, y las pérdidas. Elaboración propia.](imagenes/010/caja_balance_subprocesos.svg){#fig-caja-subprocesos width=100%}
 
 La merma de maduración es el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (@sec-afinado-camembert). Las pérdidas son la materia que sale del proceso sin llegar a ningún producto (leche derramada, finos de cuajada arrastrados con el suero, queso defectuoso); el capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) explica cómo se calculan.
 
@@ -88,7 +88,7 @@ La cantidad de queso que se obtiene de una cantidad de leche depende de tres fac
 
 La @fig-composicion muestra el resultado de ese reparto para un litro de leche de vaca: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.
 
-![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.](imagenes/001/composicion_leche_queso_suero.svg){#fig-composicion width=80%}
+![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.](imagenes/010/composicion_leche_queso_suero.svg){#fig-composicion width=80%}
 
 Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento. El apartado [Balance de materia por etapas](#sec-balance-etapas), al final de este capítulo, sigue ese litro de leche hasta los productos finales.
 
@@ -118,11 +118,11 @@ La idea central del curso es que el quesero **no controla el pH y la humedad por
 
 Mietton et al. [@Mietton1994] resumen esta idea con dos esquemas. El primero (@fig-cuajadas-orden) distingue los dos tipos extremos de cuajada por el **orden** en que ocurren los dos procesos. En la cuajada láctica, la leche se acidifica primero hasta formar un gel láctico, que se desuera a pH ≤ 4,6. En la cuajada enzimática, el gel de cuajo se desuera primero, a pH > 6,55, y la acidificación viene después. Entre ambas están las cuajadas mixtas, en las que los dos procesos ocurren más o menos a la vez.
 
-![Orden de la acidificación y del desuerado en la obtención de la cuajada láctica y de la cuajada enzimática. Las flechas discontinuas unen el mismo proceso en las dos ramas. Adaptado de Mietton et al. [@Mietton1994, figura 23].](imagenes/001/cuajadas_orden.svg){#fig-cuajadas-orden width=75%}
+![Orden de la acidificación y del desuerado en la obtención de la cuajada láctica y de la cuajada enzimática. Las flechas discontinuas unen el mismo proceso en las dos ramas. Adaptado de Mietton et al. [@Mietton1994, figura 23].](imagenes/010/cuajadas_orden.svg){#fig-cuajadas-orden width=75%}
 
 El segundo esquema (@fig-cuajadas-ph) sitúa los tres tipos de cuajada en el plano pH–desuerado. Sus dos zonas coinciden con los dos subsistemas de la @fig-caja-subprocesos, y por eso llevan los mismos colores: el desuerado en cuba con acciones mecánicas corresponde a la cuba, y el desuerado en molde, al queso sólido. El moldeo (M) es el paso de la cuajada de un subsistema al otro. La cuajada enzimática pierde la mayor parte del suero en la cuba y se acidifica después en el molde; la cuajada láctica se desuera ya acidificada, a pH constante, sin pasar por el desuerado mecánico en cuba. En muchos quesos lácticos ese desuerado no se hace en molde, sino por centrifugación o en filtros, como los filtros Berge [@AlmenaAliste2014, figura 1 y tabla 3]. Las cuajadas mixtas se reparten entre los dos subsistemas.
 
-![Obtención de los distintos tipos de cuajada según la posición y la intensidad relativas de la acidificación y del desuerado. Azul: desuerado en cuba (subsistema cuba); beige: desuerado en molde (subsistema queso sólido). Ejes cualitativos. Adaptado de Mietton et al. [@Mietton1994, figura 24, de Mietton, 1991].](imagenes/001/cuajadas_ph_desuerado.svg){#fig-cuajadas-ph width=90%}
+![Obtención de los distintos tipos de cuajada según la posición y la intensidad relativas de la acidificación y del desuerado. Azul: desuerado en cuba (subsistema cuba); beige: desuerado en molde (subsistema queso sólido). Ejes cualitativos. Adaptado de Mietton et al. [@Mietton1994, figura 24, de Mietton, 1991].](imagenes/010/cuajadas_ph_desuerado.svg){#fig-cuajadas-ph width=90%}
 
 Mietton et al. concluyen que la posición y la intensidad relativas de la acidificación y del desuerado son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Dicho en los términos de este capítulo: la forma de conducir el reactor decide qué recorrido sigue el subsistema del queso sólido. El capítulo [El mapa tecnológico del queso](#sec-mietton) desarrolla este esquema en siete trayectorias tecnológicas, con los ejes graduados.
 
@@ -146,7 +146,7 @@ Mietton et al. concluyen que la posición y la intensidad relativas de la acidif
 La @fig-pfd representa esas etapas como lo haría un técnico de proceso: equipos con su código (tag), líneas de proceso, instrumentos y destinos de cada corriente. Corresponde a una quesería de pasta prensada que recibe leche entera y nata, estandariza la leche con desnatado y ultrafiltración, prepara sus propios fermentos y recupera la nata del suero. El dibujo sigue de forma simplificada la simbología de la norma ISO 10628-2.
 
 ::: {.content-visible when-format="html"}
-![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/001/pfd_queseria.svg){#fig-pfd}
+![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/010/pfd_queseria.svg){#fig-pfd}
 
 :::
 
@@ -155,7 +155,7 @@ La @fig-pfd representa esas etapas como lo haría un técnico de proceso: equipo
 #pagebreak(weak: true)
 ```
 
-![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/001/pfd_queseria_vertical.svg){#fig-pfd height=22cm}
+![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/010/pfd_queseria_vertical.svg){#fig-pfd height=22cm}
 
 ```{=typst}
 #pagebreak(weak: true)
@@ -215,7 +215,7 @@ flowchart TD
 :::
 
 ::: {.content-visible unless-format="html"}
-![Flujo de materia de un lote tipo de queso de vaca, referido a 1 L de leche. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso, nulas en este ejemplo (el capítulo de economía del proceso las estima). Las del secado se muestran aparte porque el secado del suero suele hacerse fuera de la quesería. Elaboración propia.](imagenes/001/balance_flujo_materia.svg){#fig-flujo-balance width=14cm}
+![Flujo de materia de un lote tipo de queso de vaca, referido a 1 L de leche. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso, nulas en este ejemplo (el capítulo de economía del proceso las estima). Las del secado se muestran aparte porque el secado del suero suele hacerse fuera de la quesería. Elaboración propia.](imagenes/010/balance_flujo_materia.svg){#fig-flujo-balance width=14cm}
 :::
 
 La @tbl-balance-global desglosa cada corriente en sus componentes, etapa por etapa. Una corriente intermedia aparece dos veces: como salida de la etapa que la produce y como entrada de la que la recibe. En cada etapa la masa que entra es igual a la que sale, y en el conjunto la suma de las entradas coincide con la de los productos finales y las pérdidas.

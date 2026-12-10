@@ -18,3 +18,7 @@
 16. Dos Camembert tienen el mismo EST (44 %), pero uno tiene un 40 % de G/ES y el otro un 50 %. Calcula la H₂O/ESD y la HFD de cada uno. ¿Cuál está más desuerado? ¿Qué EST debería tener el segundo para igualar el grado de desuerado del primero?
 17. Explica por qué en el Beaufort se acidifica bajo prensa solo con lactobacilos, mientras que en el Emmental se usan también estreptococos termófilos.
 18. ¿Por qué un queso tipo Gruyère no llega nunca al equilibrio de sal entre la superficie y el centro? Razónalo con la ley de Fick.
+19. Una quesería recibe leche refrigerada con más de 10⁵ ufc/mL de flora total. Elige uno de los esquemas de preparación del capítulo [La preparación de la leche para quesería](#sec-preparacion-leche) y justifica cada operación hasta la adición del cuajo.
+20. Explica por qué la leche de cabra exige ajustar la estandarización a lo largo del año y la de vaca apenas. ¿Qué cambiaría en el queso si no se estandarizara?
+21. Una leche de final de lactación tiene una relación Ca/N baja y poca lactosa. ¿Qué consecuencias esperas en la coagulación y en la acidificación, y qué correcciones aplicarías?
+22. Elige un defecto de calidad (amargor, por ejemplo) y sitúa en la figura del capítulo [Factores que determinan la calidad del queso](#sec-calidad) los factores que pueden haberlo causado.

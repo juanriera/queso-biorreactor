@@ -1,0 +1,270 @@
+# La maduración {#sec-maduracion}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Entender la maduración como un reactor en estado sólido.
+- Conocer las principales transformaciones bioquímicas: glucólisis, proteólisis y lipólisis.
+- Conocer el efecto del tipo de coagulante y del uso de leche cruda en la maduración.
+- Relacionar las condiciones ambientales con la evolución del queso.
+- Seguir, con datos medidos, el afinado de un queso tipo Camembert como ejemplo de biorreactor en estado sólido.
+:::
+
+## Un reactor en estado sólido
+
+Al salir del salado, el queso es una matriz sólida y heterogénea que contiene:
+
+- un **sustrato**: caseína, grasa, lactosa residual, lactato y citrato;
+- **biocatalizadores**: enzimas del coagulante retenidas en la cuajada, enzimas propias de la leche, enzimas liberadas por los fermentos al lisarse y microorganismos vivos;
+- **gradientes** de sal, humedad, pH y oxígeno desde la superficie hacia el centro.
+
+La maduración es el conjunto de transformaciones que este sistema experimenta durante semanas o meses. Mietton et al. [@Mietton1994] la describen como el resultado de la acción de las enzimas (de la leche, del coagulante, de la flora contaminante, de los fermentos lácticos y de la flora de maduración) y de las fermentaciones microbianas, ambas reguladas por el medio: temperatura, humedad relativa y composición de la atmósfera de las cámaras.
+
+En la terminología de la ingeniería de bioprocesos, el queso es un **reactor heterogéneo**: los biocatalizadores están dentro de un sólido, y los sustratos y los productos se desplazan por difusión. Cuando la difusión es mucho más lenta que la reacción, el sustrato se consume antes de llegar al interior y se forman perfiles de concentración entre la superficie y el centro [@Doran2013, sección 13.2]. Los gradientes del queso no son, por tanto, un defecto del reactor, sino su forma de funcionar; el apartado [El Camembert, de la cuba al afinado](#sec-afinado-camembert) los describe en un caso concreto. A la escala de las colonias bacterianas, en cambio, la difusión de las moléculas pequeñas no parece limitante: en un queso modelo, sin grasa ni sal, no se observaron microgradientes de pH alrededor de las colonias, y la limitación por difusión solo sería apreciable en colonias de más de unas 10^5^ células [@Jeanson2015].
+
+## Lactosa residual, lactato y citrato
+
+Los contenidos de azúcares residuales y de lactato determinan **cuánto puede seguir fermentando** la cuajada durante la maduración [@Mietton1994].
+
+**Lactosa residual.** En las primeras horas o días, los fermentos consumen la lactosa que ha quedado en la cuajada.
+
+- En las **pastas blandas**, la lactosa residual condiciona el grado de postacidificación por la flora láctica al inicio de la maduración. Si es excesiva, o si no puede reducirse por falta de *Kluyveromyces* en la cuajada, aparecen defectos importantes: corazón blanco, sabores ácidos o amargos.
+- En las **pastas prensadas**, cocidas o no, la lactosa residual, o la galactosa (*Lb. delbrueckii* subsp. *bulgaricus* no fermenta la galactosa), puede dar lugar a fermentaciones secundarias por bacterias heterofermentativas, a menudo termorresistentes, con defectos de sabor y de apertura.
+
+**Isómeros del lactato.** La proporción de lactato L(+) y D(−), sobre todo en las pastas prensadas cocidas, informa sobre la actividad de la flora láctica empleada [@Mietton1994]:
+
+- *Lactococcus lactis* y *Streptococcus thermophilus* producen exclusivamente lactato L(+);
+- *Lactobacillus helveticus* produce lactato DL;
+- *Lactobacillus delbrueckii* produce lactato D(−);
+- las bacterias propiónicas, responsables en parte de los ojos de las pastas cocidas, **solo fermentan el lactato L(+)**.
+
+Esto explica las diferencias entre las tres grandes pastas prensadas cocidas francesas:
+
+| | Emmental | Comté | Beaufort |
+|:---|:---|:---|:---|
+| Apertura buscada | Importante | Media a escasa | Ninguna |
+| Grasa/extracto seco | 45 % | 47–48 % | > 50 % |
+| Calcio | 0,9–1,1 % | 0,9–1,1 % | 0,8–1,1 % |
+| Fermentos | *S. thermophilus*, *Lb. helveticus*, *Lb. delbrueckii* subsp. *lactis* | *S. thermophilus*, *Lb. helveticus*, *Lb. delbrueckii* subsp. *lactis* | *Lb. helveticus*, *Lb. delbrueckii* subsp. *lactis* |
+| Temperatura máxima de maduración en cava | 19–24 °C | ≤ 19 °C | ≤ 15 °C |
+| Lactato al desmoldeo, L(+) / D(−) (mg/100 g) | 750 / 454 (62 % / 38 %) | 922 / 322 (75 % / 25 %) | 400–700 / 500–1000 |
+| Lactato total al final de la maduración (mg/100 g) | 200–600 | 400–800 | 1000–1500 |
+| Propiónico (C3) al final de la maduración (mg/100 g) | 200–700 | 100–400 | 5–20 |
+
+*Fuente: Mietton et al. [@Mietton1994], tabla 20, con datos del ITG (1990). Selección de filas. Los porcentajes de L(+) y D(−) se refieren al lactato total al desmoldeo.*
+
+En el Beaufort se busca **evitar** la fermentación propiónica: la acidificación bajo prensa se hace solo con lactobacilos y la maduración, a baja temperatura. En el Emmental y el Comté se busca la **simbiosis** entre estreptococos y lactobacilos para una acidificación rápida bajo prensa y una producción de lactato L(+) que permita la fermentación propiónica, pero con distinta intensidad: en el Emmental se busca una apertura abundante, con ojos grandes, y en el Comté, una apertura limitada: su pliego de condiciones indica que la pasta presenta generalmente ojos de hasta el tamaño de una cereza pequeña, y un exceso de apertura se considera un defecto [@INAOComte]. La apertura se ve favorecida además por la presencia de *Lc. lactis* subsp. *lactis* var. *diacetylactis*, por una relación grasa/extracto seco más baja y por una maduración más caliente en cava caliente.
+
+**Otras vías del lactato:**
+
+- en los quesos con mohos de superficie, el lactato se oxida en la superficie y el pH sube (desacidificación, @sec-mohos);
+- en algunos quesos, la fermentación butírica del lactato por *Clostridium tyrobutyricum* produce hinchazón tardía, un defecto grave.
+
+**Citrato.** Lo metabolizan algunas bacterias lácticas, con producción de CO₂ y de compuestos aromáticos como el diacetilo.
+
+## Proteólisis
+
+La proteólisis es la transformación más importante de la maduración en la mayoría de los quesos. Se produce en varias etapas:
+
+1. **Proteólisis primaria.** El coagulante retenido rompe la αs1-caseína en un enlace concreto (Phe23–Phe24). La plasmina, una proteasa propia de la leche, hidroliza sobre todo la β-caseína. Esta etapa debilita la red y ablanda la pasta.
+2. **Proteólisis secundaria.** Las peptidasas de las bacterias lácticas (fermentos y NSLAB) degradan los péptidos grandes a péptidos pequeños y aminoácidos libres.
+3. **Catabolismo de los aminoácidos.** Los aminoácidos se transforman en compuestos aromáticos: aldehídos, alcoholes, ácidos, compuestos azufrados y amoníaco.
+
+La cantidad de cada enzima que queda en la cuajada no es fija: depende sobre todo del **pH al desuerado** y de la **cocción** [@HillFerrer2021, caps. 14 y 15]. La plasmina, que prefiere pH neutro o ligeramente alcalino y es más soluble a pH bajo, queda más retenida en los quesos que se desueran a pH alto, como el Emmental, y su actividad aumenta con la cocción a temperatura alta. El coagulante sigue la tendencia contraria: es más soluble a pH alto, de modo que queda más retenido en los quesos que se cortan y desueran a pH bajo (según Walstra et al. [@Walstra2006], entre el 1 y el 20 % del añadido a la leche, uno de los factores que más influyen en la velocidad de la proteólisis), y la cocción a 52–55 °C lo inactiva en gran parte. Por eso en las pastas cocidas predomina la acción de la plasmina, y en las pastas blandas y en las prensadas no cocidas, la del coagulante. Es un ejemplo claro de cómo la tecnología de la cuba fija la dotación de biocatalizadores con la que el queso empieza a madurar.
+
+El tipo de coagulante también modifica la proteólisis. En un queso semiduro queda activo alrededor del 15 % del coagulante añadido, y cuanto más retiene la cuajada, más deprisa se degradan las αs-caseínas y más influye el coagulante en el sabor y la textura [@JarosRohm2017, p. 60]. Con cuajo de cabrito, los quesos de cabra y de oveja tienen una proteólisis más intensa y más aminoácidos libres, que contribuyen a un sabor picante [@JarosRohm2017, p. 60]. Los coagulantes de cardo producen una proteólisis pronunciada, un sabor ligeramente amargo y picante, una textura mantecosa y, a veces, la licuación del centro: el Serra da Estrela se vende en cajas de madera y se come con cuchara. Por eso no convienen para maduraciones largas [@JarosRohm2017, p. 55]. El ejemplo español es la Torta del Casar. Su pliego de condiciones define la cremosidad como «cualidad fundamental y diferencial» y describe un amargor medio o bajo [@DOPTortaCasar]. Los cardos de actividad proteolítica alta empeoran la acidez, el amargor y la cremosidad del queso [@Ordiales2013]. La proteólisis general del coagulante tiene además un coste: los péptidos que pasan al suero reducen el rendimiento, aunque las diferencias suelen ser inferiores al 1 % [@JarosRohm2017, p. 61–62].
+
+La proteólisis explica el cambio de textura (de elástica a fundente o friable) y buena parte del sabor. El amargor aparece cuando se acumulan péptidos hidrófobos que las peptidasas de los fermentos no degradan con suficiente rapidez [@Walstra2006, p. 649]. Una fuente conocida es la propia quimosina: corta la β-caseína en el enlace Leu192–Tyr193 y libera el péptido β-CN (193–209), que es amargo; la sal frena esta hidrólisis [@Fox2017, p. 418]. El riesgo es mucho mayor con los coagulantes poco específicos, que cortan las caseínas por muchos puntos y producen una gran cantidad de péptidos. Con caseínas bovinas en solución y en las mismas condiciones en que la quimosina solo corta un enlace de la αs1-caseína y dos de la β-caseína, la cardosina corta nueve y seis, respectivamente, con preferencia por las regiones más hidrófobas. Ney (1979, citado por Macedo et al.) relacionó el amargor de un péptido con su hidrofobicidad media, *Q*, calculada a partir de la de las cadenas laterales de sus aminoácidos: los péptidos de hasta unos 6000 Da con *Q* superior a 1400 cal/mol por residuo son amargos, y por debajo de 1300 no hay amargor. Con ese criterio, todos los péptidos de la αs1-caseína y cuatro de los de la β-caseína que forma la cardosina son amargos, lo que concuerda con la tendencia al amargor de los quesos de vaca elaborados con cardo. La cardosina corta además los cuatro enlaces consecutivos del segmento 189–193 de la β-caseína, que interviene en la asociación de esta caseína con las demás; según los autores, la pérdida de esos puntos de interacción puede dificultar la sinéresis y explicaría los defectos de textura de esos quesos [@Macedo1996, p. 42–46]. Otros extractos vegetales ensayados como coagulantes, como los de higuera, de naranjo amargo o de *Calotropis*, muestran también una proteólisis general intensa [@JarosRohm2017, tabla 3.1].
+
+## Lipólisis
+
+La lipólisis libera ácidos grasos de los triglicéridos. Su intensidad varía mucho entre variedades: de unos 6 meq de ácidos grasos libres por 100 g de grasa en el Gouda a 45 en un queso azul danés. Es baja en la mayoría de las pastas prensadas y cocidas, y extensa en los quesos azules y en algunas variedades italianas elaboradas con pasta de cuajo [@Fox2017, p. 406]. En los quesos azules, las lipasas de *Penicillium roqueforti* liberan ácidos grasos que el propio moho transforma en metilcetonas, responsables del aroma característico. En los Pecorino, la esterasa pregástrica de la pasta de cuajo libera de forma selectiva los ácidos de cadena corta: la proporción de butírico entre los ácidos grasos libres del queso es mayor que en la grasa de la leche [@Fox2017, p. 411]. Las esterasas de cordero, de cabrito y de ternero tienen especificidades algo distintas, de modo que el sabor del queso varía ligeramente con el origen de la pasta [@Fox2017, p. 410]. En el queso de Murcia al Vino, la pasta de cordero aumentó los ácidos grasos de cadena corta y las fracciones nitrogenadas de bajo peso molecular, con un sabor algo más amargo y picante y una pasta más firme [@JarosRohm2017, p. 60–61].
+
+## Leche cruda y leche pasteurizada {#sec-leche-cruda}
+
+Muchos grandes quesos se elaboran solo con leche cruda, como el Parmigiano Reggiano, el Grana Padano o el Emmental suizo. También es de leche cruda alrededor del 15 % de los quesos franceses, entre ellos el Comté, el Roquefort, el Reblochon, el Brie de Meaux y el Camembert de Normandie [@Fox2017, p. 705]. Según Fox et al., el queso de leche cruda tiene mejor sabor que el mismo queso hecho con leche pasteurizada, por dos razones: las enzimas propias de la leche no se inactivan, y algunas bacterias de la leche cruda, sobre todo lácticas y propiónicas, intervienen de forma positiva en la maduración [@Fox2017, p. 705].
+
+Los dos efectos se aprecian en la lipólisis. En quesos experimentales, los de leche cruda liberaron bastantes más ácidos grasos que los de leche pasteurizada. La diferencia se debe probablemente a la lipoproteína lipasa, que la pasteurización inactiva en gran parte ([Enzimas propias de la leche](#sec-enzimas-leche)), aunque la flora no iniciadora de unos y otros quesos también es muy distinta [@Fox2017, p. 408]. La contribución de cada enzima de la leche a la calidad de los quesos de leche cruda no está cuantificada; Fox et al. la presentan como una posibilidad que merece investigarse [@Fox2017, p. 536]. La pasteurización suprime a la vez las dos fuentes, las enzimas de la leche y su flora, y los fermentos seleccionados no reproducen la complejidad aromática del queso de leche cruda.
+
+Elaborar con leche cruda exige una leche de calidad microbiológica muy alta: menos de 20 000 ufc/mL y menos de 400 000 células somáticas/mL, conservada por debajo de 4 °C hasta la fabricación y transformada con un fermento activo [@Fox2017, p. 706].
+
+## El caso de los quesos con mohos {#sec-mohos}
+
+Los quesos enmohecidos ilustran bien el carácter heterogéneo del reactor:
+
+- **Pastas blandas con moho de superficie** (tipo Camembert). *Penicillium camemberti* y las levaduras de la superficie consumen lactato y producen amoníaco. El pH sube en la superficie antes que en el centro, y se crea un gradiente de pH que avanza hacia el interior. La pasta se ablanda desde fuera hacia dentro, porque el aumento de pH favorece la proteólisis y cambia la solubilidad de la caseína. El caso se desarrolla con detalle más adelante (@sec-afinado-camembert).
+- **Quesos azules.** *Penicillium roqueforti* crece en el interior, en las cavidades de la pasta. Necesita oxígeno, por lo que los quesos se pinchan para airear el interior. Su intensa actividad proteolítica y lipolítica da a estos quesos su sabor y su textura. En los azules industriales se homogeneiza la nata para favorecer la lipólisis [@TetraPak2025].
+
+### Dos quesos asturianos con mohos: Cabrales y Gamonéu {#sec-cabrales-gamoneu}
+
+El Cabrales y el Gamonéu se elaboran en zonas vecinas de los Picos de Europa, con leche cruda de vaca, oveja o cabra y maduración en cueva, pero sus pliegos de condiciones describen quesos distintos (@tbl-cabrales-gamoneu). El del Cabrales lo define como un queso de pasta azul; el del Gamonéu, como un queso de corteza natural y pasta blanca o blanco amarillenta, con leves afloraciones verde azuladas en los bordes. La diferencia tecnológica más visible es el ahumado del Gamonéu, que da a la corteza su color siena tostado y limita la entrada de oxígeno, y con ella el desarrollo de *P. roqueforti* en el interior.
+
+| | Cabrales | Gamonéu |
+|:-----|:-----------|:-----------|
+| Leche | Cruda y entera de vaca, oveja o cabra, solas o mezcladas | Cruda y entera de vaca, oveja o cabra, solas o mezcladas |
+| Coagulación | Cuajo animal; 22–35 °C; mínimo 1 h, normalmente 2–3 h; cuajada mixta | Cuajo animal u otros coagulantes autorizados; 22–30 °C; mínimo 1 h |
+| Corte y moldeo | Granos redondeados de 1–2 cm; 2–4 días en molde, con volteos, sin prensa | Granos de 5–15 mm; prensado ligero opcional |
+| Salado | En seco, por las dos caras (mínimo 12 h cada una); oreo de unos 15 días | En seco, por las dos caras, entre 6 y 72 h después del moldeo |
+| Ahumado | No | Sí, con fresno, brezo, haya u otras maderas autóctonas no resinosas |
+| Mohos | Siembra natural en la cueva; no es necesario añadir esporas | Proceden de los locales de maduración; no pueden añadirse a la leche |
+| Cueva | 6–10 °C, humedad relativa superior al 90 % | Al menos 30 días en cueva caliza; no más de 12 °C, humedad relativa no inferior al 85 % |
+| Maduración mínima | 2 meses | 2 meses (3 meses en piezas de más de 7 kg) |
+| Pasta | Azul | Blanca o blanco amarillenta, con leves afloraciones verde azuladas en los bordes |
+
+: Elaboración del Cabrales y del Gamonéu según sus pliegos de condiciones vigentes [@PliegoCabrales2025; @PliegoGamoneu2024]. {#tbl-cabrales-gamoneu}
+
+Almena-Aliste y Mietton clasifican los quesos azules según el tipo de cuajada y sitúan el Gamonedo entre los de cuajada enzimática, junto al Gorgonzola y el Bleu de Gex. Los azules de este grupo tienen una pasta suave, con poca apertura y vetas sobre todo en líneas, y algunos parecen una *tomme* al corte [@AlmenaAliste2014, tabla 5]. El Cabrales no figura en esa tabla; su pliego lo describe como un queso de cuajada mixta.
+
+Los estudios publicados describen la práctica real, que no siempre coincide con el pliego. En el Cabrales, según Rodríguez et al. [@Rodriguez2025Cabrales], hoy es habitual añadir un fermento de *Lactococcus lactis* autóctono y esporas comerciales de *P. roqueforti*, algo que el pliego no exige ni prohíbe expresamente; los quesos estudiados se maduraban a 9–12 °C y 90–95 % de humedad relativa. En el Gamonéu de los años ochenta, González de Llano et al. [@GonzalezDeLlano1990] describen una elaboración sin fermentos ni esporas, un ahumado de 2–3 semanas con fresno o haya y una maduración en cueva a 12–15 °C y 85–90 % de humedad relativa, un intervalo de temperatura que supera el límite que fija el pliego actual.
+
+En los dos quesos, el aroma es sobre todo de origen lipolítico. En el Gamonéu, los compuestos volátiles más abundantes del queso maduro eran ácidos grasos libres de 4 a 14 átomos de carbono, metilcetonas de cadena impar (2-heptanona y, sobre todo, 2-nonanona) y los alcoholes secundarios correspondientes (2-heptanol y 2-nonanol), que proceden de la β-oxidación de los ácidos grasos por *Penicillium* [@GonzalezDeLlano1990]. A los 3 días de maduración estos compuestos apenas se detectaban; las metilcetonas y los alcoholes alcanzaron su máximo hacia los 60 días y disminuyeron después, mientras que los ésteres etílicos se formaron más despacio y llegaron a su máximo a los 180 días. Aunque los quesos tenían un ligero sabor ahumado, el método de extracción utilizado no detectó fenoles en cantidad medible. En el Cabrales, los compuestos volátiles mayoritarios son los mismos grupos: ácidos grasos de cadena corta y media, 2-heptanona, 2-nonanona, 2-heptanol, 2-nonanol y ésteres etílicos [@Rodriguez2025Cabrales].
+
+El estudio del Cabrales muestra también la sucesión microbiana de un queso de maduración larga. Las bacterias lácticas, abundantes en los primeros meses, disminuyen hasta niveles bajos, y dominan los mohos y las levaduras; la lisis de las bacterias libera sus enzimas en la pasta y contribuye a la formación de aroma. La correlación positiva entre *L. lactis* y *P. roqueforti* se explica porque el moho consume el lactato que producen las bacterias. La proteólisis es intensa: el contenido de amoníaco es alto y el ácido glutámico es el aminoácido libre más abundante, y la calidad sensorial se relacionó más con el equilibrio entre aminoácidos que con su cantidad total [@Rodriguez2025Cabrales].
+
+Los datos de los dos trabajos no son comparables cifra a cifra: el del Gamonéu analizó tres lotes en los años ochenta, con destilación-extracción simultánea, y el del Cabrales, dieciséis quesos actuales, con microextracción en fase sólida. Sirven, sin embargo, para ilustrar el mismo principio: en estos quesos el aroma depende de la actividad de los mohos sobre la grasa, y cualquier factor que limite su desarrollo, como el ahumado, modifica el perfil aromático.
+
+::: {.callout-note}
+## Caso práctico: ¿cómo intensificar el aroma del Gamonéu sin aumentar de forma apreciable sus vetas azules?
+
+Un Gamonéu de pasta mayoritariamente blanca puede resultar poco aromático. Eso no indica por sí mismo una maduración defectuosa: es consecuencia de la propia tecnología, porque el ahumado cierra la corteza, limita la entrada de oxígeno y frena el desarrollo de *P. roqueforti*, que es aerobio. Para decidir si falta aroma hay que compararlo con un perfil objetivo, medido con un análisis de compuestos volátiles y un análisis sensorial. Si se quiere intensificarlo sin aumentar de forma apreciable las vetas azules (el pliego las admite como leves afloraciones verde azuladas), para mantener la diferencia con el Cabrales, conviene distinguir qué controla cada componente del sabor y qué margen deja el pliego de condiciones [@PliegoGamoneu2024].
+
+**Qué controla cada componente.** El aroma característico de los quesos con *P. roqueforti* (metilcetonas y alcoholes secundarios) procede de la acción del moho sobre la grasa, y su factor limitante en el Gamonéu es el oxígeno, no el agua: con actividades de agua del orden de 0,95–0,97, el moho no está limitado, porque tolera valores mucho más bajos (@sec-salado). La textura y los sabores de origen proteico (péptidos, aminoácidos libres y sus derivados) dependen en cambio de la proteólisis, que sí responde a la humedad y a la sal: una pasta más húmeda y con menos sal en la fase acuosa favorece la actividad del coagulante retenido, de la plasmina y de las peptidasas bacterianas.
+
+**Qué no permite el pliego.** Los mohos y las levaduras deben proceder de los locales de maduración y no pueden añadirse a la leche, de modo que no caben cultivos de maduración ni esporas seleccionadas. La temperatura de la cueva no puede superar los 12 °C, ni la humedad relativa bajar del 85 %, y el queso debe pasar al menos 30 días en cueva. La composición mínima limita la humedad: con un 55 % de extracto seco y un 45 % de grasa sobre extracto seco, la humedad no puede pasar del 45 % y la HFD queda por debajo de 45/(100 − 24,75) ≈ 60 %, tanto menos cuanto más graso sea el queso. Subir la humedad deja, por tanto, poco recorrido.
+
+**Palancas posibles dentro del pliego.**
+
+- **El ahumado.** Su intensidad y su momento determinan cuándo se cierra la corteza. Un ahumado más ligero, o realizado cuando el moho ya ha empezado a implantarse, permitiría más actividad aerobia en la superficie y bajo ella.
+- **El manejo en la cueva.** Los volteos y la limpieza de la corteza regulan la colonización de la superficie y, con ella, la entrada de oxígeno.
+- **La duración de la maduración.** En el estudio de 1990, las metilcetonas y los alcoholes secundarios alcanzaron su máximo hacia los 60 días y disminuyeron después, mientras que los ésteres siguieron formándose hasta los 180 días [@GonzalezDeLlano1990]. Madurar más tiempo no da necesariamente más aroma de moho, pero cambia el equilibrio del perfil.
+- **La sal en la fase acuosa.** Reducirla algo, sin salir de los márgenes de seguridad, aceleraría la proteólisis y suavizaría la textura. Es un complemento, no la palanca principal del aroma.
+- **El coagulante.** El pliego admite cuajo animal u otras enzimas coagulantes autorizadas, de modo que la elección del cuajo queda abierta. Un cuajo con mucha pepsina es menos específico y más proteolítico que uno rico en quimosina: corta las caseínas en más puntos, genera más péptidos hidrófobos (y con ellos más riesgo de amargor), pierde más nitrógeno en el suero y su actividad depende mucho del pH, por lo que la proteólisis varía de una fabricación a otra. Pasar a un cuajo rico en quimosina daría una proteólisis primaria más ordenada y regular, menos amargor y algo más de rendimiento; su efecto sobre el aroma sería indirecto, por un mejor equilibrio entre péptidos y aminoácidos. Otra variante es la pasta de cuajo de cordero o de cabrito, cuyas esterasas pregástricas liberan ácidos grasos de cadena corta: aportan notas picantes y son además el sustrato del que *P. roqueforti* forma metilcetonas, de modo que esta opción sí actuaría sobre el aroma lipolítico sin necesidad de más moho. Antes de considerarla habría que comprobar si el término «cuajo animal» del pliego incluye la pasta de cuajo y qué exige la normativa sanitaria para su uso con leche cruda.
+
+**Riesgos.** Una pasta más húmeda y menos salada favorece también a la flora no deseada (mohos de corteza como *Mucor*, bacterias productoras de gas) y puede dar amargor por exceso de proteólisis o defectos de textura. En un queso de leche cruda, la sal, la actividad de agua y el pH son además barreras sanitarias, que no deben debilitarse sin control.
+
+Estas palancas son conclusiones razonadas a partir de los mecanismos y de los datos disponibles, no resultados medidos en el Gamonéu: su efecto real habría que comprobarlo con ensayos, midiendo los compuestos volátiles, la proteólisis y el perfil sensorial.
+:::
+
+## Condiciones de maduración
+
+| Variable | Efecto |
+|:---|:---|
+| **Temperatura** | Controla la velocidad de todas las reacciones y el crecimiento microbiano |
+| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14]; para las pastas blandas tipo Camembert las fuentes no coinciden (@tbl-camaras) |
+| **Ventilación y atmósfera** | Aporta oxígeno a la flora de superficie y elimina CO₂ y amoníaco |
+| **Tiempo** | Desde días (pastas blandas) hasta meses o años (pastas prensadas cocidas) |
+| **Manipulación** | Volteos, cepillados, lavados de la corteza, pinchado |
+
+: Variables de control de la maduración. {#tbl-maduracion}
+
+Los programas de cámara combinan varias etapas. En un Emmental, por ejemplo, unas semanas a 8–12 °C, tres a seis semanas a 19–25 °C para la fermentación propiónica y la formación de ojos, y varios meses a 8–12 °C; en un Gouda, varias semanas a 10–12 °C, tres o cuatro a 12–18 °C y varios meses a 10–12 °C [@Legg2017; @TetraPak2025]. En el diagrama de flujo de la quesería (@fig-pfd) la cámara (C-601) lleva control de temperatura (TIC) y de humedad (MIC).
+
+La @tbl-camaras recoge condiciones orientativas de cámara para distintos tipos de queso.
+
+| Tipo de queso | Etapa | Temperatura (°C) | Humedad relativa (%) | Maduración (días) |
+|:---|:---|---:|---:|---:|
+| Blando sin flora de superficie (Butterkäse) | | 12–14 | 95 | 15–20 |
+| Blando de corteza lavada (Munster) | | 12–16 | ≥ 95 | 35 |
+| Blando de moho blanco (Camembert) | 1. Cámara (10 días) | 11–14 | 85–90 | |
+| | 2. Envasado | 4 | 85–90 | 35 |
+| Azul (Roquefort) | | 7–10 | 95 | 100 |
+| Semiduro sin flora de superficie (Gouda) | | 12–16 | 85–90 | 50–300 |
+| Semiduro con flora de superficie (Tilsit) | | 12–16 | 90–95 | 150 |
+| Duro con flora de superficie (Gruyère) | 1. 2 semanas | 10–14 | ≥ 95 | |
+| | 2. 5–10 semanas | 16 | 85–90 | |
+| | 3. Resto | 10–14 | 85 | 300 |
+| Duro con ojos grandes (Emmental) | 1. 2 semanas | 10–14 | 80–85 | |
+| | 2. 5–10 semanas | 20–24 | 80–85 | |
+| | 3. Resto | 10–14 | 85 | 90–200 |
+| Duro salado en seco (Cheddar) | 1. 2 semanas | 12–16 | 75–80 | |
+| | 2. Resto | 5–7 | 75–80 | 60–300 |
+| Muy duro (Parmesano) | 1. 1 año | 16–18 | 80–85 | |
+| | 2. 1 año | 10–12 | 85–90 | 700 |
+
+: Ejemplos aproximados de condiciones de cámara y tiempos de maduración. Elaborada a partir de Walstra et al. [@Walstra2006, tabla 24.3]. {#tbl-camaras}
+
+Para las cámaras de maduración del Camembert, la @tbl-camaras y Hill y Ferrer [@HillFerrer2021, cap. 14] dan un 85–90 % de humedad relativa, mientras que Sicard [@Sicard2010] indica que la industria trabaja entre el 90 y el 96 %. El intervalo de Sicard está más cerca de la práctica industrial actual; el de Walstra y Hill, de la práctica artesanal o de la industrial más antigua.
+
+La merma por evaporación es mayor al principio: en un Gouda de 10 kg es de un 0,2 % diario durante las dos primeras semanas [@Walstra2006]. En las pastas prensadas sin flora de superficie la corteza se protege con un recubrimiento de látex (un polímero de acetato de vinilo u otros), que frena la evaporación y el crecimiento de mohos y suele llevar natamicina como antifúngico; la natamicina apenas penetra unos milímetros en el queso [@Walstra2006].
+
+La composición del queso al desmoldeo condiciona la velocidad de la maduración tanto como las condiciones de la cámara. El Camembert, el Saint-Paulin y el Comté (@sec-agua-minerales) llegan al mismo nivel de proteólisis a pH muy distintos y en tiempos muy distintos: el Comté, aunque madura más caliente, evoluciona más despacio por su menor HFD, y está más tamponado por su mayor mineralización [@Mietton1994, figura 27].
+
+La pérdida de peso durante la maduración, la **merma**, tiene consecuencias económicas directas (capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia)).
+
+## El Camembert, de la cuba al afinado {#sec-afinado-camembert}
+
+El Camembert permite seguir con datos el funcionamiento del biorreactor en estado sólido. Sicard [@Sicard2010] estudió en un secadero piloto del INRA el afinado de camemberts de unos 300 g, de leche pasteurizada, sembrada con los fermentos y con cuatro microorganismos de afinado: la levadura *Kluyveromyces marxianus*, el hongo levaduriforme *Geotrichum candidum*, el moho *Penicillium camemberti* y la bacteria *Brevibacterium aurantiacum*.
+
+### La fabricación
+
+La leche se premadura a 34 °C hasta que el pH baja de 6,6 a 6,3 (45–55 min). Se añade el cuajo y se baja la temperatura a 28 °C; la toma dura 20 min y el endurecimiento del gel, otros 40 min. La cuajada se corta en cubos de 2 × 2 cm y se retira enseguida un 40 % del volumen inicial como suero. Tras el moldeo, el queso se voltea a los 30 min, a la 1 h 30 min y a las 5 h, y la sala se enfría de 28 °C a 20–22 °C a partir de las 3 h. Al desmoldeo, 22 h después del moldeo, el pH de la superficie es de 4,8–4,9 y el extracto seco en el centro, del 40–42 %. Los quesos se salan después por inmersión durante 25 min en una salmuera de 300 g/L de NaCl, a pH 5,5 y 14 °C, y alcanzan un contenido medio de sal del 1,7 % (@sec-salado). El afinado de referencia se hizo a 12 °C y 92 % de humedad relativa, salvo las primeras 24 h, dedicadas al oreo a una humedad más baja (84–85 %).
+
+### Sucesión microbiana y evolución del pH
+
+Los cuatro microorganismos no crecen a la vez: cada uno prepara el medio para el siguiente (@tbl-camembert-sucesion).
+
+| Microorganismo | Inicio del crecimiento | Nivel máximo (log ufc/g) | Función principal |
+|:---|:---|---:|:---|
+| *K. marxianus* | Día 1 | ≈ 7,5 | Consume la lactosa residual; olor a manzana verde fermentada |
+| *G. candidum* | Día 3 | 7,2–7,4 (día 10) | Consume lactato; desacidifica la superficie |
+| *P. camemberti* | Micelio visible el día 5–6 | — | Consume lactato; olor a champiñón; fieltro de 2–3 mm hacia el día 10–12 |
+| *B. aurantiacum* | Solo con pH > 5,5 | ≈ 8,5 (final) | Sensible a la acidez; crecimiento exponencial hasta el día 20 |
+
+: Sucesión de la flora de superficie en un afinado de referencia de Camembert (12 °C, 92 % HR). Elaborada a partir de los datos de Sicard [@Sicard2010]. {#tbl-camembert-sucesion}
+
+Al comenzar el afinado el pH es de 4,8 y aún desciende 0,1–0,2 unidades por postacidificación. Desde el día 7, el consumo de lactato por *G. candidum* y *P. camemberti* hace subir el pH de la superficie, que llega a unos 7,5 hacia el día 10. En el centro, el pH sigue bajo y solo aumenta al final, a medida que avanza la capa proteolizada bajo la corteza. Según Walstra et al. [@Walstra2006], la pasta se vuelve blanda y casi fluida cuando se cumplen a la vez cuatro condiciones: una HFD superior al 67 % (agua/ESM mayor que 2), un pH superior a 5,2, al menos un 60 % de la αs1-caseína degradada, sobre todo por el coagulante, y un contenido de fosfato cálcico no muy alto. En el afinado de referencia, los quesos perdían de media un 12 % de su masa y a los 40 días aún no estaban afinados en el centro.
+
+![Sucesión de las comunidades microbianas en la superficie del queso, procesos ecológicos (dispersión, diversificación, selección ambiental y deriva) y factores bióticos y abióticos que condicionan la implantación, el desarrollo y la actividad de los microorganismos. Abajo, los gradientes de pH, NaCl y a~w~ en la superficie a lo largo de la maduración. Reproducida de Mayo et al. [@Mayo2021], figura 3, con licencia CC BY 4.0.](imagenes/100/mayo2021_sucesion_corteza.jpg){#fig-mayo-sucesion width="100%"}
+
+La sucesión (@fig-mayo-sucesion) es un ejemplo de las interacciones entre poblaciones que la ingeniería de bioprocesos clasifica según el efecto de cada población sobre el crecimiento de la otra [@ShulerKargi2002, tabla 16.1]. En el queso, Mayo et al. [@Mayo2021] distinguen cuatro tipos principales:
+
+- **Competencia** por los nutrientes: las bacterias lácticas dominan en la leche porque aprovechan la lactosa y obtienen el nitrógeno de la caseína, algo que otros microorganismos no pueden hacer.
+- **Amensalismo**: una población perjudica a otra sin verse afectada. Las bacterias lácticas producen ácidos orgánicos que, en su forma no disociada, atraviesan la membrana de los microorganismos sensibles y acidifican su citoplasma; algunas producen además bacteriocinas, la base de los cultivos protectores.
+- **Comensalismo**: una población favorece a otra sin beneficio propio. Las cepas con proteinasa permiten crecer en la leche a las que no la tienen, y en los quesos de tipo suizo las bacterias propiónicas usan el lactato de las bacterias lácticas y forman los ojos.
+- **Mutualismo**: las dos poblaciones se benefician, como en la protocooperación de *S. thermophilus* y *Lb. delbrueckii* subsp. *bulgaricus* (capítulo [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores)).
+
+En la corteza, las levaduras consumen el lactato que producen las bacterias lácticas y, al desacidificar la superficie, permiten crecer a bacterias sensibles al ácido como *B. aurantiacum* [@Mayo2021]. En el Camembert, ese papel lo cumplen *G. candidum* y *P. camemberti*: la subida del pH permite crecer a *B. aurantiacum*, que no lo hace por debajo de pH 5,5 (@tbl-camembert-sucesion).
+
+**El transporte en la matriz.** Lo que ocurre en la superficie llega al centro por difusión, y se describe con la misma ley de Fick que la penetración de la sal (@sec-salado). Para los compuestos de baja masa molar, como el lactato o el amoníaco, el coeficiente de difusión efectivo en el queso es de unos 4 × 10⁻¹⁰ m²/s, de modo que una diferencia de concentración a lo largo de 1 cm tarda unos 3 días en reducirse a la mitad [@Walstra2006]. El tiempo que tarda la difusión en igualar las concentraciones es proporcional al cuadrado de la distancia que deben recorrer los solutos ($t \propto L^2/D^*$): en un queso el doble de grueso, el centro tarda unas cuatro veces más en seguir los cambios de la superficie. El lactato migra hacia la corteza, donde se consume, y el amoníaco, que en los quesos muy maduros se forma en la superficie a partir de las proteínas, hacia el interior [@McSweeney2004]; en un Camembert maduro, el pH del centro puede llegar a 6 [@Walstra2006]. Las moléculas grandes, como las enzimas, apenas se desplazan en la matriz [@Walstra2006]: las de *P. camemberti* se quedan en la superficie y no difunden en el queso en una medida apreciable. La proteólisis del interior se debe sobre todo al coagulante residual y a la plasmina, y lo que llega desde la superficie son las condiciones: la subida del pH favorece la acción de la plasmina, de modo que el metabolismo del lactato tiene un efecto indirecto importante sobre la proteólisis [@McSweeney2004]. Las moléculas pequeñas, entre ellas los compuestos del aroma, sí difunden por la cuajada, y los cambios de la matriz pueden modificar su migración y su liberación [@McSweeney2004].
+
+El calcio y el fosfato siguen un camino propio. Al subir el pH en la superficie precipitan fosfatos di- y tricálcicos, y la precipitación hace migrar hacia fuera el calcio y el fosfato disueltos en la fase acuosa del interior (al pH del queso, el fosfato está sobre todo como H₂PO₄⁻ y HPO₄²⁻): en un Camembert maduro, alrededor del 80 % del calcio y del 50 % del fosfato inorgánico se encuentran en los pocos milímetros exteriores [@Walstra2006]. El interior se desmineraliza y la proteína se vuelve más soluble [@Walstra2006]; la menor concentración de fosfato cálcico, junto con la subida del pH y la proteólisis, es lo que ablanda el interior del Camembert maduro [@McSweeney2004]. Esta desmineralización es lo contrario de la mineralización que se describe en el mapa tecnológico (@sec-agua-minerales). La textura resulta así de tres flujos acoplados (el lactato hacia fuera, el amoníaco hacia dentro y el fosfato cálcico hacia fuera) y de la proteólisis que esas condiciones permiten. La @fig-camembert resume estos cambios, y la @fig-camembert-foto muestra su resultado en un queso real.
+
+![Cambios en un queso tipo Camembert durante la maduración como consecuencia del crecimiento de la flora de superficie: sección completa del queso, perfil de pH y migración de los solutos. Elaboración propia a partir de McSweeney y Fox [@McSweeneyFox2004], Walstra et al. [@Walstra2006] y Sicard [@Sicard2010].](imagenes/100/maduracion_camembert.svg){#fig-camembert}
+
+![Camembert cortado. La pasta, blanda y untuosa bajo las cortezas, fluye en el trozo separado; en el centro del corte se aprecia todavía una banda más pálida y firme, donde aún no se han encontrado los dos frentes de ablandamiento (compárese con la @fig-camembert). Fotografía: NJGJ, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Camembert.JPG), licencia [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/deed.es).](imagenes/100/camembert_corte.jpg){#fig-camembert-foto width=75%}
+
+**El aroma.** El aroma característico del Camembert procede sobre todo de la grasa, transformada por el moho. Las metilcetonas se consideran los compuestos más importantes del aroma de los quesos blandos con moho; junto con los alcoholes secundarios que se forman a partir de ellas por reducción (heptan-2-ol y nonan-2-ol), suponen entre el 20 y el 30 % de los compuestos del aroma de los quesos tipo Camembert. El oct-1-en-3-ol, responsable de la nota a champiñón, se forma a partir de los ácidos linoleico y linolénico por la acción de una lipoxigenasa y una hidroperóxido liasa de los mohos. A ellos se suman el amoníaco y los compuestos azufrados derivados de la metionina, como el 2,4-ditiapentano, que da al Camembert una nota a ajo [@Walstra2006]. Son las mismas rutas lipolíticas que dan el aroma de los quesos azules (@sec-mohos), aquí con *P. camemberti* en la superficie en lugar de *P. roqueforti* en el interior.
+
+### Variables de control
+
+Sicard [@Sicard2010] recoge el efecto de cada variable de la cámara sobre este sistema:
+
+- **Temperatura.** Por encima de 14 °C la flora se implanta antes, pero el afinado es más difícil de controlar y aumentan los defectos de aroma, el amargor y la licuación bajo la corteza. Por debajo de 8 °C se frena el crecimiento de *K. marxianus*. En la industria se trabaja entre 11 y 14 °C.
+- **Humedad relativa y velocidad del aire.** Fijan la merma y la actividad de agua de la superficie (la a~w~ media del Camembert durante el afinado ronda 0,975). Una humedad demasiado alta reduce la merma pero perjudica la calidad sensorial, de modo que hay que buscar un equilibrio. El aire debe moverse lo bastante para evitar microambientes alrededor de los quesos, sin secar la superficie.
+- **Atmósfera.** Sin oxígeno no crecen *P. camemberti* ni *G. candidum*. Un 2–4 % de CO₂ activa ambos y acelera el afinado; con un 6 % aparece la licuación bajo la corteza.
+- **Manipulación.** El volteo hacia el día 5–6 airea la cara apoyada en la rejilla y permite que la flora se implante por igual en las dos caras. Un segundo oreo hacia los días 11–12 limita la humedad superficial antes del envasado.
+
+Los quesos permanecen entre 9 y 16 días en el secadero y después se envasan y se conservan en frío (4 °C en el estudio). El envase debe limitar la pérdida de agua, que ya envasado debe quedar en un 2,5–5 %, y dejar respirar a la flora aerobia de la superficie.
+
+Los defectos más habituales del Camembert son el «accidente del azul» (*Penicillium chrysogenum*), el «pelo de gato» (manchas oscuras de *Mucor* sobre el fieltro, por falta de higiene en el secadero), la «piel de sapo» (exceso de *G. candidum* frente a *P. camemberti*), una mala implantación de *P. camemberti*, que da una capa bajo la corteza muy fluida y amarga, y una postacidificación excesiva.
+
+### Cómo leen los expertos el estado del biorreactor
+
+Los maestros afinadores entrevistados por Sicard [@Sicard2010] distinguen cuatro fases, cada una con sus indicadores visuales y olfativos:
+
+1. **Oreo.** Se vigila la humedad de la superficie, el pH y el olor. Debe percibirse un olor a manzana verde fermentada, señal de que *K. marxianus* está consumiendo la lactosa.
+2. **Implantación.** *G. candidum* tiñe de amarillo la superficie, antes blanca; después aparece el micelio de *P. camemberti* y domina el olor a champiñón.
+3. **Cobertura.** El queso está cubierto de micelio en las dos caras y empieza a formarse la capa bajo la corteza. Aparece el olor típico de Camembert.
+4. **Afinado del centro.** La capa bajo la corteza ocupa casi todo el queso, el centro está proteolizado y el olor de referencia es el de amoníaco.
+
+Es un ejemplo de cómo se estima el estado del reactor sin instrumentos: cada fase corresponde a una etapa de la sucesión microbiana de la @tbl-camembert-sucesion.
+
+### Un ejemplo de conducción optimizada
+
+La última parte del trabajo de Sicard [@Sicard2010] busca una trayectoria de temperatura y humedad que alcance el peso objetivo con la menor pérdida de materia. La conducción optimizada, de 8 días, mantiene el oreo del primer día, sube la humedad relativa al 94 % y varía la temperatura (entre 12 y 14 °C en los primeros días y 9 °C en las últimas 24 h antes del envasado). Ensayada en el secadero piloto, alcanzó el mismo peso final que el afinado de referencia perdiendo 34 g de materia por queso en lugar de 54 g. El ejemplo muestra que la cámara de afinado puede tratarse como un reactor con variables manipulables y una función objetivo, el enfoque propio de la ingeniería de procesos.
+
+::: {.callout-tip}
+## Resumen
+
+La maduración es un reactor en estado sólido con gradientes internos, en el que actúan enzimas de distintos orígenes y microorganismos. La proteólisis cambia la textura y forma el sabor; el tipo de coagulante condiciona la proteólisis y el amargor; la lipólisis es decisiva en los azules y en los quesos elaborados con pasta de cuajo; la leche cruda aporta enzimas y flora que la pasteurización suprime; el metabolismo del lactato puede subir el pH o producir gas. Temperatura, humedad y ventilación son las variables de control. El afinado del Camembert muestra la sucesión de la flora de superficie (levaduras, *G. candidum*, *P. camemberti* y bacterias corineformes), los gradientes de lactato, amoníaco y pH entre la superficie y el centro, y la posibilidad de optimizar la conducción de la cámara.
+:::

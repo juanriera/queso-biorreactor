@@ -1,0 +1,47 @@
+# Factores que determinan la calidad del queso {#sec-calidad}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Identificar los factores que determinan la calidad del queso y la etapa del proceso en la que actúa cada uno.
+- Relacionar esos factores con las variables de control y de estado estudiadas en los capítulos anteriores.
+:::
+
+## La calidad como resultado del proceso
+
+La calidad del queso abarca su composición, su aspecto, su textura, sus propiedades funcionales, su sabor, su seguridad y su valor nutritivo. Es el resultado de un proceso largo y complejo, y depende de muchos factores. Los principales son seis: la leche (su composición, su calidad microbiológica y su preparación), los fermentos, el coagulante, la flora no iniciadora que procede de la leche o del ambiente, la composición del queso y la maduración, con su temperatura y su duración [@Fox2017, p. 533]. Algunos se controlan con facilidad y precisión, otros con dificultad y otros apenas, y muchos interactúan entre sí. Conocerlos debería permitir aplicar a la fabricación un enfoque de análisis de peligros y puntos de control críticos (APPCC) [@Fox2017, p. 534–535].
+
+La @fig-factores-calidad sitúa estos factores a lo largo del proceso. En los términos de [El queso como biorreactor](#sec-biorreactor), la leche, el coagulante y los fermentos son las entradas; las condiciones de fabricación y de maduración, las variables de control, y la composición del queso, las variables de estado que el proceso fija y que la maduración transforma.
+
+![Factores que afectan a la calidad de los quesos de coagulación enzimática a lo largo del proceso. La flecha discontinua corresponde a la leche cruda que se transforma sin tratamiento térmico. Adaptado de Fox et al. [@Fox2017, fig. 15.1].](imagenes/130/factores_calidad.svg){#fig-factores-calidad width=82%}
+
+## Los factores y dónde se controlan
+
+La @tbl-factores-calidad resume cada factor, lo que se controla de él y el capítulo en el que se trata.
+
+| Factor | Qué se controla | Efecto sobre la calidad | Dónde se trata |
+|:---|:---|:---|:---|
+| Leche: calidad microbiológica | Recuento total, temperatura y tiempo de almacenamiento, termización | Flora no deseada y defectos | [La leche](#sec-leche) |
+| Leche: enzimas y células somáticas | Recuento de células somáticas | Proteólisis y rendimiento | [La leche](#sec-leche); [Los biocatalizadores](#sec-biocatalizadores) |
+| Leche: composición | Relación MG/caseína, pH y calcio; estandarización | Coagulación, sinéresis, rendimiento y G/ES | [La leche](#sec-leche); [La coagulación](#sec-coagulacion) |
+| Coagulante | Tipo, dosis y retención en la cuajada | Proteólisis primaria, textura y amargor | [Los biocatalizadores](#sec-biocatalizadores); [La maduración](#sec-maduracion) |
+| Fermentos | Cepas, actividad, resistencia a los fagos y lisis | Acidificación, sabor y amargor | [Los biocatalizadores](#sec-biocatalizadores); [La acidificación](#sec-acidificacion) |
+| Flora no iniciadora | Higiene, enfriamiento de la cuajada, temperatura de maduración y cultivos adjuntos | Variabilidad del sabor | [Los biocatalizadores](#sec-biocatalizadores); [La maduración](#sec-maduracion) |
+| Composición del queso | HFD, NaCl/H₂O, pH, G/ES y calcio | Textura y sabor | [El mapa tecnológico del queso](#sec-mietton); [El desuerado](#sec-desuerado); [La acidificación](#sec-acidificacion); [El salado](#sec-salado) |
+| Maduración | Temperatura, humedad relativa y tiempo | Velocidad de maduración y defectos | [La maduración](#sec-maduracion) |
+
+: Factores que determinan la calidad del queso, variables que se controlan y capítulo en el que se tratan. Elaboración propia a partir de Fox et al. [@Fox2017, cap. 15]. {#tbl-factores-calidad}
+
+Fox et al. añaden algunas indicaciones prácticas. En la leche, recomiendan un recuento de células somáticas inferior a 300 000/mL, porque las células son una fuente importante de enzimas, sobre todo proteasas, y el recuento se correlaciona negativamente con el rendimiento. La variabilidad de la composición puede reducirse estandarizando la relación entre grasa y caseína, el pH, el calcio y el contenido de caseína [@Fox2017, p. 536]. La retención del coagulante depende de su tipo, de la temperatura de cocción y del pH al desuerado, de modo que estas variables deben fijarse si se quiere una calidad constante [@Fox2017, p. 536]. La flora no iniciadora apenas se controla: no puede eliminarse por completo, crece hasta unos 10⁷ ufc/g y probablemente contribuye a la variabilidad del queso. Se limita enfriando deprisa la cuajada después del moldeo o añadiendo cultivos adjuntos de lactobacilos que compitan con ella [@Fox2017, p. 538 y 541].
+
+Sobre la composición del queso, la conclusión de los estudios es que la HFD, la sal en la humedad y el pH son los parámetros principales, aunque su importancia relativa varía de un estudio a otro, y que los intervalos óptimos dependen de cada fábrica, que debe establecer los suyos. El contenido de calcio refleja el pH de la cuajada al desuerado y es un registro de la acidificación más fiable que el pH del queso maduro [@Fox2017, p. 538–541].
+
+## Conclusión
+
+La leche es una materia prima variable. Parte de esa variación puede compensarse ajustando el proceso, pero en las fábricas grandes, que trabajan con horarios estrictos, no es posible hacerlo cuba a cuba. Por eso son críticos el control de la composición de la leche y el de la actividad de los fermentos [@Fox2017, p. 541]. Los factores que el libro ha estudiado por separado (la leche, los biocatalizadores, el desuerado, la acidificación, el salado y la maduración) actúan sobre un mismo resultado, y su efecto final se mide en la composición y en la calidad del queso.
+
+::: {.callout-tip}
+## Resumen
+
+La calidad del queso depende de seis grupos de factores: la leche, los fermentos, el coagulante, la flora no iniciadora, la composición del queso y la maduración. Muchos interactúan entre sí. La composición del queso (HFD, sal en la humedad, pH y G/ES) es la variable de estado que mejor resume el efecto del proceso, y cada fábrica debe fijar sus propios intervalos óptimos. Los puntos críticos son el control de la composición de la leche y el de la actividad de los fermentos.
+:::

@@ -1,0 +1,136 @@
+# Equipos y líneas de proceso {#sec-equipos}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Conocer los equipos de cada etapa de la elaboración y su papel en el proceso.
+- Situar cada equipo en el diagrama de flujo de una quesería.
+- Relacionar cada línea de equipos con la trayectoria tecnológica del queso.
+:::
+
+## Planteamiento
+
+Cada familia tecnológica del mapa de Mietton exige una línea de equipos distinta, porque cada una reparte de forma diferente el desuerado entre la cuba, el molde y el oreo (véase [El mapa tecnológico del queso](#sec-mietton)). Pasar de la elaboración artesanal a la industrial es, sobre todo, **mecanizar y hacer continuas** esas operaciones sin cambiar la trayectoria del producto. En la quesería moderna casi todas las operaciones son continuas; la coagulación es la principal operación que se mantiene por lotes [@Fox2017].
+
+Este capítulo recorre los equipos en el orden del proceso. Los códigos entre paréntesis remiten al diagrama de flujo de la quesería del capítulo [El queso como biorreactor](#sec-biorreactor) (@fig-pfd).
+
+## Recepción y tratamiento de la leche
+
+| Equipo | Operación | En la @fig-pfd |
+|:---|:---|:---|
+| Bombas, filtros y caudalímetros de recepción | Descarga, filtración y medida del volumen recibido | P-101, F-101, FQ |
+| Enfriadores de placas | Enfriamiento a 4 °C | E-101, E-102 |
+| Silos y tanques de almacenamiento | Almacenamiento refrigerado, separado por origen | T-101 a T-103 |
+| Desnatadoras y estandarizadoras centrífugas | Desnatado y estandarización de la grasa | S-201 |
+| Módulos de membrana | Ultrafiltración y microfiltración | M-201 |
+| Bactofugadoras | Eliminación de esporas | No representadas |
+| Intercambiadores de placas | Pasteurización o termización, con recuperación de calor | E-401 |
+
+: Equipos de recepción y preparación de la leche. {#tbl-equipos-leche}
+
+La filtración o clarificación, la estandarización de la grasa y, en su caso, de la proteína, y el tratamiento térmico preparan una leche de composición constante, que es la condición para que la cuba se comporte igual en cada fabricación [@Legg2017]. Las operaciones y sus efectos sobre la leche se describen en [La preparación de la leche para quesería](#sec-preparacion-leche), donde la @fig-tratamiento muestra una línea industrial que las integra.
+
+## La cuba: coagulación y desuerado en cuba
+
+La cuba es el reactor discontinuo del proceso: en ella se cuaja la leche, se corta el gel, se agita y, en su caso, se cuece y se lava la cuajada. Es la zona gris oscura del mapa de Mietton. En las pastas prensadas, donde la mayor parte del desuerado ocurre aquí, es el equipo principal (V-401 en la @fig-pfd).
+
+### De la cuba abierta a la cuba cerrada
+
+Las cubas tradicionales eran abiertas, rectangulares o redondas, con corte y agitación manuales o mecánicos (@fig-cubas-abiertas). Hoy se usan sobre todo en pequeña escala, con volúmenes de 300 a 2000 L, o como cubas rectangulares de hasta 5000 L con varios agitadores [@Legg2017].
+
+![Cubas abiertas tradicionales en una quesería belga, finales de los años cincuenta. Fuente: Legg et al. [@Legg2017, fig. 26.2]; cortesía de Tetra Pak.](imagenes/120/fig26-02_cubas_abiertas.jpg){#fig-cubas-abiertas width=75%}
+
+Desde finales de los años sesenta se impusieron las cubas cerradas. Sus elementos comunes son una o dos herramientas que cortan o agitan según el sentido de giro, una camisa de calefacción con vapor o agua, sistemas para retirar el suero y añadir agua, dosificación automática del cuajo, limpieza en circuito cerrado (CIP) y control por ordenador de las velocidades y de los programas de cocción (@fig-cuba-horizontal). Para trabajar en continuo se necesitan al menos seis u ocho cubas que se llenan y vacían en secuencia [@Legg2017].
+
+![Cuba horizontal cerrada con herramientas combinadas de corte y agitación: (1) herramientas de corte y agitación; (2) motor con variador de frecuencia; (3) camisa de calefacción; (4) boquilla CIP; (5) boca de hombre. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.10 [@TetraPak2025].](imagenes/120/tp16-10_cuba_horizontal.png){#fig-cuba-horizontal}
+
+Las cubas se clasifican por la orientación del eje y por el número de ejes [@Legg2017]:
+
+- **Verticales de dos ejes**, de 2000 a 30 000 L (@fig-cuba-double-o). Admiten llenados parciales sin pérdida de rendimiento y mezclan en sentido horizontal y vertical.
+- **Horizontales de un eje**, de 15 000 a 30 000 L. Las sucesivas generaciones han ido afinando las cuchillas para reducir las pérdidas de grasa y de finos, y han sustituido el vapor por agua caliente en la camisa para controlar mejor el calentamiento y desnaturalizar menos proteína en la pared.
+- **Horizontales de dos ejes**, de 25 000 a 30 000 L (@fig-cuba-hcv). Los agitadores giran en sentidos contrarios y se entrelazan; trabajan a menor velocidad, con menos pérdidas y un tamaño de grano más uniforme.
+
+![Cuba vertical de dos ejes. Fuente: Legg et al. [@Legg2017, fig. 26.3]; cortesía de Tetra Pak.](imagenes/120/fig26-03_cuba_double-o.jpg){#fig-cuba-double-o width=60%}
+
+![Cuba horizontal de dos ejes. Fuente: Legg et al. [@Legg2017, fig. 26.5]; cortesía de Tetra Pak.](imagenes/120/fig26-05_cuba_hcv.jpg){#fig-cuba-hcv width=70%}
+
+El diseño de las cuchillas, la velocidad y la duración del corte determinan la distribución de tamaños del grano y, con ella, la humedad del queso y las pérdidas de grasa y finos en el suero. Como cada tipo de cuba se comporta de forma distinta, el programa de corte y agitación hay que caracterizarlo para cada instalación [@Legg2017]. Es la traducción en equipos de lo visto en [El desuerado](#sec-desuerado) y en [La coagulación](#sec-coagulacion) sobre el punto de corte.
+
+### Coagulación continua
+
+Para algunos quesos se han desarrollado sistemas que hacen continua la coagulación. El coagulador continuo (@fig-coagulador) forma «minicubas» sobre una banda, donde la leche coagula, se corta y se trata la cuajada; se usa en quesos tipo Gouda, Maasdam o Edam, con caudales habituales de 15 000 L/h, y da un grano muy uniforme. Las líneas de pequeños recipientes sobre carril (@fig-bassine), de 3000 a 12 000 L/h, son la solución para las pastas blandas [@Legg2017].
+
+![Coagulador continuo: entrada de leche, coagulación, corte, tratamiento de la cuajada y descarga. Fuente: Legg et al. [@Legg2017, fig. 26.6]; cortesía de ALPMA.](imagenes/120/fig26-06_coagulador_continuo.jpg){#fig-coagulador}
+
+![Línea de coagulación en pequeños recipientes (bassines): llenado, coagulación, corte, tratamiento de la cuajada, descarga y limpieza. Fuente: Legg et al. [@Legg2017, fig. 26.7]; cortesía de ALPMA.](imagenes/120/fig26-07_linea_bassine.jpg){#fig-bassine}
+
+**En el Camembert no se usan cubas grandes**: la cuajada que sale primero tendría una composición muy distinta de la que sale media hora después. Por eso se trabaja con lotes pequeños o con procesos continuos [@Legg2017]. Es coherente con la trayectoria 2 del mapa de Mietton, en la que casi no hay desuerado en cuba y todo depende de la homogeneidad de la cuajada al moldeo.
+
+## Moldeo y desuerado en molde
+
+Es la zona gris clara del mapa. Las soluciones dependen de cuánto suero ha perdido ya la cuajada al salir de la cuba. En la forma más sencilla, el moldeo se hace a mano: los granos se reparten con parte del suero en moldes perforados, donde siguen desuerando (@fig-moldeo-cuba).
+
+<!-- Origen de moldeo_manual_usda.jpg: Wikimedia Commons, File:20130911-OC-RBN-3912_(9733480477).jpg
+     https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3912_(9733480477).jpg
+     Bob Nichols, USDA Office of Communications. Dominio público. Resolución original. -->
+
+![Moldeo manual: los granos de cuajada se reparten con parte del suero en moldes cilíndricos perforados. Foto: Bob Nichols, Departamento de Agricultura de EE. UU. (USDA), 2013. Dominio público, vía Wikimedia Commons.](imagenes/120/moldeo_manual_usda.jpg){#fig-moldeo-cuba width=55%}
+
+### Pastas prensadas: preprensado y prensado
+
+En los quesos con ojos (Gouda, Edam, Emmental) la cuajada se **preprensa bajo el suero**, para que no quede aire entre los granos: las pequeñas cavidades llenas de suero son las que después acumulan el CO₂ y forman los ojos [@Legg2017]. Se usan cubas de preprensado (@fig-preprensado) o columnas de desuerado continuo, en las que la mezcla de cuajada y suero desciende por una columna perforada, el suero sale por las paredes y la cuajada forma un bloque que se corta en la base (@fig-casomatic). Otros sistemas llenan y preprensan los moldes uno a uno (@fig-formatic). En la @fig-pfd estas operaciones están agrupadas en D-401.
+
+![Cuba de preprensado: (1) cuba; (2) distribuidores de cuajada; (2a) boquilla CIP; (3) dispositivo de descarga; (4) transportador. Fuente: Legg et al. [@Legg2017, fig. 26.20]; cortesía de Tetra Pak.](imagenes/120/fig26-20_cuba_preprensado.jpg){#fig-preprensado}
+
+![Principio de funcionamiento de una columna de desuerado y premoldeo: (1) entrada de cuajada y suero; (2) columna con mirilla; (3) salidas perforadas de suero; (4) separador; (5) tanque de equilibrio de suero; (6) sistema de corte y descarga; (7) molde; (8) transportador; (9) canal colector de suero. Fuente: Legg et al. [@Legg2017, fig. 26.21]; cortesía de Tetra Pak.](imagenes/120/fig26-21_casomatic.jpg){#fig-casomatic width=70%}
+
+![Ciclo de una llenadora con preprensado molde a molde. Fuente: Legg et al. [@Legg2017, fig. 26.22]; cortesía de ALPMA.](imagenes/120/fig26-22_formatic.jpg){#fig-formatic}
+
+Los moldes de las pastas prensadas son hoy de plástico, con perforaciones o con una tela incorporada (@fig-moldes). El **prensado** (PR-401) continúa la acidificación y la expulsión del suero, da forma al queso y prepara la superficie para la corteza. Se hace en prensas verticales, de carro, de túnel o transportadoras (@fig-prensado), siempre con una presión creciente [@Legg2017].
+
+![Moldes de plástico para pastas prensadas. Fuente: Legg et al. [@Legg2017, fig. 26.14]; cortesía de Laude bv.](imagenes/120/fig26-14_moldes.jpg){#fig-moldes width=60%}
+
+![Sistema de prensado en transportador, con una columna de desuerado en primer plano. Fuente: Legg et al. [@Legg2017, fig. 26.24]; cortesía de Fonterra.](imagenes/120/fig26-24_prensado_transportador.jpg){#fig-prensado width=70%}
+
+### Pastas blandas: llenadoras y volteadores
+
+En las pastas blandas la cuajada llega al molde casi sin desuerar. Las llenadoras reparten la cuajada en multimoldes (@fig-llenadora) y el desuerado sigue por gravedad, sin presión externa, con volteos que homogeneizan la pieza. La fragilidad de estas cuajadas, más ácidas y desmineralizadas, es uno de los obstáculos para mecanizar su fabricación (véase [El desuerado](#sec-desuerado)).
+
+![Llenadora manual de moldes para pastas blandas. Fuente: Legg et al. [@Legg2017, fig. 26.26]; cortesía de ALPMA.](imagenes/120/fig26-26_llenadora_afe.jpg){#fig-llenadora width=60%}
+
+## Salado, maduración y envasado
+
+| Equipo | Características | En la @fig-pfd |
+|:---|:---|:---|
+| **Saladeros de salmuera** | Profundos, con jaulas o estanterías sumergidas (@fig-salado), o superficiales, con quesos flotantes en canales; recirculación, filtración y control de concentración y temperatura | B-501, F-501 |
+| **Cámaras de maduración** | Control de temperatura, humedad relativa y ventilación; estanterías o sistemas de transporte; volteo y cepillado automáticos | C-601 |
+| **Recubrimiento y envasado** | Ceras, recubrimientos plásticos, envasado al vacío o en atmósfera modificada; pesado y clasificación | EN-701 |
+
+: Equipos de salado, maduración y envasado. {#tbl-equipos-final}
+
+![Saladero de salmuera profundo. Fuente: Legg et al. [@Legg2017, fig. 26.25]; cortesía de Fonterra.](imagenes/120/fig26-25_salado_profundo.jpg){#fig-salado width=70%}
+
+## Del mapa a la línea
+
+La tabla resume la relación entre la trayectoria tecnológica y la línea de equipos:
+
+| Familia | Peso de la cuba | Peso del molde | Equipo característico |
+|:---|:---|:---|:---|
+| Frescos (1) | Acidificación en reposo | Desuerado del gel láctico | Separadoras centrífugas o ultrafiltración en industria; bolsas o moldes en artesanía |
+| Pastas blandas (2, 3) | Bajo | Alto | Coagulación en lotes pequeños o continua, llenadoras multimolde, volteadores |
+| Pastas blandas estabilizadas (4) | Medio | Medio | Llenadoras con desuerado previo en cuba |
+| Pastas prensadas (5, 6, 7) | Alto | Moderado, con presión | Cubas cerradas con cocción, preprensado o columnas, prensas |
+
+: Relación entre la familia tecnológica y la línea de equipos. {#tbl-mapa-linea}
+
+Dos líneas completas ilustran los extremos. En la línea de una pasta prensada tipo Gouda (@fig-linea-gouda) la cuajada pasa de la cuba a columnas de desuerado continuo, se moldea, se prensa en transportador, se sala en salmuera y madura en cámara; es la línea representada en la @fig-pfd. En la línea de quark (@fig-linea-quark), un queso fresco de la trayectoria 1, la leche se acidifica en el tanque y el desuerado se hace con una separadora centrífuga, sin cuba ni moldes.
+
+![Línea mecanizada de un queso tipo Gouda: (1) cuba; (2) depósito tampón; (3) recogida de suero; (4) columnas de desuerado continuo; (5) llenado de moldes y colocación de tapas; (6) prensa transportadora; (7) sección opcional de espera y acidificación; (8) desmoldeo y pesado; (9) salado en salmuera; (10) cámara de maduración. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.34 [@TetraPak2025].](imagenes/120/tp16-34_linea_gouda.jpg){#fig-linea-gouda}
+
+![Línea mecanizada de quark: (1) tanque de fermentación; (2) filtros; (3) intercambiador de placas para termización; (4) separadora de quark; (5) enfriador; (6) tanque intermedio; (7) tanque de nata; (8) mezclador dinámico; (9) llenadora. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.43 [@TetraPak2025].](imagenes/120/tp16-43_linea_quark.jpg){#fig-linea-quark}
+
+::: {.callout-tip}
+## Resumen
+
+La preparación de la leche usa equipos de proceso continuo (centrífugas, membranas, intercambiadores de placas) para obtener una leche de composición constante. La cuba, abierta o cerrada, de uno o dos ejes, es el reactor discontinuo donde se cuaja y se desuera; su diseño y su programa de corte condicionan el grano, la humedad y las pérdidas. El moldeo y el prensado se adaptan al grado de desuerado de la cuajada: preprensado bajo suero y prensas en las pastas prensadas, llenadoras y volteadores en las blandas. Cada familia tecnológica reparte el desuerado entre la cuba, el molde y el oreo, y su línea de equipos refleja ese reparto.
+:::

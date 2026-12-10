@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1050" width="1160" height="1050" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<style>
+.t{font-size:22px;fill:#222} .h{font-size:24px;font-weight:bold;fill:#1f3f8f} .s{font-size:20px;fill:#333} .lb{font-size:20px;fill:#222}
+.rc{font-size:21px;font-style:italic;fill:#c0392b} .bsT{font-size:21px;font-style:italic;fill:#2e8b57}
+.lA{font-size:21px;font-weight:bold;fill:#556b2f} .lB{font-size:21px;font-weight:bold;fill:#e67e22}
+.ax{stroke:#444;stroke-width:2} .cr{stroke:#c0392b;stroke-width:3;stroke-dasharray:4 4} .bs{stroke:#2e8b57;stroke-width:2;stroke-dasharray:8 4}
+.pA{stroke:#556b2f;stroke-width:3.5;fill:none} .pB{stroke:#e67e22;stroke-width:3.5;fill:none} .bA{fill:#556b2f} .bB{fill:#e67e22}
+</style>
+<rect width="1160" height="1050" fill="#fff"/>
+<text x="110" y="35" class="h" text-anchor="start">Rotación correcta</text>
+<line x1="110" y1="260" x2="780" y2="260" class="ax" marker-end="url(#a)"/>
+<line x1="110" y1="260" x2="110" y2="50" class="ax" marker-end="url(#a)"/>
+<line x1="110" y1="90" x2="760" y2="90" class="cr"/>
+<text x="770" y="96" class="rc" text-anchor="start">Umbral crítico: accidente fágico</text>
+<line x1="110" y1="230" x2="760" y2="230" class="bs"/>
+<text x="770" y="236" class="bsT" text-anchor="start">Presión fágica de fondo</text>
+<text x="788" y="266" class="s" text-anchor="start">Tiempo</text>
+<polyline class="pA" points="110,230 272,125 435,230"/>
+<polyline class="pA" points="435,230 598,125 760,230"/>
+<polyline class="pB" points="272,230 435,125 598,230"/>
+<rect x="110" y="272" width="162" height="16" class="bA"/>
+<text x="191" y="310" class="lb" text-anchor="middle">Cepa A</text>
+<rect x="272" y="272" width="162" height="16" class="bB"/>
+<text x="354" y="310" class="lb" text-anchor="middle">Cepa B</text>
+<rect x="435" y="272" width="162" height="16" class="bA"/>
+<text x="516" y="310" class="lb" text-anchor="middle">Cepa A</text>
+<rect x="598" y="272" width="162" height="16" class="bB"/>
+<text x="679" y="310" class="lb" text-anchor="middle">Cepa B</text>
+<text x="96" y="140.0" class="s" text-anchor="middle" transform="rotate(-90 96 140.0)">Fagos en la planta</text>
+<text x="110" y="360" class="h" text-anchor="start">Rotación demasiado larga</text>
+<line x1="110" y1="585" x2="780" y2="585" class="ax" marker-end="url(#a)"/>
+<line x1="110" y1="585" x2="110" y2="375" class="ax" marker-end="url(#a)"/>
+<line x1="110" y1="415" x2="760" y2="415" class="cr"/>
+<text x="770" y="421" class="rc" text-anchor="start">Umbral crítico: accidente fágico</text>
+<line x1="110" y1="555" x2="760" y2="555" class="bs"/>
+<text x="770" y="561" class="bsT" text-anchor="start">Presión fágica de fondo</text>
+<text x="788" y="591" class="s" text-anchor="start">Tiempo</text>
+<polyline class="pA" points="110,555 435,380"/>
+<rect x="110" y="597" width="325" height="16" class="bA"/>
+<text x="272" y="635" class="lb" text-anchor="middle">Cepa A</text>
+<rect x="435" y="597" width="325" height="16" class="bB"/>
+<text x="598" y="635" class="lb" text-anchor="middle">Cepa B</text>
+<text x="96" y="465.0" class="s" text-anchor="middle" transform="rotate(-90 96 465.0)">Fagos en la planta</text>
+<text x="110" y="685" class="h" text-anchor="start">Rotación irregular</text>
+<line x1="110" y1="910" x2="780" y2="910" class="ax" marker-end="url(#a)"/>
+<line x1="110" y1="910" x2="110" y2="700" class="ax" marker-end="url(#a)"/>
+<line x1="110" y1="740" x2="760" y2="740" class="cr"/>
+<text x="770" y="746" class="rc" text-anchor="start">Umbral crítico: accidente fágico</text>
+<line x1="110" y1="880" x2="760" y2="880" class="bs"/>
+<text x="770" y="886" class="bsT" text-anchor="start">Presión fágica de fondo</text>
+<text x="788" y="916" class="s" text-anchor="start">Tiempo</text>
+<polyline class="pA" points="110,880 305,775 383,810 728,705"/>
+<polyline class="pB" points="305,880 383,838 468,880"/>
+<rect x="110" y="922" width="195" height="16" class="bA"/>
+<text x="208" y="960" class="lb" text-anchor="middle">Cepa A</text>
+<rect x="305" y="922" width="78" height="16" class="bB"/>
+<text x="344" y="960" class="lb" text-anchor="middle">B</text>
+<rect x="383" y="922" width="344" height="16" class="bA"/>
+<text x="555" y="960" class="lb" text-anchor="middle">Cepa A</text>
+<text x="96" y="790.0" class="s" text-anchor="middle" transform="rotate(-90 96 790.0)">Fagos en la planta</text>
+<text x="110" y="1038" class="lA" text-anchor="start">— Fago de la cepa A</text>
+<text x="400" y="1038" class="lB" text-anchor="start">— Fago de la cepa B</text>
+</svg>

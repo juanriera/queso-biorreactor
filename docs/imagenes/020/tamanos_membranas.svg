@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 516" width="1380" height="516" font-family="Arial, Helvetica, sans-serif">
+<style>
+.t{font-size:16px;fill:#222} .h{font-size:16px;font-weight:bold;fill:#222} .r{font-size:16px;fill:#222}
+.b{font-size:15px;font-weight:bold;fill:#222} .m{font-size:14px;font-weight:bold;fill:#fff} .s{font-size:14px;font-style:italic;fill:#333}
+.ax{stroke:#444;stroke-width:1.5} .mo{fill:#fff;stroke:#b04040;stroke-width:2} .c1{fill:#f6d55c} .c2{fill:#dcebf7;stroke:#2B4BA0;stroke-width:1.5} .c3{fill:#e3f1df;stroke:#3A8A35;stroke-width:1.5}
+.disp{fill:#f2f2f2;stroke:#555;stroke-width:1.2} .mem{fill:#2B4BA0;stroke:#fff;stroke-width:2}
+</style>
+<rect width="1380" height="516" fill="#fff"/>
+<line x1="250" y1="60" x2="1350" y2="60" class="ax"/>
+<line x1="250.0" y1="52" x2="250.0" y2="68" class="ax"/>
+<text x="250.0" y="44" class="t" text-anchor="middle">100</text>
+<line x1="407.1428571428571" y1="52" x2="407.1428571428571" y2="68" class="ax"/>
+<text x="407.1" y="44" class="t" text-anchor="middle">10</text>
+<line x1="564.2857142857142" y1="52" x2="564.2857142857142" y2="68" class="ax"/>
+<text x="564.3" y="44" class="t" text-anchor="middle">1</text>
+<line x1="721.4285714285714" y1="52" x2="721.4285714285714" y2="68" class="ax"/>
+<text x="721.4" y="44" class="t" text-anchor="middle">10<tspan dy="-7" font-size="13">-1</tspan></text>
+<line x1="878.5714285714286" y1="52" x2="878.5714285714286" y2="68" class="ax"/>
+<text x="878.6" y="44" class="t" text-anchor="middle">10<tspan dy="-7" font-size="13">-2</tspan></text>
+<line x1="1035.7142857142858" y1="52" x2="1035.7142857142858" y2="68" class="ax"/>
+<text x="1035.7" y="44" class="t" text-anchor="middle">10<tspan dy="-7" font-size="13">-3</tspan></text>
+<line x1="1192.857142857143" y1="52" x2="1192.857142857143" y2="68" class="ax"/>
+<text x="1192.9" y="44" class="t" text-anchor="middle">10<tspan dy="-7" font-size="13">-4</tspan></text>
+<line x1="1350.0" y1="52" x2="1350.0" y2="68" class="ax"/>
+<text x="1350.0" y="44" class="t" text-anchor="middle">10<tspan dy="-7" font-size="13">-5</tspan></text>
+<text x="20.0" y="65" class="h" text-anchor="start">Tamaño (µm)</text>
+<rect x="297.3" y="95" width="376.8" height="26" rx="4" class="mo"/>
+<text x="20.0" y="114" class="r" text-anchor="start">Microorganismos</text>
+<rect x="693.8" y="133" width="137.5" height="26" rx="4" class="mo"/>
+<text x="20.0" y="152" class="r" text-anchor="start">Virus</text>
+<rect x="359.8" y="171" width="361.6" height="26" rx="4" class="c1"/>
+<text x="20.0" y="190" class="r" text-anchor="start">Glóbulos grasos</text>
+<rect x="611.6" y="209" width="157.1" height="26" rx="4" class="c2"/>
+<text x="20.0" y="228" class="r" text-anchor="start">Micelas de caseína</text>
+<rect x="803.6" y="247" width="157.1" height="26" rx="4" class="c2"/>
+<text x="20.0" y="266" class="r" text-anchor="start">Proteínas séricas</text>
+<rect x="1035.7" y="285" width="109.8" height="26" rx="4" class="c3"/>
+<text x="20.0" y="304" class="r" text-anchor="start">Lactosa, sales, NNP</text>
+<rect x="1098.2" y="323" width="94.6" height="26" rx="4" class="c3"/>
+<text x="20.0" y="342" class="r" text-anchor="start">Agua</text>
+<rect x="332.2" y="369" width="267.0" height="30" class="disp"/>
+<text x="465.7" y="390" class="b" text-anchor="middle">Emulsión</text>
+<rect x="599.1" y="369" width="436.6" height="30" class="disp"/>
+<text x="817.4" y="390" class="b" text-anchor="middle">Suspensión coloidal</text>
+<rect x="1035.7" y="369" width="157.1" height="30" class="disp"/>
+<text x="1114.3" y="390" class="b" text-anchor="middle">Solución verdadera</text>
+<text x="20.0" y="390" class="r" text-anchor="start">Tipo de dispersión</text>
+<text x="20.0" y="450" class="r" text-anchor="start">Membrana (poro)</text>
+<rect x="407.1" y="429" width="314.3" height="30" class="mem"/>
+<text x="564.3" y="450" class="m" text-anchor="middle">MF · 0,1–10 µm</text>
+<rect x="721.4" y="429" width="157.1" height="30" class="mem"/>
+<text x="800.0" y="450" class="m" text-anchor="middle">UF · 0,01–0,1 µm</text>
+<rect x="878.6" y="429" width="157.1" height="30" class="mem"/>
+<text x="957.1" y="450" class="m" text-anchor="middle">NF · 0,001–0,01 µm</text>
+<rect x="1035.7" y="429" width="157.1" height="30" class="mem"/>
+<text x="1114.3" y="450" class="m" text-anchor="middle">OI · &lt; 0,001 µm</text>
+<text x="20.0" y="491" class="r" text-anchor="start">Retiene además</text>
+<text x="564.3" y="491" class="s" text-anchor="middle">bacterias, grasa, micelas</text>
+<text x="800.0" y="491" class="s" text-anchor="middle">proteínas séricas</text>
+<text x="957.1" y="491" class="s" text-anchor="middle">lactosa</text>
+<text x="1114.3" y="491" class="s" text-anchor="middle">sales</text>
+</svg>

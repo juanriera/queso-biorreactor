@@ -1,0 +1,2015 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>14&nbsp; Economía del proceso: precio, balance y rendimiento – El queso como biorreactor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./900-glosario.html" rel="next">
+<link href="./130-calidad.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./140-economia.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">El queso como biorreactor</a> 
+        <div class="sidebar-tools-main">
+    <a href="./queso-biorreactor.pdf" title="Descargar en PDF" class="quarto-navigation-tool px-1" aria-label="Descargar en PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./010-biorreactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">El queso como biorreactor</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./020-leche.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">La leche: el sustrato</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./030-biocatalizadores.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Los biocatalizadores: coagulantes y fermentos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./040-preparacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">La preparación de la leche para quesería</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./050-coagulacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">La coagulación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./060-mietton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">El mapa tecnológico del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./070-desuerado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">El desuerado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./080-acidificacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">La acidificación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./090-salado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">El salado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./100-maduracion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">La maduración</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./110-suero.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./120-equipos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./130-calidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Factores que determinan la calidad del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./140-economia.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-glosario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./910-cuestiones.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#sec-litros-kilo" id="toc-sec-litros-kilo" class="nav-link active" data-scroll-target="#sec-litros-kilo"><span class="header-section-number">14.1</span> Por qué los litros por kilo no bastan</a></li>
+  <li><a href="#sec-precio-leche" id="toc-sec-precio-leche" class="nav-link" data-scroll-target="#sec-precio-leche"><span class="header-section-number">14.2</span> La construcción del precio de la leche</a>
+  <ul class="collapse">
+  <li><a href="#el-pago-por-calidad" id="toc-el-pago-por-calidad" class="nav-link" data-scroll-target="#el-pago-por-calidad">El pago por calidad</a></li>
+  <li><a href="#por-qué-la-industria-quesera-bonifica-la-proteína" id="toc-por-qué-la-industria-quesera-bonifica-la-proteína" class="nav-link" data-scroll-target="#por-qué-la-industria-quesera-bonifica-la-proteína">Por qué la industria quesera bonifica la proteína</a></li>
+  <li><a href="#del-precio-por-litro-al-coste-de-la-grasa-y-de-la-proteína" id="toc-del-precio-por-litro-al-coste-de-la-grasa-y-de-la-proteína" class="nav-link" data-scroll-target="#del-precio-por-litro-al-coste-de-la-grasa-y-de-la-proteína">Del precio por litro al coste de la grasa y de la proteína</a></li>
+  </ul></li>
+  <li><a href="#sec-balance" id="toc-sec-balance" class="nav-link" data-scroll-target="#sec-balance"><span class="header-section-number">14.3</span> El balance de materia</a>
+  <ul class="collapse">
+  <li><a href="#estructura-del-balance" id="toc-estructura-del-balance" class="nav-link" data-scroll-target="#estructura-del-balance">Estructura del balance</a></li>
+  <li><a href="#el-balance-anual-magnitud-de-las-pérdidas" id="toc-el-balance-anual-magnitud-de-las-pérdidas" class="nav-link" data-scroll-target="#el-balance-anual-magnitud-de-las-pérdidas">El balance anual: magnitud de las pérdidas</a></li>
+  <li><a href="#el-balance-por-tramos-dónde-se-pierde" id="toc-el-balance-por-tramos-dónde-se-pierde" class="nav-link" data-scroll-target="#el-balance-por-tramos-dónde-se-pierde">El balance por tramos: dónde se pierde</a></li>
+  <li><a href="#causas-habituales-de-pérdidas" id="toc-causas-habituales-de-pérdidas" class="nav-link" data-scroll-target="#causas-habituales-de-pérdidas">Causas habituales de pérdidas</a></li>
+  </ul></li>
+  <li><a href="#sec-rendimiento" id="toc-sec-rendimiento" class="nav-link" data-scroll-target="#sec-rendimiento"><span class="header-section-number">14.4</span> El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>
+  <ul class="collapse">
+  <li><a href="#definiciones" id="toc-definiciones" class="nav-link" data-scroll-target="#definiciones">Definiciones</a></li>
+  <li><a href="#construcción-del-estándar-técnico-de-fabricación" id="toc-construcción-del-estándar-técnico-de-fabricación" class="nav-link" data-scroll-target="#construcción-del-estándar-técnico-de-fabricación">Construcción del estándar técnico de fabricación</a></li>
+  <li><a href="#la-recuperación-de-la-grasa" id="toc-la-recuperación-de-la-grasa" class="nav-link" data-scroll-target="#la-recuperación-de-la-grasa">La recuperación de la grasa</a></li>
+  <li><a href="#composición-del-queso-coeficiente-esmmp-y-coste-de-la-materia" id="toc-composición-del-queso-coeficiente-esmmp-y-coste-de-la-materia" class="nav-link" data-scroll-target="#composición-del-queso-coeficiente-esmmp-y-coste-de-la-materia">Composición del queso, coeficiente ESM/MP y coste de la materia</a></li>
+  <li><a href="#la-estandarización-de-la-leche" id="toc-la-estandarización-de-la-leche" class="nav-link" data-scroll-target="#la-estandarización-de-la-leche">La estandarización de la leche</a></li>
+  <li><a href="#factores-tecnológicos-que-reducen-el-rendimiento" id="toc-factores-tecnológicos-que-reducen-el-rendimiento" class="nav-link" data-scroll-target="#factores-tecnológicos-que-reducen-el-rendimiento">Factores tecnológicos que reducen el rendimiento</a></li>
+  </ul></li>
+  <li><a href="#sec-desviaciones" id="toc-sec-desviaciones" class="nav-link" data-scroll-target="#sec-desviaciones"><span class="header-section-number">14.5</span> Análisis de las desviaciones de una fabricación</a>
+  <ul class="collapse">
+  <li><a href="#comparación-con-el-estándar" id="toc-comparación-con-el-estándar" class="nav-link" data-scroll-target="#comparación-con-el-estándar">Comparación con el estándar</a></li>
+  <li><a href="#desviaciones-por-consumo-y-por-precio" id="toc-desviaciones-por-consumo-y-por-precio" class="nav-link" data-scroll-target="#desviaciones-por-consumo-y-por-precio">Desviaciones por consumo y por precio</a></li>
+  <li><a href="#descomposición-en-efecto-composición-efecto-rendimiento-e-interacción" id="toc-descomposición-en-efecto-composición-efecto-rendimiento-e-interacción" class="nav-link" data-scroll-target="#descomposición-en-efecto-composición-efecto-rendimiento-e-interacción">Descomposición en efecto composición, efecto rendimiento e interacción</a></li>
+  <li><a href="#interpretación" id="toc-interpretación" class="nav-link" data-scroll-target="#interpretación">Interpretación</a></li>
+  </ul></li>
+  <li><a href="#sec-rendimientos-biblio" id="toc-sec-rendimientos-biblio" class="nav-link" data-scroll-target="#sec-rendimientos-biblio"><span class="header-section-number">14.6</span> Rendimientos y coeficientes de recuperación en la bibliografía</a></li>
+  <li><a href="#sec-balance-perdidas" id="toc-sec-balance-perdidas" class="nav-link" data-scroll-target="#sec-balance-perdidas"><span class="header-section-number">14.7</span> El balance por etapas con pérdidas</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-economia" class="quarto-section-identifier"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de última modificación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">10 de diciembre de 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Objetivos del capítulo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Entender por qué los litros de leche por kilo de queso no miden bien el rendimiento.</li>
+<li>Construir el precio de la leche y descomponerlo en el coste de la materia grasa y de la proteína.</li>
+<li>Plantear el balance de materia de una quesería y localizar sus pérdidas.</li>
+<li>Medir el rendimiento con la recuperación de grasa y el coeficiente ESM/MP, y construir un estándar técnico de fabricación.</li>
+<li>Descomponer las desviaciones de una fabricación en efecto composición, efecto rendimiento, interacción y efecto precio.</li>
+</ul>
+</div>
+</div>
+<p>Este capítulo sigue el planteamiento de <em>La gestión industrial de la quesería</em><span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, caps. 2 a 5</sup></span>, desarrollado para la formación de técnicos queseros. Los datos del ejemplo proceden de una quesería simulada que elabora un único tipo de queso con leche de vaca durante un año.</p>
+<p><strong>Nota sobre la nomenclatura.</strong> En este capítulo se usa el <strong>extracto seco magro (ESM)</strong>, que es la misma magnitud que el extracto seco desgrasado (ESD) del capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>: ESM = EST − MG. La humedad del queso desgrasado (magro) se designa, como en el resto del texto, con la sigla francesa HFD (<em>humidité du fromage dégraissé</em>), y la grasa sobre extracto seco, G/ES. MP designa la materia proteica (proteína total); KMG y KMP, los kilogramos de materia grasa y de materia proteica.</p>
+<section id="sec-litros-kilo" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="sec-litros-kilo"><span class="header-section-number">14.1</span> Por qué los litros por kilo no bastan</h2>
+<p>Una quesería ha fabricado durante un año unos 1,3 millones de litros de leche y ha vendido unas 130 toneladas de queso. Su responsable estima el rendimiento dividiendo los litros comprados entre los kilos vendidos: <strong>10 L/kg</strong>.</p>
+<p>El dato es correcto a efectos contables, pero no dice si se ha fabricado bien o mal, ni dónde actuar. Al revisar los registros de fabricación aparecen tres hechos<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>:</p>
+<ol type="1">
+<li><strong>Pérdidas antes de la cuba.</strong> Entraron 1 301 407 L y se enviaron a las cubas 1 308 012 L: el volumen aumentó un 0,5 %, probablemente por arrastres de agua. Pero la leche recibida contenía 54 989 kg de grasa y 46 482 kg de proteína, y la enviada a las cubas, 52 772 kg y 44 617 kg. Se ha perdido en torno a un 4 % de la materia, aunque los litros se mantengan.</li>
+<li><strong>Merma de maduración.</strong> A las cámaras entraron 163 795 kg de queso y se vendieron 130 009 kg tras 15 días: una pérdida de peso, por evaporación de agua, del 21 %.</li>
+<li><strong>El rendimiento de fabricación propiamente dicho</strong>, referido a la leche en cuba y al queso a la salida del salado, es de 1 308 012 / 163 795 = <strong>7,99 L/kg</strong>.</li>
+</ol>
+<p>Separar estos tres componentes define tres áreas de mejora distintas, cada una con sus causas y sus responsables: las pérdidas en los trasvases de leche, el rendimiento en la cuba y la merma de maduración.</p>
+<p>Aun así, los litros por kilo siguen siendo una medida insuficiente:</p>
+<ul>
+<li><strong>Si el queso sale más húmedo de lo previsto</strong>, se obtienen más kilos con los mismos litros: el índice mejora, pero se ha sustituido extracto seco por agua, sin ninguna mejora tecnológica.</li>
+<li><strong>Si la composición del extracto seco cambia</strong> (más proteína y menos grasa, o al revés), el coste del queso cambia aunque los litros por kilo sean los mismos, porque la grasa y la proteína no valen lo mismo.</li>
+</ul>
+<p>El rendimiento debe medirse con parámetros que no dependan de la humedad del queso: <strong>la parte de la grasa y de la proteína de la leche que queda en el queso</strong>. Por eso no se recomiendan los kilos de queso por 100 kg de leche, ni su inverso, los litros por kilo, como indicador del rendimiento<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</p>
+<p>El efecto de la humedad es grande. En un queso de pasta firme con un 35 % de humedad, un punto más de humedad aumenta el rendimiento en torno al 1,8 %, porque además del agua se retienen los sólidos disueltos en ella<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">2</a></sup></span>. Cuando se quieren comparar en kilos fabricaciones con humedades distintas, la bibliografía usa el <strong>rendimiento ajustado a una humedad de referencia</strong><span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">2</a></sup></span>:</p>
+<p><span class="math display">\[ Y_{aj} = Y \cdot \frac{100 - H_{real}}{100 - H_{ref}} \]</span></p>
+<p>donde <span class="math inline">\(Y\)</span> es el rendimiento real (kg de queso por 100 kg de leche) y <span class="math inline">\(H\)</span> la humedad del queso (%). El ajuste corrige el efecto del agua, pero no el de la composición del extracto seco, de modo que tampoco sustituye a la recuperación de grasa y al coeficiente ESM/MP.</p>
+</section>
+<section id="sec-precio-leche" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="sec-precio-leche"><span class="header-section-number">14.2</span> La construcción del precio de la leche</h2>
+<section id="el-pago-por-calidad" class="level3">
+<h3 class="anchored" data-anchor-id="el-pago-por-calidad">El pago por calidad</h3>
+<p>En España la leche de vaca se paga según un sistema de <strong>pago por calidad</strong> que combina:</p>
+<ul>
+<li><strong>Composición química:</strong> materia grasa (MG) y materia proteica (MP).</li>
+<li><strong>Calidad higiénico-sanitaria:</strong> recuento de células somáticas (RCS), recuento de bacterias totales (RB) y ausencia de inhibidores (la leche con inhibidores se rechaza).</li>
+<li><strong>Otros factores:</strong> punto crioscópico (detección de agua añadida), certificaciones de bienestar animal y marcas de calidad (DOP, IGP, ecológica).</li>
+</ul>
+<p>Sobre un <strong>precio base</strong> se aplican primas y penalizaciones negociadas entre el ganadero (o la cooperativa) y la industria, que suelen formar parte de los contratos de suministro. Las muestras para el pago se analizan en los laboratorios interprofesionales lecheros.</p>
+<p><strong>Ejemplo.</strong> Para el presupuesto anual se prevé una leche con un 4,10 % de MG, un 3,45 % de MP, 180 000 células/mL y 20 000 ufc/mL, con un precio base de 0,510 €/L y estas primas:</p>
+<div id="tbl-primas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-primas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.1: Primas previstas en el presupuesto. Valores ilustrativos; cada industria tiene su propia tabla<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tabla 2.1</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-primas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Parámetro</th>
+<th style="text-align: left;">Resultado</th>
+<th style="text-align: left;">Límite de prima</th>
+<th style="text-align: left;">Prima</th>
+<th style="text-align: right;">Bonificación (€/L)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Grasa</td>
+<td style="text-align: left;">4,10 %</td>
+<td style="text-align: left;">&gt; 3,80 %</td>
+<td style="text-align: left;">+0,005 €/L por décima</td>
+<td style="text-align: right;">0,0150</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proteína</td>
+<td style="text-align: left;">3,45 %</td>
+<td style="text-align: left;">&gt; 3,30 %</td>
+<td style="text-align: left;">+0,008 €/L por décima</td>
+<td style="text-align: right;">0,0120</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Células somáticas</td>
+<td style="text-align: left;">180 000</td>
+<td style="text-align: left;">&lt; 200 000</td>
+<td style="text-align: left;">+0,007 €/L</td>
+<td style="text-align: right;">0,0070</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bacterias totales</td>
+<td style="text-align: left;">20 000</td>
+<td style="text-align: left;">&lt; 50 000</td>
+<td style="text-align: left;">+0,008 €/L</td>
+<td style="text-align: right;">0,0080</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bienestar animal</td>
+<td style="text-align: left;">Certificado</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">+0,010 €/L</td>
+<td style="text-align: right;">0,0100</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="tbl-precio-leche" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-precio-leche-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.2: Precio de la leche presupuestado y real<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tablas 2.2 y 2.4</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-precio-leche-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Concepto</th>
+<th style="text-align: right;">Presupuesto (€/L)</th>
+<th style="text-align: right;">Real, mes de abril (€/L)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Precio base</td>
+<td style="text-align: right;">0,5100</td>
+<td style="text-align: right;">0,5100</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Primas de composición (MG + MP)</td>
+<td style="text-align: right;">0,0270</td>
+<td style="text-align: right;">0,0155</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Primas de higiene (RCS + RB)</td>
+<td style="text-align: right;">0,0150</td>
+<td style="text-align: right;">0,0070</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Prima de sostenibilidad (bienestar animal)</td>
+<td style="text-align: right;">0,0100</td>
+<td style="text-align: right;">0,0100</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Precio neto al ganadero</strong></td>
+<td style="text-align: right;"><strong>0,5620</strong></td>
+<td style="text-align: right;"><strong>0,5425</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>En el mes de abril la leche tuvo un 3,95 % de MG y un 3,40 % de MP, por encima de los límites de prima pero por debajo de lo presupuestado, y superó el límite de bacterias (52 000 ufc/mL), por lo que perdió esa bonificación.</p>
+</section>
+<section id="por-qué-la-industria-quesera-bonifica-la-proteína" class="level3">
+<h3 class="anchored" data-anchor-id="por-qué-la-industria-quesera-bonifica-la-proteína">Por qué la industria quesera bonifica la proteína</h3>
+<p>Durante años el precio se basó en la <strong>materia seca útil</strong> (MSU = MG + MP). Para la quesería no es un buen criterio. El ganadero puede aumentar la grasa de la leche con la alimentación hasta un punto porcentual, mientras que la proteína apenas varía por esa vía 0,1 o 0,2 puntos, porque depende sobre todo de la genética del animal, que determina entre el 60 y el 70 % de su contenido<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>. Una leche con exceso de grasa obliga a desnatar y vender la nata excedente a bajo precio, o a destinarla a otros productos.</p>
+<p>Lo que interesa al quesero es controlar la <strong>relación MG/MP</strong> de la leche, que debe ser solo ligeramente superior a la del queso para cubrir lo que se retiene más las pérdidas. Por eso la industria quesera suele bonificar más la proteína que la grasa.</p>
+</section>
+<section id="del-precio-por-litro-al-coste-de-la-grasa-y-de-la-proteína" class="level3">
+<h3 class="anchored" data-anchor-id="del-precio-por-litro-al-coste-de-la-grasa-y-de-la-proteína">Del precio por litro al coste de la grasa y de la proteína</h3>
+<p>Al precio pagado al ganadero hay que sumar los costes de recogida y transporte (cisternas, lavados, pesadas) para obtener el <strong>coste de la leche puesta en fábrica</strong>. Después, ese coste se reparte entre los dos componentes que se transforman en queso. El reparto es una decisión estratégica de la empresa que no se cambia salvo por razones excepcionales; un criterio habitual es asignar el 40 % del valor a la grasa y el 60 % a la proteína.</p>
+<p>Para repartir el coste por kilogramo hay que expresar la composición en g/L. Los análisis dan la composición en % m/m, que se convierte con la densidad de la leche. La densidad de la leche de vaca a 20 °C está habitualmente entre 1,027 y 1,033 kg/L, es decir, 1,030 ± 0,003 kg/L<span class="citation" data-cites="Goff2025"><sup><a href="920-referencias.html#ref-Goff2025" role="doc-biblioref">3</a></sup></span>; disminuye al aumentar la grasa y la temperatura.</p>
+<div id="tbl-precio-materia" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-precio-materia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.3: Construcción del precio de la materia a la entrada en fábrica<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tabla 2.5</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-precio-materia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Concepto</th>
+<th style="text-align: right;">Presupuesto</th>
+<th style="text-align: right;">Real (abril)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Precio neto al ganadero (€/L)</td>
+<td style="text-align: right;">0,5620</td>
+<td style="text-align: right;">0,5425</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Recogida y transporte (€/L)</td>
+<td style="text-align: right;">0,0210</td>
+<td style="text-align: right;">0,0250</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Coste de la leche en fábrica (€/L)</strong></td>
+<td style="text-align: right;"><strong>0,5830</strong></td>
+<td style="text-align: right;"><strong>0,5675</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Materia grasa (% m/m)</td>
+<td style="text-align: right;">4,10</td>
+<td style="text-align: right;">3,95</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proteína (% m/m)</td>
+<td style="text-align: right;">3,45</td>
+<td style="text-align: right;">3,40</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Densidad a 20 °C (kg/L)</td>
+<td style="text-align: right;">1,0296</td>
+<td style="text-align: right;">1,0298</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Materia grasa (g/L)</td>
+<td style="text-align: right;">42,213</td>
+<td style="text-align: right;">40,676</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proteína (g/L)</td>
+<td style="text-align: right;">35,521</td>
+<td style="text-align: right;">35,012</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Reparto MG / MP (%)</td>
+<td style="text-align: right;">40 / 60</td>
+<td style="text-align: right;">40 / 60</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Precio de la MG (€/kg)</strong></td>
+<td style="text-align: right;"><strong>5,524</strong></td>
+<td style="text-align: right;"><strong>5,581</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Precio de la MP (€/kg)</strong></td>
+<td style="text-align: right;"><strong>9,848</strong></td>
+<td style="text-align: right;"><strong>9,725</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Con el presupuesto:</p>
+<p><span class="math display">\[ \text{Precio MG} = \frac{0{,}583 \times 0{,}40}{42{,}213} \times 1000 \approx 5{,}524\ \text{€/kg} \]</span></p>
+<p><span class="math display">\[ \text{Precio MP} = \frac{0{,}583 \times 0{,}60}{35{,}521} \times 1000 \approx 9{,}848\ \text{€/kg} \]</span></p>
+<p>Aunque el reparto fuese del 50 % para cada uno, el coste unitario de la proteína seguiría siendo mayor (6,906 frente a 8,206 €/kg), porque la proteína está en menor concentración: el mismo coste se reparte entre menos kilogramos.</p>
+<p>Estos dos valores son la herramienta para <strong>poner precio a las pérdidas</strong>: cada kilogramo de grasa o de proteína que no llega al queso tiene un coste conocido.</p>
+</section>
+</section>
+<section id="sec-balance" class="level2" data-number="14.3">
+<h2 data-number="14.3" class="anchored" data-anchor-id="sec-balance"><span class="header-section-number">14.3</span> El balance de materia</h2>
+<section id="estructura-del-balance" class="level3">
+<h3 class="anchored" data-anchor-id="estructura-del-balance">Estructura del balance</h3>
+<p>Cualquier balance responde a la ecuación general, heredada de la contabilidad:</p>
+<p><span class="math display">\[ \text{Existencia inicial} + \text{Entradas} = \text{Salidas} + \text{Existencia final} \pm \text{Pérdidas} \]</span></p>
+<p>El término de pérdidas es el que hace falta para que la igualdad se cumpla. En quesería el balance se hace por componentes (grasa y proteína), porque son lo que se paga y lo que se transforma: los litros pueden mantenerse, o incluso aumentar por arrastres de agua, mientras se pierde materia. Conviene separarlo en tramos, cada uno con sus causas y su responsable:</p>
+<div id="tbl-tramos-balance" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-tramos-balance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.4: Tramos del balance de materia<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.
+</figcaption>
+<div aria-describedby="tbl-tramos-balance-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tramo</th>
+<th style="text-align: left;">Qué compara</th>
+<th style="text-align: left;">Responsable</th>
+<th style="text-align: left;">Pérdidas típicas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Pagado–recibido</strong></td>
+<td style="text-align: left;">Análisis y litros en origen frente a la recepción en fábrica</td>
+<td style="text-align: left;">Compras</td>
+<td style="text-align: left;">Diferencias de volumen y de análisis entre laboratorios; se negocian con el proveedor y quedan fuera del balance de fábrica</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Balance líquido</strong> (o de preparación)</td>
+<td style="text-align: left;">Leche recibida → leche en cuba</td>
+<td style="text-align: left;">Preparación de la leche</td>
+<td style="text-align: left;">Válvulas y juntas defectuosas, derrames, arrastres mal temporizados, errores de muestreo y análisis</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Balance de producción</strong></td>
+<td style="text-align: left;">Leche en cuba → queso</td>
+<td style="text-align: left;">Quesería</td>
+<td style="text-align: left;">Grasa y proteína en el suero, finos de cuba y de moldeo, cuajada caída</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Maduración y envasado</strong></td>
+<td style="text-align: left;">Queso salado → queso vendido</td>
+<td style="text-align: left;">Afinado, envasado, calidad</td>
+<td style="text-align: left;">Mermas de humedad, desclasificados, sobrepeso</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>La <a href="#fig-flujos-materia" class="quarto-xref">Figura&nbsp;<span>14.1</span></a> muestra los flujos de materia de una quesería con los puntos en los que se analizan las desviaciones: sobre el balance (entre la recepción y la cuba), sobre las fórmulas (la estandarización), sobre las características del producto (composición del queso) y sobre los desclasificados técnicos. Es el mismo proceso representado con equipos en la <a href="010-biorreactor.html#fig-pfd" class="quarto-xref">Figura&nbsp;<span>1.6</span></a>.</p>
+<div id="fig-flujos-materia" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-flujos-materia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/140/diagrama_flujos_materia.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-flujos-materia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;14.1: Flujos de materia en la quesería y puntos de análisis de las desviaciones. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p>Algunas consideraciones prácticas:</p>
+<ul>
+<li>El balance líquido se hace mejor <strong>por semanas</strong>, con los depósitos vacíos al final de la semana, que por días: las existencias intermedias sin analizar y los errores de muestreo impiden cerrar un balance diario. Se calcula con los totales de la semana, no con medias, y las pérdidas se expresan en porcentaje de la materia recibida<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</li>
+<li>El suero se desnata a menudo para recuperar la grasa como <strong>nata de suero</strong>, que puede reincorporarse a la leche de fabricación si la calidad lo permite.</li>
+<li>Los <strong>finos</strong> bien pesados y analizados no son una pérdida de balance, porque están contabilizados en las salidas, pero sí de rendimiento; en la práctica es más útil tratarlos como pérdidas.</li>
+</ul>
+</section>
+<section id="el-balance-anual-magnitud-de-las-pérdidas" class="level3">
+<h3 class="anchored" data-anchor-id="el-balance-anual-magnitud-de-las-pérdidas">El balance anual: magnitud de las pérdidas</h3>
+<p>El balance anual más sencillo compara la materia comprada con la vendida. La empresa del ejemplo compró 1 300 000 L con un 4,10 % de MG y un 3,45 % de MP, y vendió 130 000 kg de queso con un 63 % de EST y un 33 % de MG. Para la fracción proteica no se usa la proteína del queso, cuyo análisis no es habitual, sino su ESM, que se obtiene de los análisis rutinarios de extracto seco y grasa:</p>
+<div id="tbl-balance-anual" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-balance-anual-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.5: Balance anual de materia entre la leche comprada y el queso vendido, valorado a 5,52 €/kg de MG y 9,85 €/kg de MP<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tabla 3.3</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-balance-anual-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Materia</th>
+<th style="text-align: right;">Comprado (kg)</th>
+<th style="text-align: right;">Vendido (kg)</th>
+<th style="text-align: right;">Pérdidas (kg)</th>
+<th style="text-align: right;">Coste de la pérdida (€)</th>
+<th style="text-align: right;">Recuperación (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">MG</td>
+<td style="text-align: right;">53 300</td>
+<td style="text-align: right;">42 900</td>
+<td style="text-align: right;">−10 400</td>
+<td style="text-align: right;">−57 453</td>
+<td style="text-align: right;">80,5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MP (ESM en el queso)</td>
+<td style="text-align: right;">44 850</td>
+<td style="text-align: right;">39 000</td>
+<td style="text-align: right;">−5 850</td>
+<td style="text-align: right;">−57 609</td>
+<td style="text-align: right;">87,0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>−115 062</strong></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>El proceso ha recuperado el 80,5 % de la grasa comprada, y el queso contiene 87 kg de ESM por cada 100 kg de proteína comprada. Las pérdidas suponen <strong>115 062 €</strong> de materia pagada que no llega al queso vendido, algo más del 15 % del valor de la materia comprada (736 114 €). Si se alcanzara una recuperación del 90 % en ambas fracciones, las pérdidas bajarían a 73 611 €, unos 41 500 € menos al año<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tabla 3.4</sup></span>.</p>
+</section>
+<section id="el-balance-por-tramos-dónde-se-pierde" class="level3">
+<h3 class="anchored" data-anchor-id="el-balance-por-tramos-dónde-se-pierde">El balance por tramos: dónde se pierde</h3>
+<p>El balance anual da la magnitud, pero no localiza las pérdidas. Con los registros de la fábrica (leche medida y analizada en la recepción y en las cubas, y queso a la salida del salado) se separan los tramos<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, caps. 3 y 4</sup></span>:</p>
+<div id="tbl-balance-tramos" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-balance-tramos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.6: Pérdidas anuales de materia por tramos.
+</figcaption>
+<div aria-describedby="tbl-balance-tramos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tramo</th>
+<th style="text-align: left;">MG</th>
+<th style="text-align: left;">MP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Balance líquido (recepción → cuba)</td>
+<td style="text-align: left;">−2 217 kg (−4,0 % de lo recibido)</td>
+<td style="text-align: left;">−1 865 kg (−4,0 % de lo recibido)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Balance de producción (cuba → queso salado)</td>
+<td style="text-align: left;">−8 566 kg (−16,2 % de la MG en cuba)</td>
+<td style="text-align: left;">Se resuelve con el coeficiente ESM/MP (apartado siguiente)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A precio presupuestado, las pérdidas del balance líquido suponen unos 12 250 € de grasa y 18 370 € de proteína al año; las de producción, unos 47 300 € de grasa. Un balance en litros no habría detectado las primeras, porque el volumen aumentó. Las segundas corresponden en su mayor parte a la grasa del suero; para separar las pérdidas propias de la tecnología de las extraordinarias hace falta el análisis de rendimientos.</p>
+<p>Para la proteína, la quesería solo puede cerrar el balance líquido, porque no analiza la proteína del queso. El balance de producción de la proteína se resuelve con el coeficiente ESM/MP del apartado siguiente.</p>
+</section>
+<section id="causas-habituales-de-pérdidas" class="level3">
+<h3 class="anchored" data-anchor-id="causas-habituales-de-pérdidas">Causas habituales de pérdidas</h3>
+<ul>
+<li>Básculas y contadores mal calibrados.</li>
+<li>Válvulas, cierres y juntas sin mantenimiento preventivo.</li>
+<li>Operaciones mal descritas, que dejan margen a la improvisación, y falta de auditorías de proceso.</li>
+<li>Arrastres de fin de línea demasiado cortos (pérdida de materia) o demasiado largos (dilución).</li>
+<li>Útiles de corte mal afilados, que rompen el grano en lugar de cortarlo y aumentan los finos.</li>
+<li>Bombas centrífugas para el transporte de la cuajada, que rompen los granos.</li>
+<li>Muestreo insuficiente o mal hecho, y desconocimiento del error de medida, que lleva a corregir como pérdidas lo que son errores analíticos.</li>
+<li>Errores en el control de existencias.</li>
+</ul>
+<p>En condiciones habituales los finos representan entre el 1 y el 3 % de la materia en cuba, y en fabricaciones con problemas (cuajadas blandas, exceso de agitación, bacteriófagos) pueden llegar al 5–8 %; en las mejores queserías la recuperación de grasa alcanza el 90–92 %<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>. Son valores orientativos de la práctica industrial.</p>
+</section>
+</section>
+<section id="sec-rendimiento" class="level2" data-number="14.4">
+<h2 data-number="14.4" class="anchored" data-anchor-id="sec-rendimiento"><span class="header-section-number">14.4</span> El rendimiento: recuperación de grasa y coeficiente ESM/MP</h2>
+<section id="definiciones" class="level3">
+<h3 class="anchored" data-anchor-id="definiciones">Definiciones</h3>
+<p>La caseína forma la red del queso y retiene la grasa. Por eso el cálculo del rendimiento empieza por la proteína. Se usan tres indicadores<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>:</p>
+<ul>
+<li><strong>Recuperación de MG</strong> = MG del queso / MG en cuba. Es una recuperación en sentido estricto: no puede superar el 100 %.</li>
+<li><strong>Coeficiente ESM/MP</strong> = ESM del queso / MP en cuba, expresado en %.</li>
+<li><strong>Litraje unitario</strong> = litros de leche en cuba por kilo de queso.</li>
+</ul>
+<p><span class="math display">\[ \text{Coeficiente ESM/MP (\%)} = \frac{\text{kg de ESM en el queso}}{\text{kg de MP en la leche en cuba}} \times 100 \]</span></p>
+<p><strong>El coeficiente ESM/MP no es la recuperación de la proteína.</strong> El ESM del queso está formado en su mayor parte por la proteína retenida, pero incluye también lactosa y lactato residuales, sales minerales y la sal añadida; por eso el coeficiente supera a la recuperación de proteína, y puede ser mayor del 100 %. Su utilidad está en que se obtiene de los análisis rutinarios del queso (extracto seco y grasa), sin analizar su proteína. En fabricaciones de un mismo tipo de queso, con la misma tecnología y el mismo salado, la cantidad de esos otros componentes varía poco, y las variaciones del coeficiente entre fabricaciones reflejan las de la recuperación de proteína. Esa es la condición para usarlo en la comparación de fabricaciones y en la construcción del estándar técnico; no sirve para comparar quesos de distinto tipo o tecnología, ni fabricaciones con distinto salado<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</p>
+<p>Su valor no interesa en términos absolutos sino como <strong>referencia del propio proceso</strong>: en un proceso estable las pérdidas son semejantes de un día a otro y el coeficiente se mantiene en un intervalo estrecho. Un valor anormalmente alto o bajo indica una incidencia tecnológica.</p>
+<!-- Antecedente: el «coeficiente G» de A. M. Guérault (La fromagerie devant les techniques nouvelles, 1966), que relacionaba el ESM del queso con el ESM de la leche. Referencia no verificada: no citar hasta comprobarla. -->
+</section>
+<section id="construcción-del-estándar-técnico-de-fabricación" class="level3">
+<h3 class="anchored" data-anchor-id="construcción-del-estándar-técnico-de-fabricación">Construcción del estándar técnico de fabricación</h3>
+<p>El <strong>estándar técnico de fabricación</strong> es la referencia con la que se comparan las fabricaciones reales. Debe reflejar <strong>lo que el proceso es capaz de conseguir</strong>, no lo que se desearía ni lo que indican los manuales. Se construye con los datos reales de un período representativo, por ejemplo un año, o un mes si se usan estándares mensuales. A él pueden añadirse objetivos de mejora, por ejemplo en el presupuesto, pero conviene separar siempre el estándar de los objetivos y prever planes de contingencia por si estos no se alcanzan<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</p>
+<p>Con los datos anuales del ejemplo y un queso estándar con un 52 % de EST y un 27 % de MG, es decir, un 25 % de ESM (250 g/kg):</p>
+<div id="tbl-estandar" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-estandar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.7: Construcción del estándar técnico de fabricación<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tabla 4.1</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-estandar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Paso</th>
+<th style="text-align: left;">Cálculo</th>
+<th style="text-align: right;">Resultado</th>
+<th style="text-align: left;">Unidad</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1. MP media en cuba</td>
+<td style="text-align: left;">44 617 kg / 1 308 012 L</td>
+<td style="text-align: right;">34,11</td>
+<td style="text-align: left;">g/L</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2. Coeficiente ESM/MP</td>
+<td style="text-align: left;">ESM del queso / MP en cuba (año)</td>
+<td style="text-align: right;">92,0</td>
+<td style="text-align: left;">%</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3. ESM obtenido por litro</td>
+<td style="text-align: left;">34,11 × 92,0 %</td>
+<td style="text-align: right;">31,38</td>
+<td style="text-align: left;">g ESM/L</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4. Litraje unitario</td>
+<td style="text-align: left;">250 g ESM/kg / 31,38 g/L</td>
+<td style="text-align: right;">7,967</td>
+<td style="text-align: left;">L/kg</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5. Consumo de MP</td>
+<td style="text-align: left;">7,967 × 34,11</td>
+<td style="text-align: right;">271,74</td>
+<td style="text-align: left;">g MP/kg de queso</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">6. MG media en cuba</td>
+<td style="text-align: left;">52 772 kg / 1 308 012 L</td>
+<td style="text-align: right;">40,35</td>
+<td style="text-align: left;">g/L</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7. Consumo de MG</td>
+<td style="text-align: left;">7,967 × 40,35</td>
+<td style="text-align: right;">321,45</td>
+<td style="text-align: left;">g MG/kg de queso</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">8. Recuperación de MG</td>
+<td style="text-align: left;">270 / 321,45</td>
+<td style="text-align: right;">83,99</td>
+<td style="text-align: left;">%</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>El paso 3 es la <strong>conversión clave de la tecnología</strong>: cuántos gramos de ESM de queso se obtienen de cada litro de leche. Combinado con la pérdida del balance líquido (96 % × 92 % ≈ 88 %), indica que por cada kilogramo de proteína comprada se obtienen unos 0,88 kg de ESM en el queso.</p>
+<p>Estos valores solo son válidos para <strong>esa composición de leche, esa composición de queso y ese proceso</strong>. Si se obtiene más o menos queso del previsto, la causa está en uno de esos tres elementos, y no se corrige igual un problema de composición de la leche que uno de composición del queso o uno de tecnología. Además, la proporción de caseína en la proteína total varía con la raza, la alimentación y el estado de lactación, y el análisis de proteína total no la refleja; en condiciones de estrés (mastitis, proteólisis por psicrotrofos) puede bajar sensiblemente sin que cambie la proteína total<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</p>
+</section>
+<section id="la-recuperación-de-la-grasa" class="level3">
+<h3 class="anchored" data-anchor-id="la-recuperación-de-la-grasa">La recuperación de la grasa</h3>
+<p>La grasa no se usa para calcular el litraje, porque <strong>la tecnología en la cuba actúa sobre el ESM del queso, pero la grasa del queso depende sobre todo de la estandarización de la leche</strong>. La recuperación de MG no es un parámetro tecnológico directo, sino una consecuencia de la tecnología y de la composición de partida. Del estándar se deduce:</p>
+<ul>
+<li>la <strong>MG teórica en cuba</strong> necesaria para obtener un queso con un 27 % de grasa con ese litraje: 270 / 7,967 = 33,89 g/L, frente a los 40,35 g/L reales;</li>
+<li>la <strong>recuperación de MG</strong>: 33,89 / 40,35 = 83,99 %;</li>
+<li>la <strong>pérdida bruta de grasa en el suero</strong>: 40,35 − 33,89 = 6,46 g/L, el 16,01 % de la grasa en cuba.</li>
+</ul>
+<p>Es una recuperación baja: Mietton et al.&nbsp;dan valores del 82–88 % para las pastas cocidas y del 88–90 % para el Saint-Paulin (<a href="#tbl-mietton-rendimientos" class="quarto-xref">Tabla&nbsp;<span>14.14</span></a>), y Walstra et al.&nbsp;sitúan entre el 5 y el 12 % la grasa que pasa al suero en el corte y la agitación (<a href="#tbl-walstra-rendimiento" class="quarto-xref">Tabla&nbsp;<span>14.9</span></a>). El estándar refleja lo que hace el proceso real, y la diferencia con esos valores es un margen de mejora. El próximo presupuesto podría incluir un porcentaje de mejora sobre esta recuperación, teniendo en cuenta la viabilidad de los planes de mejora propuestos, para que los precios construidos con el nuevo estándar no sean voluntaristas y, en consecuencia, irreales.</p>
+<p>Si se analiza el suero, la grasa de la cuba puede repartirse entre todos sus destinos: queso envasado, nata de suero recuperada, piezas perdidas o rotas y una <strong>MG no controlada</strong>, calculada por diferencia, que agrupa las pérdidas no localizadas y los errores de medida. Cuando el suero no se analiza, como en este ejemplo, toda la grasa no retenida aparece junta como pérdida en el suero.</p>
+</section>
+<section id="composición-del-queso-coeficiente-esmmp-y-coste-de-la-materia" class="level3">
+<h3 class="anchored" data-anchor-id="composición-del-queso-coeficiente-esmmp-y-coste-de-la-materia">Composición del queso, coeficiente ESM/MP y coste de la materia</h3>
+<p>El rendimiento, la recuperación de grasa y el coeficiente ESM/MP están ligados por la composición de la leche y del queso. Con el rendimiento <span class="math inline">\(R\)</span> en kg de queso por 100 kg de leche, el coeficiente ESM/MP en tanto por uno y las composiciones en g/100 g:</p>
+<p><span class="math display">\[ R = \frac{\mathrm{ESM/MP} \times \mathrm{MP}_{leche}}{\mathrm{ESM}_{queso}} \times 100 \qquad \text{Recuperación de MG} = \frac{R}{100} \times \frac{\mathrm{MG}_{queso}}{\mathrm{MG}_{leche}} \]</span></p>
+<p>y el coste de la proteína y de la grasa por kilogramo de queso, con sus precios <span class="math inline">\(p_{MP}\)</span> y <span class="math inline">\(p_{MG}\)</span> en €/kg, es:</p>
+<p><span class="math display">\[ \text{Coste MP} = \frac{p_{MP} \times \mathrm{MP}_{leche}}{R} = \frac{p_{MP} \times \mathrm{ESM}_{queso}}{\mathrm{ESM/MP}} \qquad \text{Coste MG} = \frac{p_{MG} \times \mathrm{MG}_{leche}}{R} \]</span></p>
+<p>La segunda forma del coste de la proteína muestra que no depende de la riqueza de la leche, sino de dos magnitudes: el ESM del queso, que fija la tecnología, y el coeficiente ESM/MP, que mide cuánto de la proteína se convierte en queso. El ejemplo de la <a href="#tbl-caso-coste" class="quarto-xref">Tabla&nbsp;<span>14.8</span></a> compara dos fabricaciones de una pasta blanda con la misma recuperación de grasa (96 %) y unos precios de 9 €/kg de MP y 4,5 €/kg de MG. La composición del queso se obtiene de la HFD y de la G/ES con las fórmulas del capítulo <a href="060-mietton.html#sec-agua-minerales">El mapa tecnológico del queso</a>, y la grasa de la leche es la necesaria para obtener esa recuperación.</p>
+<div id="tbl-caso-coste" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-caso-coste-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.8: Efecto de la composición del queso y del coeficiente ESM/MP sobre el coste de la materia. Ejemplo de cálculo.
+</figcaption>
+<div aria-describedby="tbl-caso-coste-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Caso 1</th>
+<th style="text-align: right;">Caso 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">G/ES (%)</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">HFD (%)</td>
+<td style="text-align: right;">72,5</td>
+<td style="text-align: right;">73,5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">EST del queso (g/100 g)</td>
+<td style="text-align: right;">41,7</td>
+<td style="text-align: right;">40,9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MG del queso (g/100 g)</td>
+<td style="text-align: right;">19,6</td>
+<td style="text-align: right;">19,7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ESM del queso (g/100 g)</td>
+<td style="text-align: right;">22,1</td>
+<td style="text-align: right;">21,3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MP de la leche (g/100 g)</td>
+<td style="text-align: right;">3,30</td>
+<td style="text-align: right;">3,90</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Coeficiente ESM/MP (%)</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">104</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rendimiento (kg/100 kg)</td>
+<td style="text-align: right;">14,9</td>
+<td style="text-align: right;">19,0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MG de la leche (g/100 g)</td>
+<td style="text-align: right;">3,05</td>
+<td style="text-align: right;">3,90</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coste de la MP (€/kg de queso)</td>
+<td style="text-align: right;">1,99</td>
+<td style="text-align: right;">1,84</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Coste de la MG (€/kg de queso)</td>
+<td style="text-align: right;">0,92</td>
+<td style="text-align: right;">0,92</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Coste de MP + MG (€/kg de queso)</strong></td>
+<td style="text-align: right;"><strong>2,91</strong></td>
+<td style="text-align: right;"><strong>2,76</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>La diferencia, 0,15 €/kg de queso, procede de un queso algo más húmedo y de un coeficiente ESM/MP cuatro puntos más alto. En una fábrica de 10 000 t de queso al año supone 1,5 millones de euros.</p>
+<p>Las vías para mejorar estos resultados son la estandarización de la leche, en cantidad (estandarización y enriquecimiento) y en calidad (proporción de caseína en la proteína y proporción de proteínas séricas desnaturalizadas respecto a la caseína), y la calidad del gel en la coagulación, que reduce las pérdidas de finos. Los datos de rendimiento y de recuperación deben estar bajo control y optimizarse, y para ello es fundamental la fiabilidad de los análisis de laboratorio y de las medidas de peso y de volumen. Hay que tener en cuenta, además, que aumentar las recuperaciones puede llegar a perjudicar la calidad del queso.</p>
+</section>
+<section id="la-estandarización-de-la-leche" class="level3">
+<h3 class="anchored" data-anchor-id="la-estandarización-de-la-leche">La estandarización de la leche</h3>
+<p>Con una tecnología fija, si la leche lleva más grasa de la prevista:</p>
+<ul>
+<li>una parte del exceso queda retenida y cambia la composición del queso;</li>
+<li>otra parte se pierde en el suero, de modo que aumentan las pérdidas;</li>
+<li>cambia la expulsión del suero, y con ella la lactosa retenida, la curva de acidificación y el extracto seco.</li>
+</ul>
+<p>No hay una función conocida que prediga cómo se reparte ese exceso. Por eso es necesario <strong>estandarizar la leche manteniendo constante la relación MG/MP</strong>, y adaptar la tecnología a lo largo del año, porque la estación cambia esa relación y la proporción de caseína en la proteína. <strong>La grasa del queso no se corrige en la cuba</strong>: hay que preparar la leche con la grasa necesaria para cubrir la retención y las pérdidas previstas. Sin estandarización, el rendimiento varía de forma sistemática a lo largo del año (suele ser mejor en otoño e invierno que en primavera y verano) y esa variación enmascara los problemas tecnológicos reales<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</p>
+<p>La estandarización es en sí un cálculo de balance. Por ejemplo, para preparar una cuba de 50 000 L a 34,5 g/L de MP y 57,3 g/L de MG (1725 kg de MP y 2865 kg de MG) a partir de leche entera, nata de suero, fermentos y nata, la proteína y el volumen que faltan se completan con retentado de ultrafiltración (B, a 90 g/L de MP) y leche desnatada (A, a 32 g/L), resolviendo el sistema:</p>
+<p><span class="math display">\[ A + B = 3400\ \text{L} \qquad 0{,}032\,A + 0{,}090\,B = 178\ \text{kg de MP} \]</span></p>
+<p>de donde B = 1193 L y A = 2207 L. En esta secuencia se juega buena parte del rendimiento y de la regularidad del producto.</p>
+</section>
+<section id="factores-tecnológicos-que-reducen-el-rendimiento" class="level3">
+<h3 class="anchored" data-anchor-id="factores-tecnológicos-que-reducen-el-rendimiento">Factores tecnológicos que reducen el rendimiento</h3>
+<p>Walstra et al.<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">4</a></sup></span> cuantifican el efecto de varios factores sobre el rendimiento. Son pérdidas relativas, no puntos porcentuales, y dan el orden de magnitud de lo que explica una desviación del coeficiente ESM/MP o de la recuperación de grasa:</p>
+<div id="tbl-walstra-rendimiento" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-walstra-rendimiento-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.9: Efecto de algunos factores tecnológicos sobre el rendimiento quesero, según Walstra et al.<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">4</a></sup></span>. Valores orientativos.
+</figcaption>
+<div aria-describedby="tbl-walstra-rendimiento-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Factor</th>
+<th style="text-align: left;">Efecto sobre el rendimiento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Proteólisis por la plasmina de la leche antes del desuerado</td>
+<td style="text-align: left;">−1 a −4 %, según el tiempo de almacenamiento de la leche y su estado sanitario</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Proteasas termorresistentes de psicrotrofos (leche muy contaminada y almacenada varios días)</td>
+<td style="text-align: left;">Hasta −5 % de la proteína</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Proteólisis por los fermentos antes del prensado (premaduración, dosis de siembra)</td>
+<td style="text-align: left;">−1 a −5 %</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lavado de la cuajada</td>
+<td style="text-align: left;">−2 a −3 %</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Adición de CaCl₂ (≈ 1 mmol/L)</td>
+<td style="text-align: left;">+0,3 %</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Grasa y finos que pasan al suero en el corte y la agitación</td>
+<td style="text-align: left;">5–12 % de la grasa y 0,2–1 % de la paracaseína de la leche</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>A estos factores se añade el <strong>pH de la cuajada al prensado</strong>. Cuanto más bajo es, más fosfato cálcico coloidal se disuelve y se pierde con el suero. Según la curva de Walstra et al.<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">4</a></sup></span>, la paracaseína retiene unos 6–7 g de minerales por 100 g a pH 6,3–6,4, cercano al pH al desuerado del Emmental y del Gouda (<a href="080-acidificacion.html#tbl-perfiles-ph" class="quarto-xref">Tabla&nbsp;<span>8.1</span></a>); unos 2 g a pH 5,5 y menos de 1 g a pH 5,0. Entre una cuajada prensada a pH ≈ 6,35 y otra a pH ≈ 5,5, la diferencia es de unos 4–5 g por 100 g de paracaseína, y repercute directamente en el ESM del queso. Es la traducción económica de la mineralización que describe el mapa de Mietton.</p>
+</section>
+</section>
+<section id="sec-desviaciones" class="level2" data-number="14.5">
+<h2 data-number="14.5" class="anchored" data-anchor-id="sec-desviaciones"><span class="header-section-number">14.5</span> Análisis de las desviaciones de una fabricación</h2>
+<section id="comparación-con-el-estándar" class="level3">
+<h3 class="anchored" data-anchor-id="comparación-con-el-estándar">Comparación con el estándar</h3>
+<p>Se analiza la fabricación del 01/01/2024, de <strong>637,56 kg</strong> de queso. Se usa la convención de signos <strong>desviación = estándar − real</strong>: una desviación positiva es un ahorro de materia o de dinero, y una negativa, una pérdida o un sobrecoste.</p>
+<div id="tbl-comparacion" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-comparacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.10: Comparación entre el estándar y la fabricación real. Los litros del estándar son los que habrían hecho falta para fabricar los mismos kilos de queso<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tabla 4.4</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-comparacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicador</th>
+<th style="text-align: right;">Estándar</th>
+<th style="text-align: right;">Real</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">EST del queso (%)</td>
+<td style="text-align: right;">52,00</td>
+<td style="text-align: right;">49,95</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MG del queso (%)</td>
+<td style="text-align: right;">27,00</td>
+<td style="text-align: right;">25,46</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ESM del queso (%)</td>
+<td style="text-align: right;">25,00</td>
+<td style="text-align: right;">24,49</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">HFD (%)</td>
+<td style="text-align: right;">65,75</td>
+<td style="text-align: right;">67,15</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">G/ES (%)</td>
+<td style="text-align: right;">51,92</td>
+<td style="text-align: right;">50,97</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MG/MP de la leche en cuba</td>
+<td style="text-align: right;">1,183</td>
+<td style="text-align: right;">1,210</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MG/ESM del queso</td>
+<td style="text-align: right;">1,080</td>
+<td style="text-align: right;">1,040</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Leche en cuba (L)</td>
+<td style="text-align: right;">5079</td>
+<td style="text-align: right;">5025</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MG en cuba (g/L)</td>
+<td style="text-align: right;">40,35</td>
+<td style="text-align: right;">41,07</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">MP en cuba (g/L)</td>
+<td style="text-align: right;">34,11</td>
+<td style="text-align: right;">33,95</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Litraje unitario (L/kg)</td>
+<td style="text-align: right;">7,967</td>
+<td style="text-align: right;">7,882</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Recuperación de MG (%)</td>
+<td style="text-align: right;">83,99</td>
+<td style="text-align: right;">78,65</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Coeficiente ESM/MP (%)</td>
+<td style="text-align: right;">92,0</td>
+<td style="text-align: right;">91,5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Lectura:</p>
+<ul>
+<li>La leche ha sido más grasa de lo previsto (MG/MP 1,210 frente a 1,183), pero el queso ha salido con menos grasa relativa (1,040 frente a 1,080): <strong>se ha perdido más grasa en el proceso</strong>.</li>
+<li>El queso tiene dos puntos menos de extracto seco y una HFD más alta: será más blando y su proteólisis más rápida.</li>
+<li>El litraje ha sido <strong>mejor</strong> que el estándar (7,882 frente a 7,967 L/kg), pero solo porque el queso ha retenido más agua. La recuperación de grasa y el coeficiente ESM/MP han sido <strong>peores</strong>.</li>
+</ul>
+</section>
+<section id="desviaciones-por-consumo-y-por-precio" class="level3">
+<h3 class="anchored" data-anchor-id="desviaciones-por-consumo-y-por-precio">Desviaciones por consumo y por precio</h3>
+<p>La materia estándar se calcula para los kilos reales de queso: es la que habría hecho falta para fabricarlos con la composición y la recuperación estándar.</p>
+<p><span class="math display">\[ \text{Materia estándar en cuba} = \frac{\text{kg de queso} \times \text{contenido estándar del queso}}{\text{recuperación estándar}} \]</span></p>
+<p>Las desviaciones se valoran en dos pasos separados:</p>
+<ol type="1">
+<li><strong>Desviación por consumo</strong>, calculada a precio estándar, para que refleje solo la tecnología.</li>
+<li><strong>Desviación por precio</strong>, calculada aparte, porque depende del mercado y de la compra de leche: es responsabilidad de la gestión comercial, no de la tecnología. Se calcula multiplicando la diferencia de precio por los kilos de materia realmente consumidos, no por los kilos de queso.</li>
+</ol>
+<div id="tbl-consumo-precio" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-consumo-precio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.11: Desviaciones de la fabricación por consumo y por precio<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.
+</figcaption>
+<div aria-describedby="tbl-consumo-precio-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Desviación</th>
+<th style="text-align: right;">MG (€)</th>
+<th style="text-align: right;">MP (€)</th>
+<th style="text-align: right;">Total (€)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Por consumo</td>
+<td style="text-align: right;">−7,92</td>
+<td style="text-align: right;">+26,11</td>
+<td style="text-align: right;">+18,19</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Por precio</td>
+<td style="text-align: right;">−11,64</td>
+<td style="text-align: right;">+20,89</td>
+<td style="text-align: right;">+9,25</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>En el consumo se han empleado 1,43 kg de grasa más y 2,65 kg de proteína menos que en el estándar (206,38 frente a 204,94 kg de MG y 170,60 frente a 173,25 kg de MP). En el precio, la grasa ha resultado más cara que lo presupuestado y la proteína más barata. El resultado global es favorable, pero el análisis siguiente muestra por qué la desviación por consumo es engañosa.</p>
+</section>
+<section id="descomposición-en-efecto-composición-efecto-rendimiento-e-interacción" class="level3">
+<h3 class="anchored" data-anchor-id="descomposición-en-efecto-composición-efecto-rendimiento-e-interacción">Descomposición en efecto composición, efecto rendimiento e interacción</h3>
+<p>La desviación por consumo se debe a dos causas:</p>
+<ul>
+<li><strong>Efecto composición (extracto seco):</strong> el queso tiene un EST distinto del estándar, y una composición del EST distinta, lo que importa porque grasa y proteína no valen lo mismo.</li>
+<li><strong>Efecto rendimiento:</strong> la recuperación de materia ha sido distinta de la del estándar.</li>
+</ul>
+<p>Se calcula con la pregunta «¿qué habría pasado si…?», de forma análoga a los efectos tasa, precio y mezcla de la contabilidad de costes. Para la grasa, la MG que habría hecho falta en cuba es:</p>
+<p><span class="math display">\[ \text{MG}_{\text{cuba}} = \frac{\text{MG del queso}}{\text{recuperación de MG}} \times \text{kg de queso} \]</span></p>
+<p>combinando composición y recuperación estándar o real:</p>
+<div id="tbl-escenarios-mg" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-escenarios-mg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.12: Materia grasa necesaria en cuba en las cuatro combinaciones de composición y recuperación; en negrita, los escenarios estándar y real.
+</figcaption>
+<div aria-describedby="tbl-escenarios-mg-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Recuperación estándar (83,99 %), kg</th>
+<th style="text-align: right;">Recuperación real (78,65 %), kg</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Composición estándar (27,00 %)</strong></td>
+<td style="text-align: right;"><strong>204,944</strong></td>
+<td style="text-align: right;">218,860</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Composición real (25,46 %)</strong></td>
+<td style="text-align: right;">193,255</td>
+<td style="text-align: right;"><strong>206,377</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Las dos casillas intermedias son escenarios: por ejemplo, 218,860 kg es la grasa que habría hecho falta para un queso de composición estándar con la recuperación real. De esta tabla se obtienen:</p>
+<ul>
+<li><strong>Efecto composición</strong> (a recuperación estándar): 204,944 − 193,255 = <strong>+11,689 kg</strong>.</li>
+<li><strong>Efecto rendimiento</strong> (a composición estándar): 204,944 − 218,860 = <strong>−13,916 kg</strong>.</li>
+<li><strong>Interacción:</strong> sobre la composición real, el efecto rendimiento es 193,255 − 206,377 = −13,122 kg; la diferencia con el anterior, −13,122 − (−13,916) = <strong>+0,794 kg</strong>, es el efecto conjunto de las dos desviaciones simultáneas. Como el queso tenía menos grasa, la mala recuperación se ha «pagado» sobre menos materia.</li>
+<li><strong>Comprobación:</strong> 11,689 − 13,916 + 0,794 = −1,433 kg, que es la desviación total de grasa (204,944 − 206,377).</li>
+</ul>
+<p>Calculada así, la interacción es un término pequeño (producto de dos desviaciones), el reparto no depende del orden en que se analizan los factores y la suma de los tres efectos coincide exactamente con la desviación total. Para la proteína se procede igual, con el ESM del queso y el coeficiente ESM/MP. Valorando a precio estándar:</p>
+<div id="tbl-descomposicion" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-descomposicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.13: Descomposición de la desviación por consumo<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, tablas 4.6 a 4.8</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-descomposicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Efecto</th>
+<th style="text-align: right;">MG (€)</th>
+<th style="text-align: right;">MP (€)</th>
+<th style="text-align: right;">Total (€)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Composición (extracto seco)</td>
+<td style="text-align: right;">+64,58</td>
+<td style="text-align: right;">+34,80</td>
+<td style="text-align: right;"><strong>+99,38</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rendimiento</td>
+<td style="text-align: right;">−76,88</td>
+<td style="text-align: right;">−8,88</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Interacción</td>
+<td style="text-align: right;">+4,38</td>
+<td style="text-align: right;">+0,18</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Rendimiento con interacción</td>
+<td style="text-align: right;">−72,50</td>
+<td style="text-align: right;">−8,70</td>
+<td style="text-align: right;"><strong>−81,19</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Desviación por consumo</strong></td>
+<td style="text-align: right;"><strong>−7,92</strong></td>
+<td style="text-align: right;"><strong>+26,11</strong></td>
+<td style="text-align: right;"><strong>+18,19</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="interpretación" class="level3">
+<h3 class="anchored" data-anchor-id="interpretación">Interpretación</h3>
+<ul>
+<li><strong>La tecnología ha funcionado peor que el estándar.</strong> Una pérdida de unos 81 € por fabricación, en unas 260 fabricaciones anuales, supone más de <strong>20 000 € al año</strong> si no se corrige.</li>
+<li><strong>El resultado aparentemente positivo se debe a haber bajado el extracto seco.</strong> Es una mala compensación: el queso es más blando, con más agua y una proteólisis más rápida, y esa modificación puede perjudicar la aceptación del producto a largo plazo.</li>
+<li>Un problema de <strong>recuperación</strong> apunta a causas tecnológicas en la cuba (temperatura de cuajado, firmeza al corte, tamaño del grano, agitación, curva de acidificación). Un problema de <strong>extracto seco</strong> puede tener además causas en el moldeo, el prensado, el salado o la maduración.</li>
+</ul>
+<p>Aquí enlaza el análisis económico con el capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>: una desviación del extracto seco al desmoldeo es una desviación de la trayectoria tecnológica, y su corrección pasa por ajustar la relación entre la acidificación y el desuerado. Y enlaza también con el capítulo <a href="050-coagulacion.html">La coagulación</a>: la firmeza del gel al corte condiciona la formación de finos y, con ella, la recuperación de grasa y proteína.</p>
+<p>La regularidad tiene también un valor económico directo. Si la humedad varía mucho de una cuba a otra, el quesero tiene que fijar un objetivo de humedad más bajo para que las cubas más húmedas no superen el límite legal o la especificación del producto, y pierde rendimiento en todas las demás. En el ejemplo que recogen Hill y Ferrer<span class="citation" data-cites="HillFerrer2021"><sup><a href="920-referencias.html#ref-HillFerrer2021" role="doc-biblioref">2</a></sup></span>, a partir de Lacroix et al.&nbsp;(1991), una fábrica con una desviación típica de 0,55 puntos de humedad trabajaba en el objetivo, mientras que otra con 0,96 puntos se quedaba 1,8 puntos por debajo. Reducir la variabilidad permite subir el objetivo sin riesgo, y eso se traduce en rendimiento.</p>
+</section>
+</section>
+<section id="sec-rendimientos-biblio" class="level2" data-number="14.6">
+<h2 data-number="14.6" class="anchored" data-anchor-id="sec-rendimientos-biblio"><span class="header-section-number">14.6</span> Rendimientos y coeficientes de recuperación en la bibliografía</h2>
+<p><span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">5</a></sup></span> definen el rendimiento quesero, siguiendo a Van de Weghe (1984), como la expresión matemática de la cantidad de queso obtenida a partir de una cantidad dada de leche, a menudo 100 L o 100 kg. Señalan que pueden usarse otras expresiones: los litros empleados para fabricar un queso o un kilo de queso, o <strong>la proporción de un componente o grupo de componentes de la leche que queda en el queso</strong> (extracto seco desgrasado, proteínas, materia grasa), que denominan <strong>coeficiente de recuperación</strong>. Mietton lo refiere siempre al mismo componente en la leche (ESD del queso frente a ESD de la leche, materias nitrogenadas frente a materias nitrogenadas); por eso sus coeficientes son recuperaciones en sentido estricto, a diferencia del coeficiente ESM/MP.</p>
+<p>Advierten también que, por las incertidumbres en la medida de las cantidades de leche, queso y suero y por los errores de análisis, hace falta una metodología rigurosa, y que <strong>los rendimientos solo pueden calcularse si los balances de fabricación están equilibrados</strong>. Es el mismo orden que sigue este capítulo: primero el balance, después el rendimiento.</p>
+<p>Sus valores medios para distintos quesos son:</p>
+<div id="tbl-mietton-rendimientos" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-mietton-rendimientos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;14.14: Rendimientos y coeficientes de recuperación medios. MAT: materias nitrogenadas totales. (*) Según la intensidad del tratamiento térmico de la leche, que inmoviliza una parte de las proteínas séricas. La tabla original incluye otras variedades y la composición del suero<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">5</a>, tabla 21</sup></span>.
+</figcaption>
+<div aria-describedby="tbl-mietton-rendimientos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Queso</th>
+<th style="text-align: right;">EST al desmoldeo (%)</th>
+<th style="text-align: right;">G/ES (%)</th>
+<th style="text-align: right;">Rendimiento (kg/100 kg de leche)</th>
+<th style="text-align: right;">Recuperación MG (%)</th>
+<th style="text-align: right;">Recuperación MAT (%)</th>
+<th style="text-align: right;">Recuperación ESD (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Frescos desnatados</td>
+<td style="text-align: right;">13,5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">35–45</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">82–84</td>
+<td style="text-align: right;">44–48</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Frescos moldeados</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">16–18</td>
+<td style="text-align: right;">96–98</td>
+<td style="text-align: right;">77–82*</td>
+<td style="text-align: right;">38–44*</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Camembert tradicional</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">44–45</td>
+<td style="text-align: right;">14–15</td>
+<td style="text-align: right;">95–96</td>
+<td style="text-align: right;">76–77</td>
+<td style="text-align: right;">34–36</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Munster y Camembert industrial</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">44–45</td>
+<td style="text-align: right;">14–15</td>
+<td style="text-align: right;">93–95</td>
+<td style="text-align: right;">76–77</td>
+<td style="text-align: right;">33–35</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pasta estabilizada</td>
+<td style="text-align: right;">44–46</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">12,5–13,5</td>
+<td style="text-align: right;">91–92</td>
+<td style="text-align: right;">75–76</td>
+<td style="text-align: right;">31–32</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Saint-Paulin</td>
+<td style="text-align: right;">46–47</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">10,5–11</td>
+<td style="text-align: right;">88–90</td>
+<td style="text-align: right;">75–78*</td>
+<td style="text-align: right;">33–34*</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Emmental, Comté</td>
+<td style="text-align: right;">60,5–61,5</td>
+<td style="text-align: right;">45–48</td>
+<td style="text-align: right;">8,5–9,5</td>
+<td style="text-align: right;">82–88</td>
+<td style="text-align: right;">73–75</td>
+<td style="text-align: right;">31–32</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Tres conclusiones de<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">5</a></sup></span>:</p>
+<ul>
+<li>La <strong>grasa</strong> es el componente mejor recuperado (82 a más del 98 %), seguida de las <strong>materias nitrogenadas</strong> (73 a más del 80 %). El <strong>ESD</strong> solo se recupera en un tercio, porque la lactosa de la leche no queda en el queso.</li>
+<li><strong>Al aumentar el carácter láctico</strong> de un queso tienden a aumentar sus rendimientos y coeficientes de recuperación; <strong>al aumentar el carácter enzimático</strong> tienden a reducirse, y con ello aumenta el coste de materia de la fabricación.</li>
+<li>El rendimiento en kilos por 100 kg de leche varía de 8,5 a 45 según la tecnología, sobre todo por la humedad del queso. Es otra forma de ver por qué no sirve para comparar fabricaciones.</li>
+</ul>
+<p>En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el <strong>estándar técnico propio</strong>, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición. Walstra et al.<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">4</a></sup></span> llegan a la misma conclusión: los parámetros de cualquier fórmula de rendimiento dependen mucho del tipo de queso y del proceso, y recomiendan controlar el rendimiento comparándolo con una referencia construida con las fabricaciones anteriores de la propia quesería.</p>
+</section>
+<section id="sec-balance-perdidas" class="level2" data-number="14.7">
+<h2 data-number="14.7" class="anchored" data-anchor-id="sec-balance-perdidas"><span class="header-section-number">14.7</span> El balance por etapas con pérdidas</h2>
+<p>La <a href="#fig-balance-perdidas" class="quarto-xref">Figura&nbsp;<span>14.2</span></a> vuelve al litro de leche de vaca del apartado <a href="010-biorreactor.html#sec-balance-etapas">Balance de materia por etapas</a>, con la misma composición, pero añade las pérdidas que allí se consideraban nulas. Se han supuesto una pérdida del 2 % en el balance líquido, entre la leche recibida y la leche en cuba; unos finos no recuperados equivalentes al 1 % de la grasa en cuba, el extremo inferior del intervalo habitual<span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>; un 1 % de pérdidas físicas en la maduración (cepillado, muestreo y manipulación), además de la merma, que se mantiene en el 12 % del queso salado, y un 2,5 % de la materia seca en el secado del suero. Las expulsiones de la desnatadora de suero no se han estimado. Salvo el de los finos, son valores supuestos para el ejemplo, sin una fuente que los respalde. Como en el capítulo 1, el suero desnatado se lleva hasta suero en polvo, sin las rutas de fraccionamiento descritas en el capítulo <a href="110-suero.html">El suero: de residuo a materia prima</a>.</p>
+<p>Para tener el mismo litro de leche en cuba hay que recibir 1051,00 g. Las pérdidas suman 25,01 g y el queso curado baja de 103,58 a 101,22 g. La grasa del queso curado es el 81,6 % de la grasa de la leche recibida, frente al 85,1 % del ejemplo sin pérdidas.</p>
+<div class="cell" data-fig-width="6" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-balance-perdidas" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-balance-perdidas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+
+<pre class="mermaid mermaid-js" data-label="fig-balance-perdidas">flowchart TD
+  LRE(["Leche recibida&lt;br/&gt;1051,00 g"]) --&gt; E0["0. Recepción y preparación"]
+  E0 --&gt; L(["Leche en cuba&lt;br/&gt;1029,98 g"])
+  E0 -.-&gt; P0(["Pérdidas&lt;br/&gt;21,02 g"])
+  S(["Sal&lt;br/&gt;1,77 g"]) --&gt; E1
+  L --&gt; E1
+  E1["1. Fabricación y salado"] --&gt; SU(["Suero&lt;br/&gt;914,04 g"])
+  E1 --&gt; QS(["Queso salado&lt;br/&gt;116,35 g"])
+  E1 -.-&gt; P1(["Finos no recuperados&lt;br/&gt;1,36 g"])
+  QS --&gt; E2["2. Maduración"]
+  E2 --&gt; QC(["Queso curado&lt;br/&gt;101,22 g"])
+  E2 --&gt; M(["Merma de maduración&lt;br/&gt;13,96 g"])
+  E2 -.-&gt; P2(["Pérdidas&lt;br/&gt;1,16 g"])
+  SU --&gt; E3["3. Desnatado del suero"]
+  E3 --&gt; N(["Nata de suero&lt;br/&gt;22,87 g"])
+  E3 --&gt; SD(["Suero desnatado&lt;br/&gt;891,17 g"])
+  E3 -.-&gt; P3(["Expulsiones&lt;br/&gt;sin estimar"])
+  SD --&gt; E4["4. Secado del suero"]
+  E4 --&gt; SP(["Suero en polvo&lt;br/&gt;59,45 g"])
+  E4 --&gt; AE(["Agua evaporada&lt;br/&gt;830,26 g"])
+  E4 -.-&gt; P4(["Pérdidas&lt;br/&gt;1,46 g"])
+  classDef etapa fill:#ffffff,stroke:#333333,stroke-width:2px
+  classDef final fill:#d9ead3,stroke:#38761d
+  classDef perdida fill:#eeeeee,stroke:#999999
+  classDef perdproc fill:#ffffff,stroke:#999999,stroke-dasharray:4 3
+  class E0,E1,E2,E3,E4 etapa
+  class QC,N,SP final
+  class M,AE perdida
+  class P0,P1,P2,P3,P4 perdproc
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-balance-perdidas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;14.2: Balance de materia por etapas con pérdidas, para el litro de leche en cuba y la composición del apartado de balance por etapas del capítulo 1. Rectángulos: etapas; óvalos: corrientes con su masa en gramos. Verde: productos finales; gris: pérdidas de agua; borde discontinuo: pérdidas del proceso. Los valores de las pérdidas son supuestos del ejemplo (véase el texto). Elaboración propia.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resumen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Los litros por kilo no miden bien el rendimiento, porque dependen de la humedad y de la composición del queso. La leche se paga por composición y calidad; repartiendo su coste entre grasa y proteína se obtiene el precio de cada kilogramo perdido. El balance de materia da la magnitud de las pérdidas y las localiza por tramos: antes de la cuba, en la fabricación y en la maduración. El rendimiento se mide con la recuperación de grasa y con el coeficiente ESM/MP, que no es una recuperación de proteína pero sigue sus variaciones entre fabricaciones de un mismo queso; con ellos se construye un estándar técnico propio (litraje unitario, consumos de grasa y proteína por kilo). Las desviaciones de cada fabricación se descomponen en efecto precio, efecto composición, efecto rendimiento e interacción, y cada uno apunta a causas y responsables distintos.</p>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body" role="list" style="display: none">
+<div id="ref-Riera2026gestion" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Riera J. La gestión industrial de la quesería [Internet]. 2.ª ed. 2026. Disponible en: <a href="https://github.com/juanriera/gestion-queseria">https://github.com/juanriera/gestion-queseria</a></div>
+</div>
+<div id="ref-HillFerrer2021" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Hill A, Ferrer MA. Cheese making technology e-book [Internet]. University of Guelph; 2021. Disponible en: <a href="https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/">https://books.lib.uoguelph.ca/cheesemakingtechnologyebook/</a></div>
+</div>
+<div id="ref-Goff2025" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Goff HD. Dairy science and technology eBook: physical properties of milk [Internet]. University of Guelph; Disponible en: <a href="https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/physical-properties-of-milk/">https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/physical-properties-of-milk/</a></div>
+</div>
+<div id="ref-Walstra2006" class="csl-entry" role="listitem">
+<div class="csl-left-margin">4. </div><div class="csl-right-inline">Walstra P, Wouters JTM, Geurts TJ. Dairy Science and Technology. 2.ª ed. Boca Raton: CRC Press, Taylor &amp; Francis; 2006. </div>
+</div>
+<div id="ref-Mietton1994" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./130-calidad.html" class="pagination-link" aria-label="Factores que determinan la calidad del queso">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Factores que determinan la calidad del queso</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./900-glosario.html" class="pagination-link" aria-label="Glosario">
+        <span class="nav-page-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glosario</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Juan Riera · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://talamera.com">talamera.com</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

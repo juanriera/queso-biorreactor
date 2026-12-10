@@ -4,17 +4,21 @@
 
 **Balance líquido**: balance de materia entre la leche recibida en fábrica y la leche en cuba.
 
-**Ca/P**: relación calcio/fósforo del queso; refleja la preparación de la leche y el deslactosado.
-
 **Ca/ESD**: contenido de calcio del queso referido a su extracto seco desgrasado, en %.
 
-**Caseinomacropéptido**: fragmento C-terminal de la κ-caseína que el cuajo libera al suero.
+**Ca/N**: relación entre el calcio y el nitrógeno de la leche; es más baja en las leches de final de lactación, que coagulan más despacio.
 
-**Coeficiente ESM/MP**: relación entre el extracto seco magro del queso y la proteína de la leche puesta en cuba. No es la recuperación de la proteína, pero en fabricaciones de un mismo queso sus variaciones siguen a las de esta; indicador del rendimiento junto con la recuperación de grasa.
+**Ca/P**: relación calcio/fósforo del queso; refleja la preparación de la leche y el deslactosado.
+
+**Cardosina**: proteasa aspártica de las flores del cardo (*Cynara cardunculus*), usada como coagulante vegetal; es menos específica que la quimosina.
+
+**Caseinomacropéptido**: fragmento C-terminal de la κ-caseína que el cuajo libera al suero.
 
 **Coagulante**: preparación enzimática que desestabiliza las micelas de caseína.
 
 **Cocción**: calentamiento de la mezcla de granos y suero en la cuba para acelerar el desuerado.
+
+**Coeficiente ESM/MP**: relación entre el extracto seco magro del queso y la proteína de la leche puesta en cuba. No es la recuperación de la proteína, pero en fabricaciones de un mismo queso sus variaciones siguen a las de esta; indicador del rendimiento junto con la recuperación de grasa.
 
 **Cuajada enzimática**: cuajada en la que el desuerado precede a la acidificación: muy desuerada, mineralizada, de pH alto.
 
@@ -30,11 +34,15 @@
 
 **ESD / ESM**: extracto seco desgrasado o magro: ESD = ESM = EST − MG.
 
-**Estándar técnico de fabricación**: conjunto de valores de referencia (recuperación de grasa, coeficiente ESM/MP, litraje unitario, consumos de grasa y proteína por kilo) construido con los datos reales del proceso.
-
 **EST**: extracto seco total del queso, en %.
 
+**Estándar técnico de fabricación**: conjunto de valores de referencia (recuperación de grasa, coeficiente ESM/MP, litraje unitario, consumos de grasa y proteína por kilo) construido con los datos reales del proceso.
+
+**Esterasa pregástrica**: lipasa segregada en la base de la lengua de los rumiantes lactantes; la aporta la pasta de cuajo y libera ácidos grasos de cadena corta.
+
 **Fermento**: cultivo de bacterias lácticas que acidifica la leche.
+
+**G/ES**: relación entre la grasa y el extracto seco del queso, en %.
 
 **H₂O/ESD**: agua del queso referida a su extracto seco desgrasado, en g/g; mide el grado de desuerado.
 
@@ -44,17 +52,21 @@
 
 **Litraje unitario**: litros de leche en cuba necesarios para obtener 1 kg de queso de composición estándar.
 
+**Maduración de la leche**: mantenimiento de la leche sembrada con fermento antes del cuajado, en frío (10–14 °C, horas) o en caliente (30–35 °C, 1–2 h), para llevarla al pH de cuajado.
+
 **Merma**: pérdida de peso del queso durante el oreo y la maduración.
 
 **MG**: materia grasa, en %.
 
-**MP**: materia proteica (proteína total), en % o en g/L.
-
-**MSU**: materia seca útil: MG + MP de la leche; criterio de pago tradicional.
+**MG/MP**: relación entre la materia grasa y la materia proteica de la leche; se fija con la estandarización.
 
 **Micela**: agregado coloidal de caseínas unidas por fosfato cálcico coloidal.
 
 **Moldeo**: introducción de la cuajada en moldes; en el mapa de Mietton, frontera entre el desuerado en cuba y en molde.
+
+**MP**: materia proteica (proteína total), en % o en g/L.
+
+**MSU**: materia seca útil: MG + MP de la leche; criterio de pago tradicional.
 
 **NaCl/H₂O**: sal referida al agua del queso; indicador de la actividad de agua y del sabor salado.
 
@@ -64,13 +76,25 @@
 
 **Pago por calidad**: sistema de pago de la leche según su composición y su calidad higiénico-sanitaria.
 
+**Pasta de cuajo**: cuajo preparado con los cuajares secos y molidos de corderos, cabritos o terneros lactantes; contiene quimosina y esterasa pregástrica.
+
 **Permeado**: fracción que atraviesa una membrana; en la ultrafiltración del suero contiene la lactosa, las sales y el nitrógeno no proteico.
 
 **pH isoeléctrico**: pH al que la carga neta de las caseínas es nula (≈ 4,6).
 
+**Plasmina**: proteasa propia de la leche, activa a pH alto y resistente a la pasteurización; hidroliza sobre todo la β-caseína.
+
+**Psicrotrofos**: microorganismos que crecen a temperaturas de refrigeración, como *Pseudomonas*; sus proteasas y lipasas degradan la leche almacenada.
+
+**Quimosina**: proteasa aspártica del cuajo de los rumiantes lactantes; corta la κ-caseína en el enlace Phe105–Met106.
+
+**r, *k*~20~, *a*~30~**: parámetros del lactodinamógrafo: tiempo de coagulación, tiempo hasta una anchura del trazo de 20 mm y anchura a los 30 min de añadir el cuajo.
+
 **Rendimiento quesero**: eficiencia de la transformación de la leche en queso; se mide con la recuperación de grasa y el coeficiente ESM/MP.
 
 **Retentado**: fracción que retiene una membrana; en la ultrafiltración del suero concentra la proteína y la grasa.
+
+**Siembra directa**: siembra de la leche con fermentos concentrados, liofilizados o congelados, sin preparar un cultivo intermedio.
 
 **Sinéresis**: contracción espontánea del gel con expulsión de suero.
 
@@ -78,8 +102,11 @@
 
 **$t_i$**: en los modelos de acidificación, tiempo de máxima velocidad de descenso del pH.
 
+**Termización**: tratamiento térmico suave (63–65 °C, 15–20 s) que reduce la flora psicrotrofa antes del almacenamiento de la leche.
+
 **$V_{max}$**: velocidad máxima de acidificación, en unidades de pH por hora.
 
 **WPC**: concentrado de proteínas séricas, con un 35–80 % de proteína sobre extracto seco, obtenido por ultrafiltración del suero.
 
 **WPI**: aislado de proteínas séricas, con más del 90 % de proteína sobre extracto seco.
+

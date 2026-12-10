@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 490" width="1260" height="490" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<style>
+.t{font-size:18px;fill:#222} .h{font-size:21px;font-weight:bold;fill:#222} .l{font-size:18px;fill:#222} .s{font-size:16px;fill:#222} .nw{font-size:15px;font-weight:bold;fill:#fff}
+.head{fill:#f6d55c;stroke:#8a6d00;stroke-width:2} .dna{fill:none;stroke:#2e8b57;stroke-width:3} .dna2{fill:none;stroke:#2e8b57;stroke-width:2.5}
+.col{fill:#555} .tail{fill:#f0c040;stroke:#8a6d00;stroke-width:1.5} .base{fill:#555} .sp{stroke:#555;stroke-width:3} .fib{fill:none;stroke:#8a6d00;stroke-width:2.5}
+.ld{stroke:#777;stroke-width:1} .cell{fill:#fdf1d8;stroke:#c07a1a;stroke-width:2.5} .lys{fill:none;stroke:#c07a1a;stroke-width:2.5;stroke-dasharray:10 8}
+.num{fill:#2B4BA0} .ar{stroke:#555;stroke-width:2}
+</style>
+<rect width="1260" height="490" fill="#fff"/>
+<g transform="translate(170,150) rotate(0) scale(1.6)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<line x1="225" y1="100" x2="330" y2="100" class="ld"/>
+<text x="338" y="106" class="l" text-anchor="start">Cabeza (cápsida)</text>
+<line x1="185" y1="150" x2="330" y2="150" class="ld"/>
+<text x="338" y="156" class="l" text-anchor="start">ADN</text>
+<line x1="195" y1="212" x2="330" y2="212" class="ld"/>
+<text x="338" y="218" class="l" text-anchor="start">Collar</text>
+<line x1="185" y1="265" x2="330" y2="265" class="ld"/>
+<text x="338" y="271" class="l" text-anchor="start">Cola</text>
+<line x1="270" y1="300" x2="330" y2="300" class="ld"/>
+<text x="338" y="306" class="l" text-anchor="start">Fibras de la cola</text>
+<line x1="200" y1="332" x2="330" y2="332" class="ld"/>
+<text x="338" y="338" class="l" text-anchor="start">Placa basal</text>
+<line x1="185" y1="362" x2="330" y2="362" class="ld"/>
+<text x="338" y="368" class="l" text-anchor="start">Espículas</text>
+<text x="170" y="460" class="h" text-anchor="middle">Estructura de un bacteriófago</text>
+<circle cx="560" cy="200" r="58" class="cell"/>
+<path d="M530,210 c10,-20 25,15 40,-5 c10,-12 -5,25 15,20" class="dna2"/>
+<g transform="translate(540,94) rotate(0) scale(0.3)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<line x1="540" y1="132" x2="550" y2="180" class="dna2"/>
+<circle cx="700" cy="200" r="58" class="cell"/>
+<path d="M665,170 c8,12 -8,24 0,36 c8,12 -8,24 0,30" class="dna2"/>
+<path d="M681,170 c8,12 -8,24 0,36 c8,12 -8,24 0,30" class="dna2"/>
+<path d="M697,170 c8,12 -8,24 0,36 c8,12 -8,24 0,30" class="dna2"/>
+<path d="M713,170 c8,12 -8,24 0,36 c8,12 -8,24 0,30" class="dna2"/>
+<path d="M729,170 c8,12 -8,24 0,36 c8,12 -8,24 0,30" class="dna2"/>
+<circle cx="840" cy="200" r="58" class="cell"/>
+<polygon points="815.0,189.0 807.2,184.5 807.2,175.5 815.0,171.0 822.8,175.5 822.8,184.5" class="head"/>
+<polygon points="855.0,184.0 847.2,179.5 847.2,170.5 855.0,166.0 862.8,170.5 862.8,179.5" class="head"/>
+<polygon points="830.0,229.0 822.2,224.5 822.2,215.5 830.0,211.0 837.8,215.5 837.8,224.5" class="head"/>
+<polygon points="865.0,224.0 857.2,219.5 857.2,210.5 865.0,206.0 872.8,210.5 872.8,219.5" class="head"/>
+<rect x="838" y="195" width="4" height="18" class="tail"/>
+<rect x="808" y="205" width="4" height="18" class="tail"/>
+<rect x="868" y="195" width="4" height="18" class="tail"/>
+<circle cx="980" cy="200" r="58" class="cell"/>
+<g transform="translate(952,165) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(980,160) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1008,168) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(958,198) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(988,195) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1010,205) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(975,222) rotate(0) scale(0.18)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<circle cx="1120" cy="200" r="58" class="lys"/>
+<g transform="translate(1060,132) rotate(-30) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1110,112) rotate(0) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1165,127) rotate(30) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1190,182) rotate(70) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1180,242) rotate(120) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1120,267) rotate(180) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1055,232) rotate(230) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<g transform="translate(1045,177) rotate(280) scale(0.22)">
+<polygon points="0.0,38.0 -32.9,19.0 -32.9,-19.0 -0.0,-38.0 32.9,-19.0 32.9,19.0" class="head"/>
+<path d="M-18,-8 C-5,-25 10,10 18,-10 C8,20 -12,5 -16,18" class="dna"/>
+<rect x="-12" y="34" width="24" height="6" class="col"/>
+<rect x="-6" y="40" width="12" height="70" class="tail"/>
+<rect x="-20" y="110" width="40" height="8" class="base"/>
+<line x1="-14" y1="118" x2="-11.200000000000001" y2="132" class="sp"/>
+<line x1="-5" y1="118" x2="-4.0" y2="132" class="sp"/>
+<line x1="5" y1="118" x2="4.0" y2="132" class="sp"/>
+<line x1="14" y1="118" x2="11.200000000000001" y2="132" class="sp"/>
+<polyline points="-18,112 -55,95 -70,150" class="fib"/>
+<polyline points="18,112 55,95 70,150" class="fib"/>
+</g>
+<circle cx="560" cy="288" r="14" class="num"/>
+<text x="560" y="294" class="nw" text-anchor="middle">1</text>
+<text x="560" y="330" class="s" text-anchor="middle">Adsorción e</text>
+<circle cx="700" cy="288" r="14" class="num"/>
+<text x="700" y="294" class="nw" text-anchor="middle">2</text>
+<text x="700" y="330" class="s" text-anchor="middle">Replicación</text>
+<circle cx="840" cy="288" r="14" class="num"/>
+<text x="840" y="294" class="nw" text-anchor="middle">3</text>
+<text x="840" y="330" class="s" text-anchor="middle">Síntesis de</text>
+<circle cx="980" cy="288" r="14" class="num"/>
+<text x="980" y="294" class="nw" text-anchor="middle">4</text>
+<text x="980" y="330" class="s" text-anchor="middle">Ensamblaje</text>
+<circle cx="1120" cy="288" r="14" class="num"/>
+<text x="1120" y="294" class="nw" text-anchor="middle">5</text>
+<text x="1120" y="330" class="s" text-anchor="middle">Lisis y</text>
+<text x="560" y="352" class="s" text-anchor="middle">inyección del ADN</text>
+<text x="700" y="352" class="s" text-anchor="middle">del ADN del fago</text>
+<text x="840" y="352" class="s" text-anchor="middle">cápsidas y colas</text>
+<text x="980" y="352" class="s" text-anchor="middle">de los fagos</text>
+<text x="1120" y="352" class="s" text-anchor="middle">liberación</text>
+<line x1="622" y1="200" x2="636" y2="200" class="ar" marker-end="url(#a)"/>
+<line x1="762" y1="200" x2="776" y2="200" class="ar" marker-end="url(#a)"/>
+<line x1="902" y1="200" x2="916" y2="200" class="ar" marker-end="url(#a)"/>
+<line x1="1042" y1="200" x2="1056" y2="200" class="ar" marker-end="url(#a)"/>
+<text x="840" y="460" class="h" text-anchor="middle">Ciclo lítico en la bacteria láctica</text>
+</svg>

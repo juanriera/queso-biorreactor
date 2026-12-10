@@ -112,77 +112,77 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #v(4cm)
 ```
 
-{{< include 035-preparacion.qmd >}}
+{{< include 040-preparacion.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 040-coagulacion.qmd >}}
+{{< include 050-coagulacion.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 050-mietton.qmd >}}
+{{< include 060-mietton.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 060-desuerado.qmd >}}
+{{< include 070-desuerado.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 070-acidificacion.qmd >}}
+{{< include 080-acidificacion.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 080-salado.qmd >}}
+{{< include 090-salado.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 090-maduracion.qmd >}}
+{{< include 100-maduracion.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 095-suero.qmd >}}
+{{< include 110-suero.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 100-equipos.qmd >}}
+{{< include 120-equipos.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 105-calidad.qmd >}}
+{{< include 130-calidad.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)
 #v(4cm)
 ```
 
-{{< include 110-economia.qmd >}}
+{{< include 140-economia.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)

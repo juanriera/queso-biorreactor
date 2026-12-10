@@ -41,11 +41,11 @@ Las leches de oveja y de cabra tienen composiciones distintas (@tbl-especies). L
 
 Desde el punto de vista físico, la leche es un sistema de tres fases superpuestas (@fig-emulsion): una **emulsión** de glóbulos de grasa, una **suspensión coloidal** de micelas de caseína y una **solución** de lactosa, sales y proteínas séricas. Cada fase se comporta de forma distinta en el proceso: la grasa se separa por centrifugación y queda atrapada en el gel; las micelas son las que coagulan y forman la red; lo disuelto pasa al suero y solo queda en el queso la parte contenida en el agua retenida.
 
-![La leche como emulsión, suspensión coloidal y solución. Elaboración propia.](imagenes/002/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
+![La leche como emulsión, suspensión coloidal y solución. Elaboración propia.](imagenes/020/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
 
 Los componentes de la leche difieren en varios órdenes de magnitud de tamaño (@fig-tamanos). Los glóbulos grasos miden de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm, y las micelas de caseína de 50 a 500 nm, con una media de unos 150 nm [@TetraPak2025]. Un litro de leche contiene del orden de 10^13^ glóbulos grasos, con una superficie total de unos 100 m², y del orden de 10^16^ micelas, con una superficie de unos 1000 m². Esas diferencias de tamaño son las que aprovechan las técnicas de separación por membranas: la microfiltración retiene las bacterias, la grasa y las micelas; la ultrafiltración, además, las proteínas séricas; la nanofiltración, la lactosa, y la ósmosis inversa, también las sales, de modo que solo deja pasar el agua.
 
-![Tamaño orientativo de los componentes de la leche, tipo de dispersión y membranas de separación con el intervalo de tamaño de poro y lo que retiene cada una. Elaboración propia; tamaños de los glóbulos grasos y de las micelas según Tetra Pak [@TetraPak2025].](imagenes/002/tamanos_membranas.svg){#fig-tamanos width=100%}
+![Tamaño orientativo de los componentes de la leche, tipo de dispersión y membranas de separación con el intervalo de tamaño de poro y lo que retiene cada una. Elaboración propia; tamaños de los glóbulos grasos y de las micelas según Tetra Pak [@TetraPak2025].](imagenes/020/tamanos_membranas.svg){#fig-tamanos width=100%}
 
 Desde el punto de vista quesero, **la caseína es el componente estructural** y la **grasa es el principal componente de relleno**. El queso es, en esencia, una red de caseína que atrapa grasa y agua.
 
@@ -64,7 +64,7 @@ En la leche, las caseínas no están en disolución sino organizadas en **micela
 
 El modelo de estructura más aceptado hoy es el de los **nanoagregados de fosfato cálcico** (@fig-micela): las caseínas αs1, αs2 y β se unen por sus grupos fosfoserina a pequeños agregados de fosfato cálcico distribuidos por toda la micela, y entre sí por interacciones hidrófobas; la κ-caseína, que apenas está fosforilada, queda en la superficie [@Dalgleish2011].
 
-![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [@Dalgleish2011].](imagenes/002/micela_caseina.svg){#fig-micela width=85%}
+![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [@Dalgleish2011].](imagenes/020/micela_caseina.svg){#fig-micela width=85%}
 
 Dos rasgos de su estructura son decisivos para la quesería:
 
@@ -95,7 +95,7 @@ Las sales están en **equilibrio dinámico** entre la solución, el fosfato colo
 - **La adición de NaCl** aumenta ligeramente el calcio iónico y reduce el fosfato de las micelas.
 - **El citrato** forma complejos con el calcio: a pH constante, aumenta el calcio disuelto y reduce el calcio iónico y el fosfato de las micelas. Por eso el pH, por sí solo, no basta para conocer la mineralización de la micela.
 
-![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [@Walstra2006].](imagenes/002/equilibrio_mineral.svg){#fig-equilibrio-mineral width=90%}
+![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [@Walstra2006].](imagenes/020/equilibrio_mineral.svg){#fig-equilibrio-mineral width=90%}
 
 El calentamiento intenso forma además depósitos de proteínas séricas desnaturalizadas y de fosfato cálcico en los intercambiadores de calor; los ricos en fosfato cálcico, la llamada piedra de leche, se forman sobre todo por encima de 100 °C. Los depósitos de proteína se forman tanto más deprisa cuanto más bajo es el pH de la leche, y una leche agriada puede llegar a obstruir el intercambiador [@Walstra2006]. En la práctica, no conviene pasteurizar leche con un pH inferior a 6,30.
 
@@ -136,7 +136,7 @@ Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos 
 
 La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
 
-![Estructura simplificada de la membrana del glóbulo graso de la leche. Elaboración propia.](imagenes/002/membrana_globulo_graso.svg){#fig-membrana width=90%}
+![Estructura simplificada de la membrana del glóbulo graso de la leche. Elaboración propia.](imagenes/020/membrana_globulo_graso.svg){#fig-membrana width=90%}
 
 
 Los ácidos grasos de la leche de vaca son mayoritariamente saturados y de cadena larga; los más abundantes son el palmítico, el oleico, el esteárico y el mirístico (@tbl-acidos-grasos). Los de cadena corta (butírico a cáprico), aunque minoritarios, son importantes para el aroma, como se verá más adelante.
@@ -203,13 +203,13 @@ La **acidez titulable** mide la capacidad tampón entre el pH de la leche y pH 8
 
 La composición cambia también a lo largo del año (@fig-estacional). En los datos de recepción de leche de una quesería entre 2003 y 2018, la grasa y la proteína de las tres especies llegan a su mínimo en primavera o verano y a su máximo en otoño, en noviembre. La amplitud es muy distinta: en la leche de vaca, la grasa varía entre 3,52 y 3,82 % y la proteína entre 3,14 y 3,32 %; en la de oveja, entre 6,59 y 7,68 % y entre 5,12 y 5,72 %, y en la de cabra, entre 4,57 y 5,89 % y entre 3,42 y 4,03 %. En la oveja y la cabra, el máximo de recepción de leche, en primavera, coincide con los contenidos más bajos. Esa variación obliga a adaptar la tecnología y a estandarizar la leche.
 
-![Variación estacional del contenido de grasa y de proteína y de la leche recibida en una quesería, para la leche de vaca, oveja y cabra. Medias mensuales ponderadas por volumen de 2003 a 2018; la banda indica el intervalo entre el año con el valor mínimo y el año con el valor máximo de cada mes. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/002/estacionalidad_especies.svg){#fig-estacional width=100%}
+![Variación estacional del contenido de grasa y de proteína y de la leche recibida en una quesería, para la leche de vaca, oveja y cabra. Medias mensuales ponderadas por volumen de 2003 a 2018; la banda indica el intervalo entre el año con el valor mínimo y el año con el valor máximo de cada mes. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/020/estacionalidad_especies.svg){#fig-estacional width=100%}
 
-Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (@fig-gp-lactosa). La relación entre grasa y caseína de la leche determina sobre todo la relación entre grasa y extracto seco (G/ES) del queso. Por eso se **estandariza** la leche: se ajusta su grasa, por desnatado parcial o adición de nata, para fijar el G/ES del queso que se quiere obtener; con un proceso constante, la relación MG/caseína de la leche se correlaciona bien con el G/ES del queso [@Walstra2006, p. 583–584]. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación, porque la fracción caseica del nitrógeno total varía [@Walstra2006, p. 583]. En la leche de vaca, la relación MG/MP apenas cambia a lo largo del año (1,12–1,15) y la estandarización puede mantenerse casi fija. En la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre: sin estandarizar, el G/ES del queso seguiría esa misma tendencia, y en invierno hay que retirar más grasa para mantenerlo. En la de oveja, grasa y proteína varían juntas y la relación se mantiene entre 1,29 y 1,35; su estacionalidad afecta más al rendimiento, que depende sobre todo de la caseína y de la grasa [@Walstra2006, p. 583], que al G/ES. La proteína se estandariza también para regular la coagulación ([La coagulación](#sec-coagulacion)), y el cálculo de la estandarización se desarrolla en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (@fig-gp-lactosa). La primera es la relación MG/MP. En la leche de vaca apenas cambia a lo largo del año (1,12–1,15); en la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre, y en la de oveja, cuya grasa y proteína varían juntas, se mantiene entre 1,29 y 1,35. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación de la relación MG/caseína, porque la fracción caseica del nitrógeno total varía [@Walstra2006, p. 583]. Sus consecuencias para la estandarización se tratan en [La preparación de la leche para quesería](#sec-preparacion-leche).
 
 La lactosa también varía a lo largo del año. Como la leche es isotónica con la sangre, cuando la lactación está avanzada o hay mastitis pasan más sales de la sangre a la leche y la lactosa baja [@Walstra2006, p. 104]. En la leche de vaca, con partos repartidos a lo largo del año, la lactosa varía poco (4,83–4,93 %). En la de oveja y la de cabra baja en la segunda mitad de la campaña, cuando desciende la recepción de leche, hasta un mínimo de 4,57 % en octubre en la oveja y de 4,58 % en julio en la cabra, un comportamiento compatible con el efecto de la lactación avanzada. Los valores de lactosa corresponden a 2015–2018, porque en 2014 cambió el método analítico y los resultados anteriores no son comparables.
 
-![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/002/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
+![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/020/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
 
 ## Calidad de la leche para quesería
 

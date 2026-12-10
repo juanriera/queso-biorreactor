@@ -62,4 +62,4 @@ p <- ggplot(curvas, aes(hora, pH, colour = dosis)) +
   theme_bw() +
   theme(legend.position = c(0.88, 0.80))
 
-ggsave("imagenes/007/10-dosis-logistica.png", p, width = 7, height = 4.5, dpi = 300)
+ggsave("imagenes/080/10-dosis-logistica.png", p, width = 7, height = 4.5, dpi = 300)

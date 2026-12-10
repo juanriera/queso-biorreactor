@@ -95,11 +95,11 @@ Pueden emplearse **cultivos definidos**, con cepas seleccionadas y conocidas, o 
 
 Los fagos son virus muy específicos de cada cepa, que solo pueden multiplicarse dentro de una bacteria huésped (@fig-fago). En el ciclo lítico, el fago se fija a la pared de la bacteria, le inyecta su ADN y utiliza la maquinaria de la célula para fabricar nuevos fagos; la bacteria se lisa y los libera. En el estado lisogénico, en cambio, la bacteria infectada sobrevive y transmite la infección a sus descendientes [@HillFerrer2021, cap. 12]. Los fagos son muy resistentes a los tratamientos térmicos: para destruirlos en el medio de preparación de los fermentos se aplican 90–95 °C durante 30–45 minutos [@TetraPak2025].
 
-![Estructura de un bacteriófago y etapas del ciclo lítico en la bacteria láctica. Elaboración propia.](imagenes/003/fago_ciclo.svg){#fig-fago width=100%}
+![Estructura de un bacteriófago y etapas del ciclo lítico en la bacteria láctica. Elaboración propia.](imagenes/030/fago_ciclo.svg){#fig-fago width=100%}
 
 Como los fagos son específicos de la cepa, la **rotación** consiste en alternar en fabricación fermentos sin relación fágica; pueden llegar a rotarse hasta diez cultivos distintos a diario [@HillFerrer2021, cap. 12]. Mientras se usa una cepa, sus fagos se multiplican en la planta; al cambiar a otra, dejan de encontrar huésped y su nivel vuelve a la presión fágica de fondo (@fig-rotacion). La rotación solo es eficaz si los periodos no son demasiado largos, porque los fagos de la cepa en uso pueden superar el umbral crítico, ni irregulares, porque una vuelta prematura a una cepa la encuentra con sus fagos todavía en un nivel alto.
 
-![Principio de la rotación de cepas y dos errores frecuentes: una rotación demasiado larga y una rotación irregular. Elaboración propia.](imagenes/003/rotacion_cepas.svg){#fig-rotacion width=90%}
+![Principio de la rotación de cepas y dos errores frecuentes: una rotación demasiado larga y una rotación irregular. Elaboración propia.](imagenes/030/rotacion_cepas.svg){#fig-rotacion width=90%}
 
 Las bacterias lácticas necesitan varios aminoácidos y vitaminas que no pueden sintetizar. Los aminoácidos y péptidos libres de la leche (unos 100 mg/l) solo alcanzan para un 25 % de la población máxima de un cultivo, en torno a 10^9^ ufc/ml; por eso los fermentos tienen un sistema proteolítico, con una proteinasa anclada a la pared celular que hidroliza la caseína [@Fox2017, pp. 143–144].
 
@@ -117,14 +117,7 @@ Dividiendo por $X$ se obtiene la velocidad específica de producción, $q_P = \a
 
 La fermentación es poco eficiente: produce 4 mol de ATP por mol de lactosa, frente a unos 76 por respiración. Para obtener la energía que necesitan, las bacterias fermentan mucho azúcar y producen grandes cantidades de ácido láctico [@Fox2017, p. 151].
 
-La curva de pH en función del tiempo tiene forma sigmoide. Su forma depende de:
-
-- la **dosis de siembra**: con dosis más altas, la acidificación empieza antes;
-- la **temperatura**: controla la velocidad de crecimiento;
-- la **capacidad tampón** del medio: proteínas, fosfatos y citratos frenan el descenso del pH, de modo que una leche concentrada (por ejemplo, por ultrafiltración) se acidifica más despacio con el mismo fermento;
-- la **inhibición por el propio ácido láctico** y por el pH bajo, que detiene la fermentación.
-
-El capítulo [La acidificación](#sec-acidificacion) describe esta curva con modelos sigmoides y estudia sus consecuencias.
+La curva de pH en función del tiempo tiene forma sigmoide; su forma depende sobre todo de la dosis de siembra, la temperatura, la capacidad tampón del medio y la inhibición por el propio ácido láctico. El capítulo [La acidificación](#sec-acidificacion) describe esta curva con modelos sigmoides y estudia sus consecuencias.
 
 ## Flora secundaria
 
