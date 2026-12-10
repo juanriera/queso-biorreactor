@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1720" width="1000" height="1720" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<style>
+.t{font-size:17px;fill:#222} .sm{font-size:14px;fill:#666;font-style:italic} .tb{font-size:18px;font-weight:bold;fill:#222} .tu{font-size:17px;font-weight:bold;fill:#222;text-decoration:underline}
+.st{fill:#eef1f9;stroke:#2B4BA0;stroke-width:2.2} .stt{font-size:18px;font-weight:bold;fill:#2B4BA0}
+.fb{fill:none;stroke:#444;stroke-width:1.5} .el{fill:#fbf3f7;stroke:#9B2A6B;stroke-width:1.8}
+.eb{font-size:17px;font-weight:bold;fill:#9B2A6B} .ei{font-size:16px;font-style:italic;fill:#222} .et{font-size:17px}
+.ar{stroke:#444;stroke-width:1.8;fill:none} .br{stroke:#444;stroke-width:1.5;fill:none}
+</style>
+<rect width="1000" height="1720" fill="#fff"/>
+<ellipse cx="520" cy="55" rx="120" ry="34" class="el"/>
+<text x="520" y="61.0" class="eb" text-anchor="middle">Composición</text>
+<rect x="730" y="12" width="250" height="132" class="fb"/>
+<text x="745" y="40" class="t" text-anchor="start">Especie</text>
+<text x="745" y="61" class="t" text-anchor="start">Raza</text>
+<text x="745" y="82" class="t" text-anchor="start">Estado de lactación</text>
+<text x="745" y="103" class="t" text-anchor="start">Alimentación</text>
+<text x="745" y="124" class="t" text-anchor="start">Sanidad animal</text>
+<line x1="728" y1="55" x2="642" y2="55" class="ar" marker-end="url(#m)"/>
+<rect x="800" y="160" width="180" height="150" class="fb"/>
+<text x="815" y="188" class="t" text-anchor="start">Composición</text>
+<text x="815" y="209" class="t" text-anchor="start">– caseína</text>
+<text x="815" y="230" class="t" text-anchor="start">– grasa</text>
+<text x="815" y="251" class="t" text-anchor="start">– calcio</text>
+<text x="815" y="272" class="t" text-anchor="start">– pH</text>
+<text x="815" y="293" class="t" text-anchor="start">– enzimas</text>
+<line x1="800" y1="170" x2="625" y2="80" class="ar" marker-end="url(#m)"/>
+<ellipse cx="255" cy="130" rx="150" ry="34" class="el"/>
+<text x="255" y="136.0" class="eb" text-anchor="middle">Recuento de células somáticas</text>
+<ellipse cx="150" cy="235" rx="135" ry="36" class="el"/>
+<text x="150" y="241.0" class="eb" text-anchor="middle">Calidad microbiológica</text>
+<rect x="15" y="300" width="280" height="120" class="fb"/>
+<text x="27" y="330" class="t" text-anchor="start">En la explotación</text>
+<text x="27" y="368" class="t" text-anchor="start">Transporte</text>
+<text x="27" y="406" class="t" text-anchor="start">En la fábrica</text>
+<path d="M160,312 Q170,312 170,322 L170,352.0 Q170,360.0 180,360.0 Q170,360.0 170,368.0 L170,398 Q170,408 160,408" class="br"/>
+<text x="188" y="335" class="t" text-anchor="start">higiene</text>
+<text x="188" y="368" class="t" text-anchor="start">temperatura</text>
+<text x="188" y="401" class="t" text-anchor="start">tiempo</text>
+<line x1="110" y1="300" x2="135" y2="272" class="ar" marker-end="url(#m)"/>
+<rect x="386.25" y="226" width="167.5" height="38" class="st"/>
+<text x="470" y="252" class="stt" text-anchor="middle">LECHE CRUDA</text>
+<line x1="340" y1="155" x2="420" y2="224" class="ar" marker-end="url(#m)"/>
+<line x1="520" y1="90" x2="490" y2="224" class="ar" marker-end="url(#m)"/>
+<line x1="285" y1="238" x2="380" y2="245" class="ar" marker-end="url(#m)"/>
+<ellipse cx="660" cy="245" rx="95" ry="40" class="el"/>
+<text x="660" y="240.5" class="eb" text-anchor="middle">Salud pública</text>
+<text x="660" y="261.5" class="eb" text-anchor="middle">y seguridad</text>
+<line x1="552" y1="245" x2="562" y2="245" class="ar" marker-end="url(#m)"/>
+<line x1="470" y1="265" x2="470" y2="438" class="ar" marker-end="url(#m)"/>
+<line x1="440" y1="265" x2="440" y2="438" class="ar" marker-end="url(#m)" stroke-dasharray="7,6"/>
+<text x="485" y="345" class="t" text-anchor="start">Termización</text>
+<text x="485" y="366" class="t" text-anchor="start">Estandarización</text>
+<text x="485" y="387" class="t" text-anchor="start">Pasteurización</text>
+<path d="M678,325 Q668,325 668,335 L668,362.0 Q668,370.0 658,370.0 Q668,370.0 668,378.0 L668,405 Q668,415 678,415" class="br"/>
+<text x="685" y="337" class="t" text-anchor="start">desnatado natural</text>
+<text x="685" y="358" class="t" text-anchor="start">centrífuga</text>
+<text x="685" y="379" class="t" text-anchor="start">leche en polvo</text>
+<text x="685" y="400" class="t" text-anchor="start">ultrafiltración</text>
+<line x1="658" y1="368" x2="632" y2="368" class="ar" marker-end="url(#m)"/>
+<text x="430" y="360" class="sm" text-anchor="end">leche cruda</text>
+<text x="430" y="378" class="sm" text-anchor="end">para queso</text>
+<rect x="348.75" y="441" width="242.5" height="38" class="st"/>
+<text x="470" y="467" class="stt" text-anchor="middle">LECHE DE QUESERÍA</text>
+<line x1="470" y1="480" x2="470" y2="735" class="ar" marker-end="url(#m)"/>
+<text x="485" y="510" class="t" text-anchor="start">Colorante</text>
+<text x="485" y="534" class="t" text-anchor="start">CaCl₂</text>
+<text x="485" y="558" class="t" text-anchor="start">GDL</text>
+<text x="485" y="582" class="t" text-anchor="start">Fermento</text>
+<text x="485" y="606" class="t" text-anchor="start">Cultivo secundario o adjunto</text>
+<text x="485" y="630" class="t" text-anchor="start">Cuajo</text>
+<rect x="715" y="405" width="265" height="128" class="fb"/>
+<text x="727" y="430" class="tu" text-anchor="start">Criterios de selección</text>
+<text x="727" y="455" class="t" text-anchor="start">Producción de ácido</text>
+<text x="727" y="477" class="t" text-anchor="start">Sensibilidad a los fagos</text>
+<text x="727" y="499" class="t" text-anchor="start">Propiedades en la maduración</text>
+<text x="727" y="521" class="t" text-anchor="start">Velocidad de lisis</text>
+<line x1="740" y1="533" x2="575" y2="572" class="ar" marker-end="url(#m)"/>
+<ellipse cx="850" cy="598" rx="55" ry="24" class="el"/>
+<text x="850" y="604.0" class="ei" text-anchor="middle">Tipo</text>
+<line x1="795" y1="598" x2="712" y2="598" class="ar" marker-end="url(#m)"/>
+<ellipse cx="800" cy="680" rx="70" ry="36" class="el"/>
+<text x="800" y="675.0" class="ei" text-anchor="middle">Tipo</text>
+<text x="800" y="697.0" class="ei" text-anchor="middle">Dosis</text>
+<line x1="730" y1="672" x2="540" y2="628" class="ar" marker-end="url(#m)"/>
+<rect x="411.25" y="741" width="117.5" height="38" class="st"/>
+<text x="470" y="767" class="stt" text-anchor="middle">COÁGULO</text>
+<line x1="408" y1="760" x2="330" y2="760" class="ar" marker-end="url(#m)"/>
+<text x="325" y="755" class="t" text-anchor="end">Firmeza del gel</text>
+<text x="325" y="776" class="t" text-anchor="end">valoración subjetiva u objetiva</text>
+<line x1="150" y1="785" x2="150" y2="822" class="ar" marker-end="url(#m)"/>
+<text x="160" y="815" class="t" text-anchor="start">– rendimiento quesero</text>
+<text x="160" y="836" class="t" text-anchor="start">– composición de la cuajada</text>
+<line x1="245" y1="845" x2="245" y2="872" class="ar" marker-end="url(#m)"/>
+<text x="245" y="893" class="tb" text-anchor="middle">Calidad del queso</text>
+<text x="490" y="812" class="t" text-anchor="start">Corte</text>
+<line x1="545" y1="806" x2="595" y2="806" class="ar" marker-end="url(#m)"/>
+<text x="605" y="801" class="t" text-anchor="start">– rendimiento quesero</text>
+<text x="605" y="822" class="t" text-anchor="start">– composición de la cuajada</text>
+<line x1="470" y1="780" x2="470" y2="885" class="ar" marker-end="url(#m)"/>
+<rect x="361.25" y="886" width="217.5" height="38" class="st"/>
+<text x="470" y="912" class="stt" text-anchor="middle">CUAJADA Y SUERO</text>
+<text x="485" y="968" class="t" text-anchor="start">– Cocción</text>
+<line x1="578" y1="962" x2="645" y2="940" class="ar" marker-end="url(#m)"/>
+<path d="M670,900 Q660,900 660,910 L660,932.0 Q660,940.0 650,940.0 Q660,940.0 660,948.0 L660,970 Q660,980 670,980" class="br"/>
+<text x="675" y="912" class="t" text-anchor="start">– sinéresis</text>
+<text x="675" y="933" class="t" text-anchor="start">– composición de la cuajada</text>
+<text x="675" y="954" class="t" text-anchor="start">– acidificación</text>
+<text x="675" y="975" class="t" text-anchor="start">– retención del coagulante</text>
+<text x="485" y="1020" class="t" text-anchor="start">– Agitación</text>
+<line x1="592" y1="1015" x2="675" y2="1028" class="ar" marker-end="url(#m)"/>
+<text x="685" y="1030" class="t" text-anchor="start">sinéresis</text>
+<text x="685" y="1051" class="t" text-anchor="start">composición de la cuajada</text>
+<text x="485" y="1072" class="t" text-anchor="start">– Desuerado</text>
+<line x1="600" y1="1067" x2="660" y2="1088" class="ar" marker-end="url(#m)"/>
+<text x="670" y="1100" class="t" text-anchor="start">suero</text>
+<text x="455" y="1020" class="t" text-anchor="end">Acidificación –</text>
+<line x1="305" y1="1015" x2="265" y2="1015" class="ar" marker-end="url(#m)"/>
+<path d="M260,960 Q250,960 250,970 L250,1007.0 Q250,1015.0 240,1015.0 Q250,1015.0 250,1023.0 L250,1060 Q250,1070 260,1070" class="br"/>
+<text x="30" y="972" class="t" text-anchor="start">– sinéresis</text>
+<text x="30" y="992" class="t" text-anchor="start">– composición de la cuajada</text>
+<text x="30" y="1012" class="t" text-anchor="start">– estructura de la cuajada</text>
+<text x="30" y="1032" class="t" text-anchor="start">– retención del coagulante</text>
+<text x="30" y="1052" class="t" text-anchor="start">– solubilización del fosfato</text>
+<text x="30" y="1072" class="t" text-anchor="start">   cálcico coloidal</text>
+<line x1="470" y1="925" x2="470" y2="1125" class="ar" marker-end="url(#m)"/>
+<rect x="411.25" y="1126" width="117.5" height="38" class="st"/>
+<text x="470" y="1152" class="stt" text-anchor="middle">CUAJADA</text>
+<text x="485" y="1185" class="t" text-anchor="start">– Acidificación</text>
+<text x="485" y="1206" class="t" text-anchor="start">– Deshidratación</text>
+<text x="485" y="1227" class="t" text-anchor="start">– Texturización?</text>
+<text x="485" y="1248" class="t" text-anchor="start">– Salado?</text>
+<text x="485" y="1269" class="t" text-anchor="start">– Moldeo</text>
+<text x="485" y="1290" class="t" text-anchor="start">– Prensado?</text>
+<line x1="470" y1="1165" x2="470" y2="1295" class="ar" marker-end="url(#m)"/>
+<rect x="292.5" y="1296" width="355.0" height="38" class="st"/>
+<text x="470" y="1322" class="stt" text-anchor="middle">QUESO FRESCO (SIN MADURAR)</text>
+<text x="485" y="1355" class="t" text-anchor="start">– Salado</text>
+<text x="485" y="1376" class="t" text-anchor="start">– Cultivos secundarios especiales</text>
+<text x="485" y="1397" class="t" text-anchor="start">– Recubrimiento y envasado</text>
+<line x1="470" y1="1335" x2="470" y2="1405" class="ar" marker-end="url(#m)"/>
+<rect x="392.5" y="1421" width="155.0" height="38" class="st"/>
+<text x="470" y="1447" class="stt" text-anchor="middle">MADURACIÓN</text>
+<ellipse cx="195" cy="1440" rx="170" ry="68" class="el"/>
+<text x="195" y="1402.0" class="ei" text-anchor="middle">Cuajo</text>
+<text x="195" y="1424.0" class="ei" text-anchor="middle">Enzimas de la leche</text>
+<text x="195" y="1446.0" class="ei" text-anchor="middle">Enzimas del fermento</text>
+<text x="195" y="1468.0" class="ei" text-anchor="middle">Cultivo secundario</text>
+<text x="195" y="1490.0" class="ei" text-anchor="middle">Flora adventicia</text>
+<line x1="366" y1="1440" x2="388" y2="1440" class="ar" marker-end="url(#m)"/>
+<path d="M410,1460 C400,1520 360,1545 315,1550" class="ar" marker-end="url(#m)"/>
+<text x="130" y="1532" class="t" text-anchor="start">– Proteólisis</text>
+<text x="130" y="1552" class="t" text-anchor="start">– Lipólisis</text>
+<text x="130" y="1572" class="t" text-anchor="start">– Glucólisis</text>
+<text x="130" y="1592" class="t" text-anchor="start">– Cambios secundarios</text>
+<text x="485" y="1484" class="t" text-anchor="start">– Composición</text>
+<text x="485" y="1505" class="t" text-anchor="start">– Temperatura</text>
+<text x="485" y="1526" class="t" text-anchor="start">– Humedad relativa</text>
+<text x="485" y="1547" class="t" text-anchor="start">– Tiempo</text>
+<ellipse cx="850" cy="1450" rx="72" ry="62" class="el"/>
+<text x="850" y="1424.5" class="ei" text-anchor="middle">Humedad</text>
+<text x="850" y="1445.5" class="ei" text-anchor="middle">pH</text>
+<text x="850" y="1466.5" class="ei" text-anchor="middle">NaCl</text>
+<text x="850" y="1487.5" class="ei" text-anchor="middle">Grasa</text>
+<line x1="598" y1="1478" x2="778" y2="1460" class="ar" marker-end="url(#m)"/>
+<line x1="470" y1="1460" x2="470" y2="1600" class="ar" marker-end="url(#m)"/>
+<rect x="380.0" y="1601" width="180.0" height="38" class="st"/>
+<text x="470" y="1627" class="stt" text-anchor="middle">QUESO MADURO</text>
+<line x1="565" y1="1620" x2="690" y2="1620" class="ar" marker-end="url(#m)"/>
+<text x="700" y="1626" class="tb" text-anchor="start">Sabor</text>
+<line x1="375" y1="1620" x2="270" y2="1620" class="ar" marker-end="url(#m)"/>
+<text x="260" y="1626" class="tb" text-anchor="end">Textura</text>
+<line x1="470" y1="1640" x2="470" y2="1680" class="ar" marker-end="url(#m)"/>
+<text x="470" y="1705" class="tb" text-anchor="middle">Propiedades funcionales</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplMTNhNjI0MC1kMDM3LTRmOTctYTQzZS0wNzYyYWIwNTFiNTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAdfgP9e7qixQHrpmsqHjLgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiMTQ0ZGE5MC04MjQyLTRjYjUtYWRmMC1jYmRmNWZiN2NlZDlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoilvjSwHTv0UZT5uU96/4/gAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggtptJ0JBF5/w75hzuALMO4T+kwqV7ClGFTe3PZRUwZzqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDXCcWzPPmfzB3ae+OyONaUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDJ/ZLxriKXKq2T0mjGge6rMLRLA+dkFmX2KT6h+bPkFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTTZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmUxM2E2MjQwLWQwMzctNGY5Ny1hNDNlLTA3NjJhYjA1MWI1My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmI2ZTJjODhlLTIwNjEtNGViNy05OWU5LWI2YmY2YjQ0ZjBlZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCC2m0nQkEXn/DvmHO4Asw7hP6TCpXsKUYVN7c9lFTBnOqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggw8YZXsmmV6iqcu77+qZf6ElDeQFEaVCw7JfW/kSRmWaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggT1BPEhRr2FRtCzGREWms7mifTi72zN1zgJaY7GMIRRd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGJ9jW+5H0l/ZAmuyseQs2xeonOWaMapaYEAEjybJvQqjE/nBSTb9e69WGamR5FkVkjmFGblkTKU3Y8nquxsKmY=</c2pa:manifest></metadata></svg>

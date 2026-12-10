@@ -9,4 +9,5 @@ Las obras citadas por Mietton et al. (1994) o por Fox et al. (2017) que no se ha
 
 ## Manuales generales recomendados {.unnumbered}
 
+- Fox PF, Guinee TP, Cogan TM, McSweeney PLH. *Fundamentals of Cheese Science*. 2.ª ed. Nueva York: Springer; 2017.
 - McSweeney PLH, Cotter PD, Everett DW, Govindasamy-Lucey R, editores. *Cheese: Chemistry, Physics and Microbiology*. 5.ª ed. Londres: Academic Press; 2025.

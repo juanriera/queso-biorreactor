@@ -110,7 +110,11 @@ La @fig-factores resume de forma cualitativa el efecto de cada factor sobre el t
 #pagebreak(weak: true)
 ```
 
-La proteína explica la mayor parte de la variación de la velocidad de endurecimiento y de la firmeza del gel entre leches (en torno al 60–65 %), y el calcio total, una parte menor [@Mietton1994]. Es el argumento técnico para estandarizar la proteína de la leche, que se retoma en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+La proteína explica la mayor parte de la variación de la velocidad de endurecimiento y de la firmeza del gel entre leches (en torno al 60–65 %), y el calcio total, una parte menor [@Mietton1994]. Es el argumento técnico para estandarizar la proteína de la leche, que se retoma en [La preparación de la leche para quesería](#sec-preparacion-leche) y en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+
+La @fig-proteina-formografo muestra el efecto en el formógrafo: cuanto más rica en proteína es la leche, más deprisa se organiza el gel y más consistente es [@Mahaut2003, p. 34].
+
+![Efecto del contenido de proteína de la leche (materia nitrogenada proteica, MNP) sobre su comportamiento frente al cuajo en el formógrafo. Las leches se obtuvieron por ultrafiltración de una misma leche. *r*: tiempo de coagulación; *k*~20~: tiempo de organización del gel, cuyo final marca el trazo granate; *a*~R~ y *a*~2R~: anchura del trazo, que mide la consistencia del gel, a dos tiempos fijos. Esquema cualitativo adaptado de Mahaut et al. [@Mahaut2003, fig. 1], a partir de Mietton et al. (1985).](imagenes/004/proteina_formografo.svg){#fig-proteina-formografo width=85%}
 
 ## El punto de corte {#sec-corte}
 
@@ -129,7 +133,7 @@ Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser de
 
 El tiempo de coagulación por cuajo solo informa del instante en que aparecen los primeros flóculos. Los métodos dinámicos registran además cómo aumenta la firmeza del gel. El más extendido es el lactodinamógrafo (Lattodinamografo; Foss Italia): un bloque metálico calefactado con cavidades para las cubetas, un juego de péndulos y un transductor que mide el desplazamiento de cada péndulo [@Fox2017].
 
-Las muestras se atemperan en el bloque, habitualmente a 31 °C, se les añade el cuajo y se coloca un péndulo en forma de lazo en cada cubeta. El bloque oscila. Mientras la leche es fluida, el arrastre sobre el péndulo es pequeño y el trazo es una sola línea (@fig-lactodinamografo a). Cuando la leche coagula, el gel arrastra el péndulo en cada oscilación y el trazo se bifurca. Los brazos no se abren en línea recta: se separan primero despacio, después más deprisa y finalmente tienden a una anchura máxima, que refleja la firmeza máxima del gel (@fig-lactodinamografo b). Del trazado se obtienen tres parámetros:
+Las muestras se atemperan en el bloque, habitualmente a 31 °C, se les añade el cuajo y se coloca un péndulo en forma de lazo en cada cubeta. El bloque oscila. Mientras la leche es fluida, el arrastre sobre el péndulo es pequeño y el trazo es una sola línea (@fig-lactodinamografo a). Cuando la leche coagula, el gel arrastra el péndulo en cada oscilación y el trazo se bifurca. Los brazos no se abren en línea recta: se separan deprisa al principio y cada vez más despacio, y tienden a una anchura máxima, que refleja la firmeza máxima del gel (@fig-lactodinamografo b). Bittante [@Bittante2011] describe esa evolución con una función exponencial asintótica, $CF_t = CF_P\,(1 - e^{-k_{CF}(t - r)})$, donde $CF_t$ es la firmeza (anchura del trazo, en mm) en el tiempo $t$, $CF_P$ la firmeza potencial a tiempo infinito y $k_{CF}$ la constante de velocidad de endurecimiento; los parámetros clásicos pueden calcularse a partir de la ecuación ajustada a cada muestra. Del trazado se obtienen tres parámetros:
 
 - ***r*** (min): tiempo de coagulación, desde la adición del cuajo hasta que el trazo empieza a bifurcarse.
 - ***k*~20~** (min): tiempo desde el inicio de la gelificación hasta que la anchura del trazo alcanza 20 mm. Su inverso mide la velocidad de endurecimiento.

@@ -6,7 +6,6 @@
 - Conocer la composición de la leche y la función tecnológica de cada componente.
 - Entender la estructura de la micela de caseína y su dependencia del pH y del calcio.
 - Conocer las diferencias de composición entre especies y su variación estacional, y sus consecuencias para la estandarización y la acidificación.
-- Conocer los tratamientos previos a la elaboración y su efecto sobre la aptitud quesera.
 :::
 
 ## Composición
@@ -90,7 +89,7 @@ Las sales de la leche no están todas disueltas. Una parte se encuentra en las m
 
 Las sales están en **equilibrio dinámico** entre la solución, el fosfato coloidal y las proteínas, y cualquier cambio de las condiciones lo desplaza (@fig-equilibrio-mineral) [@Walstra2006]:
 
-- **El frío** solubiliza calcio y fosfato: tras 24 h a 3 °C, el calcio disuelto aumenta en torno a un 7 % y el fosfato disuelto un 4 %. Sus consecuencias para la coagulación se recogen en [Preparación de la leche](#sec-preparacion-leche).
+- **El frío** solubiliza calcio y fosfato: tras 24 h a 3 °C, el calcio disuelto aumenta en torno a un 7 % y el fosfato disuelto un 4 %. Sus consecuencias para la coagulación se recogen en [La preparación de la leche para quesería](#sec-preparacion-leche).
 - **El calentamiento** hace lo contrario: el calcio y el fosfato disueltos se sobresaturan y se asocian a las micelas, y el pH baja. Los cambios son pequeños por debajo de 60 °C, apenas aumentan por encima de 80 °C y se revierten muy lentamente a temperatura ambiente.
 - **La adición de CaCl₂** aumenta el calcio iónico y el fosfato de las micelas.
 - **La adición de NaCl** aumenta ligeramente el calcio iónico y reduce el fosfato de las micelas.
@@ -220,25 +219,6 @@ Además de la composición, influyen:
 - **Las células somáticas.** Un recuento elevado se asocia a mastitis, a cambios en la composición (menos caseína, más proteasas) y a un menor rendimiento.
 - **Los inhibidores.** Los residuos de antibióticos impiden el crecimiento de los fermentos.
 - **La aptitud a la coagulación.** No todas las leches coagulan igual; influyen la variante genética de la κ-caseína, el contenido de calcio y el pH.
-
-## Preparación de la leche {#sec-preparacion-leche}
-
-| Operación | Objetivo | Efecto tecnológico |
-|:---|:---|:---|
-| Refrigeración | Frenar el crecimiento microbiano | El frío solubiliza parte del calcio, como se ha visto en el equilibrio mineral, y de la caseína, sobre todo β-caseína; la disolución es lenta y alcanza el equilibrio en unas 24 h, y reduce la aptitud a la coagulación por cuajo. Calentar la leche a unos 50 °C o más la restablece casi por completo [@Walstra2006] |
-| Estandarización | Ajustar la relación MG/MP | Fija el G/ES del queso |
-| Pasteurización (72 °C, 15 s, o equivalente) | Higiene | Destruye patógenos y gran parte de la flora; desnaturaliza poca proteína sérica si es moderada |
-| Termización (tratamiento más suave) | Reducir la flora psicrótrofa antes del almacenamiento | Efecto moderado sobre la flora |
-| Adición de cloruro cálcico | Compensar el calcio perdido por refrigeración o tratamiento térmico | Mejora la coagulación y la firmeza del gel |
-| Bactofugación | Eliminar esporas por centrifugación a alta velocidad | Retira entre el 95 y el 97 % de las esporas (frente al 99 % de la microfiltración); el bactofugado, un 1–2 % de los sólidos de la leche, se esteriliza y se reincorpora [@HillFerrer2021, cap. 10; @Walstra2006] |
-| Microfiltración | Eliminar bacterias y esporas sin calentar | Alternativa o complemento a la pasteurización |
-| Ultrafiltración | Concentrar proteína y grasa antes de la coagulación | Aumenta el rendimiento, retiene proteína sérica, modifica la tecnología |
-
-La @fig-tratamiento muestra una línea industrial de tratamiento de la leche que combina pasteurización, desnatado, estandarización automática y microfiltración. En el diagrama de flujo de la quesería (@fig-pfd) estas operaciones corresponden a los equipos S-201, M-201 y E-401.
-
-![Tratamiento de la leche con microfiltración de doble circuito y esterilización del concentrado de bacterias junto con la nata para la estandarización: (1) depósito tampón; (2) pasteurizador; (3) separadora centrífuga; (4) estandarización automática; (5) planta de esterilización; (6) módulo de microfiltración. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.6 [@TetraPak2025].](imagenes/002/tp16-06_tratamiento_leche.jpg){#fig-tratamiento}
-
-La **ultrafiltración** merece una mención aparte. Al concentrar la leche antes de cuajarla, se reduce o se elimina el desuerado posterior y se retienen las proteínas séricas. Ha dado lugar a tecnologías específicas, sobre todo para quesos frescos y de pasta blanda. Como consecuencia, los quesos elaborados así están más mineralizados, lo que puede modificar su textura. Para reducir ese efecto, en la fabricación de prequesos líquidos por ultrafiltración se sala el retentado: el intercambio entre sodio y calcio disminuye el efecto tampón del calcio. Pero el salado hay que limitarlo, porque puede inhibir los fermentos y provocar defectos sensoriales. Mietton et al. [@Mietton1994] citan como solución un salado en dos tiempos: un 1 % antes de la premaduración del retentado y el resto justo antes del cuajado. Por encima del 2 % de sal hacen falta cepas seleccionadas para que la acidificación continúe.
 
 ::: {.callout-tip}
 ## Resumen

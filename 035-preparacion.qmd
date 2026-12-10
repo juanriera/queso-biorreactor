@@ -1,0 +1,103 @@
+# La preparación de la leche para quesería {#sec-preparacion-leche}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Entender por qué la leche se prepara antes de añadir el cuajo y qué cambia en ella en cada operación.
+- Conocer la estandarización físico-química de la leche: proteína, grasa, equilibrio mineral y pH.
+- Relacionar la variación estacional de la leche con su preparación.
+- Conocer la estandarización biológica: siembra, maduración en frío y en caliente, y pH de cuajado.
+:::
+
+## Por qué se prepara la leche
+
+La leche que llega a la quesería varía en composición y en calidad microbiológica a lo largo del año y de un día para otro. La preparación de la leche se ha convertido por eso en una etapa esencial de la fabricación, por razones legales (el extracto seco, la relación grasa/extracto seco, el peso y la calidad higiénica del queso), por la demanda de una calidad constante, por la necesidad de devolver a las leches refrigeradas su aptitud para la coagulación y por la mecanización y automatización de los procesos, que reducen el margen de intervención del quesero [@Mahaut2003, p. 33]. La preparación se basa en estándares físico-químicos (proteína, grasa, equilibrio mineral, pH y lactosa) y biológicos (la flora láctica y el estado de los fermentos al cuajar) [@Mahaut2003, p. 33–34].
+
+En los términos de [El queso como biorreactor](#sec-biorreactor), esta etapa fija la composición del sustrato y la carga inicial de biocatalizadores, y lleva la leche a las condiciones de partida de la coagulación: temperatura, pH y equilibrio mineral.
+
+## Recepción y almacenamiento en frío
+
+La refrigeración de la leche entre 3 y 5 °C durante 48 a 72 horas modifica los equilibrios salinos y la estructura de las micelas, y permite además la proteólisis de las caseínas β y κ por la plasmina de la leche y por las proteasas de los psicrotrofos [@Mahaut2003, p. 48]. En el plano de las caseínas, aumenta la caseína soluble, sobre todo la β-caseína, se reduce el tamaño de las micelas y aumenta su hidratación; en el plano mineral, se solubiliza parte del fosfato cálcico coloidal (véase [El equilibrio mineral y el pH](#sec-leche)). El resultado es una coagulación más lenta, un gel menos firme y un rendimiento menor [@Mahaut2003, p. 36–39].
+
+La flora psicrotrofa, sobre todo *Pseudomonas*, empieza a crecer en la leche conservada a 4–5 °C a partir del segundo día. Con caseínas degradadas se pierde nitrógeno en el suero, baja el rendimiento y aparecen defectos de sabor, como el amargor, en pastas blandas y en pastas prensadas cocidas elaboradas con leches de 5·10⁶ *Pseudomonas*/mL [@Mahaut2003, p. 48–49]. Por eso, cuando la leche tiene más de 10⁵ ufc/mL de flora total y más de 2·10⁴ ufc/mL de psicrotrofos, se termiza (63–65 °C durante 20 s) antes de almacenarla o de madurarla [@Mahaut2003, p. 51].
+
+## Estandarización de la proteína y de la grasa
+
+**Proteína.** El contenido de proteína de la leche varía con la estación y con la región, y condiciona la aptitud para la coagulación, el rendimiento y la calidad del queso: cuanto más rica en proteína es la leche, más corto es el tiempo de coagulación y más rápida la organización del gel ([La coagulación](#sec-factores-coagulacion)) [@Mahaut2003, p. 34–35]. Para reducir esa variabilidad, las industrias ajustan la proteína de la leche entre 35 y 40 g/L [@Mahaut2003, p. 39]. Se dispone de varios medios: la ultrafiltración, que puede llevar la relación proteína/extracto seco de 0,36 a 0,65, y hasta 0,95 con diafiltración; la adición de retentado de ultrafiltración en polvo (4–8 g/L) o de caseinatos (unos 5 g/L), y la microfiltración de la leche, que concentra la caseína nativa, acorta el tiempo de coagulación y aumenta el rendimiento en un 3–8 % [@Mahaut2003, p. 40–41].
+
+**Grasa.** La grasa se ajusta a la proteína para obtener la relación grasa/extracto seco (G/ES) que exige el queso [@Mahaut2003, p. 41]. Si $a$ y $b$ son los coeficientes de recuperación de la grasa y del extracto seco desgrasado de la leche en el queso, la grasa que debe tener la leche es:
+
+$$
+G_l = \frac{b}{a}\, \mathrm{ESD}_l \, \frac{G_f/\mathrm{EST}_f}{1 - G_f/\mathrm{EST}_f}
+$$
+
+donde $G_l$ y $\mathrm{ESD}_l$ son la grasa y el extracto seco desgrasado de la leche, y $G_f/\mathrm{EST}_f$, la relación grasa/extracto seco que se busca en el queso [@Mahaut2003, p. 42–43]. Los coeficientes $a$ y $b$ dependen del proceso de fabricación, de modo que cada fábrica debe determinarlos. El cálculo en la práctica y su relación con el rendimiento se desarrollan en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+
+## La leche cambia a lo largo del año
+
+La variación estacional de la leche, descrita en [La leche: el sustrato](#sec-variacion-estacional), tiene tres consecuencias para su preparación.
+
+**La relación MG/MP.** En nuestros datos de recepción, la relación MG/MP apenas cambia en la leche de vaca, varía de 1,33 a 1,50 en la de cabra y se mantiene en la de oveja, aunque su grasa y su proteína absolutas cambian mucho (@fig-gp-lactosa). En la leche de cabra, el ajuste de la estandarización tiene que seguir la estación; en la de oveja, lo que cambia es sobre todo el rendimiento.
+
+**El calcio.** La relación entre calcio y nitrógeno varía a lo largo de la lactación y condiciona el tiempo de coagulación. Mocquot et al. (1954, citados por Mahaut et al.) observaron que es más baja en las leches «lentas», de final de lactación (0,20), que en las normales (0,23). Una relación Ca/N baja alarga el tiempo de coagulación, da un gel más blando y frágil, dificulta el desuerado y reduce el rendimiento [@Mahaut2003, p. 43 y 46].
+
+**La lactosa.** La lactosa es el sustrato esencial de los fermentos, y su contenido inicial condiciona la acidificación: si es demasiado alto, puede producirse una postacidificación que deprecia el queso (corazón blanco, sabor ácido y amargo); si es demasiado bajo, se reducen la fermentación y el descenso del pH, con efectos sobre la textura y la maduración [@Mahaut2003, p. 48]. En las leches de oveja y de cabra, el mínimo de lactosa coincide con el final de la campaña ([La leche: el sustrato](#sec-variacion-estacional)), es decir, con las leches de final de lactación, que tienen además menos calcio en relación con el nitrógeno.
+
+## Tratamientos térmicos
+
+Los tratamientos térmicos superiores a 65 °C durante 30 s insolubilizan parte del calcio, lo que dificulta la unión entre micelas, y desnaturalizan las proteínas séricas, que forman con la κ-caseína un complejo que dificulta la acción de la quimosina y alarga el tiempo de coagulación. Tienen también un efecto favorable: las proteínas séricas desnaturalizadas quedan retenidas en el queso y aumentan el rendimiento de las pastas frescas, de las pastas blandas y de las prensadas no cocidas [@Mahaut2003, p. 39]. La pasteurización a 72 °C durante 15 s apenas modifica el calcio soluble y el ionizado; a temperaturas más altas, su disminución es apreciable [@Mahaut2003, p. 43, tabla 6].
+
+La pasteurización afecta también a la flora y a las enzimas de la leche ([Enzimas propias de la leche](#sec-enzimas-leche); [Leche cruda y leche pasteurizada](#sec-leche-cruda)). La bactofugación y la microfiltración a 30–50 °C eliminan entre el 95 y el 99 % de la flora sin alterar las propiedades tecnológicas de la leche [@Mahaut2003, p. 51].
+
+| Operación | Objetivo | Efecto tecnológico |
+|:---|:---|:---|
+| Termización (63–65 °C, 15–20 s) | Reducir la flora psicrotrofa antes del almacenamiento | Efecto moderado sobre la flora |
+| Pasteurización (72 °C, 15 s, o equivalente) | Higiene | Destruye patógenos y gran parte de la flora; desnaturaliza poca proteína sérica si es moderada |
+| Bactofugación | Eliminar esporas por centrifugación a alta velocidad | Retira entre el 95 y el 97 % de las esporas (frente al 99 % de la microfiltración); el bactofugado, un 1–2 % de los sólidos de la leche, se esteriliza y se reincorpora [@HillFerrer2021, cap. 10; @Walstra2006] |
+| Microfiltración | Eliminar bacterias y esporas sin calentar | Alternativa o complemento a la pasteurización |
+| Ultrafiltración | Concentrar proteína y grasa antes de la coagulación | Aumenta el rendimiento, retiene proteína sérica, modifica la tecnología |
+
+: Tratamientos de la leche de quesería. {#tbl-tratamientos-leche}
+
+La @fig-tratamiento muestra una línea industrial de tratamiento de la leche que combina pasteurización, desnatado, estandarización automática y microfiltración. En el diagrama de flujo de la quesería (@fig-pfd) estas operaciones corresponden a los equipos S-201, M-201 y E-401.
+
+![Tratamiento de la leche con microfiltración de doble circuito y esterilización del concentrado de bacterias junto con la nata para la estandarización: (1) depósito tampón; (2) pasteurizador; (3) separadora centrífuga; (4) estandarización automática; (5) planta de esterilización; (6) módulo de microfiltración. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.6 [@TetraPak2025].](imagenes/002/tp16-06_tratamiento_leche.jpg){#fig-tratamiento}
+
+La **ultrafiltración** merece una mención aparte. Al concentrar la leche antes de cuajarla, se reduce o se elimina el desuerado posterior y se retienen las proteínas séricas. Ha dado lugar a tecnologías específicas, sobre todo para quesos frescos y de pasta blanda. Como consecuencia, los quesos elaborados así están más mineralizados, lo que puede modificar su textura. Para reducir ese efecto, en la fabricación de prequesos líquidos por ultrafiltración se sala el retentado: el intercambio entre sodio y calcio disminuye el efecto tampón del calcio. Pero el salado hay que limitarlo, porque puede inhibir los fermentos y provocar defectos sensoriales. Mietton et al. [@Mietton1994] citan como solución un salado en dos tiempos: un 1 % antes de la premaduración del retentado y el resto justo antes del cuajado. Por encima del 2 % de sal hacen falta cepas seleccionadas para que la acidificación continúe.
+
+## Correcciones del equilibrio mineral
+
+Para compensar los efectos de la refrigeración y de los tratamientos térmicos se emplean varias correcciones: la adición de cloruro cálcico (50–200 mg/L), que aumenta el calcio soluble, el ionizado y el coloidal, baja ligeramente el pH y aumenta la fuerza iónica; la acidificación de la leche, larga (15 h a 10 °C) o corta (1–2 h a 30–35 °C), sola o combinada con cloruro cálcico, y la adición de leche en polvo o de retentados de ultrafiltración o de microfiltración [@Mahaut2003, p. 46]. La @tbl-correcciones-leche muestra su efecto sobre una leche refrigerada 48 h a 3 °C.
+
+| | Leche refrigerada | CaCl₂ 0,2 g/L | Acidificación a pH 6,5 | 2 h a 30 °C | Maduración 15 h a 10 °C |
+|:---|---:|---:|---:|---:|---:|
+| Tiempo de floculación | 111 | 64 | 74 | 103 | 91 |
+| Resistencia a la ruptura | 72 | 200 | 164 | 94 | 100 |
+| Resistencia a la deformación | 90 | 124 | 111 | 108 | 101 |
+| Pérdidas de finos en el suero | 119 | 88 | 99 | 115 | 104 |
+
+: Efecto de algunas correcciones sobre el comportamiento de una leche refrigerada 48 h a 3 °C frente al cuajo, en % de los valores de la leche fresca sin refrigerar. La maduración se hizo con un 0,1 % de fermento. Fuente: Amram et al. (1982), citados por Mahaut et al. [@Mahaut2003, p. 44, tabla 8]. {#tbl-correcciones-leche}
+
+El cloruro cálcico restablece mejor la firmeza del gel y reduce las pérdidas de finos; el calentamiento a 30 °C sin acidificación apenas corrige la leche refrigerada.
+
+## Estandarización biológica: siembra y maduración de la leche
+
+La estandarización biológica tiene tres objetivos: devolver a la leche su aptitud para la coagulación, favorecer la producción de factores de crecimiento mediante una acidificación biológica y regular el pH en el momento de añadir el cuajo [@Mahaut2003, p. 51]. Algunas leches, llamadas paucimicrobianas, tardan en acidificar porque les faltan factores de crecimiento (aminoácidos y péptidos) [@Mahaut2003, p. 50].
+
+La @fig-premaduracion resume los esquemas de preparación más habituales [@Mahaut2003, p. 50–51]:
+
+- **Esquema A.** Si la calidad bacteriológica de la leche es excelente, se almacena hasta 24 h por debajo de 4 °C, tras desgasificarla para limitar el crecimiento de la flora psicrotrofa, y se madura después en caliente.
+- **Esquemas B y C.** Si la leche tiene más de 10⁵ ufc/mL y más de 2·10⁴ psicrotrofos/mL, se termiza (T₁) y se madura en frío, a 10–14 °C, con un fermento (F₁) y cloruro cálcico, el día anterior a la fabricación.
+- **En los tres esquemas,** la pasteurización (T₂, 72 °C durante 15 s) elimina la flora original de la leche o la sembrada para la maduración en frío, lo que evita los accidentes por fagos y las contaminaciones de la premaduración. Después, la leche se madura en caliente, a 30–35 °C durante 1–2 h, con el fermento de fabricación (F₂) y cloruro cálcico, hasta alcanzar el pH de cuajado y dirigir la acidificación durante el desuerado. Esta etapa es importante, porque condiciona el grado de mineralización y el extracto seco de la pasta.
+
+![Esquemas de preparación de la leche de quesería. Arriba, temperatura de la leche en cada etapa; abajo, evolución del pH. A: almacenamiento en frío y maduración en caliente; B y C: termización y maduración en frío con fermento antes de la pasteurización. T₁: termización; R: refrigeración; T₂: pasteurización; F₁ y F₂: fermentos. Adaptado de Mahaut et al. [@Mahaut2003, fig. 13], a partir de Mietton (1986).](imagenes/035/esquemas_premaduracion.svg){#fig-premaduracion width=95%}
+
+**El pH de cuajado.** El pH al añadir el cuajo condiciona los tiempos de fabricación y la mineralización de la cuajada, porque la acidificación solubiliza el calcio coloidal. Al acercarse al pH de máxima actividad del cuajo, en torno a 5,5, el tiempo de coagulación disminuye. La bajada del pH reduce además la carga negativa y la hidratación de la micela, desestabiliza la fase coloidal y da un gel que se consolida más deprisa y es más firme, porque hay más calcio ionizado y coloidal disponible [@Mahaut2003, p. 46–48]. El pH de cuajado puede ajustarse de tres maneras: con glucono-δ-lactona, que se hidroliza a ácido glucónico; inyectando CO₂ o añadiendo proteínas ácidas, a dosis de 1 a 7 g/L; por maduración en caliente con fermentos a 30–35 °C durante 1 hora, con cloruro cálcico (80–200 mg/L), o por maduración en frío con un 0,1 % de fermento a 10–12 °C durante 15 horas [@Mahaut2003, p. 48]. La conducción de la premaduración hacia el pH de cuajado no siempre se controla bien, y algunos queseros recurren a una acidificación dirigida [@Mahaut2003, p. 53].
+
+**Las formas de siembra.** En la leche cruda de los quesos con denominación de origen se practica a menudo una maduración «salvaje» a 12–15 °C durante 15–16 horas antes de la siembra, que favorece el desarrollo de las bacterias lácticas propias de la leche. En la leche pasteurizada, el enriquecimiento en flora láctica se hace con fermentos tradicionales, con siembra en cuba de fermentos o con siembra directa [@Mahaut2003, p. 53]. La siembra directa, con fermentos liofilizados o congelados de unas 10¹² ufc/g a razón de 1 g por 100 L de leche (10⁷ ufc/mL), se usa sobre todo en pastas frescas, porque en los demás quesos la fase de latencia es larga por falta de factores de crecimiento; cuesta unas tres veces más que la siembra indirecta, aunque los fermentos solo representan el 1–2 % del coste total del queso [@Mahaut2003, p. 54]. La cinética de los fermentos y el efecto de la dosis de siembra se tratan en [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores) y en [La acidificación](#sec-acidificacion).
+
+::: {.callout-tip}
+## Resumen
+
+La preparación de la leche fija la composición del sustrato y la carga inicial de biocatalizadores, y lleva la leche a las condiciones de partida de la coagulación. La refrigeración solubiliza β-caseína y fosfato cálcico y favorece la proteólisis por la plasmina y los psicrotrofos; los tratamientos térmicos insolubilizan calcio y desnaturalizan proteínas séricas. La proteína se estandariza entre 35 y 40 g/L y la grasa se ajusta a ella para fijar el G/ES del queso. La variación estacional de la relación MG/MP, del calcio y de la lactosa obliga a adaptar esa estandarización. El cloruro cálcico y la acidificación corrigen el equilibrio mineral, y la maduración en frío o en caliente lleva la leche al pH de cuajado, que condiciona los tiempos de fabricación y la mineralización de la cuajada.
+:::

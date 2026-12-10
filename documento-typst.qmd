@@ -112,6 +112,13 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #v(4cm)
 ```
 
+{{< include 035-preparacion.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 040-coagulacion.qmd >}}
 
 ```{=typst}
@@ -162,6 +169,13 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 ```
 
 {{< include 100-equipos.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
+{{< include 105-calidad.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)

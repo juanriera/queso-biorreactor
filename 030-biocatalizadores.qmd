@@ -4,6 +4,7 @@
 ## Objetivos del capítulo
 
 - Conocer los tipos de coagulante y su modo de acción.
+- Conocer las enzimas propias de la leche y el efecto de la pasteurización sobre ellas.
 - Conocer los principales fermentos lácticos y su cinética.
 - Situar la flora secundaria y su papel en la maduración.
 :::
@@ -15,12 +16,33 @@ Un coagulante es una preparación enzimática capaz de desestabilizar las micela
 | Origen | Enzima principal | Observaciones |
 |:---|:---|:---|
 | Animal (rumiantes lactantes) | Quimosina con algo de pepsina | Referencia por su especificidad |
-| Animal (rumiantes adultos, porcino) | Pepsina con algo de quimosina | Más proteolítico |
-| Microbiano (mohos del género *Rhizomucor* y otros) | Proteasas aspárticas | Más sensibles a la temperatura según el tipo; más proteolíticos que la quimosina |
+| Animal (rumiantes adultos, porcino) | Pepsina con algo de quimosina | Menos específico y más proteolítico |
+| Pasta de cuajo (cordero, cabrito, ternero) | Quimosina y esterasa pregástrica | Lipólisis intensa y sabor picante |
+| Microbiano (*Rhizomucor*, *Cryphonectria*) | Proteasas aspárticas | Menos específicos que la quimosina; los de primera generación, más termoestables |
 | Quimosina producida por fermentación | Quimosina idéntica a la animal, producida por microorganismos modificados genéticamente | Muy extendida en la industria |
-| Vegetal (flor del cardo, *Cynara cardunculus*) | Cardosinas | Tradicional en algunos quesos de oveja de la península ibérica |
+| Vegetal (flor del cardo, *Cynara cardunculus*) | Cardosinas | Proteólisis intensa, textura cremosa y ligero amargor; tradicional en quesos de oveja de la península ibérica |
 
 La característica que distingue a un buen coagulante es la **relación entre actividad coagulante y actividad proteolítica general**. Un coagulante debe romper la κ-caseína con mucha especificidad y degradar poco el resto de las caseínas. Si la proteólisis general es excesiva, se pierden péptidos en el suero (menor rendimiento) y pueden aparecer amargor y defectos de textura durante la maduración.
+
+La quimosina corta la κ-caseína casi solo en el enlace Phe105–Met106. La pepsina es mucho menos específica: hidroliza los enlaces en los que intervienen Leu, Phe, Tyr o Val. Su proporción en el cuajo depende de la edad y de la alimentación del animal, y los cuajos comerciales contienen entre un 50 y un 97 % de quimosina [@JarosRohm2017, p. 53–54]. Entre los coagulantes microbianos, el de *Cryphonectria parasitica* hidroliza mucho la β-caseína y produce amargor con frecuencia. Los coagulantes microbianos de primera generación eran, además, más termoestables que el cuajo, de modo que quedaba más enzima activa en el queso, sobre todo en las pastas cocidas [@JarosRohm2017, p. 54–55, 60].
+
+La **pasta de cuajo** es una forma especial de cuajo animal. Se prepara con los cuajares de corderos, cabritos o terneros sacrificados después de mamar, que se secan y se muelen. Además de quimosina, contiene **esterasa pregástrica**, una lipasa que se segrega en la base de la lengua y llega al cuajar con la leche. Esta enzima es muy específica de los ácidos grasos de cadena corta y produce una lipólisis intensa, que da el sabor picante de los Pecorino y del Provolone [@Fox2017, p. 410]. Entre los quesos con denominación que usan pasta de cuajo de cordero están el Roncal y el Idiazábal. Como la composición de la pasta depende de la materia prima y de la elaboración, su perfil enzimático determina en buena parte la proteólisis, el sabor y la textura del queso [@JarosRohm2017, p. 54]. En algunos países no se permite por razones higiénicas y se sustituye por esterasas parcialmente purificadas [@Fox2017, p. 410].
+
+Las flores del cardo contienen varias proteasas aspárticas, las **cardosinas**. Liberan de la κ-caseína un macropéptido parecido al de la quimosina, pero hidrolizan las αs1- y β-caseínas con más intensidad que el cuajo de ternero, la quimosina de fermentación o el coagulante de *R. miehei* [@JarosRohm2017, p. 60]. Atacan sobre todo enlaces de regiones hidrófobas, de los que proceden varios péptidos amargos [@Macedo1996]. El secado de las flores y la extracción no están estandarizados, de modo que la fuerza coagulante de los extractos y la proporción de enzimas no coagulantes varían mucho [@JarosRohm2017, p. 55]. Los efectos de cada coagulante en la maduración se tratan en [La maduración](#sec-maduracion).
+
+## Enzimas propias de la leche {#sec-enzimas-leche}
+
+La leche contiene unas 60 enzimas propias. En la maduración del queso importan sobre todo la plasmina, la lipoproteína lipasa (en los quesos de leche cruda), la fosfatasa ácida y la xantina oxidasa [@Fox2017, p. 392]. Las enzimas que actúan sobre las proteínas y la grasa se resumen en la @tbl-enzimas-leche.
+
+| Enzima | Acción en el queso | Resistencia al calor |
+|:---|:---|:---|
+| Plasmina | Hidroliza la β- y la αs2-caseína y forma γ-caseínas y proteosas-peptonas; pH óptimo ≈ 7,5 | Resiste la pasteurización |
+| Catepsina D | Especificidad parecida a la de la quimosina; pH óptimo de 4,0; papel menor | Se inactiva por completo a 70 °C en 10 min |
+| Lipoproteína lipasa | Libera ácidos grasos, sobre todo de cadena corta y media | La pasteurización la inactiva en gran parte; por completo, con el equivalente a 78 °C durante 10 s |
+
+: Enzimas propias de la leche con acción sobre las proteínas y la grasa del queso. Fuente: Fox et al. [@Fox2017, p. 408 y 420]. {#tbl-enzimas-leche}
+
+La plasmina está sobre todo como plasminógeno inactivo. El plasminógeno y sus activadores están unidos a las micelas y pasan a la cuajada, mientras que los inhibidores se quedan en el suero. Los activadores aumentan al final de la lactación y en las mastitis [@Fox2017, p. 420]. La pasteurización no inactiva la plasmina; al contrario, aumenta su actividad, porque destruye un inhibidor de los activadores [@Walstra2006, p. 90]. La lipoproteína lipasa, en cambio, se inactiva en gran parte [@Fox2017, p. 408]. Por eso, la leche pasteurizada pierde la lipólisis propia de la leche y conserva la proteólisis por la plasmina. Las consecuencias se tratan en [La maduración](#sec-maduracion).
 
 ## Fermentos lácticos
 
@@ -118,5 +140,5 @@ En los quesos tradicionales de leche cruda, la flora secundaria es mucho más di
 ::: {.callout-tip}
 ## Resumen
 
-El coagulante desestabiliza la micela; debe ser específico y poco proteolítico. Los fermentos producen ácido láctico con una cinética sigmoide que depende de la dosis, la temperatura y la capacidad tampón. La flora secundaria actúa sobre todo durante la maduración.
+El coagulante desestabiliza la micela; debe ser específico y poco proteolítico. El tipo de coagulante condiciona la proteólisis y, en la pasta de cuajo, también la lipólisis. La leche aporta sus propias enzimas: la plasmina resiste la pasteurización, mientras que la lipoproteína lipasa se inactiva en gran parte. Los fermentos producen ácido láctico con una cinética sigmoide que depende de la dosis, la temperatura y la capacidad tampón. La flora secundaria actúa sobre todo durante la maduración.
 :::

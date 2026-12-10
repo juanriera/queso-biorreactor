@@ -23,6 +23,7 @@ book:
     - 010-biorreactor.qmd
     - 020-leche.qmd
     - 030-biocatalizadores.qmd
+    - 035-preparacion.qmd
     - 040-coagulacion.qmd
     - 050-mietton.qmd
     - 060-desuerado.qmd
@@ -31,6 +32,7 @@ book:
     - 090-maduracion.qmd
     - 095-suero.qmd
     - 100-equipos.qmd
+    - 105-calidad.qmd
     - 110-economia.qmd
   appendices:
     - 900-glosario.qmd
