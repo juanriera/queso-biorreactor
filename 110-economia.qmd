@@ -237,6 +237,39 @@ Es una recuperación baja: Mietton et al. dan valores del 82–88 % para las pas
 
 Si se analiza el suero, la grasa de la cuba puede repartirse entre todos sus destinos: queso envasado, nata de suero recuperada, piezas perdidas o rotas y una **MG no controlada**, calculada por diferencia, que agrupa las pérdidas no localizadas y los errores de medida. Cuando el suero no se analiza, como en este ejemplo, toda la grasa no retenida aparece junta como pérdida en el suero.
 
+### Composición del queso, coeficiente ESM/MP y coste de la materia
+
+El rendimiento, la recuperación de grasa y el coeficiente ESM/MP están ligados por la composición de la leche y del queso. Con el rendimiento $R$ en kg de queso por 100 kg de leche, el coeficiente ESM/MP en tanto por uno y las composiciones en g/100 g:
+
+$$ R = \frac{\mathrm{ESM/MP} \times \mathrm{MP}_{leche}}{\mathrm{ESM}_{queso}} \times 100 \qquad \text{Recuperación de MG} = \frac{R}{100} \times \frac{\mathrm{MG}_{queso}}{\mathrm{MG}_{leche}} $$
+
+y el coste de la proteína y de la grasa por kilogramo de queso, con sus precios $p_{MP}$ y $p_{MG}$ en €/kg, es:
+
+$$ \text{Coste MP} = \frac{p_{MP} \times \mathrm{MP}_{leche}}{R} = \frac{p_{MP} \times \mathrm{ESM}_{queso}}{\mathrm{ESM/MP}} \qquad \text{Coste MG} = \frac{p_{MG} \times \mathrm{MG}_{leche}}{R} $$
+
+La segunda forma del coste de la proteína muestra que no depende de la riqueza de la leche, sino de dos magnitudes: el ESM del queso, que fija la tecnología, y el coeficiente ESM/MP, que mide cuánto de la proteína se convierte en queso. El ejemplo de la @tbl-caso-coste compara dos fabricaciones de una pasta blanda con la misma recuperación de grasa (96 %) y unos precios de 9 €/kg de MP y 4,5 €/kg de MG. La composición del queso se obtiene de la HFD y de la G/ES con las fórmulas del capítulo [El mapa tecnológico del queso](#sec-agua-minerales), y la grasa de la leche es la necesaria para obtener esa recuperación.
+
+| | Caso 1 | Caso 2 |
+|:---|---:|---:|
+| G/ES (%) | 47 | 48 |
+| HFD (%) | 72,5 | 73,5 |
+| EST del queso (g/100 g) | 41,7 | 40,9 |
+| MG del queso (g/100 g) | 19,6 | 19,7 |
+| ESM del queso (g/100 g) | 22,1 | 21,3 |
+| MP de la leche (g/100 g) | 3,30 | 3,90 |
+| Coeficiente ESM/MP (%) | 100 | 104 |
+| Rendimiento (kg/100 kg) | 14,9 | 19,0 |
+| MG de la leche (g/100 g) | 3,05 | 3,90 |
+| Coste de la MP (€/kg de queso) | 1,99 | 1,84 |
+| Coste de la MG (€/kg de queso) | 0,92 | 0,92 |
+| **Coste de MP + MG (€/kg de queso)** | **2,91** | **2,76** |
+
+: Efecto de la composición del queso y del coeficiente ESM/MP sobre el coste de la materia. Ejemplo de cálculo. {#tbl-caso-coste}
+
+La diferencia, 0,15 €/kg de queso, procede de un queso algo más húmedo y de un coeficiente ESM/MP cuatro puntos más alto. En una fábrica de 10 000 t de queso al año supone 1,5 millones de euros.
+
+Las vías para mejorar estos resultados son la estandarización de la leche, en cantidad (estandarización y enriquecimiento) y en calidad (proporción de caseína en la proteína y proporción de proteínas séricas desnaturalizadas respecto a la caseína), y la calidad del gel en la coagulación, que reduce las pérdidas de finos. Los datos de rendimiento y de recuperación deben estar bajo control y optimizarse, y para ello es fundamental la fiabilidad de los análisis de laboratorio y de las medidas de peso y de volumen. Hay que tener en cuenta, además, que aumentar las recuperaciones puede llegar a perjudicar la calidad del queso.
+
 ### La estandarización de la leche
 
 Con una tecnología fija, si la leche lleva más grasa de la prevista:

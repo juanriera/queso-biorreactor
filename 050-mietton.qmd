@@ -248,6 +248,56 @@ Hill y Ferrer [@HillFerrer2021, cap. 15] expresan la misma idea con el calcio re
 
 Los valores de HFD que dan para cada tipo de queso confirman los de Mietton: 71,8 % en el Camembert, 70,1 % en el Brie, 59,7 % en el Gouda y 54,8 % en el Emmental [@HillFerrer2021, tabla 11.1].
 
+### Cálculo e interpretación de los indicadores
+
+Ni el extracto seco, ni la grasa, ni el calcio, ni la sal, expresados respecto al queso entero, son buenos indicadores desde el punto de vista quesero. Cada uno se refiere a la fracción del queso con la que se relaciona:
+
+$$ \mathrm{HFD} = \frac{100 - \mathrm{EST}}{100 - \mathrm{MG}} \times 100 \qquad \mathrm{G/ES} = \frac{\mathrm{MG}}{\mathrm{EST}} \times 100 $$
+
+$$ \mathrm{Ca/ESD} = \frac{\mathrm{Ca}}{\mathrm{EST} - \mathrm{MG}} \times 100 \qquad \mathrm{NaCl/H_2O} = \frac{\mathrm{NaCl}}{100 - \mathrm{EST}} \times 100 $$
+
+con todas las magnitudes en g/100 g. El pH es el primer indicador de la mineralización, pero, como el pH no la refleja por sí solo (capítulo [La leche: el sustrato](#sec-leche)), se completa con el Ca/ESD. Las dos primeras relaciones permiten despejar la composición del queso a partir de los indicadores, lo que resulta útil para los cálculos de rendimiento. Expresando HFD y G/ES en tanto por uno:
+
+$$ \mathrm{EST} = \frac{1 - \mathrm{HFD}}{1 - \mathrm{HFD} \cdot \mathrm{G/ES}} \qquad \mathrm{MG} = \mathrm{G/ES} \cdot \mathrm{EST} = \frac{\mathrm{G/ES}\,(1 - \mathrm{HFD})}{1 - \mathrm{HFD} \cdot \mathrm{G/ES}} $$
+
+Los análisis rutinarios miden el EST, la MG, el NaCl, el Ca y el pH; a partir de ellos se calculan los indicadores, que se relacionan con las características del queso (@tbl-indicadores-significado).
+
+| Característica del queso | Indicadores |
+|:---|:---|
+| Potencial de maduración | HFD, NaCl/H₂O, Ca/ESD, pH |
+| Sensación de grasa | G/ES |
+| Firmeza de la pasta | HFD, G/ES |
+| Sensación de sal | NaCl/H₂O |
+
+: Significado de los indicadores de caracterización del queso. {#tbl-indicadores-significado}
+
+La @tbl-indicadores-ordenes da los órdenes de magnitud de estos indicadores al desmoldeo para distintos tipos de queso, y la @tbl-hfd-sal, los intervalos habituales de HFD y de sal en el agua en el queso.
+
+| Tipo de queso | EST (g/100 g) | MG (g/100 g) | G/ES (%) | HFD (%) | Ca (g/100 g) | Ca/ESD (%) | pH |
+|:------------------------|--------:|--------:|-------:|--------:|--------:|--------:|----------:|
+| Queso fresco desnatado | 13 | 0 | 0 | 87 | < 0,1 | < 0,5 | 4,50–4,60 |
+| Láctico madurado | 32 | 16 | 50 | 81 | < 0,1 | < 0,5 | 4,30–4,40 |
+| Pasta blanda de cuajada mixta | 42 | 19,75 | 47 | 72–73 | 0,30–0,45 | 1,7–1,9 | 4,75–4,85 |
+| Pasta prensada no cocida (tipo Edam, *pizza cheese*) | 50 | 20 | 40 | 62,5–63 | 0,70–0,80 | 2,5–2,7 | 5,15–5,25 |
+| Pasta prensada cocida (tipo Emmental) | 59,5 | 28 | 45 | 55–56 | 0,95–1,05 | 2,9–3,1 | 5,25–5,35 |
+| Pasta dura (tipo Grana) | 64 | 22,5 | 35 | 46–47 | 1,16–1,20 | 2,8–2,9 | 5,20–5,30 |
+
+: Órdenes de magnitud de la composición al desmoldeo de algunos tipos de queso. En la pasta dura, el calcio se ha calculado a partir del Ca/ESD y del ESD (64 − 22,5 = 41,5 g/100 g). {#tbl-indicadores-ordenes}
+
+| Queso | HFD (%) | NaCl/H₂O (%) |
+|:---|:---|:---|
+| Pasta blanda láctica | 69–74 | 2–4,5 |
+| Pasta blanda mixta | 68–72 | 2–5 |
+| Saint-Paulin | 61–66 | 2,5–4 |
+| Pasta prensada no cocida con ojos | 58–61 | 2,5–3,5 |
+| Emmental | 54–56 | 0,8–1,6 |
+| Comté, Gruyère | 52–54 | 1,6–2,5 |
+| Grana | 38–48 | 5,5–7,5 |
+| Mozzarella fresca | 76–78 | 0,8–1 |
+| *Pizza cheese* | 59–61 | 2,8–3,0 |
+
+: Intervalos habituales de HFD y de sal en el agua del queso. {#tbl-hfd-sal}
+
 ## Las dos escalas horizontales
 
 La escala horizontal inferior es la **humedad del queso desgrasado (HFD)**:

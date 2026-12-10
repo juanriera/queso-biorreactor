@@ -28,7 +28,7 @@ Los fermentos lácticos son cultivos de bacterias que transforman la lactosa en 
 
 | Tipo | Géneros y especies representativos | Temperatura óptima (°C) | Uso |
 |:---|:---|---:|:---|
-| **Mesófilos** | *Lactococcus lactis* (subespecies *lactis* y *cremoris*), *Leuconostoc* | 30–35 | Quesos frescos, pastas blandas, pastas prensadas no cocidas |
+| **Mesófilos** | *Lactococcus lactis*, *Lactococcus cremoris*, *Leuconostoc* | 30–35 | Quesos frescos, pastas blandas, pastas prensadas no cocidas |
 | **Termófilos** | *Streptococcus thermophilus*, *Lactobacillus delbrueckii*, *Lactobacillus helveticus* | 39–50 | Pastas prensadas cocidas, pasta hilada, yogur |
 
 *Fuente de las temperaturas: Hill y Ferrer [@HillFerrer2021, cap. 12]. Los mesófilos apenas acidifican por debajo de 20 °C y se inhiben por encima de 39 °C; los termófilos resisten 55 °C o más. En los fermentos termófilos mixtos, los cocos (*S. thermophilus*, óptimo hacia 46 °C) y los bacilos (óptimo hacia 39 °C) crecen en protocooperación: los bacilos liberan aminoácidos y péptidos que estimulan a los cocos, y estos producen ácido fórmico y CO₂, que necesitan los bacilos [@Mayo2021].*
@@ -40,7 +40,44 @@ Según su metabolismo, son:
 
 Por cada mol de lactosa, *Lactococcus* produce 4 mol de lactato; *Leuconostoc*, 2 de lactato, 2 de etanol y 2 de CO₂; *S. thermophilus* y *Lb. delbrueckii* fermentan solo la glucosa y expulsan la galactosa, con 2 mol de lactato [@Fox2017, tabla 6.4].
 
+Las @tbl-bal-crecimiento y @tbl-bal-metabolitos resumen las características de las principales especies acidificantes de los fermentos. Las temperaturas óptimas son las de Hill y Ferrer [@HillFerrer2021, cap. 12]: en torno a 46 °C para los cocos termófilos, en torno a 39 °C para los bacilos termófilos y 30–35 °C para los mesófilos. La antigua *Lactococcus lactis* subsp. *cremoris* se considera hoy una especie propia, *Lactococcus cremoris* [@Li2021Lactococcus].
+
+| Especie | T óptima (°C) | T máxima (°C) | Crece a 10 °C | pH óptimo | Crece con 4 % de NaCl | Ácido de la galactosa |
+|:-----------------------------|:------|:------|:-------|:------|:------|:------|
+| *Streptococcus thermophilus* | ≈ 46 | 49 | no | 6–6,5 | no | no |
+| *Lb. delbrueckii* subsp. *bulgaricus* | ≈ 39 | 52 | no | 5,5–6 | ± | ± |
+| *Lb. delbrueckii* subsp. *lactis* | ≈ 39 | 52 | no | | | sí |
+| *Lactobacillus helveticus* | ≈ 39 | 52 | no | 5,5–6 | sí | sí |
+| *Lactococcus lactis* | 30–35 | 40–42 | sí | 6–6,5 | sí | sí |
+| *Lc. lactis* biovar *diacetylactis* | 30–35 | 40–42 | sí | 6–6,5 | sí | sí |
+| *Lactococcus cremoris* | 30–35 | 34–39 | sí | 6–6,5 | no | sí |
+| *Leuconostoc lactis* | 30–35 | 34–36 | sí, a 8 °C | 5,5–6 | ± | |
+| *Leuconostoc mesenteroides* | 30–35 | ≤ 37 | sí, a 8 °C | | sí | |
+
+: Características de crecimiento de las principales bacterias lácticas acidificantes de interés lácteo. {#tbl-bal-crecimiento}
+
+| Especie | Metabolitos principales | Metabolitos secundarios |
+|:-----------------------------|:----------------------|:----------------------|
+| *Streptococcus thermophilus* | L(+)-lactato, galactosa; exopolisacáridos | acetaldehído, acetona, acetoína, (diacetilo), (etanol) |
+| *Lb. delbrueckii* subsp. *bulgaricus* | D(−)-lactato, ± galactosa | acetaldehído, acetona, acetoína, (diacetilo), (etanol) |
+| *Lb. delbrueckii* subsp. *lactis* | D(−)-lactato | acetaldehído, acetona, acetoína, (diacetilo), (etanol) |
+| *Lactobacillus helveticus* | DL-lactato | acetaldehído, acetato, (diacetilo), (etanol) |
+| *Lactococcus lactis* | L(+)-lactato | acetaldehído, acetona, (diacetilo), (etanol) |
+| *Lc. lactis* biovar *diacetylactis* | L(+)-lactato, diacetilo, acetoína, CO₂ | acetona, etanol |
+| *Lactococcus cremoris* | L(+)-lactato | |
+| *Leuconostoc* (*lactis*, *mesenteroides*) | D(−)-lactato, acetato, diacetilo, acetoína, CO₂ | etanol (*Ln. lactis*) |
+
+: Metabolitos de las principales bacterias lácticas acidificantes. Entre paréntesis, los que se forman en pequeña cantidad. En el aroma, el diacetilo aporta notas de avellana y mantequilla y el acetaldehído, de yogur; el CO₂ forma los ojos de la pasta. {#tbl-bal-metabolitos}
+
 Pueden emplearse **cultivos definidos**, con cepas seleccionadas y conocidas, o **cultivos mixtos**, con una composición más compleja. Los **bacteriófagos**, virus que infectan las bacterias lácticas, son la causa más importante de acidificación lenta; las otras son los residuos de antibióticos, las bacteriocinas y los inhibidores naturales de la leche [@Fox2017, p. 160]. El control de los fagos se basa en producir el fermento libre de fagos, separar la sala de fermentos de las zonas de fabricación y de suero, usar cubas cerradas, limpiar y desinfectar entre fabricaciones y rotar cultivos de cepas sin relación fágica [@Fox2017, pp. 171–173].
+
+Los fagos son virus muy específicos de cada cepa, que solo pueden multiplicarse dentro de una bacteria huésped (@fig-fago). En el ciclo lítico, el fago se fija a la pared de la bacteria, le inyecta su ADN y utiliza la maquinaria de la célula para fabricar nuevos fagos; la bacteria se lisa y los libera. En el estado lisogénico, en cambio, la bacteria infectada sobrevive y transmite la infección a sus descendientes [@HillFerrer2021, cap. 12]. Los fagos son muy resistentes a los tratamientos térmicos: para destruirlos en el medio de preparación de los fermentos se aplican 90–95 °C durante 30–45 minutos [@TetraPak2025].
+
+![Estructura de un bacteriófago y etapas del ciclo lítico en la bacteria láctica. Elaboración propia.](imagenes/003/fago_ciclo.svg){#fig-fago width=100%}
+
+Como los fagos son específicos de la cepa, la **rotación** consiste en alternar en fabricación fermentos sin relación fágica; pueden llegar a rotarse hasta diez cultivos distintos a diario [@HillFerrer2021, cap. 12]. Mientras se usa una cepa, sus fagos se multiplican en la planta; al cambiar a otra, dejan de encontrar huésped y su nivel vuelve a la presión fágica de fondo (@fig-rotacion). La rotación solo es eficaz si los periodos no son demasiado largos, porque los fagos de la cepa en uso pueden superar el umbral crítico, ni irregulares, porque una vuelta prematura a una cepa la encuentra con sus fagos todavía en un nivel alto.
+
+![Principio de la rotación de cepas y dos errores frecuentes: una rotación demasiado larga y una rotación irregular. Elaboración propia.](imagenes/003/rotacion_cepas.svg){#fig-rotacion width=90%}
 
 Las bacterias lácticas necesitan varios aminoácidos y vitaminas que no pueden sintetizar. Los aminoácidos y péptidos libres de la leche (unos 100 mg/l) solo alcanzan para un 25 % de la población máxima de un cultivo, en torno a 10^9^ ufc/ml; por eso los fermentos tienen un sistema proteolítico, con una proteinasa anclada a la pared celular que hidroliza la caseína [@Fox2017, pp. 143–144].
 

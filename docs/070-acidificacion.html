@@ -315,7 +315,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">8 de diciembre de 2026</p>
+      <p class="date-modified">9 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -347,6 +347,17 @@ window.Quarto = {
 <section id="la-curva-de-acidificación" class="level2" data-number="7.1">
 <h2 data-number="7.1" class="anchored" data-anchor-id="la-curva-de-acidificación"><span class="header-section-number">7.1</span> La curva de acidificación</h2>
 <p>El pH desciende desde el valor de la leche (en torno a 6,6–6,8) hasta un valor final que depende de la tecnología: entre 5,0 y 5,3 en la mayoría de los quesos de pasta dura, y en torno a 4,6 en los de coagulación ácida y en algunos de cuajada enzimática, como el Camembert<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">1</a></sup></span>. La evolución del pH en función del tiempo tiene forma de <strong>sigmoide invertida</strong>: una fase inicial en la que el pH apenas cambia, un tramo de descenso rápido y una estabilización (el «talón») cuando la fermentación se frena por el pH bajo, por la acumulación de ácido láctico o por el agotamiento de la lactosa.</p>
+<p>Una vez sembrado el fermento, la curva recorre varias fases (<a href="#fig-fases-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.1</span></a>): una <strong>latencia</strong>, en la que las bacterias se adaptan al medio y el pH apenas cambia; el <strong>arranque</strong>; la <strong>fase de acidificación</strong>, en la que el pH desciende con rapidez; una <strong>ralentización</strong> y, por último, la <strong>parada</strong> de la acidificación, con el pH estabilizado. La <strong>velocidad de acidificación</strong> en cada instante es la pendiente de la curva, <span class="math inline">\(v = -\mathrm{d\,pH}/\mathrm{d}t\)</span>, en unidades de pH por hora. Es máxima en el punto de inflexión, en el instante <span class="math inline">\(t_i\)</span>; esa pendiente máxima es la <span class="math inline">\(V_{max}\)</span> que se obtiene de los modelos del apartado siguiente. Cada fase responde a variables distintas: la latencia se acorta al aumentar la dosis del mismo fermento o al usar un fermento semidirecto en lugar de uno directo; la velocidad aumenta con otro fermento o con una temperatura más adecuada para él, y la acidificación se detiene a un pH más alto con otro fermento o cuando el sustrato se vuelve limitante.</p>
+<div id="fig-fases-acidificacion" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fases-acidificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/007/fases_acidificacion.svg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fases-acidificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;7.1: Fases de la curva de acidificación desde la siembra hasta la entrada en salmuera y efecto de algunas variables. La recta discontinua es la tangente en el punto de inflexión, cuya pendiente es la velocidad máxima. Curvas ilustrativas; elaboración propia.
+</figcaption>
+</figure>
+</div>
 <p>Esta curva controla tres procesos con consecuencias directas sobre el queso:</p>
 <ul>
 <li><strong>La desmineralización de la cuajada</strong>, es decir, la solubilización del fosfato cálcico coloidal (capítulos <a href="020-leche.html">La leche: el sustrato</a> y <a href="050-mietton.html">El mapa tecnológico del queso</a>).</li>
@@ -419,7 +430,7 @@ window.Quarto = {
 <li><span class="math inline">\(\nu &gt; 1\)</span>: menos del 50 % del descenso se ha completado en <span class="math inline">\(t_i\)</span>; el arranque es rápido y la cola de inhibición es larga.</li>
 </ul>
 <p>El parámetro <span class="math inline">\(\nu\)</span> es una <strong>característica de la cepa</strong>: en las curvas de la tabla de este capítulo el fermento mesófilo da valores entre 0,36 y 1,45 y el termófilo entre 3,3 y 6,5, sin solaparse. Pero no es independiente de las condiciones de proceso: dentro de cada cepa varía con la temperatura, de modo que dos lotes del mismo fermento a distinta temperatura no tienen necesariamente un <span class="math inline">\(\nu\)</span> similar. Con tres temperaturas por cepa no puede saberse si esa variación sigue una tendencia. Para estimar <span class="math inline">\(\nu\)</span> con precisión, los datos tienen que cubrir bien el arranque, el descenso y el talón de la curva.</p>
-<p>La <a href="#fig-modelos-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.1</span></a> compara los tres modelos con curvas simuladas.</p>
+<p>La <a href="#fig-modelos-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.2</span></a> compara los tres modelos con curvas simuladas.</p>
 <div id="fig-modelos-acidificacion" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-modelos-acidificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -465,7 +476,7 @@ window.Quarto = {
 </div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-modelos-acidificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elaboración propia.
+Figura&nbsp;7.2: Curvas de acidificación simuladas con los tres modelos. Elaboración propia.
 </figcaption>
 </figure>
 </div>
@@ -571,7 +582,7 @@ Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elabor
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Dosis de siembra</strong></td>
-<td style="text-align: left;">Desplaza <span class="math inline">\(t_i\)</span> sin cambiar <span class="math inline">\(r\)</span> ni <span class="math inline">\(V_{max}\)</span>: duplicar la dosis adelanta la curva un tiempo de generación (<a href="#fig-dosis-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.2</span></a>). En planta, ese adelanto se mide mejor como el tiempo hasta un descenso dado de pH (los fabricantes de fermentos usan, por ejemplo, el tiempo para bajar 0,9 unidades)</td>
+<td style="text-align: left;">Desplaza <span class="math inline">\(t_i\)</span> sin cambiar <span class="math inline">\(r\)</span> ni <span class="math inline">\(V_{max}\)</span>: duplicar la dosis adelanta la curva un tiempo de generación (<a href="#fig-dosis-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.3</span></a>). En planta, ese adelanto se mide mejor como el tiempo hasta un descenso dado de pH (los fabricantes de fermentos usan, por ejemplo, el tiempo para bajar 0,9 unidades)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Capacidad tampón</strong></td>
@@ -589,11 +600,11 @@ Figura&nbsp;7.1: Curvas de acidificación simuladas con los tres modelos. Elabor
 <img src="imagenes/007/10-dosis-logistica.png" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-dosis-acidificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;7.2: Efecto de la dosis de siembra sobre la curva de acidificación, simulado con el modelo logístico y un tiempo de generación de 1 h. Las tres curvas tienen la misma <span class="math inline">\(V_{max}\)</span> y están separadas un tiempo de generación. Elaboración propia a partir de Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>.
+Figura&nbsp;7.3: Efecto de la dosis de siembra sobre la curva de acidificación, simulado con el modelo logístico y un tiempo de generación de 1 h. Las tres curvas tienen la misma <span class="math inline">\(V_{max}\)</span> y están separadas un tiempo de generación. Elaboración propia a partir de Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>.
 </figcaption>
 </figure>
 </div>
-<p>La producción de ácido está ligada al crecimiento y al mantenimiento celular, como describe la ecuación de Luedeking–Piret (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>). Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span> distinguen tres situaciones según el orden de magnitud de la siembra. Entre 5·10<sup>6</sup> y 5·10<sup>7</sup> células/ml, el intervalo habitual en quesería, la curva es de dominante exponencial y la dosis solo la desplaza en el tiempo: duplicarla adelanta la curva un tiempo de generación, que en los fermentos mesófilos es de alrededor de 1 h a 32–35 °C, 2 h a 25–28 °C y 4 h a 20–23 °C, y de media hora en los termófilos a 40–45 °C (<a href="#fig-dosis-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.2</span></a>). Con siembras de 10<sup>9</sup>–10<sup>10</sup> células/ml domina el término de mantenimiento y la curva se hace casi lineal; por eso los autores sitúan la dosis máxima de un fermento mesófilo en unas 2·10<sup>8</sup> células/ml. Por debajo de 10<sup>6</sup> células/ml la curva sigue siendo exponencial, pero su pendiente inicial es menor, lo que atribuyen a la dilución de los factores que estimulan el crecimiento.</p>
+<p>La producción de ácido está ligada al crecimiento y al mantenimiento celular, como describe la ecuación de Luedeking–Piret (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>). Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span> distinguen tres situaciones según el orden de magnitud de la siembra. Entre 5·10<sup>6</sup> y 5·10<sup>7</sup> células/ml, el intervalo habitual en quesería, la curva es de dominante exponencial y la dosis solo la desplaza en el tiempo: duplicarla adelanta la curva un tiempo de generación, que en los fermentos mesófilos es de alrededor de 1 h a 32–35 °C, 2 h a 25–28 °C y 4 h a 20–23 °C, y de media hora en los termófilos a 40–45 °C (<a href="#fig-dosis-acidificacion" class="quarto-xref">Figura&nbsp;<span>7.3</span></a>). Con siembras de 10<sup>9</sup>–10<sup>10</sup> células/ml domina el término de mantenimiento y la curva se hace casi lineal; por eso los autores sitúan la dosis máxima de un fermento mesófilo en unas 2·10<sup>8</sup> células/ml. Por debajo de 10<sup>6</sup> células/ml la curva sigue siendo exponencial, pero su pendiente inicial es menor, lo que atribuyen a la dilución de los factores que estimulan el crecimiento.</p>
 <p>En los quesos de cuajada enzimática, el efecto de la dosis se manifiesta sobre todo durante el desuerado en molde: con el mismo trabajo en cuba, una dosis mayor da un queso más desuerado y más desmineralizado, con un pH final más bajo<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span>.</p>
 <section id="perfiles-de-ph-de-algunas-tecnologías" class="level3">
 <h3 class="anchored" data-anchor-id="perfiles-de-ph-de-algunas-tecnologías">Perfiles de pH de algunas tecnologías</h3>

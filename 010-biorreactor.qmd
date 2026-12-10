@@ -130,7 +130,7 @@ Mietton et al. concluyen que la posición y la intensidad relativas de la acidif
 
 | Etapa | Qué ocurre | Naturaleza |
 |:---|:---|:---|
-| Recepción y acondicionamiento de la leche | Estandarización, tratamiento térmico, adición de calcio | Operaciones de preparación |
+| Recepción y preparación de la leche | Estandarización, tratamiento térmico, adición de calcio | Operaciones de preparación |
 | Siembra y maduración de la leche | Inicio del crecimiento de los fermentos | Reacción biológica |
 | Coagulación | Formación del gel | Reacción enzimática y agregación coloidal |
 | Corte, agitación, cocción | Inicio del desuerado en cuba | Separación sólido–líquido |

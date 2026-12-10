@@ -5,6 +5,7 @@
 
 - Conocer la composición de la leche y la función tecnológica de cada componente.
 - Entender la estructura de la micela de caseína y su dependencia del pH y del calcio.
+- Conocer las diferencias de composición entre especies y su variación estacional, y sus consecuencias para la estandarización y la acidificación.
 - Conocer los tratamientos previos a la elaboración y su efecto sobre la aptitud quesera.
 :::
 
@@ -22,15 +23,30 @@ La composición de la leche de vaca varía con la raza, la alimentación, la fas
 | Lactosa | 4,6–4,9 | Al suero; la fracción retenida se fermenta |
 | Minerales (cenizas) | ≈ 0,7 | Repartidos entre cuajada y suero según el pH |
 
-Las leches de oveja y de cabra tienen composiciones distintas; la de oveja, en particular, es mucho más rica en grasa y proteína, y por eso su rendimiento quesero es más alto.
+Las proporciones varían algo según la base de cálculo y la fuente. Si se considera toda la materia nitrogenada (nitrógeno total × 6,38), que incluye el nitrógeno no proteico, alrededor del 78 % corresponde a las caseínas, el 17 % a las proteínas séricas y el 5 % a nitrógeno no proteico (urea, amoníaco, aminoácidos libres); referida solo a la proteína, la relación entre caseínas y proteínas séricas de la leche de vaca es de 80:20 a 82:18 (@tbl-especies).
+
+Las leches de oveja y de cabra tienen composiciones distintas (@tbl-especies). La de oveja es mucho más rica en grasa, proteína y caseína, y por eso su rendimiento quesero es más alto. La de cabra se parece más a la de vaca en su composición global, pero varía mucho más. Las micelas de caseína de cabra y de oveja son de mayor tamaño que las de vaca, y están menos hidratadas y más mineralizadas [@Roy2020].
+
+| Componente | Vaca | Cabra | Oveja |
+|:---|:---|:---|:---|
+| Extracto seco total (g/100 mL) | 11,8–13,0 | 11,9–16,3 | 18,1–20,0 |
+| Grasa (g/100 mL) | 3,3–5,4 | 3,0–7,2 | 5,0–9,0 |
+| Proteína (g/100 mL) | 3,0–3,9 | 3,0–5,2 | 4,5–7,0 |
+| Caseína total (g/L) | 24,6–28 | 23,3–46,3 | 41,8–52,6 |
+| Relación caseínas:proteínas séricas | 82:18 | 78:22 | 76:24 |
+| Lactosa (g/100 mL) | 4,4–5,6 | 3,2–5,0 | 4,1–5,9 |
+| Cenizas (g/100 mL) | 0,7–0,8 | 0,7–0,9 | 0,8–1,0 |
+| Diámetro de la micela de caseína (nm) | 150–182 | 180–301 | 180–210 |
+
+: Intervalos de composición de las leches de vaca, cabra y oveja. Fuente: Roy et al., tablas 1 a 3, a partir de datos de Claeys et al. y de Crowley et al.; los valores de caseína de la leche de oveja se expresan en g/kg [@Roy2020]. {#tbl-especies}
 
 Desde el punto de vista físico, la leche es un sistema de tres fases superpuestas (@fig-emulsion): una **emulsión** de glóbulos de grasa, una **suspensión coloidal** de micelas de caseína y una **solución** de lactosa, sales y proteínas séricas. Cada fase se comporta de forma distinta en el proceso: la grasa se separa por centrifugación y queda atrapada en el gel; las micelas son las que coagulan y forman la red; lo disuelto pasa al suero y solo queda en el queso la parte contenida en el agua retenida.
 
 ![La leche como emulsión, suspensión coloidal y solución. Elaboración propia.](imagenes/002/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
 
-La composición cambia también a lo largo del año (@fig-estacional). Esa variación obliga a adaptar la tecnología y es la razón principal para estandarizar la leche, como se verá en [La coagulación](#sec-coagulacion) y en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+Los componentes de la leche difieren en varios órdenes de magnitud de tamaño (@fig-tamanos). Los glóbulos grasos miden de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm, y las micelas de caseína de 50 a 500 nm, con una media de unos 150 nm [@TetraPak2025]. Un litro de leche contiene del orden de 10^13^ glóbulos grasos, con una superficie total de unos 100 m², y del orden de 10^16^ micelas, con una superficie de unos 1000 m². Esas diferencias de tamaño son las que aprovechan las técnicas de separación por membranas: la microfiltración retiene las bacterias, la grasa y las micelas; la ultrafiltración, además, las proteínas séricas; la nanofiltración, la lactosa, y la ósmosis inversa, también las sales, de modo que solo deja pasar el agua.
 
-![Ejemplo de variación estacional del contenido de proteína y de grasa de la leche (contenido de cada componente en la leche, %); medias de cinco años. Fuente: Tetra Pak, *Dairy Processing Handbook*, fig. 16.7 [@TetraPak2025].](imagenes/002/tp16-07_variacion_estacional.png){#fig-estacional width=80%}
+![Tamaño orientativo de los componentes de la leche, tipo de dispersión y membranas de separación con el intervalo de tamaño de poro y lo que retiene cada una. Elaboración propia; tamaños de los glóbulos grasos y de las micelas según Tetra Pak [@TetraPak2025].](imagenes/002/tamanos_membranas.svg){#fig-tamanos width=100%}
 
 Desde el punto de vista quesero, **la caseína es el componente estructural** y la **grasa es el principal componente de relleno**. El queso es, en esencia, una red de caseína que atrapa grasa y agua.
 
@@ -54,11 +70,37 @@ El modelo de estructura más aceptado hoy es el de los **nanoagregados de fosfat
 Dos rasgos de su estructura son decisivos para la quesería:
 
 1. **La κ-caseína está en la superficie.** Su extremo C-terminal, hidrófilo y con carga negativa, sobresale de la micela como una capa «pilosa» que la estabiliza por repulsión estérica y electrostática. Si esa capa se elimina, las micelas pueden agregarse. Esto es lo que hace el cuajo (capítulo [La coagulación](#sec-coagulacion)).
-2. **El fosfato cálcico coloidal actúa como cemento.** Mantiene unidas las submicelas. Cuando el pH baja, este fosfato se solubiliza y la micela pierde su elemento de cohesión. Esto es lo que hace la acidificación (capítulo [La acidificación](#sec-acidificacion)).
+2. **El fosfato cálcico coloidal actúa como cemento.** Une entre sí las caseínas a través de los nanoagregados. Cuando el pH baja, este fosfato se solubiliza y la micela pierde su elemento de cohesión. Esto es lo que hace la acidificación (capítulo [La acidificación](#sec-acidificacion)).
 
 ## El equilibrio mineral y el pH
 
-El calcio y el fosfato de la leche se reparten entre una **fracción coloidal**, ligada a las micelas, y una **fracción soluble**, en la fase acuosa. Ese reparto depende del pH y de la temperatura:
+Las sales de la leche no están todas disueltas. Una parte se encuentra en las micelas de caseína: los contraiones de la caseína (Ca, Mg, K y Na) y el llamado **fosfato cálcico coloidal**, que contiene también algo de citrato y supone unos 7 g por cada 100 g de caseína seca. La leche está sobresaturada en fosfato cálcico, y la caseína es la que permite mantener en forma coloidal esa cantidad de calcio y de fosfato [@Walstra2006]. El reparto entre la fase soluble y la micela es muy distinto según el elemento (@tbl-sales): casi todo el sodio, el potasio, el cloruro y el citrato están disueltos, mientras que alrededor de dos tercios del calcio y la mitad del fosfato inorgánico están en las micelas. Por su papel en la estructura de la micela, el calcio, el fósforo y el magnesio se denominan a veces minerales estructurantes, y el sodio, el potasio y el cloruro, desestructurantes.
+
+| Componente | Intervalo (mmol/kg) | Media (mg/100 g) | En la fase soluble (%) |
+|:---|---:|---:|---:|
+| Calcio | 26–32 | 117 | 32 |
+| Magnesio | 4–6 | 11 | 66 |
+| Sodio | 17–28 | 48 | 95 |
+| Potasio | 31–43 | 143 | 94 |
+| Cloruro | 22–34 | 110 | 100 |
+| Fosfato inorgánico | 19–23 | 203 | 53 |
+| Citrato | 7–11 | 175 | 92 |
+
+: Sales principales de la leche y fracción presente en la fase soluble; el resto está en las micelas de caseína. Fuente: Walstra et al., tabla 2.2 [@Walstra2006]. {#tbl-sales}
+
+Las sales están en **equilibrio dinámico** entre la solución, el fosfato coloidal y las proteínas, y cualquier cambio de las condiciones lo desplaza (@fig-equilibrio-mineral) [@Walstra2006]:
+
+- **El frío** solubiliza calcio y fosfato: tras 24 h a 3 °C, el calcio disuelto aumenta en torno a un 7 % y el fosfato disuelto un 4 %. Sus consecuencias para la coagulación se recogen en [Preparación de la leche](#sec-preparacion-leche).
+- **El calentamiento** hace lo contrario: el calcio y el fosfato disueltos se sobresaturan y se asocian a las micelas, y el pH baja. Los cambios son pequeños por debajo de 60 °C, apenas aumentan por encima de 80 °C y se revierten muy lentamente a temperatura ambiente.
+- **La adición de CaCl₂** aumenta el calcio iónico y el fosfato de las micelas.
+- **La adición de NaCl** aumenta ligeramente el calcio iónico y reduce el fosfato de las micelas.
+- **El citrato** forma complejos con el calcio: a pH constante, aumenta el calcio disuelto y reduce el calcio iónico y el fosfato de las micelas. Por eso el pH, por sí solo, no basta para conocer la mineralización de la micela.
+
+![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [@Walstra2006].](imagenes/002/equilibrio_mineral.svg){#fig-equilibrio-mineral width=90%}
+
+El calentamiento intenso forma además depósitos de proteínas séricas desnaturalizadas y de fosfato cálcico en los intercambiadores de calor; los ricos en fosfato cálcico, la llamada piedra de leche, se forman sobre todo por encima de 100 °C. Los depósitos de proteína se forman tanto más deprisa cuanto más bajo es el pH de la leche, y una leche agriada puede llegar a obstruir el intercambiador [@Walstra2006]. En la práctica, no conviene pasteurizar leche con un pH inferior a 6,30.
+
+En quesería, el factor más importante es la acidificación:
 
 - A pH 6,6–6,7, el pH normal de la leche, una parte importante del calcio está en forma coloidal.
 - Al acidificar, el fosfato cálcico coloidal pasa progresivamente a la fase soluble.
@@ -69,7 +111,20 @@ La consecuencia tecnológica es que **el pH al que la cuajada pierde su suero de
 
 ## Las proteínas séricas
 
-Las proteínas séricas (β-lactoglobulina, α-lactoalbúmina, inmunoglobulinas, seroalbúmina) son solubles y en la elaboración tradicional se pierden casi por completo con el suero. Son termosensibles: un tratamiento térmico intenso las desnaturaliza y una parte se asocia a la κ-caseína de la superficie de la micela. Esto tiene dos efectos contrarios:
+Las proteínas séricas siguen solubles a pH 4,6, el pH al que precipitan las caseínas, y en la elaboración tradicional se pierden casi por completo con el suero. La principal es la β-lactoglobulina, que supone alrededor de la mitad (@tbl-sericas).
+
+| Proteína | Contenido en la leche (g/kg) |
+|:---|---:|
+| β-lactoglobulina | 3,2 |
+| α-lactoalbúmina | 1,2 |
+| Inmunoglobulinas | 0,8 |
+| Seroalbúmina | 0,4 |
+| Otras, incluidas las proteosas-peptonas | 0,8 |
+| Total | 6,4 |
+
+: Proteínas séricas de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.5 [@TetraPak2025]. {#tbl-sericas}
+
+Son termosensibles. La desnaturalización de la β-lactoglobulina empieza a 65 °C y es casi total a 90 °C durante 5 minutos; la proteína desnaturalizada se une a la κ-caseína de la superficie de la micela mediante puentes disulfuro, de forma irreversible [@TetraPak2025]. Esto tiene dos efectos contrarios:
 
 - aumenta el rendimiento, porque esas proteínas quedan retenidas en la cuajada;
 - dificulta la coagulación por cuajo y el desuerado, porque interfieren en la agregación de las micelas.
@@ -78,18 +133,84 @@ Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a 
 
 ## La grasa
 
-La grasa está emulsionada en **glóbulos** de 1 a 15 µm [@HillFerrer2021, cap. 10], rodeados de una membrana. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
+Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos [@TetraPak2025]. Está emulsionada en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm [@TetraPak2025], rodeados de una membrana; otros autores dan un intervalo de 1 a 15 µm [@HillFerrer2021, cap. 10]. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
 
 La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
 
 ![Estructura simplificada de la membrana del glóbulo graso de la leche. Elaboración propia.](imagenes/002/membrana_globulo_graso.svg){#fig-membrana width=90%}
 
 
-La relación entre grasa y proteína en la leche determina la relación entre grasa y extracto seco en el queso. Por eso se **estandariza**: se ajusta la grasa de la leche, por desnatado parcial o adición de nata, hasta la relación que corresponda al queso que se quiere obtener.
+Los ácidos grasos de la leche de vaca son mayoritariamente saturados y de cadena larga; los más abundantes son el palmítico, el oleico, el esteárico y el mirístico (@tbl-acidos-grasos). Los de cadena corta (butírico a cáprico), aunque minoritarios, son importantes para el aroma, como se verá más adelante.
+
+| Ácido graso | Nombre | % de los ácidos grasos totales |
+|:---|:---|---:|
+| C4:0 | Butírico | 3,1–4,4 |
+| C6:0 | Caproico | 1,8–2,7 |
+| C8:0 | Caprílico | 1,0–1,7 |
+| C10:0 | Cáprico | 2,2–3,8 |
+| C12:0 | Láurico | 2,6–4,2 |
+| C14:0 | Mirístico | 9,1–11,9 |
+| C16:0 | Palmítico | 23,6–31,4 |
+| C18:0 | Esteárico | 10,4–14,6 |
+| C18:1 | Oleico | 14,9–22,0 |
+| C18:2 | Linoleico | 1,2–1,7 |
+| C18:3 | Linolénico | 0,9–1,2 |
+
+: Ácidos grasos principales de la grasa de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.4 [@TetraPak2025]. {#tbl-acidos-grasos}
+
+Por ese predominio de ácidos grasos saturados, una parte de la grasa cristaliza cuando la leche o la nata se enfrían. La cristalización no es inmediata: en una nata enfriada de 60 a 5 °C necesita al menos dos horas. La grasa cristalizada ocupa menos volumen que la líquida, lo que crea tensiones en el glóbulo y lo hace más inestable [@TetraPak2025]. Además, la agitación, la formación de espuma y los cambios de temperatura estimulan la acción de la lipasa de la leche, lo que se conoce como lipólisis inducida [@Chilliard2003]. Por las dos razones conviene evitar el bombeo y la agitación excesivos de la leche refrigerada.
+
+La especie también condiciona el aroma del queso, sobre todo a través de la grasa. La grasa de las leches de oveja y de cabra es rica en triglicéridos de cadena corta y media, y los de cadena corta son responsables de su sabor característico [@Roy2020]. Frente a la de vaca, la leche de cabra es más rica en ácido caprílico (C8:0) y, sobre todo, en cáprico (C10:0), mientras que la de vaca contiene más butírico (C4:0) [@Chilliard2003]. En la de cabra, los ácidos C6:0, C8:0 y C10:0 suponen entre el 15 y el 18 % de los ácidos grasos, frente al 5–9 % en la de vaca [@Gallier2020]. Las leches de los pequeños rumiantes contienen además dos ácidos grasos ramificados volátiles, el 4-metiloctanoico y el 4-etiloctanoico, que contribuyen de forma específica al sabor a cabra; el 4-etiloctanoico tiene el umbral de percepción más bajo de los determinados para un ácido graso [@Chilliard2003]. Sus concentraciones son más altas en la leche y el queso de cabra (190–480 µg/g de grasa) que en los de oveja (78–220 µg/g) [@Kaffarnik2014].
+
+Estos ácidos grasos solo influyen en el aroma cuando la lipólisis los libera de los triglicéridos. En la leche, la lipólisis espontánea se debe a la lipoproteína lipasa propia de la leche, que un tratamiento térmico suave destruye; en los productos que se conservan largo tiempo puede sumarse una lipólisis de origen microbiano [@Chilliard2003]. El sistema lipolítico de la leche de cabra difiere del de la de vaca: su lipasa es menos activa, pero está más ligada a los glóbulos grasos, y la lipólisis espontánea se correlaciona mejor con ella. El sabor a cabra aparece con niveles de lipólisis mucho más bajos que los que producen el sabor rancio, debido a una liberación excesiva de ácido butírico. La lipólisis y el sabor a cabra varían con la raza, el genotipo de la caseína α~s1~, el estado de lactación y la alimentación; los suplementos de grasa en la ración, por ejemplo, los reducen [@Chilliard2003]. La formación del aroma durante la maduración se trata en [La maduración](#sec-maduracion).
 
 ## La lactosa
 
-La lactosa es el **sustrato de la fermentación láctica**. La mayor parte se pierde con el suero; la que queda retenida en la cuajada se fermenta durante las primeras horas o días. Su contenido residual en el queso y la velocidad a la que se consume condicionan el pH final y la evolución posterior.
+La lactosa es el **sustrato de la fermentación láctica**, la carga de sustrato del biorreactor: determina la producción potencial de ácido láctico y, con ella, el pH, el contenido de agua y las propiedades del queso [@Walstra2006, p. 583]. La mayor parte se pierde con el suero; la que queda retenida en la cuajada se fermenta durante las primeras horas o días. Su contenido residual en el queso y la velocidad a la que se consume condicionan el pH final y la evolución posterior. Las bacterias lácticas la hidrolizan en glucosa y galactosa antes de fermentarla. Interviene también en la reacción de Maillard, responsable del pardeamiento por calor.
+
+Para comparar leches de especies distintas hay que tener en cuenta sobre qué base se expresa la lactosa. Toda la lactosa está disuelta en la fase acuosa, pero el análisis la refiere a la leche entera, y la grasa y la caseína forman parte de esa masa sin contener lactosa. La cuajada retiene agua con la concentración de lactosa del suero, de modo que la producción potencial de ácido depende, en rigor, de la lactosa referida a la leche sin grasa ni caseína [@Walstra2006, p. 583]:
+
+$$
+L_{\text{fase acuosa}} = \frac{L}{1 - (G + C)/100}
+$$
+
+donde $L$, $G$ y $C$ son los contenidos de lactosa, grasa y caseína de la leche, en %. Con el mismo contenido de lactosa en la leche, la fase acuosa de la leche de oveja es más rica en lactosa que la de vaca (@tbl-lactosa-fase-acuosa), y el agua retenida en la cuajada aporta más sustrato a los fermentos. Esa diferencia ayuda a interpretar comportamientos distintos en la acidificación de leches con la misma lactosa analítica, aunque el pH que se alcanza depende también de la capacidad tampón del extracto seco, que depende sobre todo de la relación entre el fosfato cálcico coloidal y la caseína [@Walstra2006, p. 583].
+
+| Leche | Lactosa en la leche (%) | Grasa + caseína (%) | Lactosa en la fase acuosa (%) |
+|:--------|:--------:|:--------------:|:--------:|
+| Vaca | 4,8 | 3,8 + 2,6 = 6,4 | 4,8 / 0,936 ≈ 5,1 |
+| Oveja | 4,8 | 7,0 + 4,5 = 11,5 | 4,8 / 0,885 ≈ 5,4 |
+
+: Lactosa referida a la leche entera y a la fase acuosa para leches de vaca y oveja con el mismo contenido de lactosa. Valores redondeados con fines ilustrativos; elaboración propia. {#tbl-lactosa-fase-acuosa}
+
+## Propiedades físicas y capacidad tampón
+
+| Propiedad | Valor |
+|:---|:---|
+| pH a 20 °C | 6,6–6,8; media 6,7 |
+| Acidez titulable | 14–21 mmol NaOH/L (°N); media 17 °N, unos 15 °D |
+| Punto de congelación | −0,51 a −0,55 °C |
+| Densidad a 20 °C | unos 1029 kg/m³; varía sobre todo con la grasa |
+| Presión osmótica a 20 °C | unos 700 kPa |
+| Actividad de agua | unos 0,995 |
+
+: Propiedades físicas de la leche de vaca. Fuentes: Walstra et al. [@Walstra2006]; punto de congelación, Tetra Pak [@TetraPak2025]. {#tbl-propiedades}
+
+La leche resiste los cambios de pH: tiene **capacidad tampón**, que se debe sobre todo a las proteínas y a los fosfatos; la grasa apenas contribuye [@Walstra2006]. Cada componente tampona en el entorno del pK de sus grupos ácidos: el ácido fosfórico tiene pK de 2,1, 7,1 y 12,4; el cítrico, de 3,0, 4,5 y 4,9; el carbónico, de 6,3 y 10,0, y el láctico, de unos 3,9 [@Walstra2006]. Al acidificar se disuelve además el fosfato cálcico coloidal, y al volver a subir el pH no regresa a las micelas, de modo que la curva de valoración depende del historial de pH de la leche [@Walstra2006].
+
+La **acidez titulable** mide la capacidad tampón entre el pH de la leche y pH 8,3. En una leche media, de unos 17 °N, las caseínas aportan unos 5,7 °N, el fosfato inorgánico disuelto unos 7,8 °N, el fosfato coloidal 1,0 °N, las proteínas séricas 0,9 °N y otros compuestos el resto [@Walstra2006]. Cuando las bacterias producen ácido láctico, la acidez titulable aumenta en proporción y el pH baja; el pH es, sin embargo, el parámetro más significativo, porque es el que determina el estado de las proteínas, la actividad de las enzimas y la disociación de los ácidos [@Walstra2006]. La capacidad tampón condiciona la forma de las curvas de acidificación que se estudian en [La acidificación](#sec-acidificacion).
+
+## Variación estacional de la composición {#sec-variacion-estacional}
+
+La composición cambia también a lo largo del año (@fig-estacional). En los datos de recepción de leche de una quesería entre 2003 y 2018, la grasa y la proteína de las tres especies llegan a su mínimo en primavera o verano y a su máximo en otoño, en noviembre. La amplitud es muy distinta: en la leche de vaca, la grasa varía entre 3,52 y 3,82 % y la proteína entre 3,14 y 3,32 %; en la de oveja, entre 6,59 y 7,68 % y entre 5,12 y 5,72 %, y en la de cabra, entre 4,57 y 5,89 % y entre 3,42 y 4,03 %. En la oveja y la cabra, el máximo de recepción de leche, en primavera, coincide con los contenidos más bajos. Esa variación obliga a adaptar la tecnología y a estandarizar la leche.
+
+![Variación estacional del contenido de grasa y de proteína y de la leche recibida en una quesería, para la leche de vaca, oveja y cabra. Medias mensuales ponderadas por volumen de 2003 a 2018; la banda indica el intervalo entre el año con el valor mínimo y el año con el valor máximo de cada mes. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/002/estacionalidad_especies.svg){#fig-estacional width=100%}
+
+Dos variables derivadas de estas curvas tienen consecuencias tecnológicas directas (@fig-gp-lactosa). La relación entre grasa y caseína de la leche determina sobre todo la relación entre grasa y extracto seco (G/ES) del queso. Por eso se **estandariza** la leche: se ajusta su grasa, por desnatado parcial o adición de nata, para fijar el G/ES del queso que se quiere obtener; con un proceso constante, la relación MG/caseína de la leche se correlaciona bien con el G/ES del queso [@Walstra2006, p. 583–584]. Los datos de recepción dan la proteína total y no la caseína, de modo que la relación MG/MP es una aproximación, porque la fracción caseica del nitrógeno total varía [@Walstra2006, p. 583]. En la leche de vaca, la relación MG/MP apenas cambia a lo largo del año (1,12–1,15) y la estandarización puede mantenerse casi fija. En la de cabra varía de 1,33 en julio y agosto a 1,50 en diciembre: sin estandarizar, el G/ES del queso seguiría esa misma tendencia, y en invierno hay que retirar más grasa para mantenerlo. En la de oveja, grasa y proteína varían juntas y la relación se mantiene entre 1,29 y 1,35; su estacionalidad afecta más al rendimiento, que depende sobre todo de la caseína y de la grasa [@Walstra2006, p. 583], que al G/ES. La proteína se estandariza también para regular la coagulación ([La coagulación](#sec-coagulacion)), y el cálculo de la estandarización se desarrolla en [Economía del proceso: precio, balance y rendimiento](#sec-economia).
+
+La lactosa también varía a lo largo del año. Como la leche es isotónica con la sangre, cuando la lactación está avanzada o hay mastitis pasan más sales de la sangre a la leche y la lactosa baja [@Walstra2006, p. 104]. En la leche de vaca, con partos repartidos a lo largo del año, la lactosa varía poco (4,83–4,93 %). En la de oveja y la de cabra baja en la segunda mitad de la campaña, cuando desciende la recepción de leche, hasta un mínimo de 4,57 % en octubre en la oveja y de 4,58 % en julio en la cabra, un comportamiento compatible con el efecto de la lactación avanzada. Los valores de lactosa corresponden a 2015–2018, porque en 2014 cambió el método analítico y los resultados anteriores no son comparables.
+
+![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/002/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
 
 ## Calidad de la leche para quesería
 
@@ -100,12 +221,12 @@ Además de la composición, influyen:
 - **Los inhibidores.** Los residuos de antibióticos impiden el crecimiento de los fermentos.
 - **La aptitud a la coagulación.** No todas las leches coagulan igual; influyen la variante genética de la κ-caseína, el contenido de calcio y el pH.
 
-## Acondicionamiento de la leche
+## Preparación de la leche {#sec-preparacion-leche}
 
 | Operación | Objetivo | Efecto tecnológico |
 |:---|:---|:---|
-| Refrigeración | Frenar el crecimiento microbiano | El frío solubiliza parte del calcio y de la β-caseína; la aptitud a la coagulación disminuye ligeramente y se recupera en parte al calentar |
-| Estandarización | Ajustar la relación grasa/proteína | Controla la composición del queso |
+| Refrigeración | Frenar el crecimiento microbiano | El frío solubiliza parte del calcio, como se ha visto en el equilibrio mineral, y de la caseína, sobre todo β-caseína; la disolución es lenta y alcanza el equilibrio en unas 24 h, y reduce la aptitud a la coagulación por cuajo. Calentar la leche a unos 50 °C o más la restablece casi por completo [@Walstra2006] |
+| Estandarización | Ajustar la relación MG/MP | Fija el G/ES del queso |
 | Pasteurización (72 °C, 15 s, o equivalente) | Higiene | Destruye patógenos y gran parte de la flora; desnaturaliza poca proteína sérica si es moderada |
 | Termización (tratamiento más suave) | Reducir la flora psicrótrofa antes del almacenamiento | Efecto moderado sobre la flora |
 | Adición de cloruro cálcico | Compensar el calcio perdido por refrigeración o tratamiento térmico | Mejora la coagulación y la firmeza del gel |
@@ -122,5 +243,5 @@ La **ultrafiltración** merece una mención aparte. Al concentrar la leche antes
 ::: {.callout-tip}
 ## Resumen
 
-La caseína forma la estructura del queso; la grasa la rellena; la lactosa es el combustible de los fermentos. La micela de caseína se mantiene estable gracias a la κ-caseína superficial y al fosfato cálcico coloidal; el cuajo actúa sobre la primera y la acidificación sobre el segundo. El pH al que se separa el suero determina el contenido mineral del queso.
+La caseína forma la estructura del queso; la grasa la rellena; la lactosa es el combustible de los fermentos. La micela de caseína se mantiene estable gracias a la κ-caseína superficial y al fosfato cálcico coloidal; el cuajo actúa sobre la primera y la acidificación sobre el segundo. El pH al que se separa el suero determina el contenido mineral del queso. La composición varía con la especie y con la estación: la relación MG/MP obliga a estandarizar la leche para fijar el G/ES del queso, y la lactosa referida a la fase acuosa condiciona el sustrato disponible para la acidificación.
 :::
