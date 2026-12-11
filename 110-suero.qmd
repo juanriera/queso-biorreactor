@@ -45,7 +45,7 @@ El suero se degrada con rapidez, porque su temperatura y su composición favorec
 
 ## Fraccionamiento y concentración
 
-La @fig-pfd-suero continúa el diagrama de flujo de la quesería desde el tanque de suero desnatado. El suero es una solución muy diluida, y todas las vías de valorización empiezan por separar o concentrar sus componentes.
+La @fig-pfd-suero continúa el diagrama de flujo de la quesería desde el tanque de suero desnatado. El suero es una disolución muy diluida, y todas las vías de valorización empiezan por separar o concentrar sus componentes.
 
 :::: {.content-visible when-format="html"}
 ![Diagrama de flujo del fraccionamiento del suero dulce desnatado: ultrafiltración y diafiltración, concentración y secado del retentado (WPC) y concentración, cristalización y secado del permeado. Continúa la sección 5 de la @fig-pfd. Elaboración propia con datos de Tetra Pak [@TetraPak2025suero].](imagenes/110/pfd_suero.svg){#fig-pfd-suero width=100%}

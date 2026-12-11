@@ -39,9 +39,9 @@ Las leches de oveja y de cabra tienen composiciones distintas (@tbl-especies). L
 
 : Intervalos de composición de las leches de vaca, cabra y oveja. Fuente: Roy et al., tablas 1 a 3, a partir de datos de Claeys et al. y de Crowley et al.; los valores de caseína de la leche de oveja se expresan en g/kg [@Roy2020]. {#tbl-especies}
 
-Desde el punto de vista físico, la leche es un sistema de tres fases superpuestas (@fig-emulsion): una **emulsión** de glóbulos de grasa, una **suspensión coloidal** de micelas de caseína y una **solución** de lactosa, sales y proteínas séricas. Cada fase se comporta de forma distinta en el proceso: la grasa se separa por centrifugación y queda atrapada en el gel; las micelas son las que coagulan y forman la red; lo disuelto pasa al suero y solo queda en el queso la parte contenida en el agua retenida.
+Desde el punto de vista físico, la leche es un sistema de tres fases superpuestas (@fig-emulsion): una **emulsión** de glóbulos de grasa, una **suspensión coloidal** de micelas de caseína y una **disolución** de lactosa, sales y proteínas séricas. Cada fase se comporta de forma distinta en el proceso: la grasa se separa por centrifugación y queda atrapada en el gel; las micelas son las que coagulan y forman la red; lo disuelto pasa al suero y solo queda en el queso la parte contenida en el agua retenida.
 
-![La leche como emulsión, suspensión coloidal y solución. Elaboración propia.](imagenes/020/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
+![La leche como emulsión, suspensión coloidal y disolución. Elaboración propia.](imagenes/020/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
 
 Los componentes de la leche difieren en varios órdenes de magnitud de tamaño (@fig-tamanos). Los glóbulos grasos miden de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm, y las micelas de caseína de 50 a 500 nm, con una media de unos 150 nm [@TetraPak2025]. Un litro de leche contiene del orden de 10^13^ glóbulos grasos, con una superficie total de unos 100 m², y del orden de 10^16^ micelas, con una superficie de unos 1000 m². Esas diferencias de tamaño son las que aprovechan las técnicas de separación por membranas: la microfiltración retiene las bacterias, la grasa y las micelas; la ultrafiltración, además, las proteínas séricas; la nanofiltración, la lactosa, y la ósmosis inversa, también las sales, de modo que solo deja pasar el agua.
 
@@ -87,7 +87,7 @@ Las sales de la leche no están todas disueltas. Una parte se encuentra en las m
 
 : Sales principales de la leche y fracción presente en la fase soluble; el resto está en las micelas de caseína. Fuente: Walstra et al., tabla 2.2 [@Walstra2006]. {#tbl-sales}
 
-Las sales están en **equilibrio dinámico** entre la solución, el fosfato coloidal y las proteínas, y cualquier cambio de las condiciones lo desplaza (@fig-equilibrio-mineral) [@Walstra2006]:
+Las sales están en **equilibrio dinámico** entre la disolución, el fosfato coloidal y las proteínas, y cualquier cambio de las condiciones lo desplaza (@fig-equilibrio-mineral) [@Walstra2006]:
 
 - **El frío** solubiliza calcio y fosfato: tras 24 h a 3 °C, el calcio disuelto aumenta en torno a un 7 % y el fosfato disuelto un 4 %. Sus consecuencias para la coagulación se recogen en [La preparación de la leche para quesería](#sec-preparacion-leche).
 - **El calentamiento** hace lo contrario: el calcio y el fosfato disueltos se sobresaturan y se asocian a las micelas, y el pH baja. Los cambios son pequeños por debajo de 60 °C, apenas aumentan por encima de 80 °C y se revierten muy lentamente a temperatura ambiente.
