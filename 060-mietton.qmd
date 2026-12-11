@@ -171,7 +171,7 @@ El panel izquierdo de la figura usa la misma escala de pH y representa el estado
 
 - a pH 6,7, **micelas** con su fosfato cálcico coloidal («minerales coloidales»);
 - al bajar el pH, solubilización progresiva de esos minerales;
-- **desestabilización de la dispersión coloidal** y paso a **submicelas**;
+- **desestabilización de la dispersión coloidal**;
 - en el **pH isoeléctrico** de las caseínas (≈ 4,6), caseínas sin carga neta.
 
 Como se vio en el capítulo [La leche: el sustrato](#sec-leche), los umbrales se desplazan con la temperatura. La figura no indica a qué temperatura corresponde cada curva del panel, y sigue el modelo de submicelas de su época, que hoy se ha sustituido por el de nanoagregados de fosfato cálcico.
@@ -204,9 +204,9 @@ Según Mietton et al. [@Mietton1994], las condiciones de coagulación y de desue
 
 ### El agua
 
-La grasa prácticamente no fija agua, de modo que el grado de desuerado no debe medirse con el agua referida al extracto seco total, que incluye la grasa, sino con el agua referida al **extracto seco desgrasado** (magro). Se expresa como **H₂O/ESD** (g de agua por g de ESD) o como humedad del queso desgrasado o magro, **HQD**. En este texto se usará la sigla francesa **HFD** (*humidité du fromage dégraissé*), por costumbre y porque es la que se emplea en la bibliografía; en la bibliografía en inglés es la **MNFS** (*moisture in the non-fat substance*).
+La grasa prácticamente no fija agua, de modo que el grado de desuerado no debe medirse con el agua referida al extracto seco total, que incluye la grasa, sino con el agua referida al **extracto seco desgrasado** (magro). Se expresa como **H₂O/ESD** (g de agua por g de ESD) o, en porcentaje, como humedad del queso desgrasado o magro, **HQD**. En este texto se usará la sigla francesa **HFD** (*humidité du fromage dégraissé*), por costumbre y porque es la que se emplea en la bibliografía; en la bibliografía en inglés es la **MNFS** (*moisture in the non-fat substance*).
 
-La consecuencia práctica es que, **a igual EST, un queso más graso está más húmedo** y, como la grasa frena la sinéresis, puede estar también más desmineralizado. El ejemplo de Mietton et al. [@Mietton1994], con un Camembert de referencia (n.º 2):
+La consecuencia práctica es que, **a igual EST, un queso más graso tiene la misma humedad, pero una HFD más alta**, porque la misma agua se reparte sobre menos extracto seco desgrasado. El ejemplo de Mietton et al. [@Mietton1994], con un Camembert de referencia (n.º 2):
 
 | Queso | EST (%) | MG (%) | G/ES (%) | H₂O/ESD (g/g) | HFD (%) |
 |:---|---:|---:|---:|---:|---:|
@@ -392,7 +392,7 @@ Almena-Aliste y Mietton [@AlmenaAliste2014] señalan que, aplicada fuera de Fran
 
 Almena-Aliste y Mietton [@AlmenaAliste2014] presentan también la clasificación de Ottogalli, una de las más completas propuestas hasta ahora [@Fox2017, cap. 3]. Se basa sobre todo en criterios microbiológicos, aunque integra también características tecnológicas, químicas y sensoriales, y agrupa los productos en tres grandes conjuntos: *Lacticinia*, los obtenidos por coagulación ácida de leche, nata, suero o mazada, con o sin calentamiento; *Formatica*, los quesos de coagulación por cuajo; y *Miscellanea*, que reúne los quesos fundidos, ahumados, rallados o en salmuera, los que llevan ingredientes no lácteos, los análogos y los elaborados por ultrafiltración. Cada conjunto se divide en clases y familias; en el de *Formatica*, las clases se distinguen esencialmente por el contenido de humedad y la duración de la maduración [@Fox2017, cap. 3]. Almena-Aliste y Mietton adaptan este esquema para clasificar los quesos artesanos de Vermont.
 
-Walstra et al. [@Walstra2006] usan otro indicador para ordenar los quesos: la **relación agua/proteína** ($A/P$). Señalan que determina sobre todo la vida útil, y también, en gran medida, el tamaño del queso, porque un queso grande queda inevitablemente más seco. Distinguen los quesos frescos ($A/P \approx 4$ o más, se conservan hasta una semana), los blandos (≈ 2,5, en torno a un mes), los semiduros (1,5–2, varios meses) y los duros (menos de 1,2, varios años).
+Walstra et al. [@Walstra2006] usan otro indicador para ordenar los quesos: la **relación agua/proteína** ($A/P$). Señalan que determina sobre todo la vida útil. Con una misma cuajada, es decir, con la misma tecnología, los quesos de mayor tamaño quedan más secos, porque se enfrían más despacio durante el prensado y la sinéresis continúa; no ocurre así con las cuajadas agitadas hasta quedar muy secas, como la del Cheddar [@Walstra2006, sec. 24.5]. Distinguen los quesos frescos ($A/P \approx 4$ o más, se conservan hasta una semana), los blandos (≈ 2,5, en torno a un mes), los semiduros (1,5–2, varios meses) y los duros (menos de 1,2, varios años).
 
 En este libro se usa la HFD, que contiene la misma información referida al queso desgrasado. Si $f$ es la proporción de proteína en el ESM:
 

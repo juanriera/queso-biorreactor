@@ -3,9 +3,11 @@
 ::: {.callout-note}
 ## Objetivos del capítulo
 
-- Entender la maduración como un reactor en estado sólido.
-- Conocer las principales transformaciones bioquímicas: glucólisis, proteólisis y lipólisis.
-- Conocer el efecto del tipo de coagulante y del uso de leche cruda en la maduración.
+- Entender la maduración como un reactor en estado sólido y los parámetros de la cuajada que condicionan su aptitud para madurar.
+- Conocer las principales transformaciones bioquímicas (fermentación de los azúcares y del lactato, proteólisis y lipólisis) y los agentes que las llevan a cabo en cada tipo de queso.
+- Conocer el efecto del tipo de coagulante en la proteólisis y en el amargor, y las vías para controlarlo.
+- Conocer los grupos de la flora de maduración, sus funciones y sus interacciones.
+- Conocer el efecto del uso de leche cruda en la maduración.
 - Relacionar las condiciones ambientales con la evolución del queso.
 - Seguir, con datos medidos, el afinado de un queso tipo Camembert como ejemplo de biorreactor en estado sólido.
 :::
@@ -18,6 +20,8 @@ Al salir del salado, el queso es una matriz sólida y heterogénea que contiene:
 - **biocatalizadores**: enzimas del coagulante retenidas en la cuajada, enzimas propias de la leche, enzimas liberadas por los fermentos al lisarse y microorganismos vivos;
 - **gradientes** de sal, humedad, pH y oxígeno desde la superficie hacia el centro.
 
+La aptitud de la cuajada para madurar depende de tres grupos de parámetros: la HFD y la sal en la fase acuosa, que fijan su actividad de agua; el Ca/ESD y el pH, que determinan su poder tampón y la permeabilidad de la red; y los azúcares residuales (lactosa y galactosa), el lactato y el citrato, que determinan lo que aún puede fermentar. Cuanto mayor es el Ca/ESD de un queso, mayor es su poder tampón y más tiempo necesita para alcanzar un mismo grado de maduración.
+
 La maduración es el conjunto de transformaciones que este sistema experimenta durante semanas o meses. Mietton et al. [@Mietton1994] la describen como el resultado de la acción de las enzimas (de la leche, del coagulante, de la flora contaminante, de los fermentos lácticos y de la flora de maduración) y de las fermentaciones microbianas, ambas reguladas por el medio: temperatura, humedad relativa y composición de la atmósfera de las cámaras.
 
 En la terminología de la ingeniería de bioprocesos, el queso es un **reactor heterogéneo**: los biocatalizadores están dentro de un sólido, y los sustratos y los productos se desplazan por difusión. Cuando la difusión es mucho más lenta que la reacción, el sustrato se consume antes de llegar al interior y se forman perfiles de concentración entre la superficie y el centro [@Doran2013, sección 13.2]. Los gradientes del queso no son, por tanto, un defecto del reactor, sino su forma de funcionar; el apartado [El Camembert, de la cuba al afinado](#sec-afinado-camembert) los describe en un caso concreto. A la escala de las colonias bacterianas, en cambio, la difusión de las moléculas pequeñas no parece limitante: en un queso modelo, sin grasa ni sal, no se observaron microgradientes de pH alrededor de las colonias, y la limitación por difusión solo sería apreciable en colonias de más de unas 10^5^ células [@Jeanson2015].
@@ -26,7 +30,7 @@ En la terminología de la ingeniería de bioprocesos, el queso es un **reactor h
 
 Los contenidos de azúcares residuales y de lactato determinan **cuánto puede seguir fermentando** la cuajada durante la maduración [@Mietton1994].
 
-**Lactosa residual.** En las primeras horas o días, los fermentos consumen la lactosa que ha quedado en la cuajada.
+**Lactosa residual.** En las primeras horas o días, los fermentos consumen la lactosa que ha quedado en la cuajada. La glucosa se fermenta a medida que se libera y no se acumula en la cuajada; la galactosa, en cambio, puede acumularse si las bacterias lácticas no la fermentan. La cantidad de azúcares residuales al final de la acidificación depende de la tecnología: del orden de 2–3 g/100 g en los quesos frescos, 0,5–2 g/100 g en las pastas blandas y 0–0,5 g/100 g en las pastas prensadas.
 
 - En las **pastas blandas**, la lactosa residual condiciona el grado de postacidificación por la flora láctica al inicio de la maduración. Si es excesiva, o si no puede reducirse por falta de *Kluyveromyces* en la cuajada, aparecen defectos importantes: corazón blanco, sabores ácidos o amargos.
 - En las **pastas prensadas**, cocidas o no, la lactosa residual, o la galactosa (*Lb. delbrueckii* subsp. *bulgaricus* no fermenta la galactosa), puede dar lugar a fermentaciones secundarias por bacterias heterofermentativas, a menudo termorresistentes, con defectos de sabor y de apertura.
@@ -55,10 +59,23 @@ Esto explica las diferencias entre las tres grandes pastas prensadas cocidas fra
 
 En el Beaufort se busca **evitar** la fermentación propiónica: la acidificación bajo prensa se hace solo con lactobacilos y la maduración, a baja temperatura. En el Emmental y el Comté se busca la **simbiosis** entre estreptococos y lactobacilos para una acidificación rápida bajo prensa y una producción de lactato L(+) que permita la fermentación propiónica, pero con distinta intensidad: en el Emmental se busca una apertura abundante, con ojos grandes, y en el Comté, una apertura limitada: su pliego de condiciones indica que la pasta presenta generalmente ojos de hasta el tamaño de una cereza pequeña, y un exceso de apertura se considera un defecto [@INAOComte]. La apertura se ve favorecida además por la presencia de *Lc. lactis* subsp. *lactis* var. *diacetylactis*, por una relación grasa/extracto seco más baja y por una maduración más caliente en cava caliente.
 
-**Otras vías del lactato:**
+En los quesos con mohos de superficie, el lactato se oxida en la superficie y el pH sube (desacidificación, @sec-mohos). En general, los productos finales dependen de los microorganismos que actúan y de la presencia de oxígeno, de modo que los metabolitos del queso permiten saber qué flora ha trabajado (@tbl-vias-metabolicas).
 
-- en los quesos con mohos de superficie, el lactato se oxida en la superficie y el pH sube (desacidificación, @sec-mohos);
-- en algunos quesos, la fermentación butírica del lactato por *Clostridium tyrobutyricum* produce hinchazón tardía, un defecto grave.
+| Sustrato | Condiciones | Microorganismos | Productos |
+|:---|:---|:---|:---|
+| Azúcares | Aerobiosis (respiración) | Micrococos, corineformes, mohos | CO₂ y agua |
+| Azúcares | Anaerobiosis, vía homofermentativa | Lactococos, estreptococos, lactobacilos homofermentativos | Ácido láctico |
+| Azúcares | Anaerobiosis, vía heterofermentativa | *Leuconostoc*, lactobacilos heterofermentativos | Ácido láctico, CO₂, etanol, ácido acético |
+| Azúcares | Fermentación alcohólica | Levaduras | Etanol y CO₂ |
+| Lactato | Aerobiosis | Levaduras, mohos | CO₂ y agua |
+| Lactato | Anaerobiosis | Bacterias propiónicas | Ácido propiónico, ácido acético, CO₂ |
+| Lactato | Anaerobiosis | *Clostridium* | Ácido butírico, ácido acético, CO₂, H₂ |
+
+: Vías de degradación de los azúcares y del lactato por los microorganismos del queso. {#tbl-vias-metabolicas}
+
+La fermentación butírica del lactato por *Clostridium tyrobutyricum* produce hinchazón tardía, un defecto grave.
+
+Los lactococos son homofermentativos, pero cuando la lactosa es limitante y el pH es superior a 6,0 pueden desviar parte de su metabolismo hacia una fermentación ácido-mixta, con ácido fórmico, ácido acético y etanol como productos [@Starrenburg1991].
 
 **Citrato.** Lo metabolizan algunas bacterias lácticas, con producción de CO₂ y de compuestos aromáticos como el diacetilo.
 
@@ -67,18 +84,128 @@ En el Beaufort se busca **evitar** la fermentación propiónica: la acidificaci�
 La proteólisis es la transformación más importante de la maduración en la mayoría de los quesos. Se produce en varias etapas:
 
 1. **Proteólisis primaria.** El coagulante retenido rompe la αs1-caseína en un enlace concreto (Phe23–Phe24). La plasmina, una proteasa propia de la leche, hidroliza sobre todo la β-caseína. Esta etapa debilita la red y ablanda la pasta.
-2. **Proteólisis secundaria.** Las peptidasas de las bacterias lácticas (fermentos y NSLAB) degradan los péptidos grandes a péptidos pequeños y aminoácidos libres.
+2. **Proteólisis secundaria.** Las peptidasas de las bacterias lácticas (fermentos y bacterias lácticas no iniciadoras, NSLAB) degradan los péptidos grandes a péptidos pequeños y aminoácidos libres.
 3. **Catabolismo de los aminoácidos.** Los aminoácidos se transforman en compuestos aromáticos: aldehídos, alcoholes, ácidos, compuestos azufrados y amoníaco.
+
+El avance de la proteólisis se sigue con las fracciones nitrogenadas del queso: el nitrógeno total (NT); el nitrógeno soluble (NS), también llamado nitrógeno no caseínico, que comprende los péptidos y los aminoácidos; y el nitrógeno no proteico (NPN), formado por los péptidos pequeños y los aminoácidos. La diferencia NT − NS corresponde a la caseína no degradada, y NS − NPN, al nitrógeno peptídico. La relación NS/NT indica el avance de la proteólisis primaria; la NPN/NT, el de la secundaria, y la NPN/NS, la parte de la proteólisis secundaria respecto a la primaria. La proteólisis primaria influye sobre todo en la textura, y la secundaria, en el aroma.
 
 La cantidad de cada enzima que queda en la cuajada no es fija: depende sobre todo del **pH al desuerado** y de la **cocción** [@HillFerrer2021, caps. 14 y 15]. La plasmina, que prefiere pH neutro o ligeramente alcalino y es más soluble a pH bajo, queda más retenida en los quesos que se desueran a pH alto, como el Emmental, y su actividad aumenta con la cocción a temperatura alta. El coagulante sigue la tendencia contraria: es más soluble a pH alto, de modo que queda más retenido en los quesos que se cortan y desueran a pH bajo (según Walstra et al. [@Walstra2006], entre el 1 y el 20 % del añadido a la leche, uno de los factores que más influyen en la velocidad de la proteólisis), y la cocción a 52–55 °C lo inactiva en gran parte. Por eso en las pastas cocidas predomina la acción de la plasmina, y en las pastas blandas y en las prensadas no cocidas, la del coagulante. Es un ejemplo claro de cómo la tecnología de la cuba fija la dotación de biocatalizadores con la que el queso empieza a madurar.
 
+La @tbl-agentes-proteolisis resume la contribución de cada agente en distintos quesos.
+
+| Queso | Coagulante | Plasmina | Bacterias lácticas mesófilas | Bacterias lácticas termófilas | Bacterias de superficie | Mohos |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Camembert | +++ | +/– | + | – | – | +++ |
+| Munster | +++ | +/– | ++ | – | +++ | – |
+| Gouda | +++ | +/– | +++ | – | – | – |
+| Emmental | +/– | +/++ | – | ++ | – | – |
+| Gruyère | +/– | +/++ | +/– | ++ | + | – |
+| Provolone | + | + | – | ++ | – | – |
+| Roquefort | ++ | +/– | + | – | – | +++ |
+| Gorgonzola | ++ | +/– | + | +/– | + | +++ |
+
+: Agentes de la proteólisis en algunos quesos. {#tbl-agentes-proteolisis}
+
 El tipo de coagulante también modifica la proteólisis. En un queso semiduro queda activo alrededor del 15 % del coagulante añadido, y cuanto más retiene la cuajada, más deprisa se degradan las αs-caseínas y más influye el coagulante en el sabor y la textura [@JarosRohm2017, p. 60]. Con cuajo de cabrito, los quesos de cabra y de oveja tienen una proteólisis más intensa y más aminoácidos libres, que contribuyen a un sabor picante [@JarosRohm2017, p. 60]. Los coagulantes de cardo producen una proteólisis pronunciada, un sabor ligeramente amargo y picante, una textura mantecosa y, a veces, la licuación del centro: el Serra da Estrela se vende en cajas de madera y se come con cuchara. Por eso no convienen para maduraciones largas [@JarosRohm2017, p. 55]. El ejemplo español es la Torta del Casar. Su pliego de condiciones define la cremosidad como «cualidad fundamental y diferencial» y describe un amargor medio o bajo [@DOPTortaCasar]. Los cardos de actividad proteolítica alta empeoran la acidez, el amargor y la cremosidad del queso [@Ordiales2013]. La proteólisis general del coagulante tiene además un coste: los péptidos que pasan al suero reducen el rendimiento, aunque las diferencias suelen ser inferiores al 1 % [@JarosRohm2017, p. 61–62].
+
+Los coagulantes difieren también en la intensidad con que atacan cada caseína, lo que condiciona los productos de la proteólisis primaria y, por tanto, los péptidos de los que parte la secundaria (@tbl-especificidad-coagulantes).
+
+| Coagulante | αs-caseína | β-caseína | κ-caseína |
+|:---|:---:|:---:|:---:|
+| Cuajo | ++ | + | ++ |
+| *Rhizomucor miehei* | ++ | + | ++ |
+| *Rhizomucor pusillus* | ++ | ++ | ++ |
+| *Cryphonectria parasitica* | +++ | ++ | + |
+
+: Actividad proteolítica de distintos coagulantes sobre las caseínas. {#tbl-especificidad-coagulantes}
+
+La actividad coagulante residual en la cuajada también depende del tipo de coagulante: la del cuajo aumenta mucho al bajar el pH, mientras que la de los coagulantes microbianos es baja y casi independiente del pH (@tbl-actividad-residual).
+
+| Coagulante | pH 5,2 | pH 6,0 | pH 6,4 | pH 6,6 |
+|:---|---:|---:|---:|---:|
+| Cuajo | 83 | 70 | 47 | 30 |
+| *Rhizomucor pusillus* | 11 | 12 | 13 | 14 |
+| *Rhizomucor miehei* | 19 | 19 | 18 | 19 |
+
+: Actividad coagulante residual en la cuajada después de acidificar a distintos pH (% de la actividad inicial). Lo que interesa de la tabla es la comparación entre los tipos de coagulante respecto a su acción durante la proteólisis; los valores no expresan la cantidad de coagulante retenida en el queso y no son comparables con las cifras de retención citadas antes. {#tbl-actividad-residual}
 
 La proteólisis explica el cambio de textura (de elástica a fundente o friable) y buena parte del sabor. El amargor aparece cuando se acumulan péptidos hidrófobos que las peptidasas de los fermentos no degradan con suficiente rapidez [@Walstra2006, p. 649]. Una fuente conocida es la propia quimosina: corta la β-caseína en el enlace Leu192–Tyr193 y libera el péptido β-CN (193–209), que es amargo; la sal frena esta hidrólisis [@Fox2017, p. 418]. El riesgo es mucho mayor con los coagulantes poco específicos, que cortan las caseínas por muchos puntos y producen una gran cantidad de péptidos. Con caseínas bovinas en solución y en las mismas condiciones en que la quimosina solo corta un enlace de la αs1-caseína y dos de la β-caseína, la cardosina corta nueve y seis, respectivamente, con preferencia por las regiones más hidrófobas. Ney (1979, citado por Macedo et al.) relacionó el amargor de un péptido con su hidrofobicidad media, *Q*, calculada a partir de la de las cadenas laterales de sus aminoácidos: los péptidos de hasta unos 6000 Da con *Q* superior a 1400 cal/mol por residuo son amargos, y por debajo de 1300 no hay amargor. Con ese criterio, todos los péptidos de la αs1-caseína y cuatro de los de la β-caseína que forma la cardosina son amargos, lo que concuerda con la tendencia al amargor de los quesos de vaca elaborados con cardo. La cardosina corta además los cuatro enlaces consecutivos del segmento 189–193 de la β-caseína, que interviene en la asociación de esta caseína con las demás; según los autores, la pérdida de esos puntos de interacción puede dificultar la sinéresis y explicaría los defectos de textura de esos quesos [@Macedo1996, p. 42–46]. Otros extractos vegetales ensayados como coagulantes, como los de higuera, de naranjo amargo o de *Calotropis*, muestran también una proteólisis general intensa [@JarosRohm2017, tabla 3.1].
 
+El amargor puede combatirse desde los dos extremos del proceso. Por un lado, limitando la producción de péptidos amargos, es decir, la acción de las proteasas: con la elección de los fermentos lácticos y de maduración; con la elección y la dosis del coagulante, porque uno más específico deja una proteólisis residual menor; y con acciones tecnológicas: un pH más alto al desuerado, que reduce la retención del cuajo en la cuajada, una temperatura de maduración más baja, que frena la actividad de las proteasas aunque alarga la maduración, y más sal. Por otro, acelerando la degradación de los péptidos amargos, es decir, la acción de las peptidasas: con la elección de los fermentos y también con una temperatura de maduración más baja, que frena menos la actividad de las peptidasas que la de las proteasas.
+
 ## Lipólisis
 
-La lipólisis libera ácidos grasos de los triglicéridos. Su intensidad varía mucho entre variedades: de unos 6 meq de ácidos grasos libres por 100 g de grasa en el Gouda a 45 en un queso azul danés. Es baja en la mayoría de las pastas prensadas y cocidas, y extensa en los quesos azules y en algunas variedades italianas elaboradas con pasta de cuajo [@Fox2017, p. 406]. En los quesos azules, las lipasas de *Penicillium roqueforti* liberan ácidos grasos que el propio moho transforma en metilcetonas, responsables del aroma característico. En los Pecorino, la esterasa pregástrica de la pasta de cuajo libera de forma selectiva los ácidos de cadena corta: la proporción de butírico entre los ácidos grasos libres del queso es mayor que en la grasa de la leche [@Fox2017, p. 411]. Las esterasas de cordero, de cabrito y de ternero tienen especificidades algo distintas, de modo que el sabor del queso varía ligeramente con el origen de la pasta [@Fox2017, p. 410]. En el queso de Murcia al Vino, la pasta de cordero aumentó los ácidos grasos de cadena corta y las fracciones nitrogenadas de bajo peso molecular, con un sabor algo más amargo y picante y una pasta más firme [@JarosRohm2017, p. 60–61].
+La lipólisis libera ácidos grasos de los triglicéridos. Su intensidad varía mucho entre variedades: de unos 6 meq de ácidos grasos libres por 100 g de grasa en el Gouda a 45 en un queso azul danés. Es baja en la mayoría de las pastas prensadas y cocidas, y extensa en los quesos azules y en algunas variedades italianas elaboradas con pasta de cuajo [@Fox2017, p. 406]. Expresado como ácidos grasos libres en porcentaje de la grasa, el grado de lipólisis varía de un 1 % a un 10 % (@tbl-grado-lipolisis).
+
+| Queso | Ácidos grasos libres (% de la grasa) |
+|:---|---:|
+| Emmental | 1 |
+| Gouda | 1–2 |
+| Comté | 2 |
+| Munster | 3–4 |
+| Camembert industrial | 3–5 |
+| Camembert artesanal | 6–10 |
+| Roquefort | 8–10 |
+
+: Grado de lipólisis de algunos quesos. {#tbl-grado-lipolisis}
+
+La integridad de la membrana del glóbulo graso condiciona la lipólisis: la homogeneización la rompe y aumenta la superficie de grasa expuesta a las lipasas, de modo que los quesos elaborados con leche homogeneizada tienen una lipólisis más intensa. En los quesos azules, las lipasas de *Penicillium roqueforti* liberan ácidos grasos que el propio moho transforma en metilcetonas, responsables del aroma característico. En los Pecorino, la esterasa pregástrica de la pasta de cuajo libera de forma selectiva los ácidos de cadena corta: la proporción de butírico entre los ácidos grasos libres del queso es mayor que en la grasa de la leche [@Fox2017, p. 411]. Las esterasas de cordero, de cabrito y de ternero tienen especificidades algo distintas, de modo que el sabor del queso varía ligeramente con el origen de la pasta [@Fox2017, p. 410]. Las lipasas de distinto origen liberan perfiles de ácidos grasos muy distintos y, por tanto, tienen un potencial aromático diferente (@tbl-lipasas): las esterasas pregástricas liberan sobre todo ácidos de cadena corta, en especial butírico, mientras que la lipasa de la leche, la pancreática y las fúngicas liberan sobre todo ácidos de cadena larga.
+
+| Lipasa | C4 | C6 | C8 | C10 | > C12 |
+|:---|---:|---:|---:|---:|---:|
+| Ternero | 40,8 | 11,0 | 8,6 | 8,7 | 31,0 |
+| Cabrito | 50,0 | 18,6 | 8,4 | 7,8 | 15,3 |
+| Cordero | 44,8 | 17,6 | 8,3 | 7,7 | 21,8 |
+| Fúngica | 5,1 | 9,5 | 3,2 | 2,8 | 79,4 |
+| De la leche | 8,6 | 3,6 | 2,2 | 4,5 | 81,1 |
+| Pancreática (bovina) | 19,7 | 1,9 | 1,4 | 3,2 | 73,8 |
+
+: Ácidos grasos liberados por lipasas de distinto origen (% del total liberado). C4: butírico; C6: caproico; C8: caprílico; C10: cáprico. {#tbl-lipasas}
+
+En el queso de Murcia al Vino, la pasta de cordero aumentó los ácidos grasos de cadena corta y las fracciones nitrogenadas de bajo peso molecular, con un sabor algo más amargo y picante y una pasta más firme [@JarosRohm2017, p. 60–61].
+
+La mayor parte de la lipólisis se debe a los mohos y, en las pastas cocidas, a las bacterias propiónicas (@tbl-agentes-lipolisis).
+
+| Queso | Coagulante | Bacterias lácticas | Bacterias de superficie | Mohos y levaduras | Bacterias de la pasta (propiónicas, lactobacilos) |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| Camembert | – | – | – | +++ | – |
+| Munster | – | – | +/– | ++ | – |
+| Gouda | – | – | – | – | +/– |
+| Emmental | – | – | – | – | ++ |
+| Gruyère | – | – | – | – | ++ |
+| Parmesano | +++ | – | – | – | +/– |
+| Roquefort | – | – | – | +++ | +/– |
+| Gorgonzola | – | – | – | +++ | +/– |
+
+: Agentes de la lipólisis en algunos quesos. En el Parmesano, la actividad lipolítica atribuida al coagulante solo puede proceder de una esterasa pregástrica, aportada por una pasta de cuajo o por una lipasa pregástrica añadida a la leche. {#tbl-agentes-lipolisis}
+
+Los ácidos grasos libres de cadena corta son aromáticos por sí mismos: el butírico da notas rancias. Además, los ácidos grasos se transforman en una gran variedad de compuestos del aroma. Su degradación oxidativa da metilcetonas y alcoholes secundarios, de sabor a queso azul; su esterificación con alcoholes da ésteres, de notas afrutadas; y su oxidación en la cadena da aldehídos, cetonas y alcoholes, con notas a moho y a champiñón. También se forman lactonas.
+
+## La flora de maduración {#sec-flora-maduracion}
+
+**Bacterias lácticas iniciadoras.** Además de acidificar, los fermentos participan en la maduración con las peptidasas que liberan al lisarse, responsables de la proteólisis secundaria. Su peso depende del tipo de queso (@tbl-agentes-proteolisis): los fermentos mesófilos son un agente principal de la proteólisis en las pastas prensadas no cocidas, como el Gouda, y en las de corteza lavada, como el Munster; los termófilos lo son en las pastas cocidas, como el Emmental o el Gruyère, y en las de pasta hilada, como el Provolone.
+
+**Bacterias lácticas no iniciadoras (NSLAB).** Son bacterias lácticas, sobre todo lactobacilos heterofermentativos facultativos (*Lacticaseibacillus casei*, *L. paracasei*, *L. rhamnosus*, *Lactiplantibacillus plantarum*; hasta 2020, especies del género *Lactobacillus* [@Zheng2020]), que proceden de la leche o del ambiente, aunque también pueden sembrarse. Crecen despacio durante la maduración y contribuyen al aroma de las pastas prensadas mediante el catabolismo de los aminoácidos.
+
+**Bacterias propiónicas.** Intervienen en la maduración de las pastas prensadas cocidas con ojos, como el Emmental, el Gruyère o el Maasdam. Son mesófilas (temperatura óptima de 25–35 °C), anaerobias y no esporuladas. En quesería se encuentran cuatro especies: *Propionibacterium freudenreichii*, *P. jensenii*, *P. thoenii* y *P. acidipropionici* (las tres últimas, reclasificadas en 2016 en el género *Acidipropionibacterium* [@Scholz2016]). *P. freudenreichii* se emplea como fermento de maduración en el Emmental, donde se desarrolla en la cava caliente hasta alcanzar unos 10⁹ células viables por gramo. Fermenta el lactato producido por las bacterias lácticas a propionato, acetato y CO₂: el propionato y el acetato dan el sabor a avellana característico, y el CO₂ forma los ojos. Su actividad proteolítica es baja, pero su actividad lipolítica es unas 100 veces mayor que la de las bacterias lácticas. Su desarrollo depende mucho del tiempo y de la temperatura de maduración.
+
+La formación de los ojos es un fenómeno complejo. Depende de la producción de CO₂ y de la saturación de la pasta; de su temperatura, porque el CO₂ es menos soluble cuanto más caliente está la pasta; de la presencia de puntos de ruptura (núcleos), y de la elasticidad de la pasta, que depende de su composición (HFD, G/ES, Ca/ESD). En una rueda de Emmental de 75 kg se producen unos 120 L de CO₂. Alrededor del 40 % procede de las bacterias propiónicas, y el resto, de la descarboxilación de los aminoácidos, de la degradación de la urea y de la fermentación del citrato por la flora no iniciadora. Solo un 20 % forma los ojos: el resto queda disuelto en la pasta o se pierde en la atmósfera.
+
+**Bacterias de superficie.** Son micrococos y estafilococos (*Micrococcus*, *Staphylococcus*) y corineformes (*Arthrobacter*, *Corynebacterium*, *Brevibacterium*), a las que se llama también «fermentos del rojo». Forman la corteza de los quesos de corteza lavada y les dan su sabor característico, por su gran potencial enzimático, y su color, porque sus colonias suelen estar pigmentadas, de amarillo a rojo. Son más bien aerobias, halotolerantes o halófilas (crecen con un 10–15 % de sal) y sensibles al ácido, con un pH óptimo de 6,0–8,5, de modo que solo se desarrollan cuando el pH de la superficie ha subido, en general por la acción de las levaduras. Los corineformes crecen tarde y suelen ir asociados a micrococos, que se usan poco solos, pueden colorear el queso y estimulan el crecimiento de los corineformes. El aroma característico de estos quesos se debe en buena parte a los compuestos azufrados volátiles, como el metanotiol, que estas bacterias, en particular *Brevibacterium*, forman al degradar la metionina [@Amarita2004]. Se siembran en la leche o por pulverización o inmersión de la cuajada a la salida del salado; para los corineformes no se recomienda la siembra en la leche, por su sensibilidad a la acidez. Durante la maduración, los quesos se lavan o frotan con agua salada, en cámaras a 8–14 °C con renovación de aire.
+
+**Levaduras.** Se encuentran en una gran variedad de quesos (pastas blandas, azules, pastas prensadas con corteza lavada), como flora sembrada o como contaminantes, y colonizan deprisa la superficie. Las más empleadas son tres. *Kluyveromyces lactis* es una levadura de la pasta que consume el lactato y se usa para limitar la postacidificación. *Debaryomyces hansenii* es una levadura de superficie que desacidifica la corteza y permite la implantación de las bacterias de maduración. *Saccharomyces cerevisiae*, gran productora de gas, se usa para abrir la pasta de los azules, como el Gorgonzola.
+
+**Mohos.** *Penicillium camemberti* es el moho blanco de las pastas blandas de corteza florecida (Camembert, Brie). Tiene una actividad proteolítica y lipolítica importante, y apenas le afecta el pH: se desarrolla entre pH 4,0 y 8,0. Tarda en arrancar, unos 5 días, y después crece con bastante rapidez. Prefiere los sustratos secos y salados, y el acetato, el CO₂, el diacetilo y el etanol inhiben la germinación de sus esporas. *Geotrichum candidum* está a medio camino entre moho y levadura, con formas levaduriformes, de aspecto raso y cremoso, formas de moho, de aspecto aéreo y afieltrado, y formas intermedias. Crece bastante deprisa, pero es sensible a la sal (4 % de sal en la fase acuosa), y su crecimiento ideal es en quesos húmedos, poco salados y ácidos. Consume el lactato y desacidifica la superficie, y por su actividad peptidásica produce compuestos azufrados, de notas animales. Suele asociarse a *P. camemberti*: la flor resulta menos densa y el amargor disminuye. *Penicillium roqueforti*, el moho azul de los quesos azules (@sec-mohos), es poco sensible a la sal.
+
+Pequeñas variaciones de la fabricación cambian el equilibrio entre las floras, y con él el aspecto y el aroma del queso:
+
+- **La sal y la flor de las pastas blandas.** Como *Geotrichum* es sensible a la sal y *Penicillium* no, una variación de un 0,2 % en la sal del queso basta para cambiar el equilibrio entre los dos: con contenidos de sal en torno al 1,0 % domina *Geotrichum* y la flor es más fina; en torno al 1,3 %, domina *Penicillium* y la flor es densa y cubriente.
+- **Los fermentos y la flor.** *Penicillium* es sensible a los metabolitos de los fermentos mesófilos heterofermentativos (diacetilo, acetato, CO₂). Con ellos, la flor queda despoblada y apenas cubre; con un fermento termófilo, es densa y cubriente.
+- **Las levaduras y el azul.** En los quesos azules, el CO₂ de las levaduras abre la pasta, y *P. roqueforti* se instala en las cavidades. Con mucha actividad de levaduras, la pasta queda bien azulada y de sabor fuerte; sin ella, la pasta queda ciega, casi sin azul y con un sabor a levadura.
+- **El pH al desmoldeo y la corteza lavada.** Las bacterias de la corteza son muy sensibles al pH y, por tanto, a la actividad de los fermentos: con un pH al desmoldeo de 5,35 se obtiene el color anaranjado normal, y con 5,15, un queso mal coloreado y heterogéneo. Una variación de 0,05 unidades de pH ya modifica la implantación de estas bacterias.
+- **El lactato y los ojos.** En las pastas prensadas cocidas, las bacterias propiónicas son muy sensibles al contenido de lactato: con 1,5 g/100 g el queso queda bien abierto y aromático, y con 1 g/100 g, poco abierto y de sabor lácteo.
+
+La conducción de los fermentos lácticos es, por tanto, la base para dominar la maduración.
 
 ## Leche cruda y leche pasteurizada {#sec-leche-cruda}
 
@@ -266,5 +393,5 @@ La última parte del trabajo de Sicard [@Sicard2010] busca una trayectoria de te
 ::: {.callout-tip}
 ## Resumen
 
-La maduración es un reactor en estado sólido con gradientes internos, en el que actúan enzimas de distintos orígenes y microorganismos. La proteólisis cambia la textura y forma el sabor; el tipo de coagulante condiciona la proteólisis y el amargor; la lipólisis es decisiva en los azules y en los quesos elaborados con pasta de cuajo; la leche cruda aporta enzimas y flora que la pasteurización suprime; el metabolismo del lactato puede subir el pH o producir gas. Temperatura, humedad y ventilación son las variables de control. El afinado del Camembert muestra la sucesión de la flora de superficie (levaduras, *G. candidum*, *P. camemberti* y bacterias corineformes), los gradientes de lactato, amoníaco y pH entre la superficie y el centro, y la posibilidad de optimizar la conducción de la cámara.
+La maduración es un reactor en estado sólido con gradientes internos, cuya evolución depende de la actividad de agua, la mineralización y los sustratos fermentables de la cuajada. Los azúcares residuales y el lactato se transforman por vías que dependen de la flora y del oxígeno, y sus productos indican qué microorganismos han trabajado. La proteólisis, que se sigue con las fracciones nitrogenadas, cambia la textura y forma el aroma; sus agentes varían con el tipo de queso, y el tipo de coagulante condiciona su intensidad y el amargor, que se controla limitando las proteasas o favoreciendo las peptidasas. La lipólisis es decisiva en los quesos con mohos y en los elaborados con pasta de cuajo, y su perfil depende del origen de las lipasas. La flora de maduración (bacterias lácticas, propiónicas y de superficie, levaduras y mohos) actúa en sucesión, y pequeñas variaciones de la fabricación cambian su equilibrio; la conducción de los fermentos lácticos es la base de su control. La leche cruda aporta enzimas y flora que la pasteurización suprime. Temperatura, humedad y ventilación son las variables de control. El afinado del Camembert muestra la sucesión de la flora de superficie, los gradientes de lactato, amoníaco y pH entre la superficie y el centro, y la posibilidad de optimizar la conducción de la cámara.
 :::

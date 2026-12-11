@@ -10,15 +10,31 @@
 
 ## Contenido de sal y métodos de salado
 
-La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. Algunos quesos orientales tipo Feta, conservados en salmuera, llegan al 8–15 % y se suelen desalar antes de consumirlos [@Mietton1994].
+La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. Algunos quesos orientales tipo Feta, conservados en salmuera, llegan al 8–15 % y se suelen desalar antes de consumirlos [@Mietton1994]. El contenido de sal se determina habitualmente midiendo los cloruros por valoración potenciométrica [@ISO5943] y expresándolos como NaCl. El método sobrestima ligeramente la sal, en torno a 0,1 g/100 g, porque la leche aporta más cloruro que sodio y el cloruro cálcico añadido a la leche también aporta cloruro. El error relativo es mayor cuanto menos salado es el queso: alrededor de un 5 % en un queso con 2 g de NaCl por 100 g y de un 17 % en uno con 0,6 g/100 g, como el Emmental.
 
 | Método | Descripción | Uso típico |
 |:---|:---|:---|
 | **En seco** | Se espolvorea a mano o a máquina, o se frota, sobre la superficie del queso | Pastas blandas, quesos tradicionales, azules |
 | **En salmuera** | Se sumerge el queso en un baño de salmuera a temperatura controlada | La mayoría de las pastas prensadas y muchas pastas blandas |
+| **En la masa** | Se mezcla sal seca con la cuajada troceada, antes del moldeo | Cantal |
 | **En la leche** | Se añade sal a la leche antes del cuajado | Tecnología Domiati, prequesos por ultrafiltración |
 
-En el salado en salmuera hay que controlar la concentración, la temperatura, el pH, el contenido de calcio y la calidad microbiológica del baño, porque la salmuera se reutiliza durante años. Valores habituales son un 18–25 % de NaCl, un 0,2 % de CaCl₂ para evitar que el queso pierda calcio y una temperatura de 10–14 °C [@Legg2017; @Fox2017]. Sobre el pH las fuentes no coinciden: Legg et al. [@Legg2017] y Fox et al. [@Fox2017] lo sitúan próximo al del queso (≈ 5,2–5,3), y Tetra Pak [@TetraPak2025], en 4,6–4,8, siempre por debajo del pH final del queso. Hill y Ferrer [@HillFerrer2021, cap. 13] coinciden con los primeros: recomiendan ajustar la salmuera al pH del queso, normalmente a 5,2–5,6, porque un pH demasiado alto favorece la formación de caseinato sódico, que retiene agua y deja la superficie blanda y viscosa, y uno demasiado bajo limita el intercambio Ca/Na y endurece la corteza. Para el cloruro cálcico de la salmuera nueva dan un 0,1 %, de modo que el intervalo habitual puede situarse en el 0,1–0,2 %. La salmuera se diluye con el suero que sale del queso y se contamina con partículas, proteínas y bacterias; por eso se corrige su concentración y se filtra o se pasteuriza. Una salmuera demasiado diluida (menos del 10 %) y sin calcio produce el efecto contrario al buscado: la proteína de la superficie se hidrata, la humedad junto a la corteza aumenta y la corteza queda blanda [@Fox2017].
+En el salado en la masa, al mezclar la sal seca con la cuajada troceada se forma alrededor de cada trozo una película de salmuera saturada, y la sal entra deprisa. Al mismo tiempo, la cuajada exuda fase acuosa que arrastra parte de la sal depositada. La sal retenida depende de varios factores:
+
+- la cantidad añadida, de forma curvilínea: cuanta más sal se añade, más suero sale y más sal se pierde con él;
+- el tamaño de los trozos: cuanto más pequeños, más sal retienen;
+- la humedad de la cuajada, que es el factor principal: una cuajada más húmeda exuda más suero salado y retiene menos sal;
+- la acidez: a mayor acidez, menos sal retenida;
+- la temperatura: si es alta, la grasa funde en la superficie de los trozos y dificulta la entrada de sal;
+- la duración de la mezcla, que tiene un efecto fuerte, y los tiempos de reposo antes y después del salado: cuanto más largos, más sal retenida.
+
+Al contrario que en el salado en salmuera, la humedad y la temperatura reducen aquí la sal que retiene el queso.
+
+En el salado en salmuera hay que controlar la concentración, la temperatura, el pH, el contenido de calcio y la calidad microbiológica del baño, porque la salmuera se reutiliza durante años. Valores habituales son un 18–25 % de NaCl, un 0,2 % de CaCl₂ para evitar que el queso pierda calcio y una temperatura de 10–14 °C [@Legg2017; @Fox2017]. Según la tecnología, la concentración se mantiene entre un 12 % y la saturación, que a las temperaturas de la salmuera (10–15 °C) es de un 26,3 % m/m y apenas depende de la temperatura. Hasta un 20 % aproximadamente, la sal que absorbe el queso en un tiempo dado aumenta de forma proporcional a la concentración de la salmuera; con absorciones de sal elevadas, la corteza se endurece y frena los intercambios, como ocurre en el Grana. La temperatura de la salmuera de las pastas prensadas se mantiene entre 10 y 14 °C. Por debajo de 10 °C la sal entra más despacio, la grasa cristaliza y el queso se endurece; por encima, se favorece el crecimiento microbiano en la salmuera y el queso pierde más agua.
+
+El pH de la salmuera se ajusta a un valor próximo al del queso sin salar: ≈ 5,2–5,3 según Legg et al. [@Legg2017] y Fox et al. [@Fox2017]. Por ejemplo, 5,30 en la salmuera del Emmental y del Saint-Nectaire y 6,00 en la del Chaussée aux Moines. Un pH mucho más alto que el del queso sin salar da una corteza seca, de aspecto córneo; uno mucho más bajo provoca una fuerte pérdida de agua, una desmineralización intensa y un oreo más difícil. En algunos casos, por razones higiénicas o para favorecer la implantación de la flora de superficie, el pH de la salmuera se fija en 4,5–4,6. Para el cloruro cálcico de la salmuera nueva, Hill y Ferrer [@HillFerrer2021, cap. 13] dan un 0,1 %, de modo que el intervalo habitual puede situarse en el 0,1–0,2 %. Para preparar una salmuera nueva se usa además agua muy blanda (dureza inferior a 5 °f), que no introduzca contaminación mineral, y puede incorporarse una pequeña fracción de salmuera vieja, en torno al 10 %.
+
+La salmuera se diluye con el suero que sale del queso y se contamina con partículas, proteínas y bacterias; por eso se corrige su concentración y se filtra o se pasteuriza. El pH no basta para controlar la salmuera. Su acidez titulable indica cuánto está tamponada: a un mismo pH, una acidez alta indica una salmuera rica en proteína y lactato procedentes del queso. Como referencia, una salmuera de pastas prensadas a pH 5,2 tiene entre 10 y 16 °SH (22–36 °D). Una salmuera muy tamponada por aumento de la concentración de proteína y lactato aumenta la pérdida de agua del queso. Una salmuera demasiado diluida (menos del 10 %) y sin calcio produce el efecto contrario al buscado: la proteína de la superficie se hidrata, la humedad junto a la corteza aumenta y la corteza queda blanda [@Fox2017]. Como la salmuera se reutiliza durante años, las impurezas de la sal se concentran en ella, de modo que conviene usar una sal lo más pura posible.
 
 En los quesos grandes, las piezas permanecen en el saladero durante días; en los saladeros superficiales flotan en la salmuera (@fig-salmuera), y en los profundos se mantienen sumergidas en jaulas o estanterías (véase [Equipos y líneas de proceso](#sec-equipos)).
 
@@ -32,7 +48,7 @@ En los quesos grandes, las piezas permanecen en el saladero durante días; en lo
 
 Según Mietton et al. [@Mietton1994], el salado:
 
-- **completa el desuerado**, con una pérdida de peso del 0,5 al 2 % según el tipo de cuajada;
+- **completa el desuerado**, con una pérdida de peso del 0,5 al 2 % según el tipo de cuajada; Walstra et al. la sitúan en torno al 3 % en el salado en salmuera [@Walstra2006, sec. 24.6]. La diferencia se explica porque el agua que pierde el queso depende, entre otros factores, de su humedad inicial, de su relación superficie/masa y de la duración del salado [@Walstra2006, sec. 24.6.2];
 - **contribuye a descalcificar** la cuajada;
 - **aporta sabor**;
 - sobre todo, **contribuye a la conservación**, porque reduce la actividad de agua. Según su intensidad, hace el medio más o menos selectivo para las actividades químicas, enzimáticas y microbianas de la maduración.
@@ -48,6 +64,10 @@ El salado en salmuera no es un simple paso de sal hacia el queso. Es un **interc
 - **En las dos direcciones** pasan microorganismos.
 
 Como los intercambios ocurren por la superficie, dependen de la **relación superficie/volumen** del queso, de la **permeabilidad** de la cuajada, de la **agitación** de la salmuera y de su **temperatura**.
+
+La salmuera no es una simple disolución de cloruro sódico. Si el queso se sumerge en una salmuera de NaCl puro, forma una corteza blanda y aterciopelada, frágil, que no se seca. La causa es que la proteína de la superficie tiende a disolverse en la salmuera, sobre todo si la concentración de sal no es alta, y lo impide la presencia de suficiente calcio, junto con un pH bajo [@Walstra2006, sec. 24.6]. Por eso las salmueras nuevas se preparan con cloruro cálcico, y no se renuevan nunca: solo se repone la sal [@Walstra2006, sec. 24.6].
+
+El contenido de calcio de la salmuera influye en la pérdida de agua de la zona próxima a la corteza, en la firmeza de la corteza y en la absorción de sal. Una salmuera con mucho calcio da una corteza seca, de aspecto córneo; una con poco calcio, una corteza blanda. Si la concentración de calcio de la salmuera es mayor que la del agua del queso, el calcio pasa de la salmuera al queso.
 
 Un ejemplo cuantitativo: un queso tipo Camembert de 1 kg, sumergido 35 minutos en una salmuera de 265 g de sal por litro a 14 °C:
 
@@ -76,6 +96,19 @@ La entrada de sal y la salida de agua son un proceso de **difusión en contracor
 | Roquefort | ≈ 15 semanas |
 | Quesos grandes tipo Gruyère | No llega a alcanzarse |
 
+Los tiempos de permanencia en la salmuera varían mucho con el formato y la composición del queso (@tbl-tiempos-salmuera). Como la sal absorbida crece con la raíz cuadrada del tiempo, respetar los tiempos y el orden de entrada y salida de los quesos es tanto más importante cuanto más corto es el salado.
+
+| Queso | Tiempo en salmuera |
+|:---|:---|
+| Reblochon | 1–2 h |
+| Chaussée aux Moines | 3 h |
+| Gouda | 24 h |
+| Emmental | 48 h |
+| Grana | 7 días |
+| Sbrinz | 18–20 días |
+
+: Tiempos de permanencia en la salmuera de algunas pastas prensadas. {#tbl-tiempos-salmuera}
+
 En las pastas blandas, el salado en seco y en salmuera dan perfiles distintos durante los primeros días. Según datos citados por Mietton et al. [@Mietton1994, figura 30], en el salado en salmuera la superficie llega a ≈ 2,7 % de NaCl el primer día y cae rápidamente, mientras que en seco el máximo superficial es algo mayor y baja más despacio. Hacia los 8 días, superficie y centro convergen en torno al 1,6–1,75 % en ambos casos.
 
 Para un queso de geometría sencilla, la penetración de la sal puede describirse con la segunda ley de Fick:
@@ -100,7 +133,7 @@ La entrada de sal y la salida de agua están ligadas: en el salado en salmuera e
 
 ## Sal, actividad de agua y microorganismos
 
-Para evaluar la actividad de agua de un queso, además de su HFD hay que determinar su relación **NaCl/H₂O**, que también representa bien la percepción del sabor salado [@Mietton1994]. En quesos jóvenes, la a~w~ puede estimarse casi solo con la sal en la fase acuosa: a~w~ ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad (Marcos, 1993, citado por Fox et al. [@Fox2017]). La a~w~ de los quesos va desde valores próximos a 0,99 en los frescos hasta por debajo de 0,90 en los duros de larga maduración: según Hill y Ferrer, el Cheddar pasa de 0,98 recién elaborado a valores que pueden bajar hasta 0,88 en el madurado, porque la maduración acumula productos solubles de degradación [@HillFerrer2021]. Mietton et al. [@Mietton1994] reproducen la relación entre humedad y a~w~ de 24 quesos (Ruegg y Blanc, 1977): desde la leche y los quesos frescos (a~w~ próxima a 1, humedad del 75–85 %) hasta las pastas duras (a~w~ ≈ 0,88–0,90, humedad en torno al 25–32 %) (@fig-humedad-aw).
+Para evaluar la actividad de agua de un queso, además de su HFD hay que determinar su relación **NaCl/H₂O**, que también representa bien la percepción del sabor salado [@Mietton1994]. Por ejemplo, un Reblochon con un 48 % de extracto seco y un 1,40 % de NaCl y un Herrgård de 12 meses (pasta prensada sueca) con un 60 % de extracto seco y un 1,10 % de NaCl tienen prácticamente la misma sal en la fase acuosa, un 2,70 y un 2,75 %, y por tanto la misma intensidad de sabor salado, aunque el segundo contiene menos sal. En cambio, no tienen por qué tener la misma a~w~: los solutos que libera la proteólisis durante la maduración también la reducen, de modo que la misma NaCl/H₂O no garantiza la misma a~w~. En las pastas prensadas, la sal en la fase acuosa varía en una relación de 1 a 8, desde un 1,3 % en el Emmental hasta más de un 10 % en algunas pastas duras (un 10,75 % en el Fiordigusto, con un 69 % de extracto seco). En quesos jóvenes, la a~w~ puede estimarse casi solo con la sal en la fase acuosa: a~w~ ≈ 1 − 0,00565·[NaCl], con [NaCl] en g por 100 g de humedad (Marcos, 1993, citado por Fox et al. [@Fox2017]). La a~w~ de los quesos va desde valores próximos a 0,99 en los frescos hasta por debajo de 0,90 en los duros de larga maduración: según Hill y Ferrer, el Cheddar pasa de 0,98 recién elaborado a valores que pueden bajar hasta 0,88 en el madurado, porque la maduración acumula productos solubles de degradación [@HillFerrer2021]. Mietton et al. [@Mietton1994] reproducen la relación entre humedad y a~w~ de 24 quesos (Ruegg y Blanc, 1977): desde la leche y los quesos frescos (a~w~ próxima a 1, humedad del 75–85 %) hasta las pastas duras (a~w~ ≈ 0,88–0,90, humedad en torno al 25–32 %) (@fig-humedad-aw).
 
 ![Relación entre la humedad y la actividad de agua en distintos tipos de queso. Elaboración propia a partir de Mietton et al. [@Mietton1994] (datos de Ruegg y Blanc, 1977).](imagenes/090/humedad_aw_quesos.svg){#fig-humedad-aw width=100%}
 
