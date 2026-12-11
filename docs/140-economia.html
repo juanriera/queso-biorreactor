@@ -326,6 +326,7 @@ window.Quarto = {
   </ul></li>
   <li><a href="#sec-rendimientos-biblio" id="toc-sec-rendimientos-biblio" class="nav-link" data-scroll-target="#sec-rendimientos-biblio"><span class="header-section-number">14.6</span> Rendimientos y coeficientes de recuperación en la bibliografía</a></li>
   <li><a href="#sec-balance-perdidas" id="toc-sec-balance-perdidas" class="nav-link" data-scroll-target="#sec-balance-perdidas"><span class="header-section-number">14.7</span> El balance por etapas con pérdidas</a></li>
+  <li><a href="#sec-hojas-economia" id="toc-sec-hojas-economia" class="nav-link" data-scroll-target="#sec-hojas-economia"><span class="header-section-number">14.8</span> Hojas de cálculo del capítulo</a></li>
   </ul>
 </nav>
     </div>
@@ -346,7 +347,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">10 de diciembre de 2026</p>
+      <p class="date-modified">11 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -376,7 +377,7 @@ window.Quarto = {
 </ul>
 </div>
 </div>
-<p>Este capítulo sigue el planteamiento de <em>La gestión industrial de la quesería</em><span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, caps. 2 a 5</sup></span>, desarrollado para la formación de técnicos queseros. Los datos del ejemplo proceden de una quesería simulada que elabora un único tipo de queso con leche de vaca durante un año.</p>
+<p>Este capítulo sigue el planteamiento de <em>La gestión industrial de la quesería</em><span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a>, caps. 2 a 5</sup></span>, desarrollado para la formación de técnicos queseros. Los datos del ejemplo proceden de una quesería simulada que elabora un único tipo de queso con leche de vaca durante un año. Todos los datos y cálculos del capítulo están recogidos en cuatro hojas de cálculo, que permiten repetirlos con otros valores; el apartado <a href="#sec-hojas-economia">Hojas de cálculo del capítulo</a>, al final del capítulo, describe lo que hace cada una.</p>
 <p><strong>Nota sobre la nomenclatura.</strong> En este capítulo se usa el <strong>extracto seco magro (ESM)</strong>, que es la misma magnitud que el extracto seco desgrasado (ESD) del capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>: ESM = EST − MG. La humedad del queso desgrasado (magro) se designa, como en el resto del texto, con la sigla francesa HFD (<em>humidité du fromage dégraissé</em>), y la grasa sobre extracto seco, G/ES. MP designa la materia proteica (proteína total); KMG y KMP, los kilogramos de materia grasa y de materia proteica.</p>
 <section id="sec-litros-kilo" class="level2" data-number="14.1">
 <h2 data-number="14.1" class="anchored" data-anchor-id="sec-litros-kilo"><span class="header-section-number">14.1</span> Por qué los litros por kilo no bastan</h2>
@@ -1471,6 +1472,17 @@ Figura&nbsp;14.2: Balance de materia por etapas con pérdidas, para el litro de 
 </div>
 </div>
 </div>
+</section>
+<section id="sec-hojas-economia" class="level2" data-number="14.8">
+<h2 data-number="14.8" class="anchored" data-anchor-id="sec-hojas-economia"><span class="header-section-number">14.8</span> Hojas de cálculo del capítulo</h2>
+<p>Los cálculos de este capítulo están en cuatro hojas de Excel, sin vínculos externos. Los datos de entrada son valores fijos y los cálculos son fórmulas o tablas dinámicas, de modo que basta cambiar los datos para repetir el cálculo con otra leche, otro queso u otra fabricación.</p>
+<ul>
+<li><strong><a href="datos/01-precio-leche.xlsx">Precio de la leche</a>.</strong> Construye el precio de la leche y el de la materia. La hoja «Liquidación leche» calcula el precio pagado al ganadero con el sistema de pago por calidad, a partir del precio base y de las primas de grasa, proteína, células somáticas, bacterias totales y bienestar animal, para el presupuesto y para un mes real (<a href="#tbl-primas" class="quarto-xref">Tabla&nbsp;<span>14.1</span></a> y <a href="#tbl-precio-leche" class="quarto-xref">Tabla&nbsp;<span>14.2</span></a>). La hoja «Datos materia prima» suma el coste de recogida, convierte la composición de % m/m a g/L con la densidad de la leche, calculada a partir de su temperatura, y reparte el coste por litro entre la grasa y la proteína para obtener el precio de cada kilogramo de materia (<a href="#tbl-precio-materia" class="quarto-xref">Tabla&nbsp;<span>14.3</span></a>).</li>
+<li><strong><a href="datos/03-fab_queso_sim.xlsx">Fabricaciones de un año</a>.</strong> Contiene los registros diarios de la quesería simulada: leche recibida, leche enviada a las cubas, existencias y queso a la salida del salado, con su composición. A partir de ellos, la hoja «BM sencillo» plantea el balance de una semana, y las tablas dinámicas de las hojas «BM MG TD» y «BM MP TD» calculan por meses las diferencias de balance de la grasa y de la proteína entre la recepción, las cubas y el queso. La hoja «TD rendim» resume el litraje y el extracto seco de las fabricaciones. Los mismos registros diarios están también en <a href="datos/02-fab_queso_sim.csv">formato de texto</a> (separador <code>;</code> y coma decimal), para trabajarlos con R u otro programa. Es la base de la <a href="#tbl-balance-tramos" class="quarto-xref">Tabla&nbsp;<span>14.6</span></a> y de los datos anuales con los que se construye el estándar.</li>
+<li><strong><a href="datos/05-ejemplo-std-tecnico.xlsx">Estándar técnico</a>.</strong> Construye el estándar técnico de fabricación a partir de la composición del queso (EST y MG a la salida del salado), de la composición media de la leche en cuba y del coeficiente ESM/MP del período. Calcula el litraje unitario, la MG teórica en cuba, la recuperación de grasa, la pérdida bruta de grasa en el suero y los consumos de grasa y de proteína por kilo de queso (<a href="#tbl-estandar" class="quarto-xref">Tabla&nbsp;<span>14.7</span></a>). Junto a cada resultado figura su fórmula.</li>
+<li><strong><a href="datos/06-analisis-desviaciones-rendimientos_2x2.xlsx">Análisis de rendimientos y desviaciones</a>.</strong> Compara una fabricación real con el estándar. Reúne en una hoja cada uno de los elementos del análisis: el precio de la materia («Datos materia prima»), el estándar técnico, los datos de la fabricación real (kilos de queso, composición, litros y composición de la leche en cuba, nata de suero reincorporada) y el análisis propiamente dicho. La hoja «Desviaciones» calcula los indicadores del estándar y de la fabricación real (<a href="#tbl-comparacion" class="quarto-xref">Tabla&nbsp;<span>14.10</span></a>) y las desviaciones por consumo y por precio (<a href="#tbl-consumo-precio" class="quarto-xref">Tabla&nbsp;<span>14.11</span></a>). La hoja «Interacción 2x2» descompone la desviación por consumo de la grasa y de la proteína en efecto composición, efecto rendimiento e interacción con la tabla de doble entrada (<a href="#tbl-escenarios-mg" class="quarto-xref">Tabla&nbsp;<span>14.12</span></a> y <a href="#tbl-descomposicion" class="quarto-xref">Tabla&nbsp;<span>14.13</span></a>), y comprueba que la suma de los efectos coincide con la desviación total.</li>
+</ul>
+<p>Las hojas proceden de los recursos de <em>La gestión industrial de la quesería</em><span class="citation" data-cites="Riera2026gestion"><sup><a href="920-referencias.html#ref-Riera2026gestion" role="doc-biblioref">1</a></sup></span>.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
