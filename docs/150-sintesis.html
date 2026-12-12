@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>15&nbsp; El queso como biorreactor: síntesis – El queso como biorreactor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./900-glosario.html" rel="next">
+<link href="./140-economia.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./150-sintesis.html"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">El queso como biorreactor: síntesis</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">El queso como biorreactor</a> 
+        <div class="sidebar-tools-main">
+    <a href="./queso-biorreactor.pdf" title="Descargar en PDF" class="quarto-navigation-tool px-1" aria-label="Descargar en PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./010-biorreactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">El queso como biorreactor</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./020-leche.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">La leche: el sustrato</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./030-biocatalizadores.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Los biocatalizadores: coagulantes y fermentos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./040-preparacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">La preparación de la leche para quesería</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./050-coagulacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">La coagulación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./060-mietton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">El mapa tecnológico del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./070-desuerado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">El desuerado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./080-acidificacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">La acidificación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./090-salado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">El salado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./100-maduracion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">La maduración</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./110-suero.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./120-equipos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./130-calidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Factores que determinan la calidad del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./140-economia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./150-sintesis.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">El queso como biorreactor: síntesis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-glosario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./910-cuestiones.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#sec-sintesis-bioproceso" id="toc-sec-sintesis-bioproceso" class="nav-link active" data-scroll-target="#sec-sintesis-bioproceso"><span class="header-section-number">15.1</span> El queso como bioproceso</a></li>
+  <li><a href="#sec-sintesis-configuracion" id="toc-sec-sintesis-configuracion" class="nav-link" data-scroll-target="#sec-sintesis-configuracion"><span class="header-section-number">15.2</span> Configuración y modo de operación</a></li>
+  <li><a href="#sec-sintesis-balances" id="toc-sec-sintesis-balances" class="nav-link" data-scroll-target="#sec-sintesis-balances"><span class="header-section-number">15.3</span> Balances</a></li>
+  <li><a href="#sec-sintesis-cinetica" id="toc-sec-sintesis-cinetica" class="nav-link" data-scroll-target="#sec-sintesis-cinetica"><span class="header-section-number">15.4</span> Cinética</a></li>
+  <li><a href="#sec-sintesis-transporte" id="toc-sec-sintesis-transporte" class="nav-link" data-scroll-target="#sec-sintesis-transporte"><span class="header-section-number">15.5</span> Transporte y reacción en sólidos</a></li>
+  <li><a href="#sec-sintesis-control" id="toc-sec-sintesis-control" class="nav-link" data-scroll-target="#sec-sintesis-control"><span class="header-section-number">15.6</span> Control del biorreactor</a></li>
+  <li><a href="#sec-sintesis-limites" id="toc-sec-sintesis-limites" class="nav-link" data-scroll-target="#sec-sintesis-limites"><span class="header-section-number">15.7</span> Rasgos propios del queso y límites del análisis</a></li>
+  <li><a href="#sec-sintesis-formulacion" id="toc-sec-sintesis-formulacion" class="nav-link" data-scroll-target="#sec-sintesis-formulacion"><span class="header-section-number">15.8</span> Formulación final</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-sintesis" class="quarto-section-identifier"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">El queso como biorreactor: síntesis</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de última modificación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">12 de diciembre de 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Objetivos del capítulo
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Aplicar a la elaboración del queso los conceptos con los que la ingeniería de bioprocesos analiza un biorreactor.</li>
+<li>Describir el proceso quesero como una secuencia de reactores definida por su fase, su modo de operación, su biocatalizador y el fenómeno que gobierna su velocidad.</li>
+<li>Situar los balances, los modelos cinéticos y los modelos de transporte estudiados en el libro dentro de ese marco.</li>
+<li>Reconocer en qué se aparta el queso de un biorreactor convencional y qué partes del proceso quedan fuera de un análisis cuantitativo.</li>
+<li>Formular una definición del queso como biorreactor que resuma el libro.</li>
+</ul>
+</div>
+</div>
+<p>El capítulo <a href="010-biorreactor.html">El queso como biorreactor</a> presentó la idea que ha guiado el libro. Este capítulo la cierra: toma, uno a uno, los conceptos con los que la ingeniería de bioprocesos analiza un biorreactor (la definición de bioproceso, la configuración y el modo de operación del reactor, los balances, la cinética, el transporte y el control) y los aplica a la elaboración del queso tal como se ha estudiado en los capítulos anteriores. Los conceptos proceden de tres textos de referencia de la disciplina<span class="citation" data-cites="Doran2013 ShulerKargi2002 Diaz2012"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a>–<a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>; su aplicación al queso se apoya en lo que el libro ha mostrado con datos y referencias propias de la quesería.</p>
+<section id="sec-sintesis-bioproceso" class="level2" data-number="15.1">
+<h2 data-number="15.1" class="anchored" data-anchor-id="sec-sintesis-bioproceso"><span class="header-section-number">15.1</span> El queso como bioproceso</h2>
+<p>Un <strong>bioproceso</strong> es una operación que utiliza células microbianas, animales o vegetales, o componentes celulares como las enzimas, para fabricar productos o eliminar residuos<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>. En un sentido más amplio, la ingeniería de bioprocesos abarca la transformación de materiales biológicos, o la conversión por vía biológica de cualquier material, para obtener productos con valor de mercado; entre los tipos de proceso se cuentan tanto las transformaciones hidrolíticas, enzimáticas o microbianas como las de tipo estructural, por ejemplo las de la estructura de las proteínas<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. Un bioproceso tiene, por tanto, un sustrato, uno o varios biocatalizadores, un medio en el que actúan, un recipiente o <strong>biorreactor</strong> que los contiene y un producto.</p>
+<p>En el queso, cada uno de estos elementos tiene un contenido preciso:</p>
+<ul>
+<li><strong>El sustrato</strong> es la leche (capítulo <a href="020-leche.html">La leche: el sustrato</a>): la lactosa para los fermentos, la κ-caseína para el coagulante, y las caseínas y la grasa para las enzimas de la maduración.</li>
+<li><strong>Los biocatalizadores</strong> son el coagulante, las enzimas propias de la leche, los fermentos lácticos y la flora secundaria (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores</a>).</li>
+<li><strong>El medio</strong> es la fase acuosa de la leche y, después, la del queso, cuya composición cambia con la acidificación, el desuerado y el salado.</li>
+<li><strong>El producto</strong> es la propia cuajada transformada. El suero es un coproducto (capítulo <a href="110-suero.html">El suero</a>).</li>
+</ul>
+<p>El queso reúne los dos tipos de transformación. Las bioquímicas son la fermentación de la lactosa, la proteólisis y la lipólisis. Las estructurales son la coagulación, en la que la hidrólisis de la κ-caseína desencadena la formación de un gel (capítulo <a href="050-coagulacion.html">La coagulación</a>), y la concentración de ese gel por desuerado y prensado (capítulo <a href="070-desuerado.html">El desuerado</a>). Por eso el queso cabe en la definición amplia de bioproceso y no solo en la restringida: el producto no es un metabolito que se separa del medio, sino el material transformado.</p>
+<p>Este rasgo tiene una consecuencia de diseño. En los productos de base biológica, el valor no depende solo de la composición química, sino de las características estructurales, y productos de igual composición pueden comportarse de manera muy distinta según la estructura que resulta del procesado; los geles, en particular, retienen grandes cantidades de agua con estructura de sólido<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. En el queso, esa estructura es lo que distingue una tecnología de otra: con la misma leche, la trayectoria de la acidificación y del desuerado conduce a familias de quesos distintas (capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>).</p>
+</section>
+<section id="sec-sintesis-configuracion" class="level2" data-number="15.2">
+<h2 data-number="15.2" class="anchored" data-anchor-id="sec-sintesis-configuracion"><span class="header-section-number">15.2</span> Configuración y modo de operación</h2>
+<p>Un biorreactor se describe por la fase en la que trabaja, por la situación del biocatalizador y por su modo de operación.</p>
+<p><strong>La fase y la situación del biocatalizador.</strong> Los biorreactores se clasifican en reactores en fase líquida y en fase sólida, y según que las células estén libres, en flóculos o en películas<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. Una reacción es <strong>heterogénea</strong> cuando el biocatalizador forma parte de una fase sólida; su velocidad depende entonces del transporte de los reactivos hacia el sólido y dentro de él<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>.</p>
+<p><strong>La inmovilización.</strong> Inmovilizar es restringir la movilidad de las células a un espacio definido<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a></sup></span>. La inmovilización activa atrapa las células en matrices porosas, como el agar, el alginato, el carragenano o la gelatina; la pasiva aprovecha la formación espontánea de películas biológicas sobre un soporte, que puede ser inerte o biológicamente activo<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a></sup></span>. En el atrapamiento en gel, las células o las enzimas se mezclan con el gel licuado antes de que endurezca; el gel debe ser poroso y blando para que los reactivos y los productos difundan, y la actividad de la partícula aumenta con la carga de biocatalizador por unidad de volumen de matriz<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>.</p>
+<p><strong>El modo de operación.</strong> Un proceso <strong>discontinuo</strong> trabaja como sistema cerrado: todo se carga al principio y los productos se retiran al final. Un proceso <strong>semicontinuo</strong> admite entradas o salidas de materia; uno <strong>alimentado</strong>, solo entradas; uno <strong>continuo</strong>, entradas y salidas. Los procesos discontinuos y semicontinuos no alcanzan nunca el estado estacionario: son procesos transitorios<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a> y 4.1.2</sup></span>.</p>
+<p><strong>La fermentación en fase sólida.</strong> Es el crecimiento de microorganismos sobre un sustrato sólido con agua suficiente para su metabolismo, pero sin movimiento convectivo<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. Trabaja con humedades del 40 al 80 %, frente a más del 95 % de un cultivo sumergido. La baja actividad de agua favorece a los mohos, aunque hay fermentaciones en fase sólida de bacterias y levaduras con humedades más altas, del 75 al 90 %. Su principal inconveniente es la heterogeneidad del medio, que dificulta el control del pH, del oxígeno y de la temperatura<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a></sup></span>. Sus variables de diseño son la actividad de agua, la temperatura, el pH, el tamaño de partícula y el tamaño del inóculo<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>.</p>
+<p>Con estos conceptos, la elaboración del queso se describe como una secuencia de reactores (<a href="#tbl-sintesis-reactores" class="quarto-xref">Tabla&nbsp;<span>15.1</span></a>).</p>
+<div id="tbl-sintesis-reactores" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sintesis-reactores-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;15.1: Las etapas de la fabricación de queso como una secuencia de reactores. Elaboración propia a partir de los capítulos del libro.
+</figcaption>
+<div aria-describedby="tbl-sintesis-reactores-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Etapa</th>
+<th style="text-align: left;">Fase</th>
+<th style="text-align: left;">Reactor y modo de operación</th>
+<th style="text-align: left;">Biocatalizador</th>
+<th style="text-align: left;">Fenómeno dominante</th>
+<th style="text-align: left;">Variables de control</th>
+<th style="text-align: left;">Capítulo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Preparación de la leche</td>
+<td style="text-align: left;">Líquida</td>
+<td style="text-align: left;">Operaciones físicas, en continuo</td>
+<td style="text-align: left;">Fermentos, en la maduración de la leche; enzimas y flora propias de la leche</td>
+<td style="text-align: left;">Separación, intercambio de calor</td>
+<td style="text-align: left;">Composición estándar, tratamiento térmico, calcio, siembra y maduración de la leche</td>
+<td style="text-align: left;"><a href="040-preparacion.html">La preparación de la leche</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coagulación</td>
+<td style="text-align: left;">Líquida, después gel</td>
+<td style="text-align: left;">Homogéneo; discontinuo (en algunos quesos, continuo)</td>
+<td style="text-align: left;">Coagulante</td>
+<td style="text-align: left;">Hidrólisis de la κ-caseína y agregación de la paracaseína</td>
+<td style="text-align: left;">Dosis de coagulante, temperatura, pH, calcio, proteína</td>
+<td style="text-align: left;"><a href="050-coagulacion.html">La coagulación</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Acidificación</td>
+<td style="text-align: left;">Líquida, gel y sólida</td>
+<td style="text-align: left;">Homogéneo y después con células inmovilizadas</td>
+<td style="text-align: left;">Fermentos lácticos</td>
+<td style="text-align: left;">Crecimiento y producción de ácido láctico</td>
+<td style="text-align: left;">Tipo y dosis de fermento, temperatura, tiempo</td>
+<td style="text-align: left;"><a href="030-biocatalizadores.html">Los biocatalizadores</a>; <a href="080-acidificacion.html">La acidificación</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Desuerado en cuba y en molde</td>
+<td style="text-align: left;">Granos en el suero, después sólida</td>
+<td style="text-align: left;">Separación sólido–líquido; semicontinuo</td>
+<td style="text-align: left;">Fermentos (la acidificación continúa)</td>
+<td style="text-align: left;">Sinéresis y flujo del suero en un medio poroso</td>
+<td style="text-align: left;">Corte, agitación, cocción, lavado, moldeo, prensado</td>
+<td style="text-align: left;"><a href="070-desuerado.html">El desuerado</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Salado</td>
+<td style="text-align: left;">Sólida, en contacto con la salmuera</td>
+<td style="text-align: left;">Transferencia de materia entre el queso y la salmuera</td>
+<td style="text-align: left;">Fermentos y flora secundaria; la sal favorece la flora de superficie</td>
+<td style="text-align: left;">Difusión de la sal y del agua</td>
+<td style="text-align: left;">Concentración, temperatura y pH de la salmuera, tiempo</td>
+<td style="text-align: left;"><a href="090-salado.html">El salado</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Maduración</td>
+<td style="text-align: left;">Sólida</td>
+<td style="text-align: left;">Heterogéneo; la cámara intercambia agua y gases</td>
+<td style="text-align: left;">Coagulante residual, enzimas de la leche, fermentos lisados, NSLAB, flora de maduración</td>
+<td style="text-align: left;">Reacciones enzimáticas y microbianas acopladas a la difusión</td>
+<td style="text-align: left;">Temperatura, humedad relativa, ventilación, tiempo, manipulación de la corteza</td>
+<td style="text-align: left;"><a href="100-maduracion.html">La maduración</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Tratamiento del suero</td>
+<td style="text-align: left;">Líquida</td>
+<td style="text-align: left;">Separación y concentración, en continuo</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Separación por membranas, evaporación, secado</td>
+<td style="text-align: left;">Pretratamiento, fraccionamiento</td>
+<td style="text-align: left;"><a href="110-suero.html">El suero</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<div id="fig-sintesis-secuencia" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sintesis-secuencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/150/secuencia_reactores.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sintesis-secuencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;15.1: La elaboración del queso como secuencia de reactores: fase, situación del biocatalizador, modo de operación, fenómeno que gobierna la velocidad, régimen y control en cada etapa. Azul: subsistema cuba; beige: subsistema queso sólido, como en la <a href="010-biorreactor.html#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.2</span></a>. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p>La tabla y la <a href="#fig-sintesis-secuencia" class="quarto-xref">Figura&nbsp;<span>15.1</span></a> muestran tres transiciones:</p>
+<ul>
+<li><strong>De fase.</strong> El sistema pasa de la fase líquida al gel y del gel al sólido. Desde el moldeo, el queso funciona como una fermentación en fase sólida. No hay convección, el desuerado ha reducido el agua, y la sal y el secado de la corteza bajan la actividad de agua y orientan qué flora crece (capítulos <a href="090-salado.html">El salado</a> y <a href="100-maduracion.html">La maduración</a>).</li>
+<li><strong>De la situación del biocatalizador.</strong> La coagulación es una inmovilización por atrapamiento en gel, con dos particularidades:
+<ul>
+<li>la matriz se forma a partir del propio sustrato;</li>
+<li>los fermentos, mezclados con la leche antes de coagular, quedan repartidos en ella. Su dosis fija la carga de biocatalizador del gel.</li>
+</ul>
+La flora de superficie crece después sobre el queso, que le sirve de soporte biológicamente activo.</li>
+<li><strong>De modo de operación.</strong> La cuba es discontinua mientras se siembra y coagula, y semicontinua desde que sale el primer suero o se añade agua de lavado. El molde, el saladero y la cámara solo admiten salidas de suero y de agua y entradas de sal, nunca nuevo sustrato. Las operaciones continuas quedan en los extremos de la línea, en la preparación de la leche y en el tratamiento del suero (capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a>). Desde la cuba hasta la cámara, el proceso es transitorio: ninguna de estas etapas trabaja en estado estacionario.</li>
+</ul>
+</section>
+<section id="sec-sintesis-balances" class="level2" data-number="15.3">
+<h2 data-number="15.3" class="anchored" data-anchor-id="sec-sintesis-balances"><span class="header-section-number">15.3</span> Balances</h2>
+<p>La herramienta básica de análisis de cualquier proceso es el balance de materia: lo que entra, menos lo que sale, más lo que se genera, menos lo que se consume, es igual a lo que se acumula<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>. En un proceso discontinuo o semicontinuo, el balance se plantea entre el principio y el final de la operación, como balance integral<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>.</p>
+<p>En el queso, el balance se ha aplicado en tres niveles:</p>
+<ul>
+<li><strong>El lote.</strong> En el capítulo <a href="010-biorreactor.html">El queso como biorreactor</a>, el balance sigue cómo se reparten la grasa, la proteína y el agua de la leche entre el queso y el suero.</li>
+<li><strong>El proceso industrial.</strong> En el capítulo <a href="140-economia.html">Economía del proceso</a>, el balance por tramos localiza las pérdidas, y el coeficiente ESM/MP y la recuperación de la grasa miden el rendimiento.</li>
+<li><strong>El queso en maduración.</strong> Cuando un sólido no está sumergido en un medio acuoso, hay que hacer también un balance de agua<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. En el queso, corresponde a la pérdida de peso en el saladero y en la cámara (capítulos <a href="090-salado.html">El salado</a> y <a href="100-maduracion.html">La maduración</a>).</li>
+</ul>
+</section>
+<section id="sec-sintesis-cinetica" class="level2" data-number="15.4">
+<h2 data-number="15.4" class="anchored" data-anchor-id="sec-sintesis-cinetica"><span class="header-section-number">15.4</span> Cinética</h2>
+<p><strong>Crecimiento.</strong> En un cultivo discontinuo, la biomasa pasa por una fase de latencia, una exponencial y una estacionaria. En la fase exponencial crece con una velocidad específica <span class="math inline">\(\mu\)</span> constante, <span class="math inline">\(X = X_0\,e^{\mu t}\)</span><span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>. Es el esquema que siguen los fermentos en la leche (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores</a>).</p>
+<p><strong>Formación de producto.</strong> Los productos microbianos se clasifican según su relación con el crecimiento. Los asociados al crecimiento se forman a la vez que la biomasa. Los no asociados se forman en la fase estacionaria. Los de asociación mixta se forman durante el crecimiento lento y la fase estacionaria y siguen la ecuación de Luedeking–Piret, <span class="math inline">\(q_P = \alpha\,\mu + \beta\)</span><span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a></sup></span>. El ácido láctico es un producto de asociación mixta. La curva de pH de la cuba, que es su consecuencia medible, se describe con modelos sigmoides empíricos, como el logístico, el de Gompertz o el de Richards (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
+<p><strong>Modelos empíricos.</strong> En los sistemas complejos, y en particular en las fermentaciones en fase sólida, es frecuente recurrir a ecuaciones cinéticas de tipo fundamentalmente empírico, entre ellas la logística<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. El libro ha usado modelos de los dos tipos:</p>
+<ul>
+<li><strong>Mecanísticos.</strong> Sus parámetros tienen sentido físico: el balance de materia, la ley de Darcy o la de Fick.</li>
+<li><strong>Empíricos.</strong> Describen lo que se mide en la quesería con pocos parámetros: los modelos sigmoides de la acidificación, la regla de Storch y Segelcke del tiempo de coagulación (capítulo <a href="050-coagulacion.html">La coagulación</a>) o la cinética de primer orden de la sinéresis (capítulo <a href="070-desuerado.html">El desuerado</a>).</li>
+</ul>
+<p><strong>Cultivos mixtos.</strong> Las interacciones entre dos poblaciones se clasifican según el efecto de cada una sobre la velocidad de crecimiento de la otra. Así se distinguen la competencia, el neutralismo, el mutualismo, el comensalismo, el amensalismo y la depredación<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a>, tabla 16.1</sup></span>. En el queso actúan simultáneamente o en sucesión:</p>
+<ul>
+<li>las cepas del fermento;</li>
+<li>la flora que sobrevive al tratamiento de la leche;</li>
+<li>la flora de maduración.</li>
+</ul>
+<p>Un ejemplo es la simbiosis entre estreptococos y lactobacilos que se busca en las pastas prensadas cocidas. Otro es la sucesión de la corteza, en la que unas floras desacidifican el medio y hacen posible el crecimiento de otras (capítulos <a href="030-biocatalizadores.html">Los biocatalizadores</a> y <a href="100-maduracion.html">La maduración</a>).</p>
+</section>
+<section id="sec-sintesis-transporte" class="level2" data-number="15.5">
+<h2 data-number="15.5" class="anchored" data-anchor-id="sec-sintesis-transporte"><span class="header-section-number">15.5</span> Transporte y reacción en sólidos</h2>
+<p>En un sólido sin convección, la concentración de un componente cambia por difusión y por reacción<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>:</p>
+<p><span class="math display">\[ \frac{\partial c_i}{\partial t} = D_{i,ef}\,\frac{\partial^2 c_i}{\partial z^2} + r_i \]</span></p>
+<p>donde <span class="math inline">\(D_{i,ef}\)</span> es el coeficiente de difusión efectivo del componente <span class="math inline">\(i\)</span> y <span class="math inline">\(r_i\)</span> su velocidad de formación o de consumo. La inmovilización trae consigo gradientes de nutrientes, de productos y de pH que hacen heterogéneo el sistema y dificultan el control del microambiente. En organismos vivos, además, el crecimiento y la producción de gas pueden romper la matriz que los inmoviliza<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a></sup></span>.</p>
+<p>El peso relativo de la difusión y de la reacción se expresa con el <strong>módulo de Thiele</strong>. Para una reacción de primer orden en una placa plana de espesor <span class="math inline">\(b\)</span>, con el sustrato entrando por una sola cara:</p>
+<p><span class="math display">\[ \phi_1 = b\,\sqrt{\frac{k_1}{D_{Ae}}} \]</span></p>
+<p>donde <span class="math inline">\(k_1\)</span> es la constante de velocidad y <span class="math inline">\(D_{Ae}\)</span> el coeficiente de difusión efectivo del sustrato en el sólido<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a> y tabla 13.2</sup></span>. El módulo se relaciona con el <strong>factor de eficacia</strong> interno, <span class="math inline">\(\eta_i\)</span>, que es el cociente entre la velocidad observada y la que habría si todo el sólido estuviera expuesto a la concentración de su superficie<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a>, ec. 13.26</sup></span>:</p>
+<ul>
+<li>con un módulo pequeño, <span class="math inline">\(\eta_i\)</span> se acerca a 1: manda la reacción y el sólido trabaja de manera uniforme;</li>
+<li>con uno grande, <span class="math inline">\(\eta_i\)</span> es menor que 1: manda la difusión y se forman gradientes.</li>
+</ul>
+<p>Su cuadrado, <span class="math inline">\(b^2 k_1/D_{Ae}\)</span>, es el cociente entre un tiempo de difusión, <span class="math inline">\(b^2/D_{Ae}\)</span>, y uno de reacción, <span class="math inline">\(1/k_1\)</span>. Por eso reducir el tamaño de la partícula es la forma más eficaz de reducir la limitación por difusión<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>.</p>
+<p>En el queso, estos conceptos explican el cambio que se produce desde el corte. Antes, la velocidad la marca la cinética: la hidrólisis de la κ-caseína y el crecimiento de los fermentos. Después, la marca el transporte, y los tiempos crecen con el cuadrado de la distancia. El libro lo ha aplicado en tres etapas:</p>
+<ul>
+<li><strong>El desuerado.</strong> El corte reduce el tamaño del grano y acorta el recorrido del suero, que fluye a través de la cuajada según la ley de Darcy (capítulo <a href="070-desuerado.html">El desuerado</a>).</li>
+<li><strong>El salado.</strong> La sal penetra por difusión según la ley de Fick. Es el caso de la ecuación anterior con <span class="math inline">\(r_i = 0\)</span>, porque la sal no reacciona (capítulo <a href="090-salado.html">El salado</a>).</li>
+<li><strong>La maduración.</strong> El término de reacción ya no se puede despreciar. El lactato, por ejemplo, migra hacia la corteza, donde lo consume la flora de superficie, y el gradiente de pH que se forma gobierna la sucesión de floras y el ablandamiento de la pasta (capítulo <a href="100-maduracion.html">La maduración</a>).</li>
+</ul>
+<p>La producción de gas también tiene su equivalente. En las pastas con ojos, el CO₂ de la fermentación propiónica abre cavidades en la matriz, en una medida que depende de su producción y su solubilidad, de los núcleos y de la elasticidad de la pasta (capítulo <a href="100-maduracion.html">La maduración</a>).</p>
+</section>
+<section id="sec-sintesis-control" class="level2" data-number="15.6">
+<h2 data-number="15.6" class="anchored" data-anchor-id="sec-sintesis-control"><span class="header-section-number">15.6</span> Control del biorreactor</h2>
+<p>El control de un biorreactor exige medir y corregir. Las variables se agrupan en tres categorías:</p>
+<ul>
+<li><strong>físicas:</strong> temperatura, presión, nivel, agitación;</li>
+<li><strong>químicas:</strong> pH, oxígeno disuelto, composición del medio;</li>
+<li><strong>biológicas:</strong> biomasa, actividad enzimática.</li>
+</ul>
+<p>El control puede ser manual o automático por retroalimentación. Para muchas variables, sin embargo, no hay sensores industriales fiables que midan con rapidez y exactitud<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>. Casi todos los fermentadores controlan el pH, la temperatura y el oxígeno disuelto, pero las estrategias de control de nivel superior son limitadas, porque faltan sensores en línea y modelos dinámicos fiables. Cuando falta ese control, la estrategia se basa en reproducir exactamente una receta, y la constancia de un lote a otro pasa a ser el objetivo<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a> y 311</sup></span>. En las fermentaciones en fase sólida, el ajuste de la concentración y del pH suele hacerse antes de inocular<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>, y la heterogeneidad del medio dificulta su control durante la operación<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">2</a></sup></span>.</p>
+<p>La cuba de quesería se controla de esta última manera:</p>
+<ul>
+<li><strong>El pH no se corrige.</strong> El técnico fija las condiciones iniciales y la secuencia de operaciones: la composición de la leche, la dosis y el tipo de fermento y de coagulante, el perfil de temperaturas, el tamaño de corte, la agitación y los tiempos.</li>
+<li><strong>Las mediciones sirven para seguir la fabricación.</strong> El pH, la acidez y el extracto seco comprueban que la acidificación y el desuerado avanzan con la relación prevista. Las correcciones durante la operación son pocas: ajustar el corte a la firmeza del gel o el final de la agitación a la humedad buscada.</li>
+<li><strong>El mapa tecnológico representa el control.</strong> Lo hace como una trayectoria en el plano pH–extracto seco, cuya pendiente es el cociente entre las velocidades de acidificación y de desuerado (capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>). Las cuatro variables de estado del queso al final de la cuba (pH, extracto seco, calcio y sal) son el resultado de esa trayectoria.</li>
+<li><strong>En la maduración se controla el entorno, no el reactor.</strong> La cámara mantiene la temperatura, la humedad relativa y la ventilación, pero el interior del queso evoluciona sin intervención.</li>
+</ul>
+</section>
+<section id="sec-sintesis-limites" class="level2" data-number="15.7">
+<h2 data-number="15.7" class="anchored" data-anchor-id="sec-sintesis-limites"><span class="header-section-number">15.7</span> Rasgos propios del queso y límites del análisis</h2>
+<p>Aplicado al queso, el marco de la ingeniería de bioprocesos pone de relieve cinco rasgos que lo apartan de un biorreactor convencional:</p>
+<ol type="1">
+<li><strong>El reactor se convierte en el producto.</strong> La cuajada es a la vez reactor, soporte del biocatalizador y producto. Las decisiones de la cuba fijan además la carga de biocatalizador de la maduración: la cantidad de coagulante y de plasmina que queda en la cuajada, y su actividad, dependen sobre todo del pH al desuerado y de la cocción (capítulo <a href="100-maduracion.html">La maduración</a>).</li>
+<li><strong>La inmovilización es espontánea</strong> y la matriz se forma a partir del sustrato.</li>
+<li><strong>Los gradientes forman parte del producto.</strong> El diseño de un biorreactor procura reducir las limitaciones de transporte<span class="citation" data-cites="Diaz2012 Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a>,<a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. En el queso, los gradientes de sal, de humedad y de pH entre la corteza y el centro, y la sucesión de floras que provocan, son la forma en que madura.</li>
+<li><strong>El cultivo es mixto, no estéril y actúa en sucesión.</strong> Pequeñas variaciones del proceso, como un 0,2 % de sal o 0,05 unidades de pH al desmoldeo, cambian el equilibrio entre las floras (capítulo <a href="100-maduracion.html">La maduración</a>).</li>
+<li><strong>El control se hace por condiciones iniciales y por trayectorias,</strong> no en lazo cerrado.</li>
+</ol>
+<p>El análisis tiene también límites. Varias partes del proceso se han descrito en el libro solo de forma cualitativa, con tablas de agentes, de efectos y de interacciones, pero sin ecuaciones de velocidad:</p>
+<ul>
+<li>la proteólisis y la lipólisis de la maduración, de las que el libro describe los agentes y su especificidad, pero no constantes de velocidad;</li>
+<li>las interacciones entre las floras y la sucesión en la corteza;</li>
+<li>la formación de los ojos;</li>
+<li>el acoplamiento entre la acidificación y el desuerado, que el libro describe con el modelo cualitativo de Mietton et al.&nbsp;(la posición y la intensidad relativas de los dos procesos, y sus reglas a igual velocidad de acidificación o a igual nivel de sinéresis; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>) y con trayectorias medidas, pero no con ecuaciones que permitan calcular la trayectoria antes de fabricar.</li>
+</ul>
+<p>El último punto conviene precisarlo. El libro modela por separado los dos procesos, cada uno en función del tiempo:</p>
+<ul>
+<li><strong>La acidificación.</strong> Se describe con curvas sigmoides del pH, como la logística, la de Gompertz o la de Richards, ajustadas a datos medidos (capítulo <a href="080-acidificacion.html">La acidificación</a>). Sus parámetros no dependen del avance del desuerado.</li>
+<li><strong>El desuerado.</strong> La sinéresis se describe con una cinética de primer orden, <span class="math inline">\(V = V_\infty\,(1 - e^{-kt})\)</span> (capítulo <a href="070-desuerado.html">El desuerado</a>). Que <span class="math inline">\(k\)</span> aumente con la acidificación, y que el desuerado se frene a pH bajo, se expresa de forma cualitativa; <span class="math inline">\(k\)</span> no se escribe como función del pH.</li>
+<li><strong>La influencia del desuerado sobre la acidificación.</strong> También es cualitativa. Por ejemplo, el lavado de la cuajada elimina lactosa y limita la acidificación posterior (capítulo <a href="070-desuerado.html">El desuerado</a>).</li>
+</ul>
+<p>El modelo de Mietton et al.&nbsp;ordena estas influencias y el mapa tecnológico dibuja las trayectorias observadas en fabricaciones reales. La pendiente de cada trayectoria se interpreta como el cociente entre las dos velocidades, pero no se calcula. Un modelo conjunto escribiría la velocidad de cada proceso en función del estado del otro, en un sistema de dos ecuaciones acopladas de la forma general</p>
+<p><span class="math display">\[ \frac{d\,\mathrm{pH}}{dt} = f(\mathrm{pH},\ T,\ \text{lactosa disponible},\ \dots) \qquad \frac{d\,\mathrm{ESD}}{dt} = g(\mathrm{pH},\ T,\ \text{tamaño del grano},\ \dots) \]</span></p>
+<p>Al resolverlas juntas, se obtendría la trayectoria en el plano pH–extracto seco a partir de las condiciones iniciales y de las acciones en la cuba, en lugar de medirla. El libro no ha desarrollado ese modelo. La <a href="#fig-sintesis-acoplamiento" class="quarto-xref">Figura&nbsp;<span>15.2</span></a> resume estas relaciones.</p>
+<div id="fig-sintesis-acoplamiento" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sintesis-acoplamiento-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/150/acoplamiento_acidificacion_desuerado.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sintesis-acoplamiento-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;15.2: Acoplamiento entre la acidificación y el desuerado. Las ecuaciones indican solo la forma general de un modelo conjunto, que el libro no desarrolla; las influencias mutuas y las reglas de Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">4</a></sup></span> son cualitativas, y la trayectoria es ilustrativa. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p><strong>Las herramientas del marco no pueden aplicarse hoy a la maduración.</strong> La ecuación de difusión con reacción y el módulo de Thiele son el marco natural para cuantificarla, pero hay cuatro obstáculos:</p>
+<ul>
+<li><strong>Faltan constantes.</strong> Del queso se conoce el coeficiente de difusión efectivo de las moléculas pequeñas, de unos 4 × 10⁻¹⁰ m²/s<span class="citation" data-cites="Walstra2006"><sup><a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">5</a></sup></span> (capítulo <a href="100-maduracion.html">La maduración</a>). Es entre 2 y 3,5 veces menor que el del lactato en geles de agar con células, de 0,7 a 1,4 × 10⁻⁹ m²/s a 37 °C<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a>, tabla 13.8</sup></span>, aunque las condiciones de medida son distintas y la comparación solo es orientativa. En cambio, no se conocen las constantes de velocidad intrínsecas de las reacciones de la maduración.</li>
+<li><strong>La estructura cambia.</strong> El tratamiento con el módulo de Thiele solo puede extenderse a biocatalizadores microbianos si el crecimiento celular no es importante y la estructura no cambia<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. En la maduración no se cumple ninguna de las dos condiciones: la flora crece y la proteólisis modifica la matriz.</li>
+<li><strong>La geometría es la inversa.</strong> Los perfiles clásicos de difusión y reacción corresponden a un biocatalizador repartido de manera uniforme en el sólido y a un sustrato que llega desde el exterior<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>. En un queso de corteza enmohecida, la flora que consume el lactato está en la superficie y el sustrato migra desde el interior (<a href="#fig-sintesis-geometria" class="quarto-xref">Figura&nbsp;<span>15.3</span></a>).</li>
+<li><strong>Los parámetros son inciertos.</strong> Por la incertidumbre de los parámetros, las curvas de factor de eficacia deben leerse como bandas difusas y no como funciones precisas<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span>.</li>
+</ul>
+<div id="fig-sintesis-geometria" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-sintesis-geometria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/150/difusion_reaccion_geometria.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sintesis-geometria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;15.3: Difusión y reacción en un catalizador inmovilizado clásico<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">1</a></sup></span> y en un queso de corteza enmohecida. Perfiles cualitativos, sin escala. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p>Hay además dos esquemas que podrían servir de guía:</p>
+<ul>
+<li><strong>El núcleo decreciente.</strong> Las fermentaciones en fase sólida se modelizan también con modelos de este tipo, en los que el sustrato se consume en un frente que avanza hacia el interior<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. El avance de la capa ablandada bajo la corteza recuerda a ese esquema, pero es una analogía que el libro no ha comprobado con datos.</li>
+<li><strong>La escala de las células.</strong> En partículas no homogéneas hay que conocer las condiciones a esa escala, como el pH junto a las colonias<span class="citation" data-cites="Diaz2012"><sup><a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">3</a></sup></span>. Es lo que estudiaron Jeanson et al.&nbsp;en un queso modelo<span class="citation" data-cites="Jeanson2015"><sup><a href="920-referencias.html#ref-Jeanson2015" role="doc-biblioref">6</a></sup></span> (capítulo <a href="100-maduracion.html">La maduración</a>).</li>
+</ul>
+</section>
+<section id="sec-sintesis-formulacion" class="level2" data-number="15.8">
+<h2 data-number="15.8" class="anchored" data-anchor-id="sec-sintesis-formulacion"><span class="header-section-number">15.8</span> Formulación final</h2>
+<p>La <a href="#tbl-sintesis-marco" class="quarto-xref">Tabla&nbsp;<span>15.2</span></a> resume el marco de análisis: para cada concepto, su aplicación al queso y los capítulos en que se ha desarrollado.</p>
+<div id="tbl-sintesis-marco" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sintesis-marco-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;15.2: El marco de análisis del queso como biorreactor. Elaboración propia.
+</figcaption>
+<div aria-describedby="tbl-sintesis-marco-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Concepto</th>
+<th style="text-align: left;">En el queso</th>
+<th style="text-align: left;">Capítulos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Bioproceso de transformación de un material biológico</td>
+<td style="text-align: left;">La leche se transforma en cuajada por vía enzimática, microbiana y estructural; el producto es el material transformado</td>
+<td style="text-align: left;"><a href="020-leche.html">La leche: el sustrato</a>; <a href="050-coagulacion.html">La coagulación</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Fase del reactor</td>
+<td style="text-align: left;">Líquida en la cuba, gel tras la coagulación, sólida desde el moldeo</td>
+<td style="text-align: left;"><a href="010-biorreactor.html">El queso como biorreactor</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Inmovilización</td>
+<td style="text-align: left;">Atrapamiento de los fermentos en el gel de paracaseína; crecimiento de la flora de superficie sobre el queso</td>
+<td style="text-align: left;"><a href="050-coagulacion.html">La coagulación</a>; <a href="100-maduracion.html">La maduración</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Modo de operación</td>
+<td style="text-align: left;">Discontinuo y después semicontinuo; transitorio desde la cuba hasta la cámara</td>
+<td style="text-align: left;"><a href="010-biorreactor.html">El queso como biorreactor</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Balance de materia</td>
+<td style="text-align: left;">Reparto de la leche entre queso y suero; pérdidas; ESM/MP; pérdida de agua en la maduración</td>
+<td style="text-align: left;"><a href="010-biorreactor.html">El queso como biorreactor</a>; <a href="140-economia.html">Economía del proceso</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Cinética de crecimiento y de producto</td>
+<td style="text-align: left;">Crecimiento de los fermentos; ácido láctico como producto de asociación mixta; curva de pH</td>
+<td style="text-align: left;"><a href="030-biocatalizadores.html">Los biocatalizadores</a>; <a href="080-acidificacion.html">La acidificación</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Cultivos mixtos</td>
+<td style="text-align: left;">Fermentos, flora de la leche y flora de maduración en sucesión</td>
+<td style="text-align: left;"><a href="030-biocatalizadores.html">Los biocatalizadores</a>; <a href="100-maduracion.html">La maduración</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Transporte y reacción</td>
+<td style="text-align: left;">Flujo del suero (Darcy), difusión de la sal (Fick), difusión con reacción en la maduración</td>
+<td style="text-align: left;"><a href="070-desuerado.html">El desuerado</a>; <a href="090-salado.html">El salado</a>; <a href="100-maduracion.html">La maduración</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Fermentación en fase sólida</td>
+<td style="text-align: left;">El queso desde el moldeo: sin convección, con actividad de agua regulada por el desuerado, la sal y el secado</td>
+<td style="text-align: left;"><a href="090-salado.html">El salado</a>; <a href="100-maduracion.html">La maduración</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Control</td>
+<td style="text-align: left;">Por condiciones iniciales y trayectorias en la cuba; control del entorno en la cámara</td>
+<td style="text-align: left;"><a href="060-mietton.html">El mapa tecnológico del queso</a>; <a href="100-maduracion.html">La maduración</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Con este marco, el queso puede formularse así:</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Importante</span>El queso como biorreactor
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>La fabricación de queso es un bioproceso de transformación de un material biológico, la leche, que es a la vez sustrato, medio de reacción y, tras la coagulación, matriz en la que quedan inmovilizados los biocatalizadores. Se conduce como una secuencia de reactores, discontinuos y después semicontinuos, siempre en régimen transitorio, en la que el sistema pasa de la fase líquida a la sólida y de una reacción homogénea, gobernada por la cinética, a una heterogénea, gobernada por el transporte. El producto no se separa del reactor: es la estructura que resulta de él. El técnico lo controla, más que corrigiendo su estado sobre la marcha, eligiendo las condiciones iniciales y la secuencia de operaciones que fijan la trayectoria de la acidificación y del desuerado y, con ella, el punto de partida de la maduración, que transcurre como una fermentación en fase sólida con un cultivo mixto.</p>
+</div>
+</div>
+<p>Lenoir et al.<span class="citation" data-cites="Lenoir1985"><sup><a href="920-referencias.html#ref-Lenoir1985" role="doc-biblioref">7</a></sup></span> titularon su trabajo <em>El control del biorreactor queso</em>. El recorrido del libro permite precisar qué quiere decir ese control. El quesero elige:</p>
+<ul>
+<li>la composición del sustrato;</li>
+<li>la carga y el tipo de biocatalizador;</li>
+<li>la geometría del grano y del queso;</li>
+<li>la secuencia de temperaturas, tiempos y acciones mecánicas.</li>
+</ul>
+<p>Con ello entrega, al final de la cuba, un reactor sólido que madurará durante semanas o meses sin otra intervención que las condiciones de la cámara y el cuidado de la corteza. La calidad y el rendimiento (capítulos <a href="130-calidad.html">Factores que determinan la calidad del queso</a> y <a href="140-economia.html">Economía del proceso</a>) son el resultado de ese diseño.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Resumen
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Bioproceso.</strong> Con los conceptos de la ingeniería de bioprocesos, la elaboración del queso es un bioproceso de transformación de un material biológico, en el que el producto es el material transformado y no un metabolito separado.</li>
+<li><strong>Secuencia de reactores.</strong> El proceso es una secuencia de reactores en régimen transitorio que cambia de fase (líquida, gel, sólida), de situación del biocatalizador (libre, inmovilizado por atrapamiento en el gel, en superficie) y de modo de operación (discontinuo, semicontinuo).</li>
+<li><strong>Herramientas cuantitativas.</strong> Los balances, la cinética de crecimiento y de producto, y las leyes de Darcy y de Fick describen cuantitativamente la cuba, el desuerado y el salado.</li>
+<li><strong>Maduración.</strong> Es una fermentación en fase sólida con un cultivo mixto, en la que la reacción y la difusión están acopladas. Se describe en buena parte de forma cualitativa, porque faltan constantes cinéticas y la estructura cambia durante el proceso.</li>
+<li><strong>Rasgos propios.</strong> El queso se aparta de un biorreactor convencional en que:
+<ul>
+<li>el reactor se convierte en el producto;</li>
+<li>la inmovilización es espontánea;</li>
+<li>los gradientes forman parte del producto;</li>
+<li>el cultivo es mixto y actúa en sucesión;</li>
+<li>el control se hace por condiciones iniciales y por trayectorias.</li>
+</ul></li>
+</ul>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body" role="list" style="display: none">
+<div id="ref-Doran2013" class="csl-entry" role="listitem">
+<div class="csl-left-margin">1. </div><div class="csl-right-inline">Doran PM. Bioprocess Engineering Principles. 2.ª ed. Waltham: Academic Press; 2013. </div>
+</div>
+<div id="ref-ShulerKargi2002" class="csl-entry" role="listitem">
+<div class="csl-left-margin">2. </div><div class="csl-right-inline">Shuler ML, Kargi F. Bioprocess Engineering: Basic Concepts. 2.ª ed. Upper Saddle River: Prentice Hall; 2002. </div>
+</div>
+<div id="ref-Diaz2012" class="csl-entry" role="listitem">
+<div class="csl-left-margin">3. </div><div class="csl-right-inline">Díaz Fernández JM. Ingeniería de bioprocesos. Madrid: Ediciones Paraninfo; 2012. </div>
+</div>
+<div id="ref-Mietton1994" class="csl-entry" role="listitem">
+<div class="csl-left-margin">4. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>
+</div>
+<div id="ref-Walstra2006" class="csl-entry" role="listitem">
+<div class="csl-left-margin">5. </div><div class="csl-right-inline">Walstra P, Wouters JTM, Geurts TJ. Dairy Science and Technology. 2.ª ed. Boca Raton: CRC Press, Taylor &amp; Francis; 2006. </div>
+</div>
+<div id="ref-Jeanson2015" class="csl-entry" role="listitem">
+<div class="csl-left-margin">6. </div><div class="csl-right-inline">Jeanson S, Floury J, Gagnaire V, Lortal S, Thierry A. <a href="https://doi.org/10.3389/fmicb.2015.01284">Bacterial colonies in solid media and foods: a review on their growth and interactions with the micro-environment</a>. Frontiers in Microbiology. 2015;6:1284. </div>
+</div>
+<div id="ref-Lenoir1985" class="csl-entry" role="listitem">
+<div class="csl-left-margin">7. </div><div class="csl-right-inline">Lenoir J, Lambert G, Schmidt JL, Tourneur C. La maîtrise du bioréacteur fromage. Biofutur. 1985;(41):23-50. </div>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./140-economia.html" class="pagination-link" aria-label="Economía del proceso: precio, balance y rendimiento">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./900-glosario.html" class="pagination-link" aria-label="Glosario">
+        <span class="nav-page-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glosario</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Juan Riera · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://talamera.com">talamera.com</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

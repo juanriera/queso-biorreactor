@@ -1,0 +1,251 @@
+# El queso como biorreactor: síntesis {#sec-sintesis}
+
+::: {.callout-note}
+## Objetivos del capítulo
+
+- Aplicar a la elaboración del queso los conceptos con los que la ingeniería de bioprocesos analiza un biorreactor.
+- Describir el proceso quesero como una secuencia de reactores definida por su fase, su modo de operación, su biocatalizador y el fenómeno que gobierna su velocidad.
+- Situar los balances, los modelos cinéticos y los modelos de transporte estudiados en el libro dentro de ese marco.
+- Reconocer en qué se aparta el queso de un biorreactor convencional y qué partes del proceso quedan fuera de un análisis cuantitativo.
+- Formular una definición del queso como biorreactor que resuma el libro.
+:::
+
+El capítulo [El queso como biorreactor](#sec-biorreactor) presentó la idea que ha guiado el libro. Este capítulo la cierra: toma, uno a uno, los conceptos con los que la ingeniería de bioprocesos analiza un biorreactor (la definición de bioproceso, la configuración y el modo de operación del reactor, los balances, la cinética, el transporte y el control) y los aplica a la elaboración del queso tal como se ha estudiado en los capítulos anteriores. Los conceptos proceden de tres textos de referencia de la disciplina [@Doran2013; @ShulerKargi2002; @Diaz2012]; su aplicación al queso se apoya en lo que el libro ha mostrado con datos y referencias propias de la quesería.
+
+## El queso como bioproceso {#sec-sintesis-bioproceso}
+
+Un **bioproceso** es una operación que utiliza células microbianas, animales o vegetales, o componentes celulares como las enzimas, para fabricar productos o eliminar residuos [@Doran2013, p. 3]. En un sentido más amplio, la ingeniería de bioprocesos abarca la transformación de materiales biológicos, o la conversión por vía biológica de cualquier material, para obtener productos con valor de mercado; entre los tipos de proceso se cuentan tanto las transformaciones hidrolíticas, enzimáticas o microbianas como las de tipo estructural, por ejemplo las de la estructura de las proteínas [@Diaz2012, p. 2]. Un bioproceso tiene, por tanto, un sustrato, uno o varios biocatalizadores, un medio en el que actúan, un recipiente o **biorreactor** que los contiene y un producto.
+
+En el queso, cada uno de estos elementos tiene un contenido preciso:
+
+- **El sustrato** es la leche (capítulo [La leche: el sustrato](#sec-leche)): la lactosa para los fermentos, la κ-caseína para el coagulante, y las caseínas y la grasa para las enzimas de la maduración.
+- **Los biocatalizadores** son el coagulante, las enzimas propias de la leche, los fermentos lácticos y la flora secundaria (capítulo [Los biocatalizadores](#sec-biocatalizadores)).
+- **El medio** es la fase acuosa de la leche y, después, la del queso, cuya composición cambia con la acidificación, el desuerado y el salado.
+- **El producto** es la propia cuajada transformada. El suero es un coproducto (capítulo [El suero](#sec-suero)).
+
+El queso reúne los dos tipos de transformación. Las bioquímicas son la fermentación de la lactosa, la proteólisis y la lipólisis. Las estructurales son la coagulación, en la que la hidrólisis de la κ-caseína desencadena la formación de un gel (capítulo [La coagulación](#sec-coagulacion)), y la concentración de ese gel por desuerado y prensado (capítulo [El desuerado](#sec-desuerado)). Por eso el queso cabe en la definición amplia de bioproceso y no solo en la restringida: el producto no es un metabolito que se separa del medio, sino el material transformado.
+
+Este rasgo tiene una consecuencia de diseño. En los productos de base biológica, el valor no depende solo de la composición química, sino de las características estructurales, y productos de igual composición pueden comportarse de manera muy distinta según la estructura que resulta del procesado; los geles, en particular, retienen grandes cantidades de agua con estructura de sólido [@Diaz2012, pp. 456–458]. En el queso, esa estructura es lo que distingue una tecnología de otra: con la misma leche, la trayectoria de la acidificación y del desuerado conduce a familias de quesos distintas (capítulo [El mapa tecnológico del queso](#sec-mietton)).
+
+## Configuración y modo de operación {#sec-sintesis-configuracion}
+
+Un biorreactor se describe por la fase en la que trabaja, por la situación del biocatalizador y por su modo de operación.
+
+**La fase y la situación del biocatalizador.** Los biorreactores se clasifican en reactores en fase líquida y en fase sólida, y según que las células estén libres, en flóculos o en películas [@Diaz2012, p. 336]. Una reacción es **heterogénea** cuando el biocatalizador forma parte de una fase sólida; su velocidad depende entonces del transporte de los reactivos hacia el sólido y dentro de él [@Doran2013, sección 13.1].
+
+**La inmovilización.** Inmovilizar es restringir la movilidad de las células a un espacio definido [@ShulerKargi2002, p. 263]. La inmovilización activa atrapa las células en matrices porosas, como el agar, el alginato, el carragenano o la gelatina; la pasiva aprovecha la formación espontánea de películas biológicas sobre un soporte, que puede ser inerte o biológicamente activo [@ShulerKargi2002, pp. 263–266]. En el atrapamiento en gel, las células o las enzimas se mezclan con el gel licuado antes de que endurezca; el gel debe ser poroso y blando para que los reactivos y los productos difundan, y la actividad de la partícula aumenta con la carga de biocatalizador por unidad de volumen de matriz [@Doran2013, sección 13.1].
+
+**El modo de operación.** Un proceso **discontinuo** trabaja como sistema cerrado: todo se carga al principio y los productos se retiran al final. Un proceso **semicontinuo** admite entradas o salidas de materia; uno **alimentado**, solo entradas; uno **continuo**, entradas y salidas. Los procesos discontinuos y semicontinuos no alcanzan nunca el estado estacionario: son procesos transitorios [@Doran2013, secciones 4.1.1 y 4.1.2].
+
+**La fermentación en fase sólida.** Es el crecimiento de microorganismos sobre un sustrato sólido con agua suficiente para su metabolismo, pero sin movimiento convectivo [@Diaz2012, p. 337]. Trabaja con humedades del 40 al 80 %, frente a más del 95 % de un cultivo sumergido. La baja actividad de agua favorece a los mohos, aunque hay fermentaciones en fase sólida de bacterias y levaduras con humedades más altas, del 75 al 90 %. Su principal inconveniente es la heterogeneidad del medio, que dificulta el control del pH, del oxígeno y de la temperatura [@ShulerKargi2002, p. 276]. Sus variables de diseño son la actividad de agua, la temperatura, el pH, el tamaño de partícula y el tamaño del inóculo [@Diaz2012, p. 338].
+
+Con estos conceptos, la elaboración del queso se describe como una secuencia de reactores (@tbl-sintesis-reactores).
+
+```{=typst}
+#[
+#set text(size: 8.5pt)
+#show table: set text(size: 8pt, font: ("Arial", "Liberation Sans", "DejaVu Sans"))
+#show table: set par(justify: false)
+#show figure: set block(breakable: true)
+```
+
+| Etapa | Fase | Reactor y modo de operación | Biocatalizador | Fenómeno dominante | Variables de control | Capítulo |
+|:---|:---|:---|:---|:---|:---|:---|
+| Preparación de la leche | Líquida | Operaciones físicas, en continuo | Fermentos, en la maduración de la leche; enzimas y flora propias de la leche | Separación, intercambio de calor | Composición estándar, tratamiento térmico, calcio, siembra y maduración de la leche | [La preparación de la leche](#sec-preparacion-leche) |
+| Coagulación | Líquida, después gel | Homogéneo; discontinuo (en algunos quesos, continuo) | Coagulante | Hidrólisis de la κ-caseína y agregación de la paracaseína | Dosis de coagulante, temperatura, pH, calcio, proteína | [La coagulación](#sec-coagulacion) |
+| Acidificación | Líquida, gel y sólida | Homogéneo y después con células inmovilizadas | Fermentos lácticos | Crecimiento y producción de ácido láctico | Tipo y dosis de fermento, temperatura, tiempo | [Los biocatalizadores](#sec-biocatalizadores); [La acidificación](#sec-acidificacion) |
+| Desuerado en cuba y en molde | Granos en el suero, después sólida | Separación sólido–líquido; semicontinuo | Fermentos (la acidificación continúa) | Sinéresis y flujo del suero en un medio poroso | Corte, agitación, cocción, lavado, moldeo, prensado | [El desuerado](#sec-desuerado) |
+| Salado | Sólida, en contacto con la salmuera | Transferencia de materia entre el queso y la salmuera | Fermentos y flora secundaria; la sal favorece la flora de superficie | Difusión de la sal y del agua | Concentración, temperatura y pH de la salmuera, tiempo | [El salado](#sec-salado) |
+| Maduración | Sólida | Heterogéneo; la cámara intercambia agua y gases | Coagulante residual, enzimas de la leche, fermentos lisados, NSLAB, flora de maduración | Reacciones enzimáticas y microbianas acopladas a la difusión | Temperatura, humedad relativa, ventilación, tiempo, manipulación de la corteza | [La maduración](#sec-maduracion) |
+| Tratamiento del suero | Líquida | Separación y concentración, en continuo | — | Separación por membranas, evaporación, secado | Pretratamiento, fraccionamiento | [El suero](#sec-suero) |
+
+: Las etapas de la fabricación de queso como una secuencia de reactores. Elaboración propia a partir de los capítulos del libro. {#tbl-sintesis-reactores}
+
+```{=typst}
+]
+```
+
+![La elaboración del queso como secuencia de reactores: fase, situación del biocatalizador, modo de operación, fenómeno que gobierna la velocidad, régimen y control en cada etapa. Azul: subsistema cuba; beige: subsistema queso sólido, como en la @fig-caja-subprocesos. Elaboración propia.](imagenes/150/secuencia_reactores.svg){#fig-sintesis-secuencia width=100%}
+
+La tabla y la @fig-sintesis-secuencia muestran tres transiciones:
+
+- **De fase.** El sistema pasa de la fase líquida al gel y del gel al sólido. Desde el moldeo, el queso funciona como una fermentación en fase sólida. No hay convección, el desuerado ha reducido el agua, y la sal y el secado de la corteza bajan la actividad de agua y orientan qué flora crece (capítulos [El salado](#sec-salado) y [La maduración](#sec-maduracion)).
+- **De la situación del biocatalizador.** La coagulación es una inmovilización por atrapamiento en gel, con dos particularidades:
+  - la matriz se forma a partir del propio sustrato;
+  - los fermentos, mezclados con la leche antes de coagular, quedan repartidos en ella. Su dosis fija la carga de biocatalizador del gel.
+
+  La flora de superficie crece después sobre el queso, que le sirve de soporte biológicamente activo.
+- **De modo de operación.** La cuba es discontinua mientras se siembra y coagula, y semicontinua desde que sale el primer suero o se añade agua de lavado. El molde, el saladero y la cámara solo admiten salidas de suero y de agua y entradas de sal, nunca nuevo sustrato. Las operaciones continuas quedan en los extremos de la línea, en la preparación de la leche y en el tratamiento del suero (capítulo [Equipos y líneas de proceso](#sec-equipos)). Desde la cuba hasta la cámara, el proceso es transitorio: ninguna de estas etapas trabaja en estado estacionario.
+
+## Balances {#sec-sintesis-balances}
+
+La herramienta básica de análisis de cualquier proceso es el balance de materia: lo que entra, menos lo que sale, más lo que se genera, menos lo que se consume, es igual a lo que se acumula [@Doran2013, sección 4.2]. En un proceso discontinuo o semicontinuo, el balance se plantea entre el principio y el final de la operación, como balance integral [@Doran2013, sección 4.2].
+
+En el queso, el balance se ha aplicado en tres niveles:
+
+- **El lote.** En el capítulo [El queso como biorreactor](#sec-biorreactor), el balance sigue cómo se reparten la grasa, la proteína y el agua de la leche entre el queso y el suero.
+- **El proceso industrial.** En el capítulo [Economía del proceso](#sec-economia), el balance por tramos localiza las pérdidas, y el coeficiente ESM/MP y la recuperación de la grasa miden el rendimiento.
+- **El queso en maduración.** Cuando un sólido no está sumergido en un medio acuoso, hay que hacer también un balance de agua [@Diaz2012, p. 300]. En el queso, corresponde a la pérdida de peso en el saladero y en la cámara (capítulos [El salado](#sec-salado) y [La maduración](#sec-maduracion)).
+
+## Cinética {#sec-sintesis-cinetica}
+
+**Crecimiento.** En un cultivo discontinuo, la biomasa pasa por una fase de latencia, una exponencial y una estacionaria. En la fase exponencial crece con una velocidad específica $\mu$ constante, $X = X_0\,e^{\mu t}$ [@Doran2013, sección 12.8.1]. Es el esquema que siguen los fermentos en la leche (capítulo [Los biocatalizadores](#sec-biocatalizadores)).
+
+**Formación de producto.** Los productos microbianos se clasifican según su relación con el crecimiento. Los asociados al crecimiento se forman a la vez que la biomasa. Los no asociados se forman en la fase estacionaria. Los de asociación mixta se forman durante el crecimiento lento y la fase estacionaria y siguen la ecuación de Luedeking–Piret, $q_P = \alpha\,\mu + \beta$ [@ShulerKargi2002, pp. 166–168]. El ácido láctico es un producto de asociación mixta. La curva de pH de la cuba, que es su consecuencia medible, se describe con modelos sigmoides empíricos, como el logístico, el de Gompertz o el de Richards (capítulo [La acidificación](#sec-acidificacion)).
+
+**Modelos empíricos.** En los sistemas complejos, y en particular en las fermentaciones en fase sólida, es frecuente recurrir a ecuaciones cinéticas de tipo fundamentalmente empírico, entre ellas la logística [@Diaz2012, p. 340]. El libro ha usado modelos de los dos tipos:
+
+- **Mecanísticos.** Sus parámetros tienen sentido físico: el balance de materia, la ley de Darcy o la de Fick.
+- **Empíricos.** Describen lo que se mide en la quesería con pocos parámetros: los modelos sigmoides de la acidificación, la regla de Storch y Segelcke del tiempo de coagulación (capítulo [La coagulación](#sec-coagulacion)) o la cinética de primer orden de la sinéresis (capítulo [El desuerado](#sec-desuerado)).
+
+**Cultivos mixtos.** Las interacciones entre dos poblaciones se clasifican según el efecto de cada una sobre la velocidad de crecimiento de la otra. Así se distinguen la competencia, el neutralismo, el mutualismo, el comensalismo, el amensalismo y la depredación [@ShulerKargi2002, tabla 16.1]. En el queso actúan simultáneamente o en sucesión:
+
+- las cepas del fermento;
+- la flora que sobrevive al tratamiento de la leche;
+- la flora de maduración.
+
+Un ejemplo es la simbiosis entre estreptococos y lactobacilos que se busca en las pastas prensadas cocidas. Otro es la sucesión de la corteza, en la que unas floras desacidifican el medio y hacen posible el crecimiento de otras (capítulos [Los biocatalizadores](#sec-biocatalizadores) y [La maduración](#sec-maduracion)).
+
+## Transporte y reacción en sólidos {#sec-sintesis-transporte}
+
+En un sólido sin convección, la concentración de un componente cambia por difusión y por reacción [@Diaz2012, p. 339]:
+
+$$ \frac{\partial c_i}{\partial t} = D_{i,ef}\,\frac{\partial^2 c_i}{\partial z^2} + r_i $$
+
+donde $D_{i,ef}$ es el coeficiente de difusión efectivo del componente $i$ y $r_i$ su velocidad de formación o de consumo. La inmovilización trae consigo gradientes de nutrientes, de productos y de pH que hacen heterogéneo el sistema y dificultan el control del microambiente. En organismos vivos, además, el crecimiento y la producción de gas pueden romper la matriz que los inmoviliza [@ShulerKargi2002, p. 263].
+
+El peso relativo de la difusión y de la reacción se expresa con el **módulo de Thiele**. Para una reacción de primer orden en una placa plana de espesor $b$, con el sustrato entrando por una sola cara:
+
+$$ \phi_1 = b\,\sqrt{\frac{k_1}{D_{Ae}}} $$
+
+donde $k_1$ es la constante de velocidad y $D_{Ae}$ el coeficiente de difusión efectivo del sustrato en el sólido [@Doran2013, sección 13.3.5 y tabla 13.2]. El módulo se relaciona con el **factor de eficacia** interno, $\eta_i$, que es el cociente entre la velocidad observada y la que habría si todo el sólido estuviera expuesto a la concentración de su superficie [@Doran2013, ec. 13.26]:
+
+- con un módulo pequeño, $\eta_i$ se acerca a 1: manda la reacción y el sólido trabaja de manera uniforme;
+- con uno grande, $\eta_i$ es menor que 1: manda la difusión y se forman gradientes.
+
+Su cuadrado, $b^2 k_1/D_{Ae}$, es el cociente entre un tiempo de difusión, $b^2/D_{Ae}$, y uno de reacción, $1/k_1$. Por eso reducir el tamaño de la partícula es la forma más eficaz de reducir la limitación por difusión [@Doran2013, sección 13.8.1].
+
+En el queso, estos conceptos explican el cambio que se produce desde el corte. Antes, la velocidad la marca la cinética: la hidrólisis de la κ-caseína y el crecimiento de los fermentos. Después, la marca el transporte, y los tiempos crecen con el cuadrado de la distancia. El libro lo ha aplicado en tres etapas:
+
+- **El desuerado.** El corte reduce el tamaño del grano y acorta el recorrido del suero, que fluye a través de la cuajada según la ley de Darcy (capítulo [El desuerado](#sec-desuerado)).
+- **El salado.** La sal penetra por difusión según la ley de Fick. Es el caso de la ecuación anterior con $r_i = 0$, porque la sal no reacciona (capítulo [El salado](#sec-salado)).
+- **La maduración.** El término de reacción ya no se puede despreciar. El lactato, por ejemplo, migra hacia la corteza, donde lo consume la flora de superficie, y el gradiente de pH que se forma gobierna la sucesión de floras y el ablandamiento de la pasta (capítulo [La maduración](#sec-maduracion)).
+
+La producción de gas también tiene su equivalente. En las pastas con ojos, el CO₂ de la fermentación propiónica abre cavidades en la matriz, en una medida que depende de su producción y su solubilidad, de los núcleos y de la elasticidad de la pasta (capítulo [La maduración](#sec-maduracion)).
+
+## Control del biorreactor {#sec-sintesis-control}
+
+El control de un biorreactor exige medir y corregir. Las variables se agrupan en tres categorías:
+
+- **físicas:** temperatura, presión, nivel, agitación;
+- **químicas:** pH, oxígeno disuelto, composición del medio;
+- **biológicas:** biomasa, actividad enzimática.
+
+El control puede ser manual o automático por retroalimentación. Para muchas variables, sin embargo, no hay sensores industriales fiables que midan con rapidez y exactitud [@Doran2013, sección 14.4]. Casi todos los fermentadores controlan el pH, la temperatura y el oxígeno disuelto, pero las estrategias de control de nivel superior son limitadas, porque faltan sensores en línea y modelos dinámicos fiables. Cuando falta ese control, la estrategia se basa en reproducir exactamente una receta, y la constancia de un lote a otro pasa a ser el objetivo [@ShulerKargi2002, pp. 307 y 311]. En las fermentaciones en fase sólida, el ajuste de la concentración y del pH suele hacerse antes de inocular [@Diaz2012, p. 339], y la heterogeneidad del medio dificulta su control durante la operación [@ShulerKargi2002, p. 276].
+
+La cuba de quesería se controla de esta última manera:
+
+- **El pH no se corrige.** El técnico fija las condiciones iniciales y la secuencia de operaciones: la composición de la leche, la dosis y el tipo de fermento y de coagulante, el perfil de temperaturas, el tamaño de corte, la agitación y los tiempos.
+- **Las mediciones sirven para seguir la fabricación.** El pH, la acidez y el extracto seco comprueban que la acidificación y el desuerado avanzan con la relación prevista. Las correcciones durante la operación son pocas: ajustar el corte a la firmeza del gel o el final de la agitación a la humedad buscada.
+- **El mapa tecnológico representa el control.** Lo hace como una trayectoria en el plano pH–extracto seco, cuya pendiente es el cociente entre las velocidades de acidificación y de desuerado (capítulo [El mapa tecnológico del queso](#sec-mietton)). Las cuatro variables de estado del queso al final de la cuba (pH, extracto seco, calcio y sal) son el resultado de esa trayectoria.
+- **En la maduración se controla el entorno, no el reactor.** La cámara mantiene la temperatura, la humedad relativa y la ventilación, pero el interior del queso evoluciona sin intervención.
+
+## Rasgos propios del queso y límites del análisis {#sec-sintesis-limites}
+
+Aplicado al queso, el marco de la ingeniería de bioprocesos pone de relieve cinco rasgos que lo apartan de un biorreactor convencional:
+
+1. **El reactor se convierte en el producto.** La cuajada es a la vez reactor, soporte del biocatalizador y producto. Las decisiones de la cuba fijan además la carga de biocatalizador de la maduración: la cantidad de coagulante y de plasmina que queda en la cuajada, y su actividad, dependen sobre todo del pH al desuerado y de la cocción (capítulo [La maduración](#sec-maduracion)).
+2. **La inmovilización es espontánea** y la matriz se forma a partir del sustrato.
+3. **Los gradientes forman parte del producto.** El diseño de un biorreactor procura reducir las limitaciones de transporte [@Diaz2012, p. 339; @Doran2013, sección 13.8.1]. En el queso, los gradientes de sal, de humedad y de pH entre la corteza y el centro, y la sucesión de floras que provocan, son la forma en que madura.
+4. **El cultivo es mixto, no estéril y actúa en sucesión.** Pequeñas variaciones del proceso, como un 0,2 % de sal o 0,05 unidades de pH al desmoldeo, cambian el equilibrio entre las floras (capítulo [La maduración](#sec-maduracion)).
+5. **El control se hace por condiciones iniciales y por trayectorias,** no en lazo cerrado.
+
+El análisis tiene también límites. Varias partes del proceso se han descrito en el libro solo de forma cualitativa, con tablas de agentes, de efectos y de interacciones, pero sin ecuaciones de velocidad:
+
+- la proteólisis y la lipólisis de la maduración, de las que el libro describe los agentes y su especificidad, pero no constantes de velocidad;
+- las interacciones entre las floras y la sucesión en la corteza;
+- la formación de los ojos;
+- el acoplamiento entre la acidificación y el desuerado, que el libro describe con el modelo cualitativo de Mietton et al. (la posición y la intensidad relativas de los dos procesos, y sus reglas a igual velocidad de acidificación o a igual nivel de sinéresis; capítulo [El mapa tecnológico del queso](#sec-mietton)) y con trayectorias medidas, pero no con ecuaciones que permitan calcular la trayectoria antes de fabricar.
+
+El último punto conviene precisarlo. El libro modela por separado los dos procesos, cada uno en función del tiempo:
+
+- **La acidificación.** Se describe con curvas sigmoides del pH, como la logística, la de Gompertz o la de Richards, ajustadas a datos medidos (capítulo [La acidificación](#sec-acidificacion)). Sus parámetros no dependen del avance del desuerado.
+- **El desuerado.** La sinéresis se describe con una cinética de primer orden, $V = V_\infty\,(1 - e^{-kt})$ (capítulo [El desuerado](#sec-desuerado)). Que $k$ aumente con la acidificación, y que el desuerado se frene a pH bajo, se expresa de forma cualitativa; $k$ no se escribe como función del pH.
+- **La influencia del desuerado sobre la acidificación.** También es cualitativa. Por ejemplo, el lavado de la cuajada elimina lactosa y limita la acidificación posterior (capítulo [El desuerado](#sec-desuerado)).
+
+El modelo de Mietton et al. ordena estas influencias y el mapa tecnológico dibuja las trayectorias observadas en fabricaciones reales. La pendiente de cada trayectoria se interpreta como el cociente entre las dos velocidades, pero no se calcula. Un modelo conjunto escribiría la velocidad de cada proceso en función del estado del otro, en un sistema de dos ecuaciones acopladas de la forma general
+
+$$ \frac{d\,\mathrm{pH}}{dt} = f(\mathrm{pH},\ T,\ \text{lactosa disponible},\ \dots) \qquad \frac{d\,\mathrm{ESD}}{dt} = g(\mathrm{pH},\ T,\ \text{tamaño del grano},\ \dots) $$
+
+Al resolverlas juntas, se obtendría la trayectoria en el plano pH–extracto seco a partir de las condiciones iniciales y de las acciones en la cuba, en lugar de medirla. El libro no ha desarrollado ese modelo. La @fig-sintesis-acoplamiento resume estas relaciones.
+
+![Acoplamiento entre la acidificación y el desuerado. Las ecuaciones indican solo la forma general de un modelo conjunto, que el libro no desarrolla; las influencias mutuas y las reglas de Mietton et al. [@Mietton1994] son cualitativas, y la trayectoria es ilustrativa. Elaboración propia.](imagenes/150/acoplamiento_acidificacion_desuerado.svg){#fig-sintesis-acoplamiento width=100%}
+
+**Las herramientas del marco no pueden aplicarse hoy a la maduración.** La ecuación de difusión con reacción y el módulo de Thiele son el marco natural para cuantificarla, pero hay cuatro obstáculos:
+
+- **Faltan constantes.** Del queso se conoce el coeficiente de difusión efectivo de las moléculas pequeñas, de unos 4 × 10⁻¹⁰ m²/s [@Walstra2006] (capítulo [La maduración](#sec-maduracion)). Es entre 2 y 3,5 veces menor que el del lactato en geles de agar con células, de 0,7 a 1,4 × 10⁻⁹ m²/s a 37 °C [@Doran2013, tabla 13.8], aunque las condiciones de medida son distintas y la comparación solo es orientativa. En cambio, no se conocen las constantes de velocidad intrínsecas de las reacciones de la maduración.
+- **La estructura cambia.** El tratamiento con el módulo de Thiele solo puede extenderse a biocatalizadores microbianos si el crecimiento celular no es importante y la estructura no cambia [@Diaz2012, p. 299]. En la maduración no se cumple ninguna de las dos condiciones: la flora crece y la proteólisis modifica la matriz.
+- **La geometría es la inversa.** Los perfiles clásicos de difusión y reacción corresponden a un biocatalizador repartido de manera uniforme en el sólido y a un sustrato que llega desde el exterior [@Doran2013, sección 13.2]. En un queso de corteza enmohecida, la flora que consume el lactato está en la superficie y el sustrato migra desde el interior (@fig-sintesis-geometria).
+- **Los parámetros son inciertos.** Por la incertidumbre de los parámetros, las curvas de factor de eficacia deben leerse como bandas difusas y no como funciones precisas [@Doran2013, sección 13.4.1].
+
+![Difusión y reacción en un catalizador inmovilizado clásico [@Doran2013, sección 13.2] y en un queso de corteza enmohecida. Perfiles cualitativos, sin escala. Elaboración propia.](imagenes/150/difusion_reaccion_geometria.svg){#fig-sintesis-geometria width=100%}
+
+Hay además dos esquemas que podrían servir de guía:
+
+- **El núcleo decreciente.** Las fermentaciones en fase sólida se modelizan también con modelos de este tipo, en los que el sustrato se consume en un frente que avanza hacia el interior [@Diaz2012, p. 340]. El avance de la capa ablandada bajo la corteza recuerda a ese esquema, pero es una analogía que el libro no ha comprobado con datos.
+- **La escala de las células.** En partículas no homogéneas hay que conocer las condiciones a esa escala, como el pH junto a las colonias [@Diaz2012, p. 300]. Es lo que estudiaron Jeanson et al. en un queso modelo [@Jeanson2015] (capítulo [La maduración](#sec-maduracion)).
+
+## Formulación final {#sec-sintesis-formulacion}
+
+La @tbl-sintesis-marco resume el marco de análisis: para cada concepto, su aplicación al queso y los capítulos en que se ha desarrollado.
+
+| Concepto | En el queso | Capítulos |
+|:---|:---|:---|
+| Bioproceso de transformación de un material biológico | La leche se transforma en cuajada por vía enzimática, microbiana y estructural; el producto es el material transformado | [La leche: el sustrato](#sec-leche); [La coagulación](#sec-coagulacion) |
+| Fase del reactor | Líquida en la cuba, gel tras la coagulación, sólida desde el moldeo | [El queso como biorreactor](#sec-biorreactor) |
+| Inmovilización | Atrapamiento de los fermentos en el gel de paracaseína; crecimiento de la flora de superficie sobre el queso | [La coagulación](#sec-coagulacion); [La maduración](#sec-maduracion) |
+| Modo de operación | Discontinuo y después semicontinuo; transitorio desde la cuba hasta la cámara | [El queso como biorreactor](#sec-biorreactor) |
+| Balance de materia | Reparto de la leche entre queso y suero; pérdidas; ESM/MP; pérdida de agua en la maduración | [El queso como biorreactor](#sec-biorreactor); [Economía del proceso](#sec-economia) |
+| Cinética de crecimiento y de producto | Crecimiento de los fermentos; ácido láctico como producto de asociación mixta; curva de pH | [Los biocatalizadores](#sec-biocatalizadores); [La acidificación](#sec-acidificacion) |
+| Cultivos mixtos | Fermentos, flora de la leche y flora de maduración en sucesión | [Los biocatalizadores](#sec-biocatalizadores); [La maduración](#sec-maduracion) |
+| Transporte y reacción | Flujo del suero (Darcy), difusión de la sal (Fick), difusión con reacción en la maduración | [El desuerado](#sec-desuerado); [El salado](#sec-salado); [La maduración](#sec-maduracion) |
+| Fermentación en fase sólida | El queso desde el moldeo: sin convección, con actividad de agua regulada por el desuerado, la sal y el secado | [El salado](#sec-salado); [La maduración](#sec-maduracion) |
+| Control | Por condiciones iniciales y trayectorias en la cuba; control del entorno en la cámara | [El mapa tecnológico del queso](#sec-mietton); [La maduración](#sec-maduracion) |
+
+: El marco de análisis del queso como biorreactor. Elaboración propia. {#tbl-sintesis-marco}
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+Con este marco, el queso puede formularse así:
+
+::: {.callout-important}
+## El queso como biorreactor
+
+La fabricación de queso es un bioproceso de transformación de un material biológico, la leche, que es a la vez sustrato, medio de reacción y, tras la coagulación, matriz en la que quedan inmovilizados los biocatalizadores. Se conduce como una secuencia de reactores, discontinuos y después semicontinuos, siempre en régimen transitorio, en la que el sistema pasa de la fase líquida a la sólida y de una reacción homogénea, gobernada por la cinética, a una heterogénea, gobernada por el transporte. El producto no se separa del reactor: es la estructura que resulta de él. El técnico lo controla, más que corrigiendo su estado sobre la marcha, eligiendo las condiciones iniciales y la secuencia de operaciones que fijan la trayectoria de la acidificación y del desuerado y, con ella, el punto de partida de la maduración, que transcurre como una fermentación en fase sólida con un cultivo mixto.
+:::
+
+Lenoir et al. [@Lenoir1985] titularon su trabajo *El control del biorreactor queso*. El recorrido del libro permite precisar qué quiere decir ese control. El quesero elige:
+
+- la composición del sustrato;
+- la carga y el tipo de biocatalizador;
+- la geometría del grano y del queso;
+- la secuencia de temperaturas, tiempos y acciones mecánicas.
+
+Con ello entrega, al final de la cuba, un reactor sólido que madurará durante semanas o meses sin otra intervención que las condiciones de la cámara y el cuidado de la corteza. La calidad y el rendimiento (capítulos [Factores que determinan la calidad del queso](#sec-calidad) y [Economía del proceso](#sec-economia)) son el resultado de ese diseño.
+
+::: {.callout-tip}
+## Resumen
+
+- **Bioproceso.** Con los conceptos de la ingeniería de bioprocesos, la elaboración del queso es un bioproceso de transformación de un material biológico, en el que el producto es el material transformado y no un metabolito separado.
+- **Secuencia de reactores.** El proceso es una secuencia de reactores en régimen transitorio que cambia de fase (líquida, gel, sólida), de situación del biocatalizador (libre, inmovilizado por atrapamiento en el gel, en superficie) y de modo de operación (discontinuo, semicontinuo).
+- **Herramientas cuantitativas.** Los balances, la cinética de crecimiento y de producto, y las leyes de Darcy y de Fick describen cuantitativamente la cuba, el desuerado y el salado.
+- **Maduración.** Es una fermentación en fase sólida con un cultivo mixto, en la que la reacción y la difusión están acopladas. Se describe en buena parte de forma cualitativa, porque faltan constantes cinéticas y la estructura cambia durante el proceso.
+- **Rasgos propios.** El queso se aparta de un biorreactor convencional en que:
+  - el reactor se convierte en el producto;
+  - la inmovilización es espontánea;
+  - los gradientes forman parte del producto;
+  - el cultivo es mixto y actúa en sucesión;
+  - el control se hace por condiciones iniciales y por trayectorias.
+:::

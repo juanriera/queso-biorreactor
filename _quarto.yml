@@ -35,6 +35,7 @@ book:
     - 120-equipos.qmd
     - 130-calidad.qmd
     - 140-economia.qmd
+    - 150-sintesis.qmd
   appendices:
     - 900-glosario.qmd
     - 910-cuestiones.qmd

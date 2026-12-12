@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#222" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="fb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fa8"/></marker><marker id="fr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b23a2a"/></marker><marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d32"/></marker><pattern id="hat" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#777" stroke-width="2"/></pattern></defs>
+<rect width="1000" height="430" fill="#fff"/>
+<text x="210" y="26" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Catalizador inmovilizado: esquema clásico</text>
+<text x="210" y="44" text-anchor="middle" font-size="12" fill="#444">biocatalizador repartido en el sólido; sustrato desde fuera</text>
+<rect x="60" y="95" width="300" height="110" fill="#eeeeee" stroke="#222" stroke-width="1.6"/>
+<circle cx="135.6" cy="154.2" r="2.6" fill="#555"/>
+<circle cx="173.1" cy="159.8" r="2.6" fill="#555"/>
+<circle cx="245.7" cy="109.2" r="2.6" fill="#555"/>
+<circle cx="71.7" cy="181.7" r="2.6" fill="#555"/>
+<circle cx="141.7" cy="125.0" r="2.6" fill="#555"/>
+<circle cx="350.8" cy="147.2" r="2.6" fill="#555"/>
+<circle cx="305.6" cy="147.8" r="2.6" fill="#555"/>
+<circle cx="249.5" cy="117.2" r="2.6" fill="#555"/>
+<circle cx="248.3" cy="184.6" r="2.6" fill="#555"/>
+<circle cx="216.6" cy="172.7" r="2.6" fill="#555"/>
+<circle cx="258.7" cy="109.0" r="2.6" fill="#555"/>
+<circle cx="283.3" cy="158.6" r="2.6" fill="#555"/>
+<circle cx="153.6" cy="105.9" r="2.6" fill="#555"/>
+<circle cx="313.8" cy="147.4" r="2.6" fill="#555"/>
+<circle cx="272.1" cy="185.6" r="2.6" fill="#555"/>
+<circle cx="270.8" cy="189.6" r="2.6" fill="#555"/>
+<circle cx="180.2" cy="178.3" r="2.6" fill="#555"/>
+<circle cx="194.3" cy="190.9" r="2.6" fill="#555"/>
+<circle cx="317.6" cy="112.2" r="2.6" fill="#555"/>
+<circle cx="106.6" cy="123.4" r="2.6" fill="#555"/>
+<circle cx="342.2" cy="144.0" r="2.6" fill="#555"/>
+<circle cx="246.0" cy="131.3" r="2.6" fill="#555"/>
+<circle cx="212.1" cy="139.3" r="2.6" fill="#555"/>
+<circle cx="167.7" cy="158.0" r="2.6" fill="#555"/>
+<circle cx="233.9" cy="188.0" r="2.6" fill="#555"/>
+<circle cx="261.7" cy="190.3" r="2.6" fill="#555"/>
+<circle cx="311.2" cy="196.2" r="2.6" fill="#555"/>
+<circle cx="258.6" cy="118.3" r="2.6" fill="#555"/>
+<circle cx="312.4" cy="193.7" r="2.6" fill="#555"/>
+<circle cx="324.9" cy="156.5" r="2.6" fill="#555"/>
+<circle cx="270.7" cy="122.8" r="2.6" fill="#555"/>
+<circle cx="304.2" cy="156.9" r="2.6" fill="#555"/>
+<circle cx="148.9" cy="109.0" r="2.6" fill="#555"/>
+<circle cx="310.5" cy="196.0" r="2.6" fill="#555"/>
+<circle cx="93.1" cy="178.3" r="2.6" fill="#555"/>
+<circle cx="184.6" cy="117.2" r="2.6" fill="#555"/>
+<circle cx="151.5" cy="175.3" r="2.6" fill="#555"/>
+<circle cx="315.9" cy="107.2" r="2.6" fill="#555"/>
+<circle cx="242.5" cy="107.2" r="2.6" fill="#555"/>
+<circle cx="272.0" cy="134.1" r="2.6" fill="#555"/>
+<circle cx="318.2" cy="195.2" r="2.6" fill="#555"/>
+<circle cx="211.5" cy="196.9" r="2.6" fill="#555"/>
+<circle cx="155.9" cy="110.2" r="2.6" fill="#555"/>
+<circle cx="238.3" cy="105.9" r="2.6" fill="#555"/>
+<circle cx="124.1" cy="141.3" r="2.6" fill="#555"/>
+<circle cx="241.4" cy="117.7" r="2.6" fill="#555"/>
+<circle cx="80.1" cy="184.6" r="2.6" fill="#555"/>
+<circle cx="157.1" cy="193.1" r="2.6" fill="#555"/>
+<circle cx="322.7" cy="138.5" r="2.6" fill="#555"/>
+<circle cx="198.8" cy="151.9" r="2.6" fill="#555"/>
+<circle cx="250.9" cy="159.0" r="2.6" fill="#555"/>
+<circle cx="226.8" cy="161.3" r="2.6" fill="#555"/>
+<circle cx="335.1" cy="150.7" r="2.6" fill="#555"/>
+<circle cx="190.5" cy="170.7" r="2.6" fill="#555"/>
+<circle cx="135.5" cy="131.3" r="2.6" fill="#555"/>
+<circle cx="345.7" cy="152.0" r="2.6" fill="#555"/>
+<circle cx="223.8" cy="104.1" r="2.6" fill="#555"/>
+<circle cx="185.9" cy="157.5" r="2.6" fill="#555"/>
+<circle cx="73.7" cy="160.9" r="2.6" fill="#555"/>
+<circle cx="247.5" cy="108.6" r="2.6" fill="#555"/>
+<circle cx="246.2" cy="146.8" r="2.6" fill="#555"/>
+<circle cx="260.9" cy="136.1" r="2.6" fill="#555"/>
+<circle cx="268.8" cy="172.4" r="2.6" fill="#555"/>
+<circle cx="74.3" cy="108.7" r="2.6" fill="#555"/>
+<circle cx="260.0" cy="193.6" r="2.6" fill="#555"/>
+<circle cx="139.3" cy="145.9" r="2.6" fill="#555"/>
+<circle cx="236.3" cy="133.1" r="2.6" fill="#555"/>
+<circle cx="171.4" cy="132.4" r="2.6" fill="#555"/>
+<circle cx="172.8" cy="159.0" r="2.6" fill="#555"/>
+<circle cx="153.3" cy="138.5" r="2.6" fill="#555"/>
+<line x1="15" y1="125" x2="56" y2="125" stroke="#1f5fa8" stroke-width="2" marker-end="url(#fb)"/>
+<line x1="405" y1="125" x2="364" y2="125" stroke="#1f5fa8" stroke-width="2" marker-end="url(#fb)"/>
+<line x1="15" y1="175" x2="56" y2="175" stroke="#1f5fa8" stroke-width="2" marker-end="url(#fb)"/>
+<line x1="405" y1="175" x2="364" y2="175" stroke="#1f5fa8" stroke-width="2" marker-end="url(#fb)"/>
+<text x="35" y="154.0" text-anchor="middle" font-size="11.5" fill="#1f5fa8">sustrato</text>
+<text x="385" y="154.0" text-anchor="middle" font-size="11.5" fill="#1f5fa8">sustrato</text>
+<text x="210.0" y="223" text-anchor="middle" font-size="11.5" fill="#444">células o enzimas inmovilizadas</text>
+<line x1="60" y1="400" x2="360" y2="400" stroke="#222"/><line x1="60" y1="250" x2="60" y2="400" stroke="#222"/>
+<path d="M60,265 C120,360 170.0,375 210.0,375 S300,360 360,265" fill="none" stroke="#1f5fa8" stroke-width="2.4"/>
+<text x="82" y="418" text-anchor="middle" font-size="11.5" fill="#444">superficie</text>
+<text x="210.0" y="418" text-anchor="middle" font-size="11.5" fill="#444">centro</text>
+<text x="338" y="418" text-anchor="middle" font-size="11.5" fill="#444">superficie</text>
+<text x="210.0" y="242" text-anchor="middle" font-size="12" fill="#1f5fa8">concentración de sustrato</text>
+<text x="720" y="26" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">Queso de corteza enmohecida</text>
+<text x="720" y="44" text-anchor="middle" font-size="12" fill="#444">flora en la superficie; sustrato desde el interior</text>
+<rect x="560" y="95" width="300" height="110" fill="#f9eeda" stroke="#222" stroke-width="1.6"/>
+<rect x="560" y="95" width="14" height="110" fill="url(#hat)" stroke="#222"/>
+<rect x="846" y="95" width="14" height="110" fill="url(#hat)" stroke="#222"/>
+<circle cx="779.7" cy="105.5" r="1.8" fill="#999"/>
+<circle cx="727.7" cy="172.1" r="1.8" fill="#999"/>
+<circle cx="661.4" cy="123.9" r="1.8" fill="#999"/>
+<circle cx="787.8" cy="125.4" r="1.8" fill="#999"/>
+<circle cx="630.0" cy="143.9" r="1.8" fill="#999"/>
+<circle cx="760.7" cy="112.6" r="1.8" fill="#999"/>
+<circle cx="664.4" cy="134.4" r="1.8" fill="#999"/>
+<circle cx="795.4" cy="144.2" r="1.8" fill="#999"/>
+<circle cx="801.0" cy="118.9" r="1.8" fill="#999"/>
+<circle cx="668.2" cy="164.1" r="1.8" fill="#999"/>
+<circle cx="808.5" cy="145.4" r="1.8" fill="#999"/>
+<circle cx="639.6" cy="114.4" r="1.8" fill="#999"/>
+<circle cx="717.6" cy="120.9" r="1.8" fill="#999"/>
+<circle cx="788.5" cy="181.8" r="1.8" fill="#999"/>
+<circle cx="629.0" cy="129.2" r="1.8" fill="#999"/>
+<circle cx="788.6" cy="163.3" r="1.8" fill="#999"/>
+<circle cx="788.4" cy="135.5" r="1.8" fill="#999"/>
+<circle cx="615.2" cy="130.4" r="1.8" fill="#999"/>
+<circle cx="785.2" cy="128.5" r="1.8" fill="#999"/>
+<circle cx="670.7" cy="142.2" r="1.8" fill="#999"/>
+<circle cx="689.5" cy="141.5" r="1.8" fill="#999"/>
+<circle cx="817.7" cy="117.7" r="1.8" fill="#999"/>
+<circle cx="583.2" cy="191.7" r="1.8" fill="#999"/>
+<circle cx="807.3" cy="195.8" r="1.8" fill="#999"/>
+<circle cx="693.2" cy="192.3" r="1.8" fill="#999"/>
+<circle cx="819.4" cy="123.9" r="1.8" fill="#999"/>
+<circle cx="772.9" cy="181.6" r="1.8" fill="#999"/>
+<circle cx="751.7" cy="151.8" r="1.8" fill="#999"/>
+<circle cx="656.0" cy="135.1" r="1.8" fill="#999"/>
+<circle cx="640.2" cy="109.4" r="1.8" fill="#999"/>
+<circle cx="732.7" cy="130.0" r="1.8" fill="#999"/>
+<circle cx="789.4" cy="107.2" r="1.8" fill="#999"/>
+<circle cx="813.3" cy="168.2" r="1.8" fill="#999"/>
+<circle cx="818.5" cy="187.3" r="1.8" fill="#999"/>
+<circle cx="812.3" cy="157.2" r="1.8" fill="#999"/>
+<circle cx="585.4" cy="173.1" r="1.8" fill="#999"/>
+<circle cx="626.0" cy="131.2" r="1.8" fill="#999"/>
+<circle cx="751.7" cy="152.3" r="1.8" fill="#999"/>
+<circle cx="687.9" cy="191.3" r="1.8" fill="#999"/>
+<circle cx="738.7" cy="135.1" r="1.8" fill="#999"/>
+<text x="710.0" y="223" text-anchor="middle" font-size="11.5" fill="#444">pasta: fermentos y enzimas retenidas</text>
+<line x1="690.0" y1="127" x2="580.0" y2="127" stroke="#1f5fa8" stroke-width="2" marker-end="url(#fb)"/>
+<line x1="730.0" y1="127" x2="840.0" y2="127" stroke="#1f5fa8" stroke-width="2" marker-end="url(#fb)"/>
+<text x="710.0" y="119" text-anchor="middle" font-size="11.5" fill="#1f5fa8">lactato</text>
+<line x1="515.0" y1="177" x2="620.0" y2="177" stroke="#b23a2a" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#fr)"/>
+<line x1="905.0" y1="177" x2="800.0" y2="177" stroke="#b23a2a" stroke-width="2" stroke-dasharray="6 3" marker-end="url(#fr)"/>
+<text x="710.0" y="169" text-anchor="middle" font-size="11.5" fill="#b23a2a">sal (no reacciona: r = 0)</text>
+<text x="520" y="107" text-anchor="middle" font-size="11" fill="#444">flora de</text>
+<text x="520" y="120" text-anchor="middle" font-size="11" fill="#444">superficie</text>
+<line x1="542" y1="125" x2="564" y2="140" stroke="#444"/>
+<line x1="560" y1="400" x2="860" y2="400" stroke="#222"/><line x1="560" y1="250" x2="560" y2="400" stroke="#222"/>
+<path d="M560,375 C610,310 660.0,280 710.0,280 S810,310 860,375" fill="none" stroke="#1f5fa8" stroke-width="2.4"/>
+<path d="M560,270 C600,345 650.0,360 710.0,360 S820,345 860,270" fill="none" stroke="#2e7d32" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="710.0" y="272" text-anchor="middle" font-size="12" fill="#1f5fa8">lactato</text>
+<text x="710.0" y="378" text-anchor="middle" font-size="12" fill="#2e7d32">pH</text>
+<line x1="605" y1="325" x2="655" y2="325" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#fg)"/>
+<line x1="815" y1="325" x2="765" y2="325" stroke="#2e7d32" stroke-width="1.6" marker-end="url(#fg)"/>
+<text x="868" y="320" text-anchor="start" font-size="11.5" fill="#2e7d32">el frente</text>
+<text x="868" y="334" text-anchor="start" font-size="11.5" fill="#2e7d32">de pH avanza</text>
+<text x="868" y="348" text-anchor="start" font-size="11.5" fill="#2e7d32">hacia el centro</text>
+<text x="582" y="418" text-anchor="middle" font-size="11.5" fill="#444">superficie</text>
+<text x="710.0" y="418" text-anchor="middle" font-size="11.5" fill="#444">centro</text>
+<text x="838" y="418" text-anchor="middle" font-size="11.5" fill="#444">superficie</text>
+<line x1="470" y1="20" x2="470" y2="410" stroke="#bbb" stroke-dasharray="4 4"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0NTczZTYxOS1jMWI5LTRkODEtOTg1NC00MDhlYjdiMGFkNGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGVRG8BW09RBY1STCmAV0BQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyYzljMjVhZi1iM2U4LTQ1YjItYWM5ZC1jODA5MjcyZTJjZWRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoOIW/2mE8eJTK9b1Nip6iJwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXVmaYyZr4NvuZ+gUEecneNeclN1wK2f1EHejgDFJrWSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKuhrzHyrxK9FLoFT9avMQ4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIG6LAaPbP8TV16K8NdLPRqXNzDqMPvCDsba7W4yWLiZwZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSyOZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQ1NzNlNjE5LWMxYjktNGQ4MS05ODU0LTQwOGViN2IwYWQ0Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmRlMThlMzM1LTZmYmYtNDk2MC04NmEzLWQ2NzVhOTFmN2E0MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBdWZpjJmvg2+5n6BQR5yd415yU3XArZ/UQd6OAMUmtZKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg3gu+DkqWnyA5MBEMItbuoGblECiExoiKTdcyLClB682iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggIHSQ2wX4BoHaRy/UH97p/YtuBQ7RXWgajprM1l0R4lF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQG7C2Srad0eYCAGjz4ZbACXUScIWQQcvT2fp3BbM2vq3EAqXVCKjaO9b3lSLrMbr1NT/SItvyBSIomkL/o/5Jbk=</c2pa:manifest></metadata></svg>
