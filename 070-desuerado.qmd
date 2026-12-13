@@ -122,6 +122,8 @@ Las operaciones en cuba son [@Mietton1994]:
 
 El **moldeo** y los **volteos** dan forma al queso y continúan la evacuación del suero. Según el tipo de queso, el desuerado en molde es más o menos importante. En algunas pastas blandas, como el Camembert tradicional, no hay desuerado previo en cuba, y el moldeo y los volteos son esenciales.
 
+Conviene distinguir dos fracciones del suero [@IdeleORQUAL]. El **suero intragranular**, retenido dentro de los granos, sale en la cuba y en el molde, y su expulsión depende a la vez de la sinéresis y de la acidificación. El **suero intergranular**, que ocupa los espacios entre los granos, solo se elimina en el molde, y depende del diseño de los moldes (formato, perforaciones) y de las acciones mecánicas: el prensado y los volteos, que desatascan los orificios de moldes y telas. El tamaño del grano reparte el suero entre las dos fracciones: cuanto más grande es el grano, más suero intragranular contiene; cuanto más pequeño, más suero queda entre los granos.
+
 - Las **perforaciones de los moldes** permiten que el suero salga más deprisa; la velocidad crece con la superficie total de los orificios.
 - Los **volteos** durante el desuerado en molde desatascan los orificios obstruidos por la cuajada y aseguran que el producto sea homogéneo e isótropo.
 - El **prensado** completa el desuerado, refuerza la soldadura de los granos y termina de dar forma al queso. La presión se aumenta de forma gradual: una presión inicial alta cierra la superficie y atrapa la humedad en el interior [@Legg2017]. Por ejemplo, un Gouda de 10 kg se prensa 20 min a 1 bar y 40 min a 2 bar.

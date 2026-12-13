@@ -125,6 +125,18 @@ El momento de cortar el gel es una de las decisiones de control más importantes
 
 Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un dedo o un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla. Como orientación, Walstra et al. [@Walstra2006] sitúan el inicio del corte cuando el módulo elástico del gel ronda los 30 Pa.
 
+En la práctica francesa, el tiempo que se deja al gel desde el tiempo de toma hasta el corte, o tiempo de endurecimiento (*T*~d~), se expresa como un múltiplo del tiempo de toma (*T*~p~): *T*~d~ = *X*·*T*~p~, de modo que el tiempo total de coagulación es *T*~p~(1 + *X*). El factor *X* depende de la tecnología (@tbl-factor-x). Cuanto mayor es, más organizado y firme está el gel al cortarlo, más despacio sale el suero y más láctica y desmineralizada resulta la cuajada; un *X* bajo favorece un desuerado intenso en cuba, una HFD baja y una mineralización alta [@IdeleORQUAL]. La orientación de Fox et al. citada al principio de este apartado corresponde a *X* ≈ 1.
+
+| *X* | Tecnología | Ejemplos |
+|:---|:---|:---|
+| Indeterminado | Quesos frescos; cuajada láctica dominante | *Faisselle*, *fromage blanc*, Crottin |
+| 4–7 | Pastas blandas tradicionales; cuajada mixta de tendencia láctica | Camembert de Normandie, azules, Roquefort |
+| 2–4 | Pastas blandas modernas; cuajada mixta | Camembert industrial |
+| 1–2 | Pastas prensadas no cocidas; cuajada mixta de tendencia enzimática | Saint-Nectaire, tommes, Reblochon |
+| 0,1–1 | Pastas prensadas semicocidas y cocidas; cuajada enzimática dominante | Abondance, Comté, Emmental, Beaufort |
+
+: Factor *X* (tiempo de endurecimiento/tiempo de toma) según la tecnología. Fuente: Idele y Actilait [@IdeleORQUAL]. {#tbl-factor-x}
+
 ## Medida de la coagulación {#sec-medida-coagulacion}
 
 ### El lactodinamógrafo {#sec-lactodinamografo}

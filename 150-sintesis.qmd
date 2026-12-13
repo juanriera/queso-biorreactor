@@ -171,7 +171,7 @@ El último punto conviene precisarlo. El libro modela por separado los dos proce
 
 - **La acidificación.** Se describe con curvas sigmoides del pH, como la logística, la de Gompertz o la de Richards, ajustadas a datos medidos (capítulo [La acidificación](#sec-acidificacion)). Sus parámetros no dependen del avance del desuerado.
 - **El desuerado.** La sinéresis se describe con una cinética de primer orden, $V = V_\infty\,(1 - e^{-kt})$ (capítulo [El desuerado](#sec-desuerado)). Que $k$ aumente con la acidificación, y que el desuerado se frene a pH bajo, se expresa de forma cualitativa; $k$ no se escribe como función del pH.
-- **La influencia del desuerado sobre la acidificación.** También es cualitativa. Por ejemplo, el lavado de la cuajada elimina lactosa y limita la acidificación posterior (capítulo [El desuerado](#sec-desuerado)).
+- **La influencia del desuerado sobre la acidificación.** También es cualitativa. Por ejemplo, el lavado de la cuajada elimina lactosa y limita la acidificación posterior (capítulo [El desuerado](#sec-desuerado)), y el nivel de desuerado en cuba fija la lactosa que lleva la cuajada al molde y, con ella, el pH del queso al desmoldeo [@IdeleORQUAL] (capítulo [El mapa tecnológico del queso](#sec-mietton)).
 
 El modelo de Mietton et al. ordena estas influencias y el mapa tecnológico dibuja las trayectorias observadas en fabricaciones reales. La pendiente de cada trayectoria se interpreta como el cociente entre las dos velocidades, pero no se calcula. Un modelo conjunto escribiría la velocidad de cada proceso en función del estado del otro, en un sistema de dos ecuaciones acopladas de la forma general
 
