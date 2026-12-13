@@ -37,6 +37,7 @@ book:
     - 140-economia.qmd
     - 150-sintesis.qmd
   appendices:
+    - 890-anexo-cinetica.qmd
     - 900-glosario.qmd
     - 910-cuestiones.qmd
     - 920-referencias.qmd

@@ -6,6 +6,7 @@
 - Conocer las funciones de la sal en el queso y los intercambios que se producen durante el salado.
 - Describir el salado como un proceso de transferencia de materia.
 - Relacionar el salado con la actividad de agua, la mineralización y la acidificación.
+- Explicar por qué la acidificación puede continuar después del salado (postacidificación) y cómo se controla el pH final.
 :::
 
 ## Contenido de sal y métodos de salado
@@ -179,6 +180,36 @@ Los intervalos por tipo de queso muestran el solapamiento (@tbl-aw-hfd): para un
 
 : Intervalos orientativos de HFD y actividad de agua por tipo de queso, según Hill y Ferrer [@HillFerrer2021, tabla 3.1]. {#tbl-aw-hfd}
 
+## El fenómeno de la postacidificación {#sec-postacidificacion}
+
+Se llama **postacidificación** a la acidificación que continúa más allá de lo previsto, después del desmoldeo y del salado, cuando queda lactosa en la cuajada (capítulos [La preparación de la leche](#sec-preparacion-leche) y [La maduración](#sec-maduracion)). Que ocurra aunque la sal frene a los fermentos se explica por la forma en que se detiene la fermentación láctica. El anexo [Cinética de la acidificación y postacidificación](#sec-anexo-cinetica) desarrolla el fenómeno con ecuaciones.
+
+En el queso, los fermentos dejan de crecer a un pH relativamente alto, del orden de 5,7 según la especie y la cepa, pero la fermentación continúa y el pH sigue bajando, tanto más despacio cuanto más bajos son el pH y la temperatura y cuanto más sal contiene el queso [@Walstra2006, sec. 25.1]. El crecimiento y el metabolismo se desacoplan: cuando el crecimiento se frena o se detiene, sobre todo por la acumulación de ácido láctico, el sistema enzimático de las bacterias sigue transformando lactosa en ácido láctico. Ocurre lo mismo con una temperatura baja o con un contenido de sal alto, y solo en condiciones más extremas se detiene también la producción de ácido. Lo que detiene el crecimiento es la concentración de ácido láctico sin disociar, que aumenta al bajar el pH [@Walstra2006, sec. 13.2]. En la ecuación de Luedeking–Piret (capítulo [Los biocatalizadores](#sec-biocatalizadores)), es el término de mantenimiento, $\beta X$: los productos de las rutas que generan ATP, como el ácido láctico, se siguen formando mientras las células realizan funciones de mantenimiento, entre ellas la regulación de su pH interno, aunque no crezcan [@Doran2013, sección 12.10.1].
+
+La sal no actúa, por tanto, como un interruptor: a las concentraciones habituales frena la fermentación, pero no la detiene. En los quesos salados en salmuera o en superficie, además, tarda en llegar al interior. Por eso en estos quesos interesa una acidificación rápida, que acorte el tiempo entre el moldeo y el salado, y conviene que la población de fermentos sea alta antes de salar [@Walstra2006, sec. 25.1].
+
+La consecuencia tecnológica es que el pH final no se regula con la sal, sino con la cantidad de lactosa que queda en la cuajada. En el Gouda, el lavado ajusta el contenido de azúcar de modo que, cuando se haya fermentado por completo, el queso tenga el pH buscado. Aumentar en 0,2 puntos el porcentaje de lactosa en el extracto seco desgrasado, lo que equivale a usar un 5 % menos de agua de lavado, baja el pH unas 0,03 unidades. Sin lavado, o con una cantidad fija de agua, cada punto más de humedad en el queso lo baja en torno a 0,1 unidades. El lavado retira normalmente un 90 % de la lactosa, según su duración, el tamaño del grano y la intensidad de la agitación [@Walstra2006, sec. 27.3.1]. Si la cuajada conserva más lactosa de la necesaria para llegar al pH buscado, el fermento, frenado pero activo, la sigue transformando y el pH baja por debajo del objetivo: eso es la postacidificación.
+
+**Consecuencias en el queso.** La postacidificación deja el queso con un pH más bajo que el previsto, y eso se nota en el aspecto, la textura, el sabor y la maduración:
+
+- **En las pastas blandas**, una lactosa residual excesiva produce defectos importantes: corazón blanco y sabores ácidos o amargos [@Mietton1994; @Mahaut2003, p. 48].
+- **Aspecto y textura.** Un queso de pH bajo, o con mucha sal, se ve blanco y mate o yesoso, y es duro y quebradizo. En las pastas blandas, ese aspecto del queso joven se transforma durante la maduración en una pasta lisa, amarillenta y casi líquida [@Walstra2006, sec. 25.6.1]. El pH influye mucho en la consistencia: la pasta es más «larga» (se deforma más antes de romperse) hacia pH 5,3, y un queso con mucha sal y pH bajo resulta excesivamente «corto»: se rompe en lugar de deformarse [@Walstra2006, sec. 25.6.2].
+- **En las pastas prensadas**, los azúcares que los fermentos no han consumido, la lactosa o la galactosa, pueden alimentar fermentaciones secundarias por bacterias heterofermentativas, a menudo termorresistentes, con defectos de sabor y de apertura (capítulo [La maduración](#sec-maduracion)) [@Mietton1994].
+
+**Velocidad y extensión de la acidificación.** Conseguir a la vez una acidificación rápida y un pH final sin postacidificación exige distinguir dos cosas que se controlan con palancas distintas:
+
+- **La velocidad** depende del fermento y de las condiciones en que trabaja. La dosis de siembra desplaza la curva de acidificación: duplicarla la adelanta un tiempo de generación (capítulo [La acidificación](#sec-acidificacion)). La temperatura y el tipo de fermento fijan la velocidad de crecimiento; en el Gouda, por ejemplo, la actividad de los fermentos disminuye de forma notable si la temperatura de cocción pasa de 35 °C [@Walstra2006, sec. 27.3.1].
+- **La extensión**, es decir, el pH al que se llega cuando se ha fermentado toda la lactosa, depende de la cantidad de lactosa que queda en la cuajada y de su poder tampón. La velocidad apenas influye en ella por sí misma: actúa sobre todo a través del desuerado, y si la humedad del queso se mantiene constante, el efecto residual de una acidificación más rápida es del orden de 0,1 unidades de pH [@Walstra2006, sec. 24.4.5]. Cuanto más ácida está la cuajada al moldearla, más fosfato cálcico se ha disuelto y menos sustancia tampón queda en el queso [@Walstra2006, sec. 24.4.5].
+
+La lactosa de la cuajada se controla con varias palancas:
+
+- **El desuerado en cuba.** Fija la lactosa que lleva la cuajada al molde; para obtener el mismo queso hay que moldear siempre con el mismo extracto seco (capítulo [El mapa tecnológico del queso](#sec-mietton)) [@IdeleORQUAL].
+- **La agitación.** Si es demasiado corta, los granos no pierden suficiente lactosa y aumenta el riesgo de postacidificación; si se alarga demasiado, la acidificación puede haber avanzado demasiado antes del moldeo [@IdeleORQUAL].
+- **El lavado o deslactosado.** Es la palanca más directa, porque ajusta la lactosa sin cambiar la humedad [@Walstra2006, sec. 24.4.5].
+- **La composición de la leche.** Una leche con mucha lactosa favorece la postacidificación [@Mahaut2003, p. 48]; una leche más grasa, con la misma tecnología, frena la sinéresis y deja un queso más húmedo y con más azúcares residuales [@IdeleORQUAL].
+
+En las pastas blandas, la lactosa residual condiciona el grado de postacidificación al inicio de la maduración, y para limitarla se emplea la levadura *Kluyveromyces lactis* (capítulo [La maduración](#sec-maduracion)).
+
 ## El momento del salado
 
 El momento del salado condiciona la mineralización de la cuajada y el pH al inicio de la maduración, porque frena o detiene la acidificación [@Mietton1994]:
@@ -201,5 +232,5 @@ El momento del salado condiciona la mineralización de la cuajada y el pH al ini
 ::: {.callout-tip}
 ## Resumen
 
-La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. El salado completa el desuerado, descalcifica, da sabor y, sobre todo, reduce la actividad de agua. Es un intercambio en las dos direcciones por la superficie: entra sal y salen agua, lactosa, minerales y nitrógeno soluble. Puede describirse con la ley de Fick y un coeficiente de difusión aparente; el tiempo hasta el equilibrio va de días a meses según el queso. El momento del salado condiciona la mineralización y el pH al inicio de la maduración.
+La mayoría de los quesos tienen entre un 0,8 y un 2,5 % de sal. El salado completa el desuerado, descalcifica, da sabor y, sobre todo, reduce la actividad de agua. Es un intercambio en las dos direcciones por la superficie: entra sal y salen agua, lactosa, minerales y nitrógeno soluble. Puede describirse con la ley de Fick y un coeficiente de difusión aparente; el tiempo hasta el equilibrio va de días a meses según el queso. El momento del salado condiciona la mineralización y el pH al inicio de la maduración. La sal frena la fermentación láctica, pero no la detiene; el pH final se controla con la lactosa que queda en la cuajada, y su exceso produce la postacidificación.
 :::

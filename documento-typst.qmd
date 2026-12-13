@@ -196,6 +196,13 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #v(4cm)
 ```
 
+{{< include 890-anexo-cinetica.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 900-glosario.qmd >}}
 
 ```{=typst}

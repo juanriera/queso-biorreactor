@@ -269,20 +269,26 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./890-anexo-cinetica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Cinética de la acidificación y postacidificación</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./900-glosario.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./910-cuestiones.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
   </div>
 </li>
       </ul>
@@ -322,7 +328,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">10 de diciembre de 2026</p>
+      <p class="date-modified">13 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -697,11 +703,11 @@ Figura&nbsp;3.2: Principio de la rotación de cepas y dos errores frecuentes: un
 </section>
 <section id="cinética-de-los-fermentos" class="level2" data-number="3.4">
 <h2 data-number="3.4" class="anchored" data-anchor-id="cinética-de-los-fermentos"><span class="header-section-number">3.4</span> Cinética de los fermentos</h2>
-<p>El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria. En la fase exponencial, la biomasa crece en proporción a la que ya hay, <span class="math inline">\(dX/dt = \mu X\)</span>, de modo que <span class="math inline">\(X = X_0\,e^{\mu t}\)</span>, donde <span class="math inline">\(\mu\)</span> es la <strong>velocidad específica de crecimiento</strong> (h<sup>−1</sup>). El crecimiento se expresa también con el <strong>tiempo de duplicación</strong>, <span class="math inline">\(t_d = \ln 2/\mu\)</span>, que solo tiene sentido mientras <span class="math inline">\(\mu\)</span> es constante<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">9</a></sup></span>. En quesería se le llama tiempo de generación: duplicar la dosis de siembra adelanta la curva de acidificación ese mismo tiempo (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
-<p>La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de <strong>Luedeking–Piret</strong>, formulada precisamente para la fermentación láctica<span class="citation" data-cites="Luedeking1959"><sup><a href="920-referencias.html#ref-Luedeking1959" role="doc-biblioref">10</a></sup></span>:</p>
+<p>El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria, a la que puede seguir una fase de muerte en la que las células pierden viabilidad y a menudo se lisan<span class="citation" data-cites="Doran2013 ShulerKargi2002"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">9</a>,<a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">10</a></sup></span>. En el queso, esa lisis de los fermentos libera las peptidasas que intervienen en la proteólisis secundaria (capítulo <a href="100-maduracion.html">La maduración</a>). En la fase exponencial, la biomasa crece en proporción a la que ya hay, <span class="math inline">\(dX/dt = \mu X\)</span>, de modo que <span class="math inline">\(X = X_0\,e^{\mu t}\)</span>, donde <span class="math inline">\(\mu\)</span> es la <strong>velocidad específica de crecimiento</strong> (h<sup>−1</sup>). El crecimiento se expresa también con el <strong>tiempo de duplicación</strong>, <span class="math inline">\(t_d = \ln 2/\mu\)</span>, que solo tiene sentido mientras <span class="math inline">\(\mu\)</span> es constante<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">9</a></sup></span>. En quesería se le llama tiempo de generación: duplicar la dosis de siembra adelanta la curva de acidificación ese mismo tiempo (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
+<p>La producción de ácido láctico está ligada al crecimiento y suele describirse con la ecuación de <strong>Luedeking–Piret</strong>, formulada precisamente para la fermentación láctica<span class="citation" data-cites="Luedeking1959"><sup><a href="920-referencias.html#ref-Luedeking1959" role="doc-biblioref">11</a></sup></span>:</p>
 <p><span class="math display">\[ \frac{dP}{dt} = \alpha \frac{dX}{dt} + \beta X \]</span></p>
 <p>donde <span class="math inline">\(P\)</span> es la concentración de producto (ácido láctico), <span class="math inline">\(X\)</span> la biomasa, <span class="math inline">\(\alpha\)</span> el coeficiente asociado al crecimiento y <span class="math inline">\(\beta\)</span> el asociado al mantenimiento celular.</p>
-<p>Dividiendo por <span class="math inline">\(X\)</span> se obtiene la velocidad específica de producción, <span class="math inline">\(q_P = \alpha\,\mu + \beta\)</span>. El ácido láctico es un producto de <strong>asociación mixta</strong>: una parte se forma mientras las células crecen y otra durante el crecimiento lento y la fase estacionaria<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">11</a></sup></span>. El término <span class="math inline">\(\beta X\)</span> corresponde al <strong>mantenimiento</strong>, la energía que las células consumen para seguir vivas sin crecer<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">9</a></sup></span>; por eso puede seguir formándose ácido cuando el crecimiento ya se ha frenado. Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">12</a></sup></span> usan esta ecuación para explicar el efecto de la dosis de siembra (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
+<p>Dividiendo por <span class="math inline">\(X\)</span> se obtiene la velocidad específica de producción, <span class="math inline">\(q_P = \alpha\,\mu + \beta\)</span>. El ácido láctico es un producto de <strong>asociación mixta</strong>: una parte se forma mientras las células crecen y otra durante el crecimiento lento y la fase estacionaria<span class="citation" data-cites="ShulerKargi2002"><sup><a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">10</a></sup></span>. El término <span class="math inline">\(\beta X\)</span> corresponde al <strong>mantenimiento</strong>, la energía que las células consumen para seguir vivas sin crecer<span class="citation" data-cites="Doran2013"><sup><a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">9</a></sup></span>; por eso puede seguir formándose ácido cuando el crecimiento ya se ha frenado. Mietton et al.<span class="citation" data-cites="Mietton1994"><sup><a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">12</a></sup></span> usan esta ecuación para explicar el efecto de la dosis de siembra (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
 <p>La fermentación es poco eficiente: produce 4 mol de ATP por mol de lactosa, frente a unos 76 por respiración. Para obtener la energía que necesitan, las bacterias fermentan mucho azúcar y producen grandes cantidades de ácido láctico<span class="citation" data-cites="Fox2017"><sup><a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">2</a></sup></span>.</p>
 <p>La curva de pH en función del tiempo tiene forma sigmoide; su forma depende sobre todo de la dosis de siembra, la temperatura, la capacidad tampón del medio y la inhibición por el propio ácido láctico. El capítulo <a href="080-acidificacion.html">La acidificación</a> describe esta curva con modelos sigmoides y estudia sus consecuencias.</p>
 </section>
@@ -758,11 +764,11 @@ Figura&nbsp;3.2: Principio de la rotación de cepas y dos errores frecuentes: un
 <div id="ref-Doran2013" class="csl-entry" role="listitem">
 <div class="csl-left-margin">9. </div><div class="csl-right-inline">Doran PM. Bioprocess Engineering Principles. 2.ª ed. Waltham: Academic Press; 2013. </div>
 </div>
-<div id="ref-Luedeking1959" class="csl-entry" role="listitem">
-<div class="csl-left-margin">10. </div><div class="csl-right-inline">Luedeking R, Piret EL. <a href="https://doi.org/10.1002/jbmte.390010406">A kinetic study of the lactic acid fermentation. Batch process at controlled pH</a>. Journal of Biochemical and Microbiological Technology and Engineering. 1959;1(4):393-412. </div>
-</div>
 <div id="ref-ShulerKargi2002" class="csl-entry" role="listitem">
-<div class="csl-left-margin">11. </div><div class="csl-right-inline">Shuler ML, Kargi F. Bioprocess Engineering: Basic Concepts. 2.ª ed. Upper Saddle River: Prentice Hall; 2002. </div>
+<div class="csl-left-margin">10. </div><div class="csl-right-inline">Shuler ML, Kargi F. Bioprocess Engineering: Basic Concepts. 2.ª ed. Upper Saddle River: Prentice Hall; 2002. </div>
+</div>
+<div id="ref-Luedeking1959" class="csl-entry" role="listitem">
+<div class="csl-left-margin">11. </div><div class="csl-right-inline">Luedeking R, Piret EL. <a href="https://doi.org/10.1002/jbmte.390010406">A kinetic study of the lactic acid fermentation. Batch process at controlled pH</a>. Journal of Biochemical and Microbiological Technology and Engineering. 1959;1(4):393-412. </div>
 </div>
 <div id="ref-Mietton1994" class="csl-entry" role="listitem">
 <div class="csl-left-margin">12. </div><div class="csl-right-inline"><span class="nocase">Mietton B, Desmazeaud M, de Roissart H, Weber F</span>. La transformation du lait en fromage. En: <span class="nocase">de Roissart H, Luquet FM, editores</span>. Bactéries lactiques: aspects fondamentaux et technologiques. Uriage: Lorica; 1994. p. 55-133. </div>

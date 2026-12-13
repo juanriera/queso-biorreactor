@@ -1,0 +1,78 @@
+# Cinética de la acidificación y postacidificación {#sec-anexo-cinetica}
+
+Este anexo desarrolla con ecuaciones lo que el apartado [El fenómeno de la postacidificación](#sec-postacidificacion) explica de forma cualitativa. Parte del modelo de Luedeking–Piret (capítulo [Los biocatalizadores](#sec-biocatalizadores)), lo acopla con el crecimiento logístico y con el consumo de sustrato, y lo amplía con la limitación por la lactosa y con la inhibición, para mostrar por qué la acidificación puede continuar después del salado y qué fija el pH final.
+
+## El modelo de Luedeking–Piret {#sec-anexo-lp}
+
+Luedeking y Piret propusieron el modelo a partir de la fermentación láctica [@Luedeking1959]. La velocidad de formación de producto es la suma de un término asociado al crecimiento y otro proporcional a la biomasa presente:
+
+$$ \frac{dP}{dt} = \alpha \frac{dX}{dt} + \beta X $$
+
+donde $P$ es la concentración de producto (ácido láctico), $X$ la concentración de biomasa, $\alpha$ el coeficiente asociado al crecimiento (masa de producto por masa de biomasa formada) y $\beta$ el coeficiente no asociado al crecimiento (masa de producto por masa de biomasa y unidad de tiempo). Dividiendo por $X$ se obtiene la velocidad específica de producción:
+
+$$ q_P = \alpha\,\mu + \beta $$
+
+Representando $q_P$ frente a $\mu$ se obtiene una recta de pendiente $\alpha$ y ordenada en el origen $\beta$. Según el valor de los coeficientes, los productos se clasifican en asociados al crecimiento ($\beta = 0$), no asociados ($\alpha = 0$) y de asociación mixta ($\alpha, \beta > 0$); el ácido láctico es un producto de asociación mixta [@ShulerKargi2002, pp. 166–168].
+
+Doran llega a la misma ecuación por otro camino. El ácido láctico es un producto acoplado directamente al metabolismo energético, porque se forma en la ruta que genera el ATP [@Doran2013, tabla 12.9]. Las células necesitan ATP para crecer, pero también para funciones de **mantenimiento** que realizan aunque no crezcan, como la renovación de sus componentes o la regulación del pH interno. Por eso la velocidad de producción tiene un término ligado al crecimiento y otro ligado al mantenimiento, $q_P = Y_{PX}\,\mu + m_P$, donde $Y_{PX}$ es el rendimiento de producto respecto a la biomasa y $m_P$ la velocidad específica de producción debida al mantenimiento [@Doran2013, sección 12.10.1, ec. 12.99–12.101]. Es la ecuación de Luedeking–Piret con $\alpha = Y_{PX}$ y $\beta = m_P$, y explica por qué el término $\beta$ sigue produciendo ácido cuando el crecimiento se ha detenido.
+
+## Acoplamiento con el crecimiento logístico {#sec-anexo-logistico}
+
+Si el crecimiento sigue la ecuación logística, en la que la velocidad específica de crecimiento disminuye a medida que la biomasa se acerca a un máximo $X_m$ [@ShulerKargi2002, ec. 6.54–6.56]:
+
+$$ \frac{dX}{dt} = \mu_m X \left(1 - \frac{X}{X_m}\right) \qquad X(t) = \frac{X_0\,e^{\mu_m t}}{1 - \dfrac{X_0}{X_m}\left(1 - e^{\mu_m t}\right)} $$
+
+la ecuación de Luedeking–Piret puede integrarse. El término $\alpha\,dX/dt$ da $\alpha\,[X(t) - X_0]$, y el término $\beta X$ da la integral de la curva logística. El resultado, deducido aquí, es:
+
+$$ P(t) = P_0 + \alpha\,[X(t) - X_0] + \beta\,\frac{X_m}{\mu_m}\,\ln\left[1 - \frac{X_0}{X_m}\left(1 - e^{\mu_m t}\right)\right] $$
+
+Dos consecuencias son útiles para interpretar datos. En la fase exponencial domina el término $\alpha$, y la curva de producto reproduce la forma sigmoide del crecimiento: es la razón de fondo de que los modelos sigmoides describan bien las curvas de acidificación (capítulo [La acidificación](#sec-acidificacion)). En la fase estacionaria, $dX/dt \approx 0$ y la producción continúa con una pendiente constante, $dP/dt = \beta X_m$, lo que permite estimar $\beta$ directamente a partir de ese tramo.
+
+## El consumo de sustrato {#sec-anexo-sustrato}
+
+El balance de sustrato tiene la misma estructura. Cuando no hay producto extracelular, o cuando el producto está acoplado al metabolismo energético, el sustrato se consume para crecer y para mantenerse:
+
+$$ -\frac{dS}{dt} = \frac{1}{Y_{XS}}\,\frac{dX}{dt} + m_S X $$
+
+donde $Y_{XS}$ es el rendimiento real de biomasa respecto al sustrato y $m_S$ el coeficiente de mantenimiento [@Doran2013, sección 12.11, ec. 12.103–12.105]. En los productos acoplados al metabolismo energético esta ecuación no lleva un término propio de producto, porque el producto se forma a partir del mismo sustrato que se consume para crecer y mantenerse [@Doran2013, sección 12.11.2]. En las bacterias lácticas homofermentativas, el sustrato de mantenimiento se convierte en ácido láctico: $m_S$ y $\beta$ describen el mismo flujo, visto desde la lactosa o desde el producto. La estequiometría une los dos: un mol de lactosa da cuatro moles de ácido láctico [@Walstra2006, sec. 13.1], es decir, unos 1,05 g de ácido por gramo de lactosa.
+
+## Limitación por sustrato e inhibición {#sec-anexo-inhibicion}
+
+El modelo de Luedeking–Piret no incluye por sí mismo ni la limitación por sustrato ni la inhibición. Para la limitación, la forma habitual es la ecuación de Monod, en la que la velocidad depende de la concentración del sustrato limitante a través de un factor $S/(K_S + S)$ [@Doran2013, ec. 12.91]. Para la inhibición por producto se emplean varias expresiones; una de las más sencillas reduce la velocidad con el factor $(1 - P/P_m)^n$, que se anula cuando el producto alcanza una concentración máxima $P_m$ [@ShulerKargi2002, ec. 6.42–6.44].
+
+En la leche y en la cuajada, lo que detiene el crecimiento de los fermentos es la concentración de ácido láctico sin disociar, que aumenta al bajar el pH; cuando el crecimiento se frena, el sistema enzimático sigue transformando lactosa, y solo en condiciones más extremas se detiene también la producción de ácido [@Walstra2006, sec. 13.2]. La sal y la temperatura baja frenan además la fermentación [@Walstra2006, sec. 25.1]. Combinando estas piezas, un modelo conceptual de la acidificación de la cuajada puede escribirse así:
+
+$$ \frac{dX}{dt} = \mu_m X \left(1 - \frac{X}{X_m}\right)\left(1 - \frac{P}{P_X}\right) $$
+
+$$ \frac{dP}{dt} = \left(\alpha\,\frac{dX}{dt} + \beta X\right)\frac{S}{K_S + S}\left(1 - \frac{P}{P_P}\right) g $$
+
+$$ \frac{dS}{dt} = -\frac{1}{Y_{PS}}\,\frac{dP}{dt} $$
+
+donde $P_X$ es la concentración de ácido que detiene el crecimiento y $P_P$, mayor que $P_X$, la que detiene la producción; $Y_{PS}$ es el rendimiento de ácido respecto a la lactosa, y $g$ un factor entre 0 y 1 que representa el freno de la sal. Que $P_P$ sea mayor que $P_X$ expresa el desacoplamiento entre crecimiento y metabolismo. El modelo es una construcción propia, hecha con las formas generales de las fuentes citadas; no se ha ajustado a datos de cuajada.
+
+## Lectura de la postacidificación {#sec-anexo-lectura}
+
+Mientras quede lactosa en cantidad apreciable, el factor $S/(K_S + S)$ vale casi 1 y la velocidad depende solo de la biomasa y de los factores de inhibición. Estos son graduales: frenan la producción de ácido sin anularla hasta concentraciones altas. La acidificación termina, por tanto, por una de dos causas:
+
+- **el agotamiento de la lactosa**, si la cuajada contiene solo la necesaria para llegar al pH buscado;
+- **la inhibición completa**, si la cuajada conserva más lactosa; entonces el fermento, frenado pero activo, sigue produciendo ácido hasta que el propio ácido lo detiene.
+
+La postacidificación es el tramo que va del pH buscado al pH al que la inhibición detiene la fermentación. La cantidad de lactosa no cambia el punto en que la inhibición detiene el fermento; lo que decide el resultado es qué ocurre primero. La sal solo reduce el factor $g$: retrasa la postacidificación, pero no la evita.
+
+La @fig-simulacion-postacidificacion ilustra estas ideas con el modelo anterior. En el panel (a), el crecimiento se detiene en unas horas, cuando el ácido alcanza $P_X$, mientras que la producción de ácido continúa gracias al término de mantenimiento. En el panel (b), dos cuajadas con la misma biomasa y la misma inhibición se diferencian solo en su lactosa inicial. La primera agota la lactosa y se estabiliza en el pH buscado; la segunda sigue acidificándose después del salado, más despacio, durante días.
+
+![Simulación ilustrativa de la acidificación de una cuajada con el modelo de este anexo. (a) Biomasa y ácido láctico en una cuajada con exceso de lactosa: el crecimiento se detiene y la fermentación continúa. (b) Ácido láctico en dos cuajadas que solo difieren en su lactosa inicial; el salado reduce a la mitad la velocidad de producción. Parámetros elegidos solo para ilustrar, en unidades arbitrarias: $\mu_m$ = 0,9 h^−1^, $X_m$ = 1, $X_0$ = 0,01, $\alpha$ = 1, $\beta$ = 0,08 h^−1^, $P_X$ = 0,6, $P_P$ = 2,0, $K_S$ = 0,05, $Y_{PS}$ = 1,05, $g$ = 0,5 desde el salado (8 h); lactosa inicial 1,15 y 3,0. Elaboración propia.](imagenes/890/simulacion_postacidificacion.png){#fig-simulacion-postacidificacion width=100%}
+
+## Límites del modelo {#sec-anexo-limites}
+
+El modelo explica el fenómeno, pero no permite calcularlo en un queso concreto, por tres razones:
+
+- **Predice ácido láctico, no pH.** La relación entre los dos no es lineal, porque depende del poder tampón de la cuajada, que a su vez cambia con la acidificación: cuanto más ácida está la cuajada al moldearla, más fosfato cálcico se ha disuelto y menos sustancia tampón queda en el queso [@Walstra2006, sec. 24.4.5]. Pasar del ácido al pH exige una curva de valoración de la cuajada.
+- **Supone una cuajada homogénea.** En los quesos salados en salmuera, la sal entra desde la superficie y tarda días en llegar al centro (capítulo [El salado](#sec-salado)); el factor $g$ varía con la posición y con el tiempo, y el modelo tendría que combinarse con la ecuación de difusión.
+- **Sus parámetros no están medidos en cuajada.** El libro no dispone de datos de biomasa ni de constantes como $K_S$, $P_X$ o $P_P$ para los fermentos queseros; las curvas de acidificación de que se dispone son de pH (capítulo [La acidificación](#sec-acidificacion)).
+
+::: {.callout-tip}
+## Resumen
+
+La ecuación de Luedeking–Piret describe la producción de ácido láctico con un término ligado al crecimiento y otro ligado al mantenimiento, y este segundo término explica que la fermentación continúe cuando las bacterias ya no crecen. Acoplada al crecimiento logístico y al consumo de lactosa, y ampliada con la limitación por sustrato y con una inhibición gradual por el ácido y por la sal, permite entender la postacidificación: la acidificación termina por agotamiento de la lactosa o por inhibición completa, y el pH final lo decide cuál de las dos ocurre primero. La sal solo frena el proceso; el pH final se controla con la lactosa de la cuajada. El modelo es conceptual: predice ácido y no pH, supone una cuajada homogénea y no tiene parámetros medidos en queso.
+:::

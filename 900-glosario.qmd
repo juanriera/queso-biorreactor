@@ -84,6 +84,8 @@
 
 **Plasmina**: proteasa propia de la leche, activa a pH alto y resistente a la pasteurización; hidroliza sobre todo la β-caseína.
 
+**Postacidificación**: acidificación que continúa después del desmoldeo y del salado, cuando la cuajada conserva más lactosa de la necesaria para llegar al pH buscado; la sal la frena, pero no la detiene.
+
 **Psicrotrofos**: microorganismos que crecen a temperaturas de refrigeración, como *Pseudomonas*; sus proteasas y lipasas degradan la leche almacenada.
 
 **Quimosina**: proteasa aspártica del cuajo de los rumiantes lactantes; corta la κ-caseína en el enlace Phe105–Met106.
