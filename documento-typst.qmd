@@ -205,6 +205,20 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #v(4cm)
 ```
 
+{{< include 893-anexo-tamizado.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
+{{< include 895-anexo-analisis-imagen.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
 {{< include 900-glosario.qmd >}}
 
 ```{=typst}

@@ -74,13 +74,13 @@ La @fig-modelos-acidificacion compara los tres modelos con curvas simuladas.
 
 ::: {#fig-modelos-acidificacion layout-ncol=2}
 
-![Logístico: acidificación rápida y lenta con el mismo pH final.](imagenes/080/01-mod-logistica.png){#fig-mod-logistico}
+![](imagenes/080/01-mod-logistica.png)
 
-![Gompertz: la inflexión llega con el 63,2 % del descenso.](imagenes/080/02-mod-gompertz.png){#fig-mod-gompertz}
+![](imagenes/080/02-mod-gompertz.png)
 
-![Richards: efecto de $\nu$ (0,5; 1,0; 1,5).](imagenes/080/03-mod-richards-nu.png){#fig-mod-richards}
+![](imagenes/080/03-mod-richards-nu.png)
 
-Curvas de acidificación simuladas con los tres modelos. Elaboración propia.
+Curvas de acidificación simuladas con los tres modelos: (a) logístico, acidificación rápida y lenta con el mismo pH final; (b) Gompertz, la inflexión llega con el 63,2 % del descenso; (c) Richards, efecto de $\nu$ (0,5; 1,0; 1,5). Elaboración propia.
 :::
 
 ### Comparación con datos reales

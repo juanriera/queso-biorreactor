@@ -35,9 +35,9 @@ La tabla corrige una idea extendida: el gel láctico no desuera mal por ser poco
 
 ::: {#fig-gel-cuajo layout-ncol=2}
 
-![Gel láctico](imagenes/050/foto_gel_lactico.jpg){#fig-gel-cuajo-a}
+![](imagenes/050/foto_gel_lactico.jpg)
 
-![Gel de cuajo en la prueba de corte](imagenes/050/foto_prueba_corte.jpg){#fig-gel-cuajo-b}
+![](imagenes/050/foto_prueba_corte.jpg)
 
 Aspecto de los dos geles extremos: (a) gel láctico, friable y sin cohesión; (b) gel de cuajo en la prueba de corte, que se abre con bordes netos y deja salir un suero claro.
 :::

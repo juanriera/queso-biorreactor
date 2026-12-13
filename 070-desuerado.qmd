@@ -6,6 +6,7 @@
 - Entender los mecanismos activos (sinéresis) y pasivos (porosidad, permeabilidad) del desuerado.
 - Relacionar el comportamiento al desuerado con el tipo de cuajada.
 - Conocer las operaciones de desuerado en cuba y en molde.
+- Evaluar la regularidad del corte por las pérdidas en el suero y por la medida del tamaño de los granos.
 - Relacionar las condiciones de desuerado con la humedad y la composición del queso.
 :::
 
@@ -72,7 +73,7 @@ Walstra et al. [-@Walstra2006] añaden tres observaciones útiles para el contro
 - **Temperatura.** Una subida muy rápida, por ejemplo añadiendo agua caliente, contrae tan deprisa la capa exterior del grano que forma una **piel** poco permeable, y el desuerado se frena.
 - **Punto final.** Al principio sale mucho suero y la humedad de la cuajada baja poco; al final sale poco suero y la humedad baja mucho. Por eso el final de la agitación permite ajustar la humedad con precisión.
 
-El tamaño del grano es especialmente importante. El suero sale a través del propio grano, de modo que el tiempo característico de desuerado crece con el cuadrado de la dimensión del grano, como en cualquier proceso controlado por difusión o por flujo en un medio poroso. Granos pequeños desueran más deprisa y dan quesos más secos; granos grandes retienen más humedad. Una distribución de tamaños muy dispersa produce cuajadas heterogéneas: los granos finos se secan en exceso o se pierden con el suero, y los gruesos quedan húmedos. El tamaño del grano puede evaluarse por tamizado o por análisis de imagen, y con ello pueden establecerse indicadores del tamaño, de su variabilidad y de la regularidad de la superficie de los granos. El análisis de imagen mide a la vez el tamaño y la forma; aplicado en queserías artesanales de leche de oveja, mostró distribuciones de tamaño muy heterogéneas después del corte y la agitación, y relacionó el tamaño con el rendimiento quesero y la forma con las condiciones de agitación y las pérdidas de grasa [@Aldalur2019].
+El tamaño del grano es especialmente importante. El suero sale a través del propio grano, de modo que el tiempo característico de desuerado crece con el cuadrado de la dimensión del grano, como en cualquier proceso controlado por difusión o por flujo en un medio poroso. Granos pequeños desueran más deprisa y dan quesos más secos; granos grandes retienen más humedad. Una distribución de tamaños muy dispersa produce cuajadas heterogéneas: los granos finos se secan en exceso o se pierden con el suero, y los gruesos quedan húmedos. El tamaño del grano puede evaluarse por tamizado o por análisis de imagen, y con ello pueden establecerse indicadores del tamaño, de su variabilidad y de la regularidad de la superficie de los granos. El análisis de imagen mide a la vez el tamaño y la forma; aplicado en queserías artesanales de leche de oveja, mostró distribuciones de tamaño muy heterogéneas después del corte y la agitación, y relacionó el tamaño con el rendimiento quesero y la forma con las condiciones de agitación y las pérdidas de grasa [@Aldalur2019]. El apartado [La regularidad del corte y su medida](#sec-regularidad-corte) describe los dos métodos.
 
 La razón es geométrica. Para un mismo volumen de cuajada, la superficie total de los granos es inversamente proporcional a su tamaño: en cubos de lado $a$, $S = 6V/a$. Cada vez que el corte reduce el lado a la mitad, la superficie por la que sale el suero se duplica y el recorrido del suero hasta esa superficie se reduce a la mitad (@fig-corte-superficie). Como el caudal es proporcional a la superficie e inversamente proporcional al recorrido (ley de Darcy para la sinéresis; ley de Fick para la difusión de la lactosa en el lavado o de la sal en el salado), el tiempo de desuerado se reduce unas cuatro veces (@tbl-corte-superficie).
 
@@ -100,6 +101,69 @@ La consecuencia práctica es que la regularidad del corte importa tanto como su 
 La @fig-desuerado-irregular muestra el resultado en un queso tradicional: la zona central, más amarilla y de aspecto más cerrado y céreo, corresponde a cuajada que retuvo suero, con una acidificación y una maduración distintas de las del resto de la pasta.
 
 ![Queso tradicional (Gamonéu) con desuerado irregular: la cuajada retuvo suero en el interior, que aparece como una zona más amarilla y de textura distinta. Fotografía: Juan Riera.](imagenes/070/foto_gamoneu_desuerado_irregular.jpg){#fig-desuerado-irregular width=75%}
+
+## La regularidad del corte y su medida {#sec-regularidad-corte}
+
+El corte de la cuajada (en francés, *décaillage*) condiciona la regularidad de todo el desuerado posterior. El problema es más importante en las pastas prensadas, cocidas y no cocidas, en las que el corte se hace de forma continua en cubas mecanizadas, con las mismas herramientas que después agitan los granos (capítulo [Equipos y líneas de proceso](#sec-equipos)).
+
+Un corte regular da un desuerado homogéneo y permite evacuar bien el suero intragranular y el intergranular, en la cuba y en el molde. Un corte irregular tiene varias consecuencias:
+
+- el desuerado es irregular, porque los granos de distinto tamaño desueran a distinta velocidad;
+- la mineralización de la cuajada también es irregular, lo que afecta a su cohesión y se traduce en diferencias de HFD y de la relación Ca/ESD;
+- los quesos son menos regulares entre sí, sobre todo en los formatos pequeños;
+- suelen formarse **finos**, que se pierden con el suero y reducen el rendimiento, salvo con sistemas de moldeo que los reincorporan a la cuajada, como el moldeo en bandeja de preprensado.
+
+### Indicadores de un corte eficaz
+
+Un corte eficaz produce pocos finos y granos de tamaño regular. Su eficacia puede evaluarse de dos maneras.
+
+**Por las pérdidas en el suero.** Un gel demasiado blando o poco elástico en el momento del corte aumenta las pérdidas de grasa y de proteína en el suero. El volumen de finos del suero se mide por sedimentación en un cono de Imhoff; un buen resultado está entre 2 y 4 mL/L. Las pérdidas de grasa se estiman con la recuperación de MG y la relación G/MP (capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia)).
+
+**Por la medida directa del tamaño de los granos.** Hay dos métodos: el tamizado en húmedo, que es el de referencia, y el análisis de imagen.
+
+### El tamizado en húmedo
+
+El tamizado separa los granos por tamaños en una columna de tamices vibrantes y da la distribución de tamaños en masa. El procedimiento es el siguiente:
+
+1. Se toma una muestra representativa de cuajada y suero de la cuba en momentos definidos del proceso, por ejemplo al final del corte y antes del moldeo.
+2. Se pone de inmediato en un fijador, que endurece la superficie de los granos y detiene su evolución. Los protocolos antiguos usaban formol (disolución de formaldehído), que exige trabajar bajo campana de extracción; hoy se sustituye por disoluciones alcohólicas o por etanol.
+3. Se tamiza en húmedo, con aporte continuo de agua, a través de una serie de tamices de luz decreciente.
+4. Se pesan los granos retenidos en cada tamiz después de escurrirlos y secarlos, y se calculan la distribución de tamaños en masa y sus diámetros característicos.
+
+El anexo [Tamizado en húmedo del grano de cuajada](#sec-anexo-tamizado) describe el procedimiento completo y lo aplica a una serie de ensayos en cubas industriales.
+
+Si se mide el diámetro medio después del corte ($d_c$) y en el vaciado de la cuba ($d_v$), puede calcularse un coeficiente de reducción en volumen:
+
+$$ C_r = 1 - \frac{d_v^3}{d_c^3} $$
+
+que expresa la fracción del volumen inicial de los granos que se ha perdido en la cuba.
+
+La @fig-distribucion-grano compara las distribuciones de una pasta prensada no cocida (Saint-Paulin), con un diámetro medio de 4,66 mm, y de una cocida (Emmental), con 2,56 mm. En el Saint-Paulin, la mitad de la masa de cuajada está en granos de 3,55 a 7,1 mm; en el Emmental, algo más del 70 % está entre 1 y 3,55 mm.
+
+![Distribución de tamaños de grano, en masa, obtenida por tamizado en húmedo después del corte en una pasta prensada no cocida (Saint-Paulin) y una cocida (Emmental). La zona sombreada corresponde a los finos (menos de 1 mm). Elaboración propia.](imagenes/070/distribucion_tamano_grano.svg){#fig-distribucion-grano width=90%}
+
+### El análisis de imagen
+
+El análisis de imagen procesa una fotografía de los granos con un programa como ImageJ, de uso libre, y calcula para cada partícula, en el plano, numerosos indicadores (@fig-analisis-imagen): diámetros máximo y mínimo, superficie e indicadores de forma. Necesita fotografías de buena calidad. Es barato y rápido, y no requiere formol. Sus resultados, sin embargo, no son comparables con los del tamizado, porque la distribución se expresa en número de partículas y no en masa. El anexo [Análisis de imagen del grano de cuajada](#sec-anexo-analisis-imagen) desarrolla el método y lo aplica a imágenes simuladas.
+
+![Análisis de imagen de los granos de cuajada: (a) granos extendidos sobre un fondo negro; (b) contornos de las partículas detectados por el programa, a partir de los cuales se calculan sus dimensiones y su forma.](imagenes/070/analisis_imagen_granos.jpg){#fig-analisis-imagen}
+
+### Las herramientas de corte
+
+Las cubas cortan con hilos (de 0,5 o 0,2 mm de diámetro) o con cuchillas. Las cuchillas dan un corte más neto y, por tanto, menos pérdidas de grasa y de finos. En queserías de Comté, en 2006, la sustitución de hilos de 0,5 mm por cuchillas finas de 0,2 mm redujo las pérdidas de grasa en el suero de 6 a 4,6 g/L; en una quesería de 3,5 millones de litros al año, la ganancia fue de 166 g por 100 L de leche, unas 5,8 t al año.
+
+- Las **cuchillas finas** (0,2 mm) se montan en cubas abiertas. Son muy cortantes pero frágiles, y se instalan sobre resortes para que no se rompan.
+- Las **cuchillas gruesas** (0,8 a 2 mm) se montan en cubas cerradas. Son cortantes y más resistentes. La misma herramienta corta y agita: basta con invertir el sentido de giro.
+
+Las cuchillas deben afilarse cuando aumentan los finos y la grasa en el suero.
+
+### Adaptar el corte al gel: un ejemplo
+
+Dos queserías fabrican el mismo Emmental en cubas idénticas y buscan el mismo tamaño de grano, pero la quesería 1 acelera el corte mucho más deprisa que la 2 (@fig-perfiles-corte). Las recetas difieren en dos puntos. La leche de la quesería 1 tiene 2 g/L más de proteína, y se cuaja a una temperatura 2 °C más baja; la desnaturalización de las proteínas séricas y el factor *X* (capítulo [La coagulación](#sec-coagulacion)) son los mismos. El gel de la quesería 1 se organiza más deprisa, y la mayor velocidad de corte compensa su mayor firmeza para obtener el mismo tamaño de grano.
+
+![Velocidad de rotación de las herramientas durante el corte en dos queserías que fabrican Emmental en cubas idénticas. La quesería 1, con más proteína en la leche y una temperatura de cuajado 2 °C más baja, acelera el corte más deprisa para obtener el mismo tamaño de grano. Elaboración propia.](imagenes/070/perfiles_velocidad_corte.svg){#fig-perfiles-corte width=80%}
+
+El programa de corte, por tanto, no es fijo: se ajusta a la firmeza del gel en el momento del corte (apartado [El punto de corte](#sec-corte)).
 
 ## Desuerado en cuba
 
@@ -152,5 +216,5 @@ Estas pérdidas son pérdidas de rendimiento. El capítulo [Economía del proces
 ::: {.callout-tip}
 ## Resumen
 
-El desuerado combina un fenómeno activo, la sinéresis, y fenómenos pasivos, la porosidad y la permeabilidad del gel, que dependen del tipo de cuajada. Se controla con acciones mecánicas, térmicas y fisicoquímicas; la acidificación lo favorece hasta pH 4,6 y lo frena por debajo. El tamaño del grano y la homogeneidad de la temperatura son determinantes. Las pérdidas de grasa y finos en el suero reducen el rendimiento.
+El desuerado combina un fenómeno activo, la sinéresis, y fenómenos pasivos, la porosidad y la permeabilidad del gel, que dependen del tipo de cuajada. Se controla con acciones mecánicas, térmicas y fisicoquímicas; la acidificación lo favorece hasta pH 4,6 y lo frena por debajo. El tamaño del grano, la regularidad del corte y la homogeneidad de la temperatura son determinantes; la regularidad del corte se evalúa por las pérdidas en el suero y por tamizado en húmedo o análisis de imagen. Las pérdidas de grasa y finos en el suero reducen el rendimiento.
 :::

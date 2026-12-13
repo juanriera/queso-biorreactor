@@ -1,0 +1,156 @@
+# Análisis de imagen del grano de cuajada {#sec-anexo-analisis-imagen}
+
+Este anexo desarrolla el método de análisis de imagen que el apartado [La regularidad del corte y su medida](#sec-regularidad-corte) presenta como alternativa al tamizado en húmedo (anexo [Tamizado en húmedo del grano de cuajada](#sec-anexo-tamizado)). Describe la toma de la imagen, la segmentación, las medidas de cada grano y los indicadores que resumen una muestra, y los aplica a tres escenarios de corte con imágenes simuladas. El cálculo se hace con el script `scripts/medir_granos.R`, que usa el paquete EBImage de R [@Pau2010]; las imágenes y los resultados están en la carpeta `datos/granos/`.
+
+## La toma de la imagen {#sec-anexo-ai-toma}
+
+Los granos se extienden sobre un fondo oscuro, separados entre sí para que no formen grumos, y se fotografían con la cámara paralela a la bandeja. Aldalur et al. [-@Aldalur2019] extendían la cuajada sobre una lámina de plástico negro, separaban los granos con una espátula y hacían la fotografía en los cinco minutos siguientes a la toma de la muestra, porque la sinéresis continúa y los granos siguen cambiando de tamaño.
+
+La imagen necesita una referencia de escala en el mismo plano que los granos. El script busca dos tarjetas en dos esquinas opuestas de la imagen (@fig-imagen-granos). Cada tarjeta es blanca, con un cuadrado negro de 20 mm de lado en el centro; el borde blanco separa el cuadrado del fondo oscuro de la bandeja, y el script mide el área del cuadrado negro dentro de la zona interior a la tarjeta. La primera da la escala, en píxeles por milímetro; la segunda comprueba que la escala es la misma en toda la imagen, es decir, que la cámara estaba paralela a la bandeja. Si las tarjetas se imprimen, conviene medir el cuadrado con un calibre y corregir su lado en el script, porque las impresoras pueden alterar ligeramente el tamaño.
+
+La resolución tiene que ser suficiente para que los granos más pequeños que interesa medir ocupen varios píxeles de lado. Las imágenes de este anexo tienen 4000 × 3000 píxeles y 20 píxeles por milímetro: un grano de 4 mm ocupa 80 píxeles y un fino de 0,5 mm, 10.
+
+![Imagen simulada de una muestra de grano con corte irregular: granos enteros de tamaño variable y fragmentos, sobre fondo negro, con las dos tarjetas de escala en las esquinas.](imagenes/895/imagen_granos.jpg){#fig-imagen-granos width=90%}
+
+## Procedimiento operativo {#sec-anexo-ai-procedimiento}
+
+La fiabilidad del análisis depende sobre todo de que la muestra y la imagen se obtengan siempre de la misma manera. El procedimiento es el siguiente:
+
+1. **Material.** Una bandeja de fondo negro mate, las dos tarjetas de escala, una cámara fijada sobre un soporte, paralela a la bandeja, y una iluminación difusa y uniforme. La distancia, el enfoque y la exposición deben ser los mismos durante toda una campaña de medidas.
+2. **Puntos de muestreo y repeticiones.** En cada momento del proceso se toman submuestras en varios puntos de la cuba, por ejemplo tres. Al poner el método a punto, conviene además hacer varias fotos de un mismo punto. Las repeticiones de un punto miden la repetibilidad del método; las diferencias entre puntos miden la homogeneidad de la cuba. Sin conocer la repetibilidad no puede saberse si una diferencia entre puntos o entre cubas es real. El nombre de cada imagen recoge el punto y la repetición.
+3. **Tamaño de la muestra.** Cada imagen debe contener un número suficiente de granos para que los percentiles extremos, y con ellos el span, sean estables. Las imágenes de este anexo tienen entre 146 y 216 objetos. Como orientación, el volumen de cuajada necesario es el número de granos por el volumen de cada uno: 150 granos cúbicos de 6 mm de arista ocupan unos 30 cm³, y de 4 mm, unos 10 cm³. Visualmente, en las imágenes del anexo los granos cubren entre el 8 y el 18 % de un campo de 200 × 150 mm. Si una imagen tiene pocos granos, pueden sumarse varias del mismo punto. El número mínimo de granos habría que fijarlo cuando se conozca la repetibilidad.
+4. **Escurrido.** El suero se escurre siempre de la misma manera, con cuidado de no perder los finos. El suero que queda sobre los granos produce reflejos.
+5. **Extendido.** Los granos se extienden sobre la bandeja sin dañarlos, separándolos con una espátula, con poca densidad para que no se toquen ni se superpongan. Se deja un margen libre junto a los bordes de la imagen y alrededor de las tarjetas. El script descarta los granos que tocan esos bordes, como protección frente a un error, pero cada grano descartado es información perdida.
+6. **Tiempo.** La fotografía se hace en los cinco minutos siguientes a la toma de la muestra y siempre con el mismo intervalo, porque la sinéresis continúa.
+7. **Comprobación.** Después del análisis se revisan tres cosas: la diferencia de escala entre las dos tarjetas, que el script compara con un límite (2 %, valor propuesto sin validar; por encima, hay que repetir la foto); el número de objetos descartados por tocar el borde, y las imágenes de control, para detectar granos unidos o partidos y reflejos sobre los granos.
+8. **Registro.** Con cada serie se anotan la versión del script y sus parámetros. No deben cambiarse durante una campaña de medidas, porque los resultados dejan de ser comparables.
+
+## Segmentación {#sec-anexo-ai-segmentacion}
+
+La segmentación separa en la imagen los píxeles de los granos de los del fondo y asigna cada grano a un objeto distinto. El script lo hace en cinco pasos:
+
+1. **Umbral.** Convierte la imagen a luminancia, la suaviza ligeramente y la binariza con el umbral de Otsu, que elige el nivel de gris que mejor separa las dos clases de píxeles del histograma [@Otsu1979]. Las zonas de las tarjetas se excluyen.
+2. **Limpieza.** Una apertura morfológica elimina los píxeles sueltos y el relleno de huecos cierra los granos con zonas interiores más oscuras.
+3. **Separación de los granos en contacto.** Dos granos que se tocan forman en la máscara un solo objeto. Para separarlos, el script calcula el mapa de distancias (la distancia de cada píxel del grano al fondo), lo suaviza y le aplica el algoritmo *watershed*, que divide el objeto por el estrechamiento que queda entre los máximos del mapa, que corresponden a los centros de los granos. El suavizado evita que un grano rectangular se parta por la mitad.
+4. **Objetos en el borde.** Los objetos que tocan el borde de la imagen o el límite de las zonas de las tarjetas están cortados y se medirían más pequeños de lo que son. El script los marca y los excluye de los indicadores.
+5. **Control.** El script guarda una copia de cada imagen con los contornos detectados dibujados en rojo (@fig-detalle-contornos), para revisar a simple vista que la segmentación es correcta.
+
+![Detalle de la imagen de control: contornos detectados (en rojo) y línea de separación de dos granos en contacto. Las manchas blancas pequeñas son reflejos, que el script identifica y excluye.](imagenes/895/detalle_contornos.jpg){#fig-detalle-contornos width=80%}
+
+## Las medidas de cada grano {#sec-anexo-ai-medidas}
+
+Para cada objeto, el script mide en el plano de la imagen:
+
+- **Área** ($A$), en mm², y a partir de ella el **diámetro equivalente**, el diámetro del círculo de la misma área: $d_{eq} = \sqrt{4A/\pi}$.
+- **Perímetro** ($P$), como longitud del contorno, contando $\sqrt{2}$ píxeles en cada paso diagonal. Contar simplemente los píxeles del borde subestima el perímetro y da circularidades mayores que 1.
+- **Anchura mínima**, o diámetro de Feret mínimo: la menor distancia entre dos rectas paralelas tangentes al contorno. Es la dimensión que decide si un grano pasa por una abertura, y por tanto la más próxima a lo que clasifica un tamiz; en un grano cúbico coincide con la arista.
+- **Eje mayor** y **excentricidad** de la elipse equivalente, que describen el alargamiento.
+- **Circularidad**, $C = 4\pi A/P^2$, la misma que usan Aldalur et al. [-@Aldalur2019]. Vale 1 en un círculo y disminuye cuanto más se aleja el contorno de esa forma. Un cuadrado perfecto tiene $C = \pi/4 \approx 0{,}785$; un grano cúbico de esquinas redondeadas queda algo por encima.
+- **Brillo**: el percentil 99 de la luminancia del objeto, que sirve para reconocer los reflejos.
+
+Los objetos de menos de 0,2 mm² no se miden, porque ocupan muy pocos píxeles. Ese límite corresponde a un diámetro equivalente de 0,5 mm. Como es el mismo en todas las imágenes, no impide compararlas entre sí, pero el método no informa de los finos más pequeños y no sirve para dar el tamaño mínimo de los finos.
+
+## Clasificación de los objetos {#sec-anexo-ai-clasificacion}
+
+Además de los objetos en el borde, que se excluyen siempre, cada objeto se clasifica según cuatro criterios. Los umbrales son parámetros del script y hay que adaptarlos a cada queso:
+
+- **Reflejo**: objeto con píxeles casi saturados (brillo ≥ 0,97). Se excluye de los indicadores.
+- **Fragmento**: objeto cuya anchura mínima es menor que la mitad de la arista de corte. La arista nominal (la separación entre cuchillas) se indica para cada cuba en el archivo `cubas.csv`. En las cubas de corte continuo, donde no hay una arista nominal, la referencia es el percentil 75 de la anchura de la propia muestra, lo que solo es válido mientras los fragmentos no pasen de las tres cuartas partes de los objetos. Después del calentamiento, la arista tendría que corregirse por la contracción del grano.
+- **Grano pequeño**: anchura mínima menor de 2 mm. Es un valor provisional, que habría que fijar según el tipo de queso o la luz de la rejilla de desuerado.
+- **Irregular**: circularidad menor de 0,7.
+
+## Los indicadores de una muestra {#sec-anexo-ai-indicadores}
+
+Cada imagen es una submuestra. Con los objetos que no son reflejos, el script calcula siete indicadores:
+
+- **d50**: mediana del diámetro equivalente. La mitad de los objetos es más pequeña y la otra mitad más grande.
+- **Span**: amplitud relativa de la distribución, $(d_{90} - d_{10})/d_{50}$, donde $d_{10}$ y $d_{90}$ son los percentiles 10 y 90 del diámetro equivalente. Es adimensional: cuanto mayor, más dispersos son los tamaños.
+- **d32** (diámetro de Sauter): $d_{32} = \sum d^3 / \sum d^2$, con el diámetro equivalente de cada objeto. Es el diámetro de una esfera con la misma relación volumen/superficie que el conjunto. Como pondera cada objeto por $d^3$, está dominado por los granos grandes y da una idea del tamaño en volumen, y por tanto en masa, que la mediana en número no da.
+- **Fragmentos (%)**, **granos pequeños (%)** e **irregulares (%)**: porcentajes en número de objetos.
+- **Circularidad mediana**.
+
+Los indicadores de un lote (una cuba en un momento del proceso) son la media y la desviación típica de las submuestras tomadas en distintos puntos de la cuba. La desviación típica entre puntos indica si la cuba es homogénea; para interpretarla habría que conocer también la repetibilidad del método en un mismo punto.
+
+## Aplicación a tres escenarios de corte {#sec-anexo-ai-escenarios}
+
+Las imágenes simuladas reproducen tres situaciones, con tres submuestras cada una:
+
+- **Corte regular**: arista de 6 mm, granos de tamaño poco disperso y pocos fragmentos.
+- **Corte irregular**: la misma arista, pero tamaños más dispersos y más fragmentos.
+- **Exceso de agitación**: arista de 4 mm y una fragmentación intensa.
+
+La @tbl-indicadores-escenarios y la @fig-indicadores-escenarios recogen los resultados.
+
+| Indicador | Corte regular | Corte irregular | Exceso de agitación |
+|:---|:---:|:---:|:---:|
+| Objetos medidos por imagen | 146–147 | 162–165 | 210–216 |
+| d50 (mm) | 6,51 ± 0,08 | 5,54 ± 0,19 | 2,50 ± 0,14 |
+| Span | 0,31 ± 0,01 | 1,35 ± 0,06 | 2,09 ± 0,20 |
+| d32 (mm) | 6,76 ± 0,13 | 7,68 ± 0,37 | 5,37 ± 0,10 |
+| Fragmentos (%) | 4,5 ± 0,4 | 28,4 ± 1,3 | 47,1 ± 2,3 |
+| Anchura < 2 mm (%) | 3,9 ± 1,0 | 22,9 ± 0,7 | 47,1 ± 2,3 |
+| Irregulares (%) | 1,8 ± 1,0 | 10,6 ± 3,0 | 11,3 ± 1,9 |
+| Circularidad mediana | 0,83 | 0,82 | 0,82 |
+
+: Indicadores del análisis de imagen en tres escenarios de corte simulados (media ± desviación típica entre tres submuestras). La desviación típica de la circularidad mediana es inferior a 0,01. {#tbl-indicadores-escenarios}
+
+![Indicadores de las tres submuestras de cada escenario (puntos de color) con su media y desviación típica (en gris). Las escalas verticales son distintas en cada panel.](imagenes/895/indicadores_escenarios.png){#fig-indicadores-escenarios width=100%}
+
+Los resultados muestran qué informa cada indicador:
+
+- **El d50 en número baja con los fragmentos, aunque los granos enteros no cambien.** Los cortes regular e irregular tienen la misma arista, pero el d50 baja de 6,51 a 5,54 mm porque los fragmentos son muchos objetos pequeños que desplazan la mediana. El d32, en cambio, sube de 6,76 a 7,68 mm, porque la dispersión del corte irregular también produce granos más grandes que la arista y esos granos pesan mucho en una media ponderada por $d^3$. Los dos indicadores juntos describen mejor la muestra que cualquiera de ellos por separado.
+- **El span separa los tres escenarios con claridad**: 0,31 en el corte regular, 1,35 en el irregular y 2,09 con exceso de agitación.
+- **Los fragmentos y los granos pequeños miden cosas distintas.** En el exceso de agitación los dos porcentajes coinciden (47,1 %) porque, con una arista de 4 mm, el umbral de fragmento (la mitad de la arista) es también de 2 mm. En el corte irregular, con 6 mm de arista, el umbral de fragmento es de 3 mm y hay más fragmentos que granos pequeños.
+- **La circularidad mediana apenas cambia** (0,82–0,83), porque la mediana la fijan los granos enteros, que son cubos de esquinas redondeadas en los tres escenarios. La forma de los fragmentos aparece en el porcentaje de irregulares, que pasa del 1,8 % al 10,6–11,3 %.
+
+La distribución acumulada de la anchura mínima (@fig-anchura-acumulada) resume la misma información en un solo gráfico. En el corte regular la curva sube casi verticalmente cerca de la arista; en el irregular sube de forma escalonada, con un primer tramo de fragmentos y un segundo de granos enteros más disperso; con exceso de agitación, casi la mitad de los objetos tiene menos de 2 mm de anchura.
+
+![Distribución acumulada, en número de objetos, de la anchura mínima en las tres submuestras de cada escenario. Las líneas discontinuas marcan el umbral de fragmento de cada escenario (3 mm con arista de 6 mm; 2 mm con arista de 4 mm), y la punteada, el umbral de grano pequeño (2 mm).](imagenes/895/anchura_acumulada.png){#fig-anchura-acumulada width=85%}
+
+## Seguimiento en la rutina: gráficos de control {#sec-anexo-ai-seguimiento}
+
+En la rutina, lo que interesa no es el valor absoluto de cada indicador, sino detectar cuándo cambia. Para ello se mide primero durante un periodo de funcionamiento normal, lo bastante largo para que incluya la variación habitual de la leche y de la fabricación, y se calculan la media y la desviación típica de cada indicador. A partir de ahí, cada lote se sitúa en un gráfico de control con la media de sus submuestras y unos límites a tres desviaciones típicas de la situación de referencia.
+
+No es necesario seguir todos los indicadores, porque varios se solapan. Bastan tres:
+
+- **El span**, que mide directamente la regularidad del corte.
+- **El porcentaje de fragmentos**, que mide la rotura del grano y está ligado a las pérdidas de finos.
+- **El d50 o el d32**, para comprobar que el tamaño sigue centrado en el que exige la tecnología.
+
+El porcentaje de granos pequeños repite en buena parte la información de los fragmentos; la circularidad mediana apenas cambia entre escenarios muy distintos (@tbl-indicadores-escenarios), y el porcentaje de irregulares varía mucho entre submuestras de un mismo escenario. Pueden registrarse, pero no hace falta llevarlos a un gráfico de control. La desviación típica entre las submuestras de un lote puede llevarse a un segundo gráfico, como indicador de la homogeneidad de la cuba.
+
+Un punto fuera de los límites, o una tendencia sostenida, indica que algo ha cambiado: el programa de corte, el estado de las cuchillas (que, desafiladas, aumentan los finos), la firmeza del gel o la composición de la leche (apartado [La regularidad del corte y su medida](#sec-regularidad-corte)). Es la señal para buscar la causa y corregirla.
+
+## Optimización del corte {#sec-anexo-ai-optimizacion}
+
+Los indicadores de este anexo permiten algo más que comprobar un corte: sirven como respuesta medible para ajustarlo. En una cuba con unas herramientas dadas, la separación entre cuchillas es fija, y el tamaño y la regularidad del grano dependen sobre todo del **programa de corte**, es decir, de la velocidad de giro de las herramientas y del tiempo que se mantiene cada velocidad, y de la agitación que sigue.
+
+La relación no es sencilla. Johnston et al. [-@Johnston1991] variaron la velocidad y la duración del corte en la fabricación industrial de Cheddar en cubas Damrow. Con cortes cortos y lentos obtuvieron partículas pequeñas y pérdidas de grasa altas; al aumentar la velocidad o la duración, el tamaño medio aumentó y las pérdidas de grasa bajaron hasta un máximo de tamaño, alcanzado hacia las 37 vueltas de los paneles de cuchillas, y a partir de ahí el tamaño volvió a disminuir. Concluyeron que el tamaño de las partículas no depende solo del programa de corte, sino de su combinación con la agitación posterior. En queserías artesanales, Aldalur et al. [-@Aldalur2019] encontraron una relación lineal entre el tamaño del grano y el logaritmo del número total de vueltas del corte y la agitación.
+
+La respuesta al mismo programa depende además de la **firmeza del gel** en el momento del corte, como muestra el ejemplo de las dos queserías de Emmental (apartado [La regularidad del corte y su medida](#sec-regularidad-corte)). La firmeza depende de la dosis de coagulante, de la temperatura y del pH de cuajado, del contenido de proteína y de calcio de la leche y del tiempo que se deja endurecer el gel antes de cortarlo (apartado [Factores que controlan la coagulación enzimática](#sec-factores-coagulacion)). Como la composición de la leche cambia a lo largo del año (apartado [Variación estacional de la composición](#sec-variacion-estacional)), un programa de corte bien ajustado en una estación puede no serlo en otra.
+
+Todo ello se presta a un **diseño de experimentos**:
+
+- **Factores.** Los primeros son la velocidad de corte y el tiempo a cada velocidad. Pueden añadirse los que fijan la firmeza del gel: la dosis de coagulante, el pH o la temperatura de cuajado y el tiempo de endurecimiento (factor *X*).
+- **Respuestas.** La dispersión del tamaño (span), los fragmentos y los granos pequeños, medidos por análisis de imagen; el volumen de finos en el suero, con el cono de Imhoff; la grasa del suero, y el tamaño medio (d50 o d32), que debe quedar dentro del intervalo que exige la tecnología.
+- **Diseño.** Con muchos factores, un diseño factorial fraccionado a dos niveles sirve para identificar los que más influyen; con los dos o tres principales, un diseño con puntos centrales o de superficie de respuesta permite buscar las condiciones que minimizan la dispersión y las pérdidas sin salirse del tamaño buscado.
+- **Organización.** Cada ensayo es una cuba de producción, de modo que el orden de los ensayos debe aleatorizarse y la leche de cada día tratarse como un bloque. Para tener en cuenta la estación, el ensayo puede repetirse en distintas épocas del año o incluir la composición de la leche (proteína, relación caseína/proteína) como covariable.
+
+Quedan abiertas otras variables que también influyen, como la adición de cloruro cálcico, la velocidad de la agitación posterior o el grado de llenado de la cuba. El diseño debe limitarse a las que la quesería puede controlar y mantener después en la rutina.
+
+## Límites del método {#sec-anexo-ai-limites}
+
+- **Distribución en número, no en masa.** El análisis de imagen cuenta objetos, mientras que el tamizado pesa fracciones. Un fragmento cuenta lo mismo que un grano entero, de modo que los porcentajes en número exageran el peso de los finos. El anexo [Tamizado en húmedo del grano de cuajada](#sec-anexo-tam-fundamento) lo ilustra con un ejemplo. El d32 se acerca a una visión en masa, pero los resultados no son comparables directamente con los del tamizado. Esta limitación pesa poco cuando el objetivo es mejorar la regularidad del corte. En ese caso no se busca la correspondencia del análisis con los kilos de finos producidos, sino comparar imágenes entre sí, tomadas y analizadas siempre de la misma manera. En condiciones de trabajo similares, la distribución de tamaños debe mantenerse constante; si cambia, es porque han cambiado las condiciones de operación o la materia prima, y eso es precisamente lo que se trata de detectar y corregir.
+- **Medida en el plano.** La imagen da la proyección del grano, no su volumen. Para pasar a masa habría que suponer una forma tridimensional.
+- **Umbrales provisionales.** Los criterios de fragmento, grano pequeño e irregular son convenciones del script y deben fijarse para cada tecnología.
+- **Imágenes simuladas.** Los resultados de este anexo muestran cómo responde cada indicador a una situación conocida, no el comportamiento de una cuajada real. En particular, las tres submuestras de cada escenario reproducen la misma situación, de modo que su dispersión no mide la heterogeneidad de una cuba. Antes de usar el método en una quesería habría que validarlo frente al tamizado en húmedo con muestras reales.
+
+## Uso del script {#sec-anexo-ai-script}
+
+El script `scripts/medir_granos.R` se ejecuta con el directorio de trabajo en la carpeta del libro. Necesita los paquetes EBImage, que se instala desde Bioconductor, y tidyverse. Lee las imágenes de `datos/granos/imagenes/granos/`, cuyo nombre sigue el patrón `fecha_cuba_momento_punto_repetición.jpg`, y la arista nominal de cada cuba de `datos/granos/cubas.csv`. Escribe las medidas de cada objeto, los indicadores de cada submuestra y los de cada lote en tres archivos CSV de la misma carpeta, y las imágenes de control en `datos/granos/imagenes/control/`. Los parámetros (zonas de las tarjetas, umbrales de clasificación, área mínima y diferencia máxima de escala) están al principio del script, con un comentario que explica cada uno. Al terminar, el script avisa de las imágenes con una diferencia de escala excesiva y del número de objetos descartados en el borde de cada imagen.
+
+::: {.callout-tip}
+## Resumen
+
+El análisis de imagen mide cada grano por separado, sin endurecerlo ni tamizarlo, a partir de una fotografía con referencias de escala. La segmentación separa los granos del fondo y entre sí, y para cada uno se miden el área, el perímetro, la anchura mínima y la circularidad. La muestra se resume con indicadores de tamaño (d50 y d32), de dispersión (span) y de calidad del corte (fragmentos, granos pequeños e irregulares). El d50 en número es sensible a los fragmentos y el d32 a los granos grandes, y el span separa con claridad un corte regular de uno irregular. Estos indicadores pueden usarse como respuesta de un diseño de experimentos para ajustar el programa de corte a la firmeza del gel y a la variación estacional de la leche. Los resultados se expresan en número de objetos y no son comparables directamente con los del tamizado, frente al que el método debe validarse. Para comparar imágenes entre sí, la muestra y la fotografía deben obtenerse siempre con el mismo procedimiento; en la rutina, el span, los fragmentos y el tamaño medio pueden seguirse con gráficos de control.
+:::
