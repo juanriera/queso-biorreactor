@@ -56,7 +56,7 @@ Según Mietton et al. [-@Mietton1994], el salado:
 
 A estas funciones se añaden el control de la actividad de los fermentos y de la flora secundaria, y el efecto sobre la hidratación de la caseína y la textura.
 
-## Los intercambios entre el queso y la salmuera
+## Los intercambios entre el queso y la salmuera {#sec-intercambios-salmuera}
 
 El salado en salmuera no es un simple paso de sal hacia el queso. Es un **intercambio en las dos direcciones** a través de la superficie [@Mietton1994, fig. 28]:
 
@@ -86,7 +86,7 @@ Un ejemplo cuantitativo: un queso tipo Camembert de 1 kg, sumergido 35 minutos e
 
 Como referencia de condiciones de trabajo, en la fabricación piloto de Camembert de Sicard [-@Sicard2010] los quesos, de unos 300 g, se sumergen 25 min en una salmuera de 300 g/L de NaCl, a pH 5,5 y 14 °C, y alcanzan un contenido medio de sal del 1,7 %.
 
-## El salado como transferencia de materia
+## El salado como transferencia de materia {#sec-salado-transferencia}
 
 La entrada de sal y la salida de agua son un proceso de **difusión en contracorriente**. Si la sal no se incorpora a la masa antes del moldeo, la toma de sal da lugar a un **gradiente de concentración** que tiende al equilibrio con más o menos lentitud según el tipo de cuajada [@Mietton1994]:
 
@@ -217,7 +217,7 @@ El momento del salado condiciona la mineralización de la cuajada y el pH al ini
 - **Salado precoz** (sal en la leche, como en la tecnología Domiati). Por un lado desmineraliza la cuajada por intercambio entre calcio y sodio y acentúa su carácter láctico. Por otro, frena mucho el desarrollo bacteriano. En la tecnología Domiati tradicional (Egipto), la leche se sala por encima del 7 %; flocula, se limita la proliferación de microorganismos indeseables y de bacterias lácticas, y la acidificación la hacen bacterias halotolerantes.
 - **El salado como control del pH.** En el Bleu de Gex, al pasar al saladero el pH se estabiliza en 5,3 para llegar a 4,9–4,95 cuatro días después.
 
-## Factores que afectan al salado
+## Factores que afectan al salado {#sec-factores-salado}
 
 | Factor | Efecto |
 |:---|:---|
@@ -228,6 +228,19 @@ El momento del salado condiciona la mineralización de la cuajada y el pH al ini
 | Permeabilidad de la cuajada | Depende de su humedad y de su estructura |
 | Grasa | Dificulta la difusión |
 | Estado de la superficie | Una corteza seca o muy cerrada frena la entrada de sal |
+
+::: {.callout-note}
+## Caso práctico: ¿por qué la superficie de los quesos salados en salmuera queda viscosa y pegajosa?
+
+Guinee [-@Guinee2007Corteza] describe el defecto llamado corteza blanda: tras el salado en salmuera, los 3–4 mm exteriores del queso quedan húmedos, blandos, aterciopelados, viscosos y pegajosos. En los quesos de moho superficial puede pasar casi desapercibido al principio y agravarse durante la maduración, hasta que la capa de moho se desprende al manipular el queso.
+
+1. En un salado normal el queso pierde peso. Explica el balance de sal y de agua entre el queso y la salmuera.
+2. ¿Qué ocurre con el calcio del queso si la salmuera nueva no lleva calcio? Razónalo como un equilibrio entre fases.
+3. ¿Por qué una salmuera diluida, de pH alto o fría agrava el defecto, y por qué casi no aparece en salmueras viejas?
+4. ¿Qué composición y qué temperatura debe tener una salmuera nueva para evitarlo?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-salado).
+:::
 
 ::: {.callout-tip}
 ## Resumen

@@ -303,8 +303,14 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./912-casos-practicos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Casos prácticos resueltos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
   </div>
 </li>
       </ul>
@@ -323,7 +329,7 @@ window.Quarto = {
   <li><a href="#un-reactor-que-cambia-de-naturaleza" id="toc-un-reactor-que-cambia-de-naturaleza" class="nav-link" data-scroll-target="#un-reactor-que-cambia-de-naturaleza"><span class="header-section-number">1.2</span> Un reactor que cambia de naturaleza</a></li>
   <li><a href="#sec-cuba-fermentador" id="toc-sec-cuba-fermentador" class="nav-link" data-scroll-target="#sec-cuba-fermentador"><span class="header-section-number">1.3</span> En qué se diferencia la cuba de un fermentador</a></li>
   <li><a href="#balance-global" id="toc-balance-global" class="nav-link" data-scroll-target="#balance-global"><span class="header-section-number">1.4</span> Balance global</a></li>
-  <li><a href="#variables-de-estado-y-variables-de-control" id="toc-variables-de-estado-y-variables-de-control" class="nav-link" data-scroll-target="#variables-de-estado-y-variables-de-control"><span class="header-section-number">1.5</span> Variables de estado y variables de control</a></li>
+  <li><a href="#sec-variables-estado" id="toc-sec-variables-estado" class="nav-link" data-scroll-target="#sec-variables-estado"><span class="header-section-number">1.5</span> Variables de estado y variables de control</a></li>
   <li><a href="#sec-conducir-reactor" id="toc-sec-conducir-reactor" class="nav-link" data-scroll-target="#sec-conducir-reactor"><span class="header-section-number">1.6</span> Dos maneras de conducir el reactor</a></li>
   <li><a href="#las-etapas-del-proceso" id="toc-las-etapas-del-proceso" class="nav-link" data-scroll-target="#las-etapas-del-proceso"><span class="header-section-number">1.7</span> Las etapas del proceso</a></li>
   <li><a href="#sec-pfd" id="toc-sec-pfd" class="nav-link" data-scroll-target="#sec-pfd"><span class="header-section-number">1.8</span> Diagrama de flujo de una quesería</a></li>
@@ -512,8 +518,8 @@ Figura&nbsp;1.3: Composición del queso y del suero obtenidos a partir de 1 L de
 </div>
 <p>Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la <strong>fracción de la proteína y de la grasa de la leche que se recupera en el queso</strong>. El capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> desarrolla el balance y esta forma de medir el rendimiento. El apartado <a href="#sec-balance-etapas">Balance de materia por etapas</a>, al final de este capítulo, sigue ese litro de leche hasta los productos finales.</p>
 </section>
-<section id="variables-de-estado-y-variables-de-control" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="variables-de-estado-y-variables-de-control"><span class="header-section-number">1.5</span> Variables de estado y variables de control</h2>
+<section id="sec-variables-estado" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="sec-variables-estado"><span class="header-section-number">1.5</span> Variables de estado y variables de control</h2>
 <p>Desde el punto de vista del técnico, interesan dos tipos de variables:</p>
 <p><strong>Variables de estado</strong> del producto:</p>
 <ul>
@@ -940,6 +946,26 @@ Tabla&nbsp;1.3: Balance de materia (g) por etapas de un lote tipo de queso de va
 </div>
 </figure>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Caso práctico: ¿por qué hay que controlar la composición del Cheddar para asegurar su calidad?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Banks <span class="citation" data-cites="Banks2007Composicion">(<a href="920-referencias.html#ref-Banks2007Composicion" role="doc-biblioref">2007</a>)</span> explica por qué la industria del Cheddar clasifica los quesos por su composición y qué papel tiene cada parámetro en la calidad del queso maduro.</p>
+<ol type="1">
+<li>¿Qué parámetros de composición se usan para clasificar el Cheddar y en qué intervalos debe estar un queso de primera calidad? ¿Basta con cumplirlos?</li>
+<li>¿Por qué la humedad del queso desgrasado (<em>moisture in non-fat substances</em>, MNFS, equivalente a la HFD) es mejor índice que la humedad, y cómo se controla?</li>
+<li>¿Qué efecto tiene la acidificación en cuba, y en particular el pH al desuerado, sobre la composición del queso y su maduración?</li>
+<li>¿Qué controla la sal en la humedad?</li>
+</ol>
+<p>La solución está en el anexo <a href="912-casos-practicos.html#sec-solucion-biorreactor">Casos prácticos resueltos</a>.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -958,6 +984,9 @@ Tabla&nbsp;1.3: Balance de materia (g) por etapas de un lote tipo de queso de va
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list" style="display: none">
 <div id="ref-AlmenaAliste2014" class="csl-entry" role="listitem">
 Almena-Aliste, M. y Mietton, B. (2014). Cheese classification, characterization, and categorization: a global perspective. <em>Microbiology Spectrum</em>, <em>2</em>(1), CM-0003-2012. <a href="https://doi.org/10.1128/microbiolspec.CM-0003-2012">https://doi.org/10.1128/microbiolspec.CM-0003-2012</a>
+</div>
+<div id="ref-Banks2007Composicion" class="csl-entry" role="listitem">
+Banks, J. M. (2007). Why is it important to control the composition of Cheddar cheese to ensure high quality? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 221-222). Woodhead Publishing.
 </div>
 <div id="ref-Doran2013" class="csl-entry" role="listitem">
 Doran, P. M. (2013). <em>Bioprocess Engineering Principles</em> (2.ª ed.). Academic Press.

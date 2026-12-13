@@ -51,7 +51,7 @@ Se desueran con trabajo mecánico, a veces con tratamiento térmico, y siempre c
 
 A estos factores se añaden fenómenos propios de cada tecnología. Por ejemplo, una temperatura de pasteurización elevada insolubiliza las proteínas séricas, que quedan atrapadas en la red y dan a la cuajada un fuerte poder de retención de agua, con lo que cambia profundamente su aptitud al desuerado [@Mietton1994].
 
-## Una aproximación cuantitativa
+## Una aproximación cuantitativa {#sec-sineresis-cuantitativa}
 
 La sinéresis es inicialmente un proceso de primer orden: su velocidad depende de la cantidad de suero que queda en la cuajada [@Fox2017]. Puede escribirse:
 
@@ -165,7 +165,7 @@ Dos queserías fabrican el mismo Emmental en cubas idénticas y buscan el mismo 
 
 El programa de corte, por tanto, no es fijo: se ajusta a la firmeza del gel en el momento del corte (apartado [El punto de corte](#sec-corte)).
 
-## Desuerado en cuba
+## Desuerado en cuba {#sec-desuerado-cuba}
 
 Las operaciones en cuba son [@Mietton1994]:
 
@@ -212,6 +212,19 @@ El suero no solo arrastra agua, lactosa y proteínas séricas. También arrastra
 - **finos de cuajada**, partículas de caseína generadas por un corte prematuro o una agitación excesiva.
 
 Estas pérdidas son pérdidas de rendimiento. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) las cuantifica.
+
+::: {.callout-note}
+## Caso práctico: ¿qué es el endurecimiento superficial del grano y qué problemas causa?
+
+McSweeney [-@McSweeney2007Endurecimiento] describe un defecto de la cocción de la cuajada que en inglés se llama *case hardening*: el endurecimiento superficial de los granos.
+
+1. ¿Qué causa el endurecimiento superficial del grano?
+2. ¿Por qué una capa superficial deshidratada frena la salida del suero del grano?
+3. ¿Cómo se evita?
+4. ¿Qué consecuencias tiene sobre el queso?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-desuerado).
+:::
 
 ::: {.callout-tip}
 ## Resumen

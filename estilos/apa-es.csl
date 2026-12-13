@@ -926,7 +926,7 @@
         </else>
       </choose>
     </group>
-  </macro>
+    </macro>
   <!-- 3.2. Identifier (in parentheses) (APA 9.19) -->
   <macro name="identifier">
     <!-- (Secondary contributors; Database location; Genre no. 123; Report Series 123, Version, Edition, Volume, Page) -->
@@ -1714,7 +1714,6 @@
   <macro name="source-monographic-title">
     <group delimiter=": " font-style="italic">
       <text variable="container-title"/>
-      <text macro="title-volume"/>
     </group>
   </macro>
   <!-- Monographic source identifier -->

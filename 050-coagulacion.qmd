@@ -56,7 +56,7 @@ En la práctica casi todos los quesos son de coagulación mixta, porque la acidi
 
 Incluso en los quesos frescos de cuajada láctica se añade una pequeña dosis de coagulante (1–2 mL de extracto por 100 L): forma primero un gel enzimático débil que después se desmineraliza por completo, y el resultado es un gel más firme y más fácil de desuerar que un gel láctico puro [@Mietton1994].
 
-## La coagulación enzimática
+## La coagulación enzimática {#sec-coagulacion-enzimatica}
 
 ### Acción de la quimosina sobre la micela {#sec-accion-quimosina}
 
@@ -175,6 +175,19 @@ Cuando la leche se acidifica, normalmente por fermentación láctica [@Mietton19
 3. cerca del pH isoeléctrico (≈ 4,6), las caseínas pierden su carga neta y, si la leche está en reposo, se asocian formando una red que ocupa todo el volumen: el gel láctico.
 
 Las uniones de este gel son muy numerosas pero de muy baja energía. Por eso el gel es rígido pero friable, se contrae poco y no admite tratamientos mecánicos fuertes. Como está desmineralizado, el queso resultante es poco elástico y de textura friable o untuosa.
+
+::: {.callout-note}
+## Caso práctico: ¿por qué se añade cloruro cálcico a la leche?
+
+Guinee [-@Guinee2007CaCl2] parte de una práctica habitual: añadir cloruro cálcico a la leche, en torno a 0,2 g/L, sobre todo cuando coagula mal y forma una cuajada deficiente. El problema es más grave en las queserías grandes, donde el gel suele cortarse a un tiempo fijo y no según su firmeza.
+
+1. ¿Qué características de la leche reducen su aptitud a la coagulación y por qué mecanismos?
+2. ¿Sobre qué etapa de la coagulación actúa el calcio añadido y por qué vías mejora el gel?
+3. ¿Cómo responden el tiempo de gelificación, la velocidad de endurecimiento y la firmeza a dosis crecientes de cloruro cálcico? ¿Por qué no conviene pasar de cierta dosis?
+4. ¿Por qué la mala coagulabilidad pesa más cuando se corta a tiempo fijo, y qué efecto puede tener el cloruro cálcico sobre el rendimiento?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-coagulacion).
+:::
 
 ::: {.callout-tip}
 ## Resumen

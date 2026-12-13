@@ -15,6 +15,7 @@ format:
         #set document(title: "El queso como biorreactor. Introducción a la tecnología quesera", author: "Juan Riera")
         #show table.cell: set par(justify: false)
         #set table(column-gutter: 0.6em)
+        #show bibliography: it => { show "?.": "?"; it }
         #let callout(body: [], title: "Callout", background_color: rgb("#dddddd"), icon: none, icon_color: black, body_background_color: white) = {
           block(breakable: true, fill: background_color, stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"), width: 100%, radius: 2pt,
             block(inset: 1pt, width: 100%, below: 0pt, block(fill: background_color, width: 100%, inset: 8pt)[#text(icon_color, weight: 900)[#icon] #title]) +
@@ -195,6 +196,14 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 
 ```{=typst}
 #pagebreak(weak: true)
+#v(8cm)
+#align(center)[#[#show heading: set text(size: 26pt); #heading(level: 1, numbering: none)[Apéndices]]]
+#pagebreak()
+#counter(heading).update(0)
+#set heading(numbering: (..n) => {
+  let nums = n.pos()
+  if nums.len() == 1 { "Apéndice " + numbering("A.", ..nums) } else { numbering("A.1.", ..nums) }
+})
 #v(4cm)
 ```
 
@@ -227,6 +236,13 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 ```
 
 {{< include 910-cuestiones.qmd >}}
+
+```{=typst}
+#pagebreak(weak: true)
+#v(4cm)
+```
+
+{{< include 912-casos-practicos.qmd >}}
 
 ```{=typst}
 #pagebreak(weak: true)

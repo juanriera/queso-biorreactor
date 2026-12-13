@@ -12,7 +12,7 @@
 - Seguir, con datos medidos, el afinado de un queso tipo Camembert como ejemplo de biorreactor en estado sólido.
 :::
 
-## Un reactor en estado sólido
+## Un reactor en estado sólido {#sec-reactor-solido}
 
 Al salir del salado, el queso es una matriz sólida y heterogénea que contiene:
 
@@ -79,7 +79,7 @@ Los lactococos son homofermentativos, pero cuando la lactosa es limitante y el p
 
 **Citrato.** Lo metabolizan algunas bacterias lácticas, con producción de CO₂ y de compuestos aromáticos como el diacetilo.
 
-## Proteólisis
+## Proteólisis {#sec-proteolisis}
 
 La proteólisis es la transformación más importante de la maduración en la mayoría de los quesos. Se produce en varias etapas:
 
@@ -393,6 +393,19 @@ Es un ejemplo de cómo se estima el estado del reactor sin instrumentos: cada fa
 ### Un ejemplo de conducción optimizada
 
 La última parte del trabajo de Sicard [-@Sicard2010] busca una trayectoria de temperatura y humedad que alcance el peso objetivo con la menor pérdida de materia. La conducción optimizada, de 8 días, mantiene el oreo del primer día, sube la humedad relativa al 94 % y varía la temperatura (entre 12 y 14 °C en los primeros días y 9 °C en las últimas 24 h antes del envasado). Ensayada en el secadero piloto, alcanzó el mismo peso final que el afinado de referencia perdiendo 34 g de materia por queso en lugar de 54 g. El ejemplo muestra que la cámara de afinado puede tratarse como un reactor con variables manipulables y una función objetivo, el enfoque propio de la ingeniería de procesos.
+
+::: {.callout-note}
+## Caso práctico: ¿por qué no sube lo suficiente el pH de la superficie del Camembert?
+
+Spinnler y Leclercq-Perlat [-@Spinnler2007Camembert] analizan por qué, en algunos quesos tipo Camembert, la desacidificación de la superficie durante la maduración es más lenta de lo debido.
+
+1. ¿Qué microorganismos suben el pH del Camembert y por qué el pH de su superficie cambia con facilidad?
+2. ¿Por qué el pH del centro sube más despacio que el de la superficie?
+3. ¿Cuáles son las tres causas posibles de una desacidificación insuficiente?
+4. ¿Por qué un pH demasiado alto al final del moldeo desencadena una serie de problemas?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-maduracion).
+:::
 
 ::: {.callout-tip}
 ## Resumen

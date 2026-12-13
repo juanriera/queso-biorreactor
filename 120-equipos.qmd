@@ -14,7 +14,7 @@ Cada familia tecnológica del mapa de Mietton exige una línea de equipos distin
 
 Este capítulo recorre los equipos en el orden del proceso. Los códigos entre paréntesis remiten al diagrama de flujo de la quesería del capítulo [El queso como biorreactor](#sec-biorreactor) (@fig-pfd).
 
-## Recepción y tratamiento de la leche
+## Recepción y tratamiento de la leche {#sec-equipos-leche}
 
 | Equipo | Operación | En la @fig-pfd |
 |:---|:---|:---|
@@ -128,6 +128,18 @@ Dos líneas completas ilustran los extremos. En la línea de una pasta prensada 
 ![Línea mecanizada de un queso tipo Gouda: (1) cuba; (2) depósito tampón; (3) recogida de suero; (4) columnas de desuerado continuo; (5) llenado de moldes y colocación de tapas; (6) prensa transportadora; (7) sección opcional de espera y acidificación; (8) desmoldeo y pesado; (9) salado en salmuera; (10) cámara de maduración. Fuente: Tetra Pak [-@TetraPak2025, fig. 16.34].](imagenes/120/tp16-34_linea_gouda.jpg){#fig-linea-gouda}
 
 ![Línea mecanizada de quark: (1) tanque de fermentación; (2) filtros; (3) intercambiador de placas para termización; (4) separadora de quark; (5) enfriador; (6) tanque intermedio; (7) tanque de nata; (8) mezclador dinámico; (9) llenadora. Fuente: Tetra Pak [-@TetraPak2025, fig. 16.43].](imagenes/120/tp16-43_linea_quark.jpg){#fig-linea-quark}
+
+::: {.callout-note}
+## Caso práctico: se forma aceite libre en el queso crema a la salida del intercambiador de calor
+
+Farkye [-@Farkye2007QuesoCrema] analiza un defecto de una línea de queso crema: a la salida del intercambiador de calor aparece grasa libre.
+
+1. ¿Qué papel tiene la homogeneización de la mezcla en la fabricación del queso crema?
+2. ¿Por qué se separa la grasa?
+3. ¿Qué medidas evitan el defecto?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-equipos).
+:::
 
 ::: {.callout-tip}
 ## Resumen

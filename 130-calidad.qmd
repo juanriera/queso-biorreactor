@@ -15,7 +15,7 @@ La @fig-factores-calidad sitúa estos factores a lo largo del proceso. En los t�
 
 ![Factores que afectan a la calidad de los quesos de coagulación enzimática a lo largo del proceso. La flecha discontinua corresponde a la leche cruda que se transforma sin tratamiento térmico. Adaptado de Fox et al. [-@Fox2017, fig. 15.1].](imagenes/130/factores_calidad.svg){#fig-factores-calidad width=82%}
 
-## Los factores y dónde se controlan
+## Los factores y dónde se controlan {#sec-factores-calidad-control}
 
 La @tbl-factores-calidad resume cada factor, lo que se controla de él y el capítulo en el que se trata.
 
@@ -39,6 +39,19 @@ Sobre la composición del queso, la conclusión de los estudios es que la HFD, l
 ## Conclusión
 
 La leche es una materia prima variable. Parte de esa variación puede compensarse ajustando el proceso, pero en las fábricas grandes, que trabajan con horarios estrictos, no es posible hacerlo cuba a cuba. Por eso son críticos el control de la composición de la leche y el de la actividad de los fermentos [@Fox2017, p. 541]. Los factores que el libro ha estudiado por separado (la leche, los biocatalizadores, el desuerado, la acidificación, el salado y la maduración) actúan sobre un mismo resultado, y su efecto final se mide en la composición y en la calidad del queso.
+
+::: {.callout-note}
+## Caso práctico: ¿cómo se resuelve el problema del amargor en el queso?
+
+McSweeney [-@McSweeney2007Amargor] explica el origen del amargor del queso y qué debe revisarse cuando aparece de forma inesperada.
+
+1. ¿Qué compuestos causan el amargor y de qué proteína proceden?
+2. ¿Por qué el amargor es más frecuente en los quesos con poca grasa o con poca sal?
+3. ¿Qué preguntas hay que hacerse cuando el amargor aparece de forma inesperada?
+4. ¿Qué estrategias permiten reducirlo?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-calidad).
+:::
 
 ::: {.callout-tip}
 ## Resumen

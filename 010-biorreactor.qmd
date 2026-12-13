@@ -92,7 +92,7 @@ La @fig-composicion muestra el resultado de ese reparto para un litro de leche d
 
 Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento. El apartado [Balance de materia por etapas](#sec-balance-etapas), al final de este capítulo, sigue ese litro de leche hasta los productos finales.
 
-## Variables de estado y variables de control
+## Variables de estado y variables de control {#sec-variables-estado}
 
 Desde el punto de vista del técnico, interesan dos tipos de variables:
 
@@ -257,6 +257,19 @@ Este balance es más sencillo que los que se plantean en ingeniería de bioproce
 ```{=typst}
 ]
 ```
+
+::: {.callout-note}
+## Caso práctico: ¿por qué hay que controlar la composición del Cheddar para asegurar su calidad?
+
+Banks [-@Banks2007Composicion] explica por qué la industria del Cheddar clasifica los quesos por su composición y qué papel tiene cada parámetro en la calidad del queso maduro.
+
+1. ¿Qué parámetros de composición se usan para clasificar el Cheddar y en qué intervalos debe estar un queso de primera calidad? ¿Basta con cumplirlos?
+2. ¿Por qué la humedad del queso desgrasado (*moisture in non-fat substances*, MNFS, equivalente a la HFD) es mejor índice que la humedad, y cómo se controla?
+3. ¿Qué efecto tiene la acidificación en cuba, y en particular el pH al desuerado, sobre la composición del queso y su maduración?
+4. ¿Qué controla la sal en la humedad?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-biorreactor).
+:::
 
 ::: {.callout-tip}
 ## Resumen

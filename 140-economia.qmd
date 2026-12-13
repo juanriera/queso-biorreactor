@@ -489,6 +489,19 @@ Los cálculos de este capítulo están en cuatro hojas de Excel, sin vínculos e
 
 Las hojas proceden de los recursos de *La gestión industrial de la quesería* [@Riera2026gestion].
 
+::: {.callout-note}
+## Caso práctico: ¿qué factores bajo el control del quesero afectan al rendimiento?
+
+Banks [-@Banks2007Rendimiento] repasa los factores del rendimiento quesero que dependen de las decisiones del fabricante, desde el almacenamiento de la leche hasta las operaciones posteriores al desuerado.
+
+1. ¿Qué efectos tiene el almacenamiento de la leche en frío sobre el rendimiento y cómo se limitan?
+2. ¿Cómo influyen la estandarización de la leche, el fermento y el coagulante?
+3. ¿Por qué el corte es un punto crítico para el rendimiento, y qué ocurre en las plantas mecanizadas?
+4. ¿En qué etapas se producen las pérdidas de grasa y de caseína, y en qué proporción?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-economia).
+:::
+
 ::: {.callout-tip}
 ## Resumen
 

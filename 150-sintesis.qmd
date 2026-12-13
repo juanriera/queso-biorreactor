@@ -235,6 +235,19 @@ Lenoir et al. [-@Lenoir1985] titularon su trabajo *El control del biorreactor qu
 
 Con ello entrega, al final de la cuba, un reactor sólido que madurará durante semanas o meses sin otra intervención que las condiciones de la cámara y el cuidado de la corteza. La calidad y el rendimiento (capítulos [Factores que determinan la calidad del queso](#sec-calidad) y [Economía del proceso](#sec-economia)) son el resultado de ese diseño.
 
+::: {.callout-note}
+## Caso práctico: he pasado de la acidificación con fermento a la acidificación directa: ¿por qué es distinta mi mozzarella?
+
+Kindstedt [-@Kindstedt2007Acidificacion] responde a un fabricante de mozzarella de baja humedad que ha sustituido el fermento por la adición directa de un ácido a la leche y obtiene un queso distinto.
+
+1. ¿En qué se diferencian los dos modos de acidificar?
+2. ¿Por qué la acidificación directa da un queso con menos calcio y que puede retener más humedad?
+3. ¿Qué consecuencias tiene sobre la textura, el fundido, la evolución durante el almacenamiento, el pardeamiento, el sabor y el rendimiento?
+4. ¿Qué funciones del fermento, además de producir ácido, desaparecen con la acidificación directa?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-sintesis).
+:::
+
 ::: {.callout-tip}
 ## Resumen
 

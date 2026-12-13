@@ -44,7 +44,7 @@ La leche contiene unas 60 enzimas propias. En la maduración del queso importan 
 
 La plasmina está sobre todo como plasminógeno inactivo. El plasminógeno y sus activadores están unidos a las micelas y pasan a la cuajada, mientras que los inhibidores se quedan en el suero. Los activadores aumentan al final de la lactación y en las mastitis [@Fox2017, p. 420]. La pasteurización no inactiva la plasmina; al contrario, aumenta su actividad, porque destruye un inhibidor de los activadores [@Walstra2006, p. 90]. La lipoproteína lipasa, en cambio, se inactiva en gran parte [@Fox2017, p. 408]. Por eso, la leche pasteurizada pierde la lipólisis propia de la leche y conserva la proteólisis por la plasmina. Las consecuencias se tratan en [La maduración](#sec-maduracion).
 
-## Fermentos lácticos
+## Fermentos lácticos {#sec-fermentos}
 
 Los fermentos lácticos son cultivos de bacterias que transforman la lactosa en ácido láctico. Se clasifican según su temperatura óptima de crecimiento:
 
@@ -103,7 +103,7 @@ Como los fagos son específicos de la cepa, la **rotación** consiste en alterna
 
 Las bacterias lácticas necesitan varios aminoácidos y vitaminas que no pueden sintetizar. Los aminoácidos y péptidos libres de la leche (unos 100 mg/l) solo alcanzan para un 25 % de la población máxima de un cultivo, en torno a 10^9^ ufc/ml; por eso los fermentos tienen un sistema proteolítico, con una proteinasa anclada a la pared celular que hidroliza la caseína [@Fox2017, pp. 143–144].
 
-## Cinética de los fermentos
+## Cinética de los fermentos {#sec-cinetica-fermentos}
 
 El crecimiento bacteriano en la leche sigue el esquema clásico: una fase de latencia, una fase exponencial y una fase estacionaria, a la que puede seguir una fase de muerte en la que las células pierden viabilidad y a menudo se lisan [@Doran2013, sec. 12.8.1; @ShulerKargi2002, pp. 163–164]. En el queso, esa lisis de los fermentos libera las peptidasas que intervienen en la proteólisis secundaria (capítulo [La maduración](#sec-maduracion)). En la fase exponencial, la biomasa crece en proporción a la que ya hay, $dX/dt = \mu X$, de modo que $X = X_0\,e^{\mu t}$, donde $\mu$ es la **velocidad específica de crecimiento** (h^−1^). El crecimiento se expresa también con el **tiempo de duplicación**, $t_d = \ln 2/\mu$, que solo tiene sentido mientras $\mu$ es constante [@Doran2013, sec. 12.8.1]. En quesería se le llama tiempo de generación: duplicar la dosis de siembra adelanta la curva de acidificación ese mismo tiempo (capítulo [La acidificación](#sec-acidificacion)).
 
@@ -129,6 +129,19 @@ Además de los fermentos que acidifican, en muchos quesos intervienen microorgan
 - **Levaduras** y **bacterias de superficie** (corinebacterias, *Brevibacterium*): forman la corteza lavada de algunos quesos.
 
 En los quesos tradicionales de leche cruda, la flora secundaria es mucho más diversa que la de cualquier fermento comercial. En dieciséis quesos de Cabrales de larga maduración se identificaron 52 especies de bacterias y 43 de hongos: junto a *P. roqueforti* y la levadura *Debaryomyces hansenii*, presentes en todos ellos, aparecían bacterias halotolerantes (*Tetragenococcus*, *Staphylococcus equorum*), corineformes y otras levaduras (*Geotrichum candidum*, *Kluyveromyces*) [@Rodriguez2025Cabrales]. El capítulo [La maduración](#sec-maduracion) vuelve sobre este ejemplo.
+
+::: {.callout-note}
+## Caso práctico: ¿qué son los bacteriófagos y cómo se evita la infección del fermento?
+
+Beresford [-@Beresford2007Fagos] describe los bacteriófagos de las bacterias lácticas y las estrategias que usa la industria para proteger los fermentos.
+
+1. Describe el ciclo lítico. ¿Qué dos parámetros del ciclo determinan la gravedad de una infección?
+2. Un fermento con 10⁶ ufc/mL y un tiempo de generación de 30 min se infecta con 1 ufp/mL de un fago con el mismo tiempo de generación y un tamaño de explosión de 100. ¿Por qué desaparece el fermento en unos 150 min aunque siga creciendo?
+3. ¿Qué ventajas e inconvenientes tienen los cultivos mixtos y los cultivos definidos frente a los fagos?
+4. ¿Qué medidas se aplican en la preparación del fermento y en la planta?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-biocatalizadores).
+:::
 
 ::: {.callout-tip}
 ## Resumen

@@ -71,7 +71,7 @@ Dos rasgos de su estructura son decisivos para la quesería:
 1. **La κ-caseína está en la superficie.** Su extremo C-terminal, hidrófilo y con carga negativa, sobresale de la micela como una capa «pilosa» que la estabiliza por repulsión estérica y electrostática. Si esa capa se elimina, las micelas pueden agregarse. Esto es lo que hace el cuajo (capítulo [La coagulación](#sec-coagulacion)).
 2. **El fosfato cálcico coloidal actúa como cemento.** Une entre sí las caseínas a través de los nanoagregados. Cuando el pH baja, este fosfato se solubiliza y la micela pierde su elemento de cohesión. Esto es lo que hace la acidificación (capítulo [La acidificación](#sec-acidificacion)).
 
-## El equilibrio mineral y el pH
+## El equilibrio mineral y el pH {#sec-equilibrio-mineral}
 
 Las sales de la leche no están todas disueltas. Una parte se encuentra en las micelas de caseína: los contraiones de la caseína (Ca, Mg, K y Na) y el llamado **fosfato cálcico coloidal**, que contiene también algo de citrato y supone unos 7 g por cada 100 g de caseína seca. La leche está sobresaturada en fosfato cálcico, y la caseína es la que permite mantener en forma coloidal esa cantidad de calcio y de fosfato [@Walstra2006]. El reparto entre la fase soluble y la micela es muy distinto según el elemento (@tbl-sales): casi todo el sodio, el potasio, el cloruro y el citrato están disueltos, mientras que alrededor de dos tercios del calcio y la mitad del fosfato inorgánico están en las micelas. Por su papel en la estructura de la micela, el calcio, el fósforo y el magnesio se denominan a veces minerales estructurantes, y el sodio, el potasio y el cloruro, desestructurantes.
 
@@ -130,7 +130,7 @@ Son termosensibles. La desnaturalización de la β-lactoglobulina empieza a 65 �
 
 Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a tratamientos térmicos más intensos que la pasteurización.
 
-## La grasa
+## La grasa {#sec-grasa}
 
 Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos [@TetraPak2025, cap. 16]. Está emulsionada en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm [@TetraPak2025, cap. 16], rodeados de una membrana; otros autores dan un intervalo de 1 a 15 µm [@HillFerrer2021, cap. 10]. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
 
@@ -182,7 +182,7 @@ donde $L$, $G$ y $C$ son los contenidos de lactosa, grasa y caseína de la leche
 
 : Lactosa referida a la leche entera y a la fase acuosa para leches de vaca y oveja con el mismo contenido de lactosa. Valores redondeados con fines ilustrativos; elaboración propia. {#tbl-lactosa-fase-acuosa}
 
-## Propiedades físicas y capacidad tampón
+## Propiedades físicas y capacidad tampón {#sec-capacidad-tampon}
 
 | Propiedad | Valor |
 |:---|:---|
@@ -211,7 +211,7 @@ La lactosa también varía a lo largo del año. Como la leche es isotónica con 
 
 ![Variación estacional de la relación grasa/proteína (MG/MP) y de la lactosa en la leche de vaca, oveja y cabra recibida en una quesería. Medias mensuales ponderadas por volumen; relación MG/MP, 2003–2018; lactosa, 2015–2018. Elaboración propia a partir de los albaranes de recepción de leche.](imagenes/020/gp_lactosa_especies.svg){#fig-gp-lactosa width=100%}
 
-## Calidad de la leche para quesería
+## Calidad de la leche para quesería {#sec-calidad-leche}
 
 Además de la composición, influyen:
 
@@ -219,6 +219,19 @@ Además de la composición, influyen:
 - **Las células somáticas.** Un recuento elevado se asocia a mastitis, a cambios en la composición (menos caseína, más proteasas) y a un menor rendimiento.
 - **Los inhibidores.** Los residuos de antibióticos impiden el crecimiento de los fermentos.
 - **La aptitud a la coagulación.** No todas las leches coagulan igual; influyen la variante genética de la κ-caseína, el contenido de calcio y el pH.
+
+::: {.callout-note}
+## Caso práctico: ¿por qué un recuento elevado de células somáticas dificulta la elaboración del queso?
+
+Kelly [-@Kelly2007Celulas] analiza por qué el recuento de células somáticas se usa como índice de la aptitud de la leche para la quesería.
+
+1. ¿Qué son las células somáticas, por qué aumentan y qué límite se aplica en la Unión Europea?
+2. ¿Qué cambios de composición acompañan a un recuento elevado?
+3. ¿Qué consecuencias tiene sobre la coagulación, el rendimiento y el queso?
+4. ¿Existe un recuento a partir del cual la leche deja de ser apta? ¿Qué limitación tiene el recuento total como indicador?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-leche).
+:::
 
 ::: {.callout-tip}
 ## Resumen

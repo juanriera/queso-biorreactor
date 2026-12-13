@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Apéndice F — Casos prácticos resueltos – El queso como biorreactor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./920-referencias.html" rel="next">
+<link href="./910-cuestiones.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./890-anexo-cinetica.html">Apéndices</a></li><li class="breadcrumb-item"><a href="./912-casos-practicos.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Casos prácticos resueltos</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">El queso como biorreactor</a> 
+        <div class="sidebar-tools-main">
+    <a href="./queso-biorreactor.pdf" title="Descargar en PDF" class="quarto-navigation-tool px-1" aria-label="Descargar en PDF"><i class="bi bi-file-pdf"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./010-biorreactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">El queso como biorreactor</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./020-leche.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">La leche: el sustrato</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./030-biocatalizadores.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Los biocatalizadores: coagulantes y fermentos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./040-preparacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">La preparación de la leche para quesería</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./050-coagulacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">La coagulación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./060-mietton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">El mapa tecnológico del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./070-desuerado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">El desuerado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./080-acidificacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">La acidificación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./090-salado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">El salado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./100-maduracion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">La maduración</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./110-suero.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./120-equipos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./130-calidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Factores que determinan la calidad del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./140-economia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./150-sintesis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">El queso como biorreactor: síntesis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./890-anexo-cinetica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Cinética de la acidificación y postacidificación</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./893-anexo-tamizado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Tamizado en húmedo del grano de cuajada</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./895-anexo-analisis-imagen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Análisis de imagen del grano de cuajada</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-glosario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./910-cuestiones.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./912-casos-practicos.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Casos prácticos resueltos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#sec-solucion-biorreactor" id="toc-sec-solucion-biorreactor" class="nav-link active" data-scroll-target="#sec-solucion-biorreactor"><span class="header-section-number">F.1</span> Caso del capítulo 1: la composición del Cheddar</a></li>
+  <li><a href="#sec-solucion-leche" id="toc-sec-solucion-leche" class="nav-link" data-scroll-target="#sec-solucion-leche"><span class="header-section-number">F.2</span> Caso del capítulo 2: las células somáticas</a></li>
+  <li><a href="#sec-solucion-biocatalizadores" id="toc-sec-solucion-biocatalizadores" class="nav-link" data-scroll-target="#sec-solucion-biocatalizadores"><span class="header-section-number">F.3</span> Caso del capítulo 3: los bacteriófagos</a></li>
+  <li><a href="#sec-solucion-preparacion-leche" id="toc-sec-solucion-preparacion-leche" class="nav-link" data-scroll-target="#sec-solucion-preparacion-leche"><span class="header-section-number">F.4</span> Caso del capítulo 4: la leche sobrepasteurizada</a></li>
+  <li><a href="#sec-solucion-coagulacion" id="toc-sec-solucion-coagulacion" class="nav-link" data-scroll-target="#sec-solucion-coagulacion"><span class="header-section-number">F.5</span> Caso del capítulo 5: el cloruro cálcico en la leche</a></li>
+  <li><a href="#sec-solucion-mietton" id="toc-sec-solucion-mietton" class="nav-link" data-scroll-target="#sec-solucion-mietton"><span class="header-section-number">F.6</span> Caso del capítulo 6: un queso de poco cuerpo</a></li>
+  <li><a href="#sec-solucion-desuerado" id="toc-sec-solucion-desuerado" class="nav-link" data-scroll-target="#sec-solucion-desuerado"><span class="header-section-number">F.7</span> Caso del capítulo 7: el endurecimiento superficial del grano</a></li>
+  <li><a href="#sec-solucion-acidificacion" id="toc-sec-solucion-acidificacion" class="nav-link" data-scroll-target="#sec-solucion-acidificacion"><span class="header-section-number">F.8</span> Caso del capítulo 8: los residuos de antibióticos</a></li>
+  <li><a href="#sec-solucion-salado" id="toc-sec-solucion-salado" class="nav-link" data-scroll-target="#sec-solucion-salado"><span class="header-section-number">F.9</span> Caso del capítulo 9: la corteza blanda en el salado en salmuera</a></li>
+  <li><a href="#sec-solucion-maduracion" id="toc-sec-solucion-maduracion" class="nav-link" data-scroll-target="#sec-solucion-maduracion"><span class="header-section-number">F.10</span> Caso del capítulo 10: la desacidificación del Camembert</a></li>
+  <li><a href="#sec-solucion-equipos" id="toc-sec-solucion-equipos" class="nav-link" data-scroll-target="#sec-solucion-equipos"><span class="header-section-number">F.11</span> Caso del capítulo 12: grasa libre en el queso crema</a></li>
+  <li><a href="#sec-solucion-calidad" id="toc-sec-solucion-calidad" class="nav-link" data-scroll-target="#sec-solucion-calidad"><span class="header-section-number">F.12</span> Caso del capítulo 13: el amargor</a></li>
+  <li><a href="#sec-solucion-economia" id="toc-sec-solucion-economia" class="nav-link" data-scroll-target="#sec-solucion-economia"><span class="header-section-number">F.13</span> Caso del capítulo 14: los factores del rendimiento que controla el quesero</a></li>
+  <li><a href="#sec-solucion-sintesis" id="toc-sec-solucion-sintesis" class="nav-link" data-scroll-target="#sec-solucion-sintesis"><span class="header-section-number">F.14</span> Caso del capítulo 15: acidificación directa frente a fermento</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./890-anexo-cinetica.html">Apéndices</a></li><li class="breadcrumb-item"><a href="./912-casos-practicos.html"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Casos prácticos resueltos</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-casos" class="quarto-section-identifier">Apéndice F — Casos prácticos resueltos</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de última modificación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">13 de diciembre de 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Los casos prácticos proceden de <em>Cheese problems solved</em> <span class="citation" data-cites="McSweeney2007">(<a href="920-referencias.html#ref-McSweeney2007" role="doc-biblioref">McSweeney, 2007a</a>)</span>, una obra colectiva que responde, en capítulos breves escritos por distintos especialistas, a preguntas concretas sobre la fabricación del queso. Cada caso parte de una de esas preguntas. La solución resume la respuesta del autor correspondiente, con redacción propia. El comentario interpreta esa respuesta con el enfoque de este libro: el queso como un reactor con variables de estado y de control (<a href="010-biorreactor.html#sec-variables-estado">Variables de estado y variables de control</a>), etapas con su cinética y transferencias de materia, y remite a los apartados del capítulo correspondiente.</p>
+<section id="sec-solucion-biorreactor" class="level2" data-number="F.1">
+<h2 data-number="F.1" class="anchored" data-anchor-id="sec-solucion-biorreactor"><span class="header-section-number">F.1</span> Caso del capítulo 1: la composición del Cheddar</h2>
+<p>Planteamiento: capítulo <a href="010-biorreactor.html">El queso como biorreactor</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Banks2007Composicion">(<a href="920-referencias.html#ref-Banks2007Composicion" role="doc-biblioref">Banks, 2007c</a>)</span>.</p>
+<ol type="1">
+<li><em>Parámetros y especificaciones.</em> La industria del Cheddar clasifica los quesos por su humedad, su humedad del queso desgrasado (MNFS), su sal en la humedad (S/M) y su pH. Un Cheddar de primera calidad debe tener una MNFS del 52–54 %, una S/M del 4,2–5,2 % y un pH de 4,95–5,15. Los quesos que quedan fuera de estos intervalos probablemente serán de peor calidad y se desclasificarán. Cumplirlos, sin embargo, no asegura la calidad: con una leche de mala calidad, fabricar dentro de especificación no garantiza un Cheddar de primera.</li>
+<li><em>La MNFS.</em> Expresa la relación entre la humedad y la caseína, que es la que importa para la calidad. Como la mayoría de los laboratorios de fábrica no pueden analizar la caseína del queso, se miden la grasa y la humedad y se calcula el extracto seco desgrasado, del que la caseína es aproximadamente el 85 %. La MNFS depende mucho de la grasa en el extracto seco, que varía con la estación por los cambios de composición de la leche; por eso se estandariza la relación caseína/grasa de la leche a lo largo del año. La MNFS determina la velocidad de maduración: unos 53 % para un Cheddar que madurará 6–7 meses y unos 56 % para uno de 3–4 meses. Cuanto más alta es, más rápida es la degradación de la caseína y antes se deteriora el queso después de alcanzar su punto óptimo.</li>
+<li><em>La acidificación en cuba.</em> Un factor crítico es la regularidad de la velocidad y del grado de la acidificación. El pH al desuerado determina el contenido mineral de la cuajada y la cantidad de quimosina que retiene, y afecta al pH final y a la humedad. La cuajada retiene aproximadamente un 6 % de la quimosina añadida, y la retención aumenta si el pH al desuerado es más bajo. La quimosina tiene un papel principal en la degradación de las caseínas durante la maduración y, con ella, en el sabor y la textura.</li>
+<li><em>La sal en la humedad.</em> Controla el pH final, el crecimiento de los microorganismos (el fermento y especies indeseables como coliformes, estafilococos y clostridios) y el sabor y la textura. Controla también la velocidad de la proteólisis por el cuajo, que disminuye al aumentar la sal: por encima de un 5 % de S/M el amargor es raro, y por debajo de ese valor su incidencia aumenta al disminuir la sal. Con menos de un 4 %, el Cheddar tiende a desarrollar gas y sabores sulfurados una vez maduro.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Las variables de estado como especificación.</em> Los parámetros de Banks son las variables de estado del capítulo 1: el pH, el extracto seco (aquí como MNFS), el contenido mineral y la sal (<a href="010-biorreactor.html#sec-variables-estado">Variables de estado y variables de control</a>). La especificación del Cheddar es el estado que debe tener el queso a la salida de la cuba y del salado. Fox et al.&nbsp;llegan a la misma conclusión general: la HFD, la sal en la humedad y el pH son los parámetros principales de la composición (<a href="130-calidad.html#sec-factores-calidad-control">Los factores y dónde se controlan</a>).</li>
+<li><em>El estado inicial del reactor de maduración.</em> Banks relaciona cada parámetro con lo que ocurre después: la MNFS fija la velocidad de maduración, la sal frena la proteólisis y el pH y la quimosina retenida determinan la degradación de la caseína. El queso que sale de la cuba es el estado inicial de un segundo reactor, en estado sólido, cuya evolución depende de ese estado (<a href="100-maduracion.html#sec-reactor-solido">Un reactor en estado sólido</a>).</li>
+<li><em>Cómo se alcanza el estado.</em> La composición no se fija directamente: resulta de la velocidad relativa de la acidificación y del desuerado y de la composición de la entrada, que se regula estandarizando la relación caseína/grasa (<a href="010-biorreactor.html#sec-conducir-reactor">Dos maneras de conducir el reactor</a>). Por eso Banks insiste en la regularidad de la acidificación.</li>
+<li><em>Una condición necesaria, no suficiente.</em> Que el queso cumpla la especificación no asegura su calidad si la leche es mala: las variables de estado no recogen todo lo que entra en el reactor (enzimas, flora, componentes degradados).</li>
+</ul>
+</section>
+<section id="sec-solucion-leche" class="level2" data-number="F.2">
+<h2 data-number="F.2" class="anchored" data-anchor-id="sec-solucion-leche"><span class="header-section-number">F.2</span> Caso del capítulo 2: las células somáticas</h2>
+<p>Planteamiento: capítulo <a href="020-leche.html">La leche: el sustrato</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Kelly2007Celulas">(<a href="920-referencias.html#ref-Kelly2007Celulas" role="doc-biblioref">Kelly, 2007</a>)</span>.</p>
+<ol type="1">
+<li><em>Qué son y por qué aumentan.</em> Son leucocitos presentes en la leche incluso en animales sanos; su recuento se usa casi universalmente como índice de la aptitud de la leche para el consumo o la transformación. En la Unión Europea el límite general es de 400 000 células/mL. La causa principal del aumento es la mastitis, clínica o subclínica; el recuento aumenta también al final de la lactación. La mastitis suele afectar a un solo cuarto de la ubre, donde el recuento puede superar rápidamente el millón de células por mililitro. La leche de mastitis clínica se retira, pero la de mastitis subclínica, un problema generalizado, llega al tanque de la granja.</li>
+<li><em>Cambios de composición.</em> Los cambios que permiten a las células pasar de la sangre a la leche permiten también un mayor intercambio de otras sustancias, y van acompañados de cambios en la función secretora de la ubre. El recuento se correlaciona negativamente con la producción de leche y con los contenidos de caseína y de lactosa, y positivamente con el pH, con el contenido de proteínas séricas y con la actividad de muchas enzimas. Se asocia además a cambios en el equilibrio mineral.</li>
+<li><em>Consecuencias.</em> Una leche con un recuento alto coagula peor con el cuajo, da un rendimiento menor y produce quesos más húmedos, a menudo con sabores anómalos.</li>
+<li><em>Umbral e indicador.</em> No hay acuerdo sobre el recuento a partir del cual debe rechazarse la leche. La calidad del queso no cambia bruscamente en un valor determinado, sino de forma gradual, y la aptitud puede depender de la variedad. Además, el recuento total suma varios tipos de células que pueden variar de forma independiente: dos leches con el mismo recuento total pueden tener recuentos diferenciales distintos, y aún no se sabe si esas diferencias importan para la calidad de la leche o del queso.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Un sustrato alterado.</em> La mastitis cambia la composición de la entrada del reactor: menos caseína, que es el sustrato que forma el gel y la mayor parte del queso, y un pH y un equilibrio mineral distintos (<a href="020-leche.html#sec-equilibrio-mineral">El equilibrio mineral y el pH</a> y <a href="020-leche.html#sec-calidad-leche">Calidad de la leche para quesería</a>). Las tres consecuencias de Kelly se derivan de ahí: con menos caseína y otro equilibrio mineral la coagulación es peor (<a href="050-coagulacion.html#sec-factores-coagulacion">Factores que controlan la coagulación enzimática</a>), el rendimiento baja (<a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>) y el gel desuera de otra manera.</li>
+<li><em>Biocatalizadores no deseados.</em> Con las células entran enzimas que nadie ha dosificado. Las proteinasas de las células somáticas, junto con la plasmina, hidrolizan la caseína a péptidos solubles que no forman gel y se pierden con el suero <span class="citation" data-cites="Guinee2007CaCl2">(<a href="920-referencias.html#ref-Guinee2007CaCl2" role="doc-biblioref">Guinee, 2007c</a>)</span> (<a href="030-biocatalizadores.html#sec-enzimas-leche">Enzimas propias de la leche</a>).</li>
+<li><em>Un criterio de aceptación sin umbral.</em> Como el efecto es gradual, el límite de recuento es una decisión de diseño, no una propiedad de la leche. Fox et al.&nbsp;recomiendan un recuento inferior a 300 000/mL para la quesería, por debajo del límite legal (<a href="130-calidad.html#sec-factores-calidad-control">Los factores y dónde se controlan</a>).</li>
+</ul>
+</section>
+<section id="sec-solucion-biocatalizadores" class="level2" data-number="F.3">
+<h2 data-number="F.3" class="anchored" data-anchor-id="sec-solucion-biocatalizadores"><span class="header-section-number">F.3</span> Caso del capítulo 3: los bacteriófagos</h2>
+<p>Planteamiento: capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Beresford2007Fagos">(<a href="920-referencias.html#ref-Beresford2007Fagos" role="doc-biblioref">Beresford, 2007</a>)</span>.</p>
+<ol type="1">
+<li><em>El ciclo lítico.</em> Los fagos son virus de las bacterias, parásitos obligados que solo se replican dentro de una célula huésped. Pueden seguir un ciclo lítico o, en los fagos templados, integrarse en el cromosoma de la bacteria como profago, que puede activarse más tarde. El ciclo lítico comienza con la fijación del fago a receptores específicos de la pared, lo que define el espectro de huéspedes y permite seleccionar cepas sin relación fágica, es decir, que no puede atacar el mismo fago. Sigue la inyección del ADN del fago, que utiliza la maquinaria de la bacteria para copiar su ADN y sintetizar sus proteínas; se ensamblan los nuevos fagos y una enzima del fago (lisina) rompe la pared y libera la progenie. Dos parámetros determinan la gravedad de la infección: el tiempo de generación del fago, que en las bacterias lácticas puede ser de solo 20 min, y el tamaño de explosión, el número de fagos liberados por célula, que puede llegar a 150 o más.</li>
+<li><em>El ejemplo.</em> El fermento sigue creciendo, pero la velocidad de replicación del fago es 100 veces mayor, y todo el cultivo muere en 150 min; la producción de ácido se detiene.</li>
+<li><em>Cultivos mixtos y definidos.</em> Los cultivos mixtos contienen una mezcla no definida de especies y cepas; un 90 % de las bacterias produce ácido y el 10 % restante, sobre todo compuestos de aroma. Como incluyen muchas cepas sin relación fágica, tienen una capacidad intrínseca para resistir un ataque, pero por su variedad son también un caldo de cultivo de fagos; hay que reducir el número de transferencias y mantener el equilibrio de cepas. Los cultivos definidos tienen de dos a seis cepas conocidas, seleccionadas por su capacidad acidificante y sin relación fágica. Su acidificación es muy predecible, pero una infección puede tener efectos destructivos. A cambio, permiten vigilar la aparición de fagos en la planta, sustituir las cepas afectadas antes de que la acidificación se resienta, aplicar esquemas de rotación y obtener mutantes insensibles a los fagos o transferir mecanismos de resistencia.</li>
+<li><em>Medidas.</em> Con cualquier tipo de cultivo, reducir las transferencias, vigilar continuamente la actividad del fermento y, en su caso, usar fermentos concentrados comerciales para sembrar los tanques de fermento o directamente la cuba. La zona de preparación del fermento debe estar alejada de la fabricación y del tratamiento del suero, con paso restringido del personal, aire filtrado y ligera sobrepresión, superficies fáciles de limpiar y desinfección del ambiente con hipoclorito nebulizado o luz ultravioleta. Los tanques deben ser cerrados, con el tratamiento térmico del medio y el crecimiento en el mismo tanque, la siembra a través de una barrera, el llenado completo y la filtración del aire que entra al enfriar. Los medios de cultivo buscan la máxima actividad del fermento; los medios inhibidores de fagos secuestran el calcio libre con fosfatos o citratos, porque la fijación del fago depende de él, pero no sustituyen a las buenas prácticas. En la planta, el diseño debe permitir una limpieza eficaz, sin restos de líquido ni desagües mal diseñados, y la leche debe tener pocas células somáticas y estar libre de antibióticos.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Dos poblaciones en crecimiento exponencial.</em> La respuesta a la pregunta 2 es un problema de cinética. En cada generación de 30 min, el número de bacterias se multiplica por 2 y, mientras haya huéspedes de sobra, el de fagos por 100. Partiendo de 1 fago y 10⁶ bacterias por mililitro, después de <em>n</em> generaciones hay 100<em>ⁿ</em> fagos y 10⁶·2<em>ⁿ</em> bacterias; los dos números se igualan cuando 50<em>ⁿ</em> = 10⁶, es decir, hacia <em>n</em> ≈ 3,5 generaciones (unos 105 min). En la generación siguiente prácticamente todas las bacterias están infectadas. El resultado coincide con los 150 min del ejemplo de Beresford y muestra por qué el retraso de la acidificación aparece tarde y de golpe (<a href="080-acidificacion.html#sec-riesgos-acidificacion">Riesgos de una acidificación mal controlada</a> y <a href="030-biocatalizadores.html#sec-cinetica-fermentos">Cinética de los fermentos</a>).</li>
+<li><em>Un reactor que no puede esterilizarse.</em> El fermentador industrial trabaja con medio y aire estériles; la cuba no, porque la leche no puede esterilizarse sin perder su aptitud para la quesería <span class="citation" data-cites="McSweeney2007RCT">(<a href="920-referencias.html#ref-McSweeney2007RCT" role="doc-biblioref">McSweeney, 2007d</a>)</span> (<a href="010-biorreactor.html#sec-cuba-fermentador">En qué se diferencia la cuba de un fermentador</a>). Las estrategias de Beresford sustituyen la esterilidad por otras defensas: diversidad de cepas en el cultivo o en el tiempo (rotación), aislamiento de la etapa en la que se multiplica el biocatalizador (preparación del fermento), un medio que dificulta la fijación del fago (secuestro del calcio) y vigilancia continua (<a href="030-biocatalizadores.html#sec-fermentos">Fermentos lácticos</a>).</li>
+<li><em>La escala agrava el problema.</em> Las grandes plantas manejan volúmenes de fermento que favorecen la proliferación de fagos y toleran peor las variaciones de la acidificación, porque trabajan con horarios estrictos.</li>
+</ul>
+</section>
+<section id="sec-solucion-preparacion-leche" class="level2" data-number="F.4">
+<h2 data-number="F.4" class="anchored" data-anchor-id="sec-solucion-preparacion-leche"><span class="header-section-number">F.4</span> Caso del capítulo 4: la leche sobrepasteurizada</h2>
+<p>Planteamiento: capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="McSweeney2007Sobrepasteurizada">(<a href="920-referencias.html#ref-McSweeney2007Sobrepasteurizada" role="doc-biblioref">McSweeney, 2007c</a>)</span>.</p>
+<ol type="1">
+<li><em>Efectos del tratamiento intenso.</em> Por encima de la pasteurización HTST se desnaturalizan las proteínas séricas, sobre todo la β-lactoglobulina, que se unen a la caseína de la micela, sobre todo a la κ-caseína, mediante puentes disulfuro y otros enlaces. La leche coagula peor: el tiempo de coagulación se alarga y se forma un gel débil y fino que desuera mal. La disminución de la sinéresis guarda una relación casi lineal con la desnaturalización de la β-lactoglobulina <span class="citation" data-cites="McSweeney2007Sineresis">(<a href="920-referencias.html#ref-McSweeney2007Sineresis" role="doc-biblioref">McSweeney, 2007f</a>)</span>.</li>
+<li><em>Por qué se aplica.</em> Por accidente o de forma deliberada: para aumentar el rendimiento incorporando proteínas séricas a la cuajada, o para destruir microorganismos termorresistentes potencialmente patógenos como <em>Mycobacterium avium</em> subsp. <em>paratuberculosis</em>.</li>
+<li><em>Correcciones.</em>
+<ul>
+<li><em>Cloruro cálcico.</em> Añadir 1–2 mM de CaCl₂ reduce el tiempo de gelificación y da un gel más firme, tanto en la leche calentada como en la no calentada. El calcio mejora la segunda etapa de la coagulación, porque reduce la repulsión electrostática entre las micelas y favorece su agregación; además baja ligeramente el pH, lo que favorece la acción del cuajo.</li>
+<li><em>Acidificación por debajo de pH 6,2.</em> Acorta el tiempo de coagulación y aumenta la firmeza del gel, probablemente porque reduce la repulsión entre las micelas y aumenta el calcio soluble. Pero puede no ser compatible con la fabricación de muchas variedades y modifica la retención del cuajo en la cuajada.</li>
+<li><em>Ciclado del pH.</em> Se acidifica la leche hasta pH 5,5 aproximadamente, se mantiene a 20 °C y se neutraliza a pH 6,6. La acidificación solubiliza el fosfato cálcico coloidal, que precipita de nuevo al neutralizar, pero en una forma más próxima a la de la leche no calentada. Mejora más el tiempo de coagulación que la firmeza del gel.</li>
+</ul></li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Un cambio irreversible de la entrada.</em> El tratamiento térmico modifica la leche de dos maneras. Una es mineral: cambia el estado del fosfato cálcico. La otra es estructural: el complejo de β-lactoglobulina y κ-caseína en la superficie de la micela. Las tres correcciones actúan sobre la primera, es decir, sobre el calcio, el pH y la repulsión entre micelas, y ninguna deshace el complejo. Por eso es muy difícil hacer un buen queso con leche sobrepasteurizada <span class="citation" data-cites="McSweeney2007RCT">(<a href="920-referencias.html#ref-McSweeney2007RCT" role="doc-biblioref">McSweeney, 2007d</a>)</span>, y las correcciones solo compensan el problema en parte (<a href="040-preparacion.html#sec-tratamientos-termicos">Tratamientos térmicos</a> y <a href="040-preparacion.html#sec-correcciones-mineral">Correcciones del equilibrio mineral</a>).</li>
+<li><em>Una decisión de compromiso.</em> Calentar más retiene proteína sérica y aumenta el rendimiento, pero empeora la coagulación y el desuerado. Es un compromiso entre el balance de materia (<a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>) y el funcionamiento de la cuba (<a href="050-coagulacion.html#sec-factores-coagulacion">Factores que controlan la coagulación enzimática</a>).</li>
+<li><em>Efectos aguas abajo.</em> La acidificación por debajo de pH 6,2 corrige la coagulación, pero cambia el punto de partida de la acidificación y del desuerado, y con él la mineralización de la cuajada y la retención del cuajo, que influyen en la maduración. Una corrección en la preparación de la leche desplaza todo el recorrido posterior del reactor (<a href="060-mietton.html">El mapa tecnológico del queso</a>).</li>
+</ul>
+</section>
+<section id="sec-solucion-coagulacion" class="level2" data-number="F.5">
+<h2 data-number="F.5" class="anchored" data-anchor-id="sec-solucion-coagulacion"><span class="header-section-number">F.5</span> Caso del capítulo 5: el cloruro cálcico en la leche</h2>
+<p>Planteamiento: capítulo <a href="050-coagulacion.html">La coagulación</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Guinee2007CaCl2">(<a href="920-referencias.html#ref-Guinee2007CaCl2" role="doc-biblioref">Guinee, 2007c</a>)</span>.</p>
+<ol type="1">
+<li><em>Causas de la mala coagulabilidad.</em> Un contenido de proteína bajo, la leche de final de lactación, un pH alto (por encima de 6,7), el almacenamiento prolongado en frío, un recuento de células somáticas elevado, una actividad enzimática alta y una temperatura de pasteurización elevada. Varias de estas causas actúan por tres vías: reducen el calcio iónico o el micelar, aumentan el paso de caseína de la micela al suero, o hidrolizan la caseína a proteosas-peptonas y otros péptidos solubles por acción de la plasmina o de las proteinasas de las células somáticas. Los péptidos solubles no participan en el gel y se pierden casi por completo con el suero.</li>
+<li><em>Modo de acción.</em> El calcio actúa sobre todo en la segunda etapa de la coagulación, la agregación de las micelas, y solo de forma indirecta sobre la primera, a través del pH <span class="citation" data-cites="McSweeney2007RCT">(<a href="920-referencias.html#ref-McSweeney2007RCT" role="doc-biblioref">McSweeney, 2007d</a>)</span>. El cloruro cálcico aumenta la concentración de calcio iónico y de fosfato cálcico coloidal, y baja el pH de la leche, porque parte del calcio añadido reacciona con los fosfatos sódicos y aumenta la actividad de los iones hidrógeno.</li>
+<li><em>Respuesta a la dosis.</em> El cloruro cálcico acorta el tiempo de gelificación y aumenta la velocidad de endurecimiento y la firmeza del gel, medidas con el Formagraph. La dosis habitual, en torno a 0,2 g/L, equivale a unos 1,8 mM de calcio. La velocidad de endurecimiento y la firmeza se estabilizan entre 2 y 9 mM de cloruro cálcico y disminuyen por encima de 9 mM (≈ 1 g/L), probablemente porque el exceso de Ca²⁺ se une a los grupos carboxilo de la caseína, aumenta su carga neta positiva y la hace menos propensa a agregarse. Los agentes que secuestran el calcio (EDTA, citrato o fosfatos sódicos) reducen la firmeza.</li>
+<li><em>Corte a tiempo fijo y rendimiento.</em> El deterioro de la coagulabilidad es especialmente perjudicial en las queserías grandes, donde el gel se corta a un tiempo fijo y no según su firmeza o su velocidad de endurecimiento. Según el protocolo (firmeza al corte, programa de corte), el cloruro cálcico puede aumentar la recuperación de la grasa en el queso y el rendimiento.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Perturbaciones de la entrada.</em> Todas las causas de la respuesta 1 son variaciones del sustrato, no de las condiciones de la cuba: la leche llega con otra composición o con otra historia de frío, de calor o de actividad enzimática (<a href="050-coagulacion.html#sec-factores-coagulacion">Factores que controlan la coagulación enzimática</a> y <a href="040-preparacion.html">La preparación de la leche para quesería</a>). Guinee distingue dos efectos. Uno altera el equilibrio mineral de la micela (<a href="020-leche.html#sec-equilibrio-mineral">El equilibrio mineral y el pH</a>) y es reversible con cloruro cálcico. El otro es una pérdida de sustrato: la caseína hidrolizada a péptidos solubles ya no forma gel y sale con el suero, y ninguna corrección en la cuba la recupera.</li>
+<li><em>Dos etapas, dos variables de control.</em> La coagulación enzimática es una secuencia de dos etapas (<a href="050-coagulacion.html#sec-coagulacion-enzimatica">La coagulación enzimática</a>). La dosis de cuajo actúa sobre la primera y el calcio sobre la segunda <span class="citation" data-cites="McSweeney2007RCT">(<a href="920-referencias.html#ref-McSweeney2007RCT" role="doc-biblioref">McSweeney, 2007d</a>)</span>. El cloruro cálcico corrige, por tanto, la etapa de agregación, que es la que se ve afectada cuando falta calcio iónico.</li>
+<li><em>Una variable de control con óptimo.</em> La respuesta de la firmeza al cloruro cálcico no es monótona: crece, se estabiliza y disminuye. Por eso el cloruro cálcico se dosifica en un intervalo estrecho, coherente con el del capítulo (≈ 0,2 g/L, con pérdida de firmeza por encima de 1 g/L).</li>
+<li><em>Conducción a tiempo fijo.</em> Cortar a un tiempo fijo es conducir la etapa sin medir la variable que define su final, la firmeza. Si una perturbación de la leche hace la coagulación más lenta, el gel llega al corte más blando, se rompe en finos y retiene peor la grasa (<a href="050-coagulacion.html#sec-corte">El punto de corte</a>). Hay dos respuestas posibles: medir la firmeza o la velocidad de endurecimiento y cortar según esa medida (<a href="050-coagulacion.html#sec-medida-coagulacion">Medida de la coagulación</a>), o reducir la variabilidad de la entrada, que es lo que hace el cloruro cálcico. El efecto sobre el rendimiento que cita Guinee depende de esta interacción con el programa de corte.</li>
+</ul>
+</section>
+<section id="sec-solucion-mietton" class="level2" data-number="F.6">
+<h2 data-number="F.6" class="anchored" data-anchor-id="sec-solucion-mietton"><span class="header-section-number">F.6</span> Caso del capítulo 6: un queso de poco cuerpo</h2>
+<p>Planteamiento: capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Banks2007Cuerpo">(<a href="920-referencias.html#ref-Banks2007Cuerpo" role="doc-biblioref">Banks, 2007a</a>)</span>.</p>
+<ol type="1">
+<li><em>Causa.</em> Un queso de poco cuerpo tiene una red de caseína débil. Las causas principales son un contenido de grasa y de humedad alto en relación con el de caseína. La red se refuerza haciendo más compacta la matriz de la cuajada, sobre todo reduciendo la grasa y la humedad.</li>
+<li><em>Medidas.</em> Banks las resume en una tabla:
+<ul>
+<li><em>Sobre la composición de la leche:</em> estandarizar a una relación caseína/grasa más alta, que reduce la grasa en el extracto seco y da una red más compacta (hay que ajustar el proceso para mantener la MNFS, la sal en la humedad y el pH); añadir cloruro cálcico, que mejora la formación del gel y la sinéresis.</li>
+<li><em>Sobre el desuerado:</em> aumentar la dosis de fermento o prolongar la maduración de la leche (mejora ligera de la expulsión del suero); cortar el gel en cubos más pequeños; aumentar la temperatura de cocción; prolongar la agitación; en el Cheddar, reducir el tamaño de las partículas en el molido y aumentar la sal añadida.</li>
+<li><em>Sobre la mineralización:</em> aumentar el pH al desuerado, que aumenta el calcio de la cuajada.</li>
+<li><em>Sobre la proteólisis:</em> el pH más alto al desuerado reduce la retención de quimosina y de plasmina; una sal en la humedad más alta y una temperatura de maduración más baja frenan la actividad del cuajo residual y de la plasmina y conservan más caseína intacta.</li>
+</ul></li>
+<li><em>El pH al desuerado.</em> Un pH más alto deja más calcio en la cuajada y reduce la retención de quimosina y de plasmina, de modo que la caseína se degrada menos durante la maduración.</li>
+<li><em>Efectos secundarios.</em> Un exceso de cloruro cálcico da amargor durante la maduración; un corte más fino puede aumentar las pérdidas de grasa y de finos; la sal en la humedad es crítica porque controla la actividad del cuajo residual y de la plasmina; una temperatura de maduración más baja puede frenar el desarrollo del sabor.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Dos coordenadas del mapa.</em> El poco cuerpo corresponde a un queso demasiado húmedo y poco mineralizado para su tipo. En el mapa de Mietton, las medidas de Banks desplazan el punto final de la trayectoria hacia una HFD más baja y un Ca/ESD más alto. Un queso más mineralizado tiene una red más cohesiva y elástica (<a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a> y <a href="060-mietton.html#sec-agua-minerales">Agua y minerales: los indicadores de caracterización del queso</a>).</li>
+<li><em>El pH al desuerado como variable de control.</em> La mineralización del queso la fija el pH al que se separa el suero: el calcio que se solubiliza antes sale con el suero (<a href="060-mietton.html#sec-panel-ph">El panel izquierdo: por qué importa el pH</a>). Banks llega a la misma conclusión desde el problema de textura: desuerar a un pH más alto da un queso con más calcio y más firme.</li>
+<li><em>Una medida, varias variables de estado.</em> Ninguna de las medidas actúa sobre una sola variable. El pH al desuerado cambia la mineralización y la retención del cuajo, y con ella la proteólisis durante la maduración (<a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>); el corte más fino acelera el desuerado, pero aumenta las pérdidas. Elegir una medida exige considerar sus efectos sobre el resto del proceso, que es lo que recoge la tercera columna de la tabla de Banks.</li>
+</ul>
+</section>
+<section id="sec-solucion-desuerado" class="level2" data-number="F.7">
+<h2 data-number="F.7" class="anchored" data-anchor-id="sec-solucion-desuerado"><span class="header-section-number">F.7</span> Caso del capítulo 7: el endurecimiento superficial del grano</h2>
+<p>Planteamiento: capítulo <a href="070-desuerado.html">El desuerado</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="McSweeney2007Endurecimiento">(<a href="920-referencias.html#ref-McSweeney2007Endurecimiento" role="doc-biblioref">McSweeney, 2007e</a>)</span>.</p>
+<ol type="1">
+<li><em>Causa.</em> Una subida demasiado rápida de la temperatura durante la cocción de la mezcla de cuajada y suero. La velocidad de calentamiento y la temperatura máxima son características de cada variedad, pero lo normal es empezar a calentar despacio poco después del corte.</li>
+<li><em>Mecanismo.</em> Si la temperatura sube demasiado deprisa al principio, la sinéresis es excesiva en el exterior del grano y se forma una capa de proteína deshidratada que impide el paso de la humedad desde el interior y reduce la salida del suero.</li>
+<li><em>Prevención.</em> Calentar más despacio en las primeras fases de la cocción o introducir, o alargar, un tiempo de reposo entre el corte y el comienzo de la cocción.</li>
+<li><em>Consecuencias.</em> El queso queda más húmedo, lo que causa diversos problemas y, en general, una calidad peor.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Dos transferencias acopladas.</em> La temperatura acelera la sinéresis <span class="citation" data-cites="McSweeney2007Sineresis">(<a href="920-referencias.html#ref-McSweeney2007Sineresis" role="doc-biblioref">McSweeney, 2007f</a>)</span>, pero el calor llega antes a la superficie del grano que a su interior. Si la superficie se contrae antes de que el suero del interior haya salido, forma una piel poco permeable. Walstra et al.&nbsp;describen el mismo fenómeno (<a href="070-desuerado.html#sec-sineresis-cuantitativa">Una aproximación cuantitativa</a>).</li>
+<li><em>Una resistencia en serie.</em> En los términos de la ley de Darcy, el suero del interior tiene que atravesar la capa exterior. Si la permeabilidad de esa capa cae, el caudal queda limitado por ella, aunque el interior del grano siga contrayéndose: la capa menos permeable controla el desuerado de todo el grano.</li>
+<li><em>La trayectoria, no solo el valor final.</em> La variable de control no es solo la temperatura de cocción, sino su perfil en el tiempo (<a href="070-desuerado.html#sec-desuerado-cuba">Desuerado en cuba</a>). Dos cocciones con la misma temperatura final pueden dar humedades distintas.</li>
+<li><em>Una película útil y una piel perjudicial.</em> Tras el corte conviene que el grano forme una película superficial: durante el reposo (<em>healing</em>), la sinéresis la refuerza y protege la grasa y la caseína frente a los golpes de la agitación <span class="citation" data-cites="Banks2007Rendimiento">(<a href="920-referencias.html#ref-Banks2007Rendimiento" role="doc-biblioref">Banks, 2007b</a>)</span>. El endurecimiento superficial es el exceso de ese mismo proceso: una capa tan deshidratada que impide la salida del suero.</li>
+</ul>
+</section>
+<section id="sec-solucion-acidificacion" class="level2" data-number="F.8">
+<h2 data-number="F.8" class="anchored" data-anchor-id="sec-solucion-acidificacion"><span class="header-section-number">F.8</span> Caso del capítulo 8: los residuos de antibióticos</h2>
+<p>Planteamiento: capítulo <a href="080-acidificacion.html">La acidificación</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Sheehan2007Antibioticos">(<a href="920-referencias.html#ref-Sheehan2007Antibioticos" role="doc-biblioref">Sheehan, 2007</a>)</span>.</p>
+<ol type="1">
+<li><em>Efecto sobre el fermento.</em> Los residuos inhiben total o parcialmente el crecimiento del fermento y, con él, la producción de ácido. La concentración inhibidora depende de la cepa y del antibiótico: las bacterias lácticas son más sensibles a la penicilina que a la cloxacilina; los lactococos son más sensibles a la estreptomicina y a la tetraciclina, y más resistentes a la penicilina, que <em>Streptococcus thermophilus</em> y los lactobacilos termófilos. Los antibióticos pueden alterar también el crecimiento asociado de dos especies que crecen juntas. Si la leche en polvo reconstituida que se usa para preparar el fermento contiene residuos, se inhibe ya la preparación del fermento.</li>
+<li><em>Queso tipo Cheddar.</em> Con niveles bajos de residuos, la acidificación es más lenta, sobre todo entre el desuerado y el salado; la fabricación se alarga, la humedad puede cambiar y el pH del queso puede quedar más alto. Con niveles altos, la acidificación puede detenerse por completo después de añadir el cuajo, y el pH del queso queda anormalmente alto; el queso presenta una textura irregular, una pasta pastosa y sabores anómalos (a levadura, rancio, fermentado). Los antibióticos inhiben además las bacterias lácticas no procedentes del fermento, lo que puede reducir la intensidad del sabor en los quesos de leche cruda.</li>
+<li><em>Quesos salados en salmuera.</em> La inhibición de la acidificación da una sinéresis deficiente, granos blandos con exceso de suero y, en conjunto, una cuajada más húmeda. Los coliformes, que no se inhiben con antibióticos como la penicilina, pueden multiplicarse y producir gas, que forma numerosos agujeros en la cuajada; si el pH se mantiene alto, pueden crecer bacterias de la putrefacción. En los quesos tipo suizo, con bacterias propiónicas, aparecen fermentaciones anómalas, entre ellas la butírica, con ojos anómalos, grietas, manchas pardas y putrefacción, y pueden desarrollarse superficies húmedas y viscosas con olor fuerte. En los quesos de moho blanco, la mayor humedad favorece mohos contaminantes como <em>Mucor</em>, y el bajo contenido de lactato de la cuajada dificulta el desarrollo de <em>Penicillium camemberti</em>.</li>
+<li><em>Detección.</em> Hay pruebas comerciales de inhibición microbiana y pruebas rápidas enzimáticas e inmunológicas. Las de inhibición se basan en que los residuos impiden el crecimiento de una bacteria como <em>Bacillus stearothermophilus</em> en un medio con leche, y con ello el cambio de color de un indicador de pH. Para identificar y cuantificar los residuos se necesitan métodos más específicos: cromatografía líquida de alta resolución, cromatografía de gases o cromatografía de gases con espectrometría de masas. Gracias a estas pruebas y a la formación de los ganaderos, los problemas por residuos han disminuido en muchos países.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Un inhibidor que entra con el sustrato.</em> El antibiótico llega con la leche y actúa sobre el biocatalizador (<a href="030-biocatalizadores.html#sec-fermentos">Fermentos lácticos</a>). Con un inhibidor presente desde el principio, la acidificación es lenta o nula desde el arranque, a diferencia de los fagos, que la detienen más tarde (<a href="080-acidificacion.html#sec-riesgos-acidificacion">Riesgos de una acidificación mal controlada</a>). Ajustar un modelo sigmoide a la curva y comparar sus parámetros con los de la referencia permite cuantificar el retraso (<a href="080-acidificacion.html#sec-modelos-acidificacion">Modelos sigmoides y sus parámetros</a>).</li>
+<li><em>Un inhibidor selectivo.</em> El antibiótico no actúa por igual sobre todas las poblaciones. Inhibe el fermento, pero no los coliformes, y deja sin competencia a microorganismos que en una fabricación normal quedan controlados por la acidificación. El reactor sigue funcionando, pero con otra población y otras reacciones: gas, putrefacción o fermentación butírica.</li>
+<li><em>El acoplamiento con el desuerado.</em> La acidificación favorece la sinéresis <span class="citation" data-cites="McSweeney2007Sineresis">(<a href="920-referencias.html#ref-McSweeney2007Sineresis" role="doc-biblioref">McSweeney, 2007f</a>)</span>. Si se frena, cambian a la vez las dos variables de estado: el pH queda más alto y la cuajada retiene más suero. La trayectoria del queso en el plano pH–extracto seco se desplaza, y con ella el tipo de cuajada (<a href="060-mietton.html">El mapa tecnológico del queso</a>). Las consecuencias se extienden a la maduración: en los quesos de moho blanco, la flora de superficie no encuentra el lactato que necesita como sustrato.</li>
+<li><em>Control en la entrada.</em> Sheehan no propone correcciones durante la fabricación: la prevención está en la detección, es decir, en analizar la leche antes de que entre en el reactor. Las pruebas de inhibición microbiana miden precisamente lo que interesa en la cuba: si la leche permite crecer a una bacteria sensible.</li>
+</ul>
+</section>
+<section id="sec-solucion-salado" class="level2" data-number="F.9">
+<h2 data-number="F.9" class="anchored" data-anchor-id="sec-solucion-salado"><span class="header-section-number">F.9</span> Caso del capítulo 9: la corteza blanda en el salado en salmuera</h2>
+<p>Planteamiento: capítulo <a href="090-salado.html">El salado</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Guinee2007Corteza">(<a href="920-referencias.html#ref-Guinee2007Corteza" role="doc-biblioref">Guinee, 2007b</a>)</span>.</p>
+<ol type="1">
+<li><em>El balance de sal y de agua.</em> En una salmuera de composición habitual (18–23 % de NaCl y 0,5 % de CaCl₂), el queso pierde agua durante el salado, con una pérdida neta de peso del orden del 2 %. La difusión de NaCl hacia el interior, desde la salmuera, donde la concentración es alta, hacia la fase acuosa del queso, va acompañada de una difusión de agua hacia el exterior que restablece el equilibrio osmótico. La entrada de sal continúa mientras exista una diferencia de concentración entre la salmuera y la fase acuosa del queso. El agua perdida es aproximadamente el doble de la sal ganada, por el menor tamaño de las moléculas de agua y por las distintas interacciones de los iones con la matriz del queso.</li>
+<li><em>El calcio.</em> En una salmuera nueva y diluida (por ejemplo, 18 % de NaCl) sin calcio, la humedad de la capa exterior aumenta. El calcio de la fase acuosa del queso, que a pH 5,2–5,3 supone un 35 % del calcio total, difunde hacia la salmuera. Para restablecer el equilibrio entre el calcio soluble y el coloidal, se solubiliza parte del calcio unido a la caseína. Con menos calcio unido, la paracaseína puede fijar más agua, en una medida que depende del pH: la hidratación de la proteína del queso es máxima hacia pH 5,2–5,4, disminuye rápidamente por debajo de 5,2 y es mínima en el punto isoeléctrico de la caseína (≈ 4,6).</li>
+<li><em>Factores que agravan el defecto.</em> Una concentración de NaCl inferior al 18–20 %, porque las concentraciones altas deshidratan la proteína (efecto <em>salting-out</em>) y las bajas favorecen su hidratación (efecto <em>salting-in</em>); un pH de la salmuera más alto que 5,0, que favorece la hidratación y el hinchamiento de la proteína; y una temperatura baja (4 °C), que favorece la solubilización del calcio unido a la proteína. Un contenido bajo de calcio en el queso y la proteólisis también acentúan el defecto. En las salmueras viejas el problema casi no aparece, porque acumulan el calcio soluble y el ácido láctico que salen del queso con la humedad: su contenido de calcio es típicamente del 0,25 % y su pH, de 5,0.</li>
+<li><em>Preparación de una salmuera nueva.</em> NaCl entre el 18 y el 25 % (por encima, la corteza queda seca y blanquecina); calcio en torno al 0,25–0,5 % (un 1 % puede afectar al sabor y secar la corteza); pH ajustado a ≈ 5,0 con un ácido alimentario (un pH más bajo seca y blanquea la superficie; uno más alto favorece la hidratación de la proteína); temperatura superior a 10 °C. El calcio de la salmuera nueva debe ser similar al del queso que se sala. Para mantener la salmuera hay que reponer la sal, mantener el pH y el calcio en los valores deseados, conservar su calidad microbiológica y filtrarla de forma continua <span class="citation" data-cites="Guinee2007Salmuera">(<a href="920-referencias.html#ref-Guinee2007Salmuera" role="doc-biblioref">Guinee, 2007a</a>)</span>.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Dos flujos acoplados.</em> El salado no es solo la entrada de sal: es una contradifusión de sal hacia dentro y de agua hacia fuera, impulsada por la diferencia de concentración entre las dos fases (<a href="090-salado.html#sec-salado-transferencia">El salado como transferencia de materia</a> y <a href="090-salado.html#sec-intercambios-salmuera">Los intercambios entre el queso y la salmuera</a>). La relación de dos partes de agua por una de sal explica que el queso pierda peso.</li>
+<li><em>El calcio como tercera especie.</em> La salmuera no es una disolución de NaCl, sino una fase con su propia composición, y cada componente tiende a igualar su concentración entre el queso y la salmuera. Si la salmuera no tiene calcio, el gradiente saca calcio del queso, y el equilibrio entre el calcio soluble y el coloidal (<a href="020-leche.html#sec-equilibrio-mineral">El equilibrio mineral y el pH</a>) se desplaza en la capa exterior. El resultado es una desmineralización local que cambia la capacidad de la proteína para fijar agua. Es el mismo fenómeno que describe el capítulo para una salmuera de NaCl puro, con la explicación de Walstra et al.</li>
+<li><em>Condiciones de contorno.</em> La composición y la temperatura de la salmuera son las condiciones de contorno del problema de transferencia. No determinan solo cuánta sal entra, sino también el estado final de la capa superficial: su humedad, su contenido de calcio y su textura.</li>
+<li><em>La salmuera como fase que evoluciona.</em> Una salmuera vieja ha llegado a un estado próximo al equilibrio con el queso que se sala en ella; una salmuera nueva está lejos de él. Por eso las salmueras no se renuevan, solo se repone la sal. Para acercar una salmuera nueva a ese estado, Guinee recomienda que su calcio sea similar al del queso, y el capítulo menciona la incorporación de una pequeña fracción de salmuera vieja.</li>
+</ul>
+</section>
+<section id="sec-solucion-maduracion" class="level2" data-number="F.10">
+<h2 data-number="F.10" class="anchored" data-anchor-id="sec-solucion-maduracion"><span class="header-section-number">F.10</span> Caso del capítulo 10: la desacidificación del Camembert</h2>
+<p>Planteamiento: capítulo <a href="100-maduracion.html">La maduración</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Spinnler2007Camembert">(<a href="920-referencias.html#ref-Spinnler2007Camembert" role="doc-biblioref">Spinnler y Leclercq-Perlat, 2007</a>)</span>.</p>
+<ol type="1">
+<li><em>Los microorganismos y la capacidad tampón.</em> Los principales microorganismos que suben el pH de los quesos tipo Camembert son las levaduras y <em>Penicillium camemberti</em>. Como la capacidad tampón de la cuajada es baja, el consumo de lactato cambia con facilidad el pH de la superficie en la primera fase de la maduración. Las levaduras y <em>Geotrichum candidum</em> se desarrollan nada más moldear; consumen la lactosa residual y empiezan a consumir el lactato producido por las bacterias lácticas. Las especies difieren: <em>Kluyveromyces</em> consume primero la lactosa y solo después el lactato, mientras que <em>Debaryomyces</em> consume los dos a la vez. Es frecuente que el pH suba despacio durante los primeros cinco días y que después el crecimiento de <em>P. camemberti</em> lo haga subir en la superficie de menos de 5 a 7,5 en menos de dos días.</li>
+<li><em>El centro.</em> La subida del pH en el interior se debe a la migración del lactato desde el centro hacia la superficie y a la difusión del amoníaco desde la superficie hacia el centro. Esta transferencia de materia es bastante lenta, de modo que el pH del centro sube despacio.</li>
+<li><em>Tres causas.</em>
+<ul>
+<li><em>Capacidad tampón demasiado alta.</em> Puede deberse a un pH demasiado alto al final del moldeo, que deja en la cuajada una concentración excesiva de minerales: aunque se consuma parte del lactato, el pH sigue bajo. Hay que controlar el pH en las distintas etapas: al añadir el cuajo, al cortar, al moldear, al final del desuerado (hasta 24 h) y antes de salar.</li>
+<li><em>Desarrollo insuficiente de la flora desacidificante.</em> Si la flora tolerante al ácido que consume el lactato no crece bien, el consumo de lactato es insuficiente. Pulverizar esporas de <em>Penicillium</em> o de <em>Geotrichum</em> sobre la superficie puede ayudar a iniciar la desacidificación.</li>
+<li><em>Transferencia de solutos deficiente.</em> Se debe sobre todo a una movilidad limitada del agua, por ejemplo por un exceso de grasa o por una cuajada demasiado seca.</li>
+</ul></li>
+<li><em>El pH al final del moldeo.</em> Un pH demasiado alto (por encima de 4,8) al final del moldeo dificulta el desuerado y da un queso más húmedo, lo que cambia la movilidad del agua y la transferencia del lactato. Cambia además la capacidad tampón, porque quedan más minerales en la cuajada.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Equilibrio, cinética y transporte.</em> Las tres causas corresponden a los tres tipos de limitación de un reactor heterogéneo (<a href="100-maduracion.html#sec-reactor-solido">Un reactor en estado sólido</a>). La capacidad tampón es una limitación de equilibrio: cuánto cambia el pH por cada mol de lactato consumido (<a href="020-leche.html#sec-capacidad-tampon">Propiedades físicas y capacidad tampón</a>). La flora es una limitación cinética: la velocidad depende de la biomasa activa. La difusión del lactato y del amoníaco es una limitación de transporte, la que explica que la superficie y el centro evolucionen a velocidades distintas (<a href="100-maduracion.html#sec-afinado-camembert">El Camembert, de la cuba al afinado</a>).</li>
+<li><em>La cuba fija el estado inicial de la maduración.</em> La causa principal que señalan los autores no está en la maduración, sino en la cuba y el molde: el pH al final del moldeo determina la mineralización de la cuajada (<a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a>) y su humedad, y con ellas la capacidad tampón y la movilidad del agua durante la maduración. Una desviación en la primera etapa del proceso se manifiesta días después en la segunda.</li>
+<li><em>Control en la fase anterior.</em> Por eso los autores proponen controlar el pH de la cuajada en cada etapa de la fabricación: es la forma de detectar la primera causa antes de que empiece la maduración.</li>
+</ul>
+</section>
+<section id="sec-solucion-equipos" class="level2" data-number="F.11">
+<h2 data-number="F.11" class="anchored" data-anchor-id="sec-solucion-equipos"><span class="header-section-number">F.11</span> Caso del capítulo 12: grasa libre en el queso crema</h2>
+<p>Planteamiento: capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Farkye2007QuesoCrema">(<a href="920-referencias.html#ref-Farkye2007QuesoCrema" role="doc-biblioref">Farkye, 2007</a>)</span>.</p>
+<ol type="1">
+<li><em>La homogeneización.</em> En la fabricación del queso crema, la mezcla se pasteuriza (63–85 °C durante 30 min, o un tratamiento equivalente) y se homogeneiza (≈ 14,0 MPa, en una sola etapa) antes de la fermentación y la formación de la cuajada. La homogeneización destruye la membrana original del glóbulo graso, y la grasa queda recubierta por una nueva membrana de caseína y proteínas séricas. Así se reducen al mínimo las pérdidas de grasa al separar el suero de la cuajada.</li>
+<li><em>Por qué se separa la grasa.</em> Si la mezcla no se homogeneiza bien y la grasa no queda bien emulsionada, la mezcla se desestabiliza durante el bombeo y la agitación: la grasa se separa, se produce un batido de la grasa y se forma aceite libre.</li>
+<li><em>Medidas.</em> Evitar el exceso de bombeo, el exceso de mezcla y el batido de la grasa, y asegurar una homogeneización adecuada.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Un defecto de operación unitaria.</em> El defecto no tiene un origen biológico: lo determinan los equipos. El homogeneizador fija el estado de la emulsión (el tamaño de los glóbulos y la naturaleza de su membrana), y las bombas y los agitadores la someten a esfuerzos mecánicos que pueden romperla (<a href="020-leche.html#sec-grasa">La grasa</a> y <a href="120-equipos.html#sec-equipos-leche">Recepción y tratamiento de la leche</a>).</li>
+<li><em>El diseño de la línea forma parte del proceso.</em> El mismo producto puede salir bien o mal según la presión de homogeneización y el número y tipo de bombas por las que pasa. Al diseñar o modificar una línea hay que considerar el esfuerzo mecánico que reciben los fluidos sensibles, no solo su caudal.</li>
+<li><em>Grasa recubierta de caseína.</em> El mecanismo que estabiliza la emulsión del queso crema tiene otro efecto en los quesos de cuajo: los glóbulos recubiertos de caseína se integran en la red de paracaseína y dificultan su contracción, de modo que la homogeneización de la leche reduce mucho la sinéresis <span class="citation" data-cites="McSweeney2007Sineresis">(<a href="920-referencias.html#ref-McSweeney2007Sineresis" role="doc-biblioref">McSweeney, 2007f</a>)</span>.</li>
+</ul>
+</section>
+<section id="sec-solucion-calidad" class="level2" data-number="F.12">
+<h2 data-number="F.12" class="anchored" data-anchor-id="sec-solucion-calidad"><span class="header-section-number">F.12</span> Caso del capítulo 13: el amargor</h2>
+<p>Planteamiento: capítulo <a href="130-calidad.html">Factores que determinan la calidad del queso</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="McSweeney2007Amargor">(<a href="920-referencias.html#ref-McSweeney2007Amargor" role="doc-biblioref">McSweeney, 2007b</a>)</span>.</p>
+<ol type="1">
+<li><em>Origen.</em> El amargor casi siempre se debe a la acumulación excesiva de péptidos hidrófobos procedentes de las caseínas, sobre todo de la región C-terminal, hidrófoba, de la β-caseína. Suelen ser amargos los péptidos de masa molecular inferior a unos 6 kDa y de hidrofobicidad media superior a 1400 cal por residuo.</li>
+<li><em>Poca grasa y poca sal.</em> En los quesos con poca grasa, probablemente porque los péptidos hidrófobos se reparten menos en la fase grasa. En los quesos con poca sal, porque la fuerza iónica baja debilita las interacciones hidrófobas entre las caseínas y facilita la acción de las enzimas del coagulante sobre sus regiones hidrófobas, en particular la región C-terminal de la β-caseína, lo que produce un exceso de péptidos hidrófobos (sobre todo β-CN f193-209).</li>
+<li><em>Preguntas de diagnóstico.</em> El amargor se debe a un patrón incorrecto de proteólisis: producción excesiva de péptidos amargos, casi siempre por las enzimas del coagulante, o actividad peptidásica insuficiente para degradarlos a aminoácidos libres. Si aparece de forma inesperada, conviene preguntarse si la leche tiene un recuento excesivo de psicrotrofos (sus proteinasas termorresistentes pueden producir péptidos amargos); si se ha cambiado el coagulante o se han añadido otras enzimas proteolíticas, por ejemplo para acelerar la maduración; si se ha cambiado el fermento, cuál es su actividad peptidásica y la especificidad de su proteinasa de pared, y si el número de células es demasiado alto o demasiado bajo; si el contenido de sal del queso es bajo; y si se ha reducido su contenido de grasa.</li>
+<li><em>Estrategias.</em> Cambiar el coagulante por uno más adecuado, usar un fermento o un cultivo adjunto con alta actividad peptidásica y asegurar un contenido de sal suficiente, teniendo en cuenta los demás efectos de la sal.</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Reacciones consecutivas.</em> Los péptidos amargos son un producto intermedio: se forman a partir de la caseína y se degradan a aminoácidos. Como en cualquier sistema de reacciones consecutivas, el intermedio se acumula cuando su velocidad de formación supera a la de su degradación. Las estrategias de McSweeney actúan sobre las dos velocidades: un coagulante distinto, o más sal, reduce la formación; un fermento con más peptidasas acelera la degradación (<a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>).</li>
+<li><em>Biocatalizadores de varias procedencias.</em> Las enzimas que forman los péptidos amargos no son solo las del coagulante: pueden entrar con la leche (proteinasas de psicrotrofos) o añadirse para acelerar la maduración. Las que los degradan proceden del fermento. Las preguntas de diagnóstico recorren, en el orden del proceso, todas las fuentes de biocatalizadores (<a href="130-calidad.html#sec-factores-calidad-control">Los factores y dónde se controlan</a>).</li>
+<li><em>La composición como condición de la reacción.</em> La sal y la grasa no participan en la reacción, pero cambian sus condiciones: la fuerza iónica modifica la accesibilidad de la caseína a las enzimas, y la grasa ofrece una fase donde se reparten los péptidos. Es otra manera de ver por qué la sal en la humedad es una variable de estado que hay que controlar <span class="citation" data-cites="Banks2007Composicion">(<a href="920-referencias.html#ref-Banks2007Composicion" role="doc-biblioref">Banks, 2007c</a>)</span>.</li>
+</ul>
+</section>
+<section id="sec-solucion-economia" class="level2" data-number="F.13">
+<h2 data-number="F.13" class="anchored" data-anchor-id="sec-solucion-economia"><span class="header-section-number">F.13</span> Caso del capítulo 14: los factores del rendimiento que controla el quesero</h2>
+<p>Planteamiento: capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Banks2007Rendimiento">(<a href="920-referencias.html#ref-Banks2007Rendimiento" role="doc-biblioref">Banks, 2007b</a>)</span>.</p>
+<ol type="1">
+<li><em>Almacenamiento en frío.</em> Una fábrica a plena capacidad puede tener que almacenar la leche 1–3 días, después de hasta 3 días en la granja y del transporte, por debajo de 6 °C y con el cizallamiento del bombeo y la agitación. El frío y el cizallamiento solubilizan caseína de la micela, sobre todo β-caseína, y fosfato cálcico coloidal; la caseína del suero es más sensible a la plasmina y a las proteinasas de los psicrotrofos y de las células somáticas; la membrana del glóbulo graso puede dañarse y la grasa libre, hidrolizarse. Un almacenamiento excesivo empeora la coagulación, reduce la recuperación de proteína y de grasa y el rendimiento. Se admite que con menos de 10⁶ ufc/mL de psicrotrofos el efecto es pequeño y que la pasteurización revierte los cambios fisicoquímicos; si se ajusta el tiempo de corte, unos días de almacenamiento tienen un efecto mínimo. Para limitar los psicrotrofos se enfría la leche a 2 °C o se termiza a 57–68 °C durante 10–15 s antes de almacenarla.</li>
+<li><em>Estandarización, fermento y coagulante.</em> La estandarización de la relación caseína/grasa permite obtener una composición constante a lo largo del año; el enriquecimiento en proteína (con concentrado de proteínas lácteas o retentado de ultrafiltración) aumenta el rendimiento y la capacidad de la planta, con un óptimo por encima del cual se pierde la ventaja. El cloruro cálcico mejora la coagulación de la leche de final de lactación y la recuperación de grasa y proteína. Los fermentos hidrolizan caseína en distinta medida: frente a la acidificación directa, pueden causar pérdidas del 0,7 al 6,6 % de la caseína; las cepas sin proteinasa dan más rendimiento, pero acidifican demasiado despacio y solo se usan mezcladas con cepas proteolíticas. Los coagulantes difieren en su relación entre actividad coagulante y proteolítica: la de la quimosina es más de 25 veces mayor que la de la pepsina, y los coagulantes fúngicos son más proteolíticos que el cuajo de ternero. Que esa diferencia afecte al rendimiento depende sobre todo del pH al desuerado: tiene poco efecto con un pH alto (≈ 6,15, como en el Cheddar, el Gouda o el Emmental) y reduce el rendimiento por debajo de pH 6,0 (quesos azules, Camembert). La pasteurización desnaturaliza un 5 % de las proteínas séricas, que quedan en la cuajada y aumentan el rendimiento un 0,1–0,4 %; retener más de un 35 % de las proteínas séricas desnaturalizadas dificulta la coagulación y perjudica la calidad.</li>
+<li><em>El corte.</em> Es un punto crítico de control del rendimiento: inicia la deshidratación de la cuajada. En las grandes plantas mecanizadas el gel se corta a un tiempo fijo desde la adición del cuajo, para ajustarse a los horarios, pero muchos factores que afectan a la firmeza no son constantes a lo largo de la campaña, de modo que la firmeza al corte varía. El reposo tras el corte (<em>healing</em>) refuerza la superficie del grano y reduce su fragmentación; si es insuficiente, el grano se rompe, aumenta la superficie por la que escapa la grasa y se forman finos (partículas de menos de 1 mm). Influyen también la velocidad y la duración del corte, la velocidad de agitación y el mantenimiento de las cuchillas. Banks espera que los sensores de firmeza en la cuba permitan alcanzar de forma constante el rendimiento máximo.</li>
+<li><em>Dónde se pierde.</em> La mayor parte de las pérdidas se produce en la cuba: en la fabricación comercial del Cheddar se pierden en torno al 6,5 % de la grasa y el 4–5 % de la caseína de la leche. Después de la cuba las pérdidas son menores, del orden del 2 % de la grasa, en las operaciones de manipulación de la cuajada (agitación, cheddarizado, molido, salado y preprensado).</li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>Tres vías de pérdida.</em> Las variables de Banks actúan sobre tres mecanismos distintos. Uno es químico: la proteólisis por el fermento, el coagulante o las enzimas de los psicrotrofos convierte caseína en péptidos solubles que salen con el suero. Otro es mecánico: el corte y la agitación de un gel demasiado blando producen finos y liberan grasa. El tercero es la composición de la entrada, que se corrige con la estandarización y el enriquecimiento (<a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a> y <a href="140-economia.html#sec-balance-perdidas">El balance por etapas con pérdidas</a>).</li>
+<li><em>Interacciones entre etapas.</em> El efecto del coagulante sobre el rendimiento depende del pH al desuerado, es decir, de la acidificación. El del almacenamiento en frío depende de que se ajuste el tiempo de corte. El rendimiento es una propiedad del proceso completo, no de cada operación por separado.</li>
+<li><em>El corte a tiempo fijo, otra vez.</em> Como en el caso del capítulo 5, el problema de las plantas grandes es conducir el corte sin medir la firmeza. Banks propone la misma solución que se deduce de ese caso: medir la firmeza en la cuba.</li>
+</ul>
+</section>
+<section id="sec-solucion-sintesis" class="level2" data-number="F.14">
+<h2 data-number="F.14" class="anchored" data-anchor-id="sec-solucion-sintesis"><span class="header-section-number">F.14</span> Caso del capítulo 15: acidificación directa frente a fermento</h2>
+<p>Planteamiento: capítulo <a href="150-sintesis.html">El queso como biorreactor: síntesis</a>, caso práctico del final del capítulo.</p>
+<p><strong>Solución</strong> <span class="citation" data-cites="Kindstedt2007Acidificacion">(<a href="920-referencias.html#ref-Kindstedt2007Acidificacion" role="doc-biblioref">Kindstedt, 2007</a>)</span>.</p>
+<ol type="1">
+<li><em>Los dos modos.</em> Con fermento, la acidificación es gradual. En la acidificación directa se añade a la leche fría un ácido alimentario antes del cuajo, en una sola etapa, hasta un pH objetivo, normalmente en torno a 5,6–5,7.</li>
+<li><em>Menos calcio, más humedad.</em> La acidificación directa da un queso con mucho menos calcio y un pH más alto que la fabricación con fermento. La cuajada, con menos calcio y más capacidad de retener agua, sinereza menos, de modo que puede obtenerse un queso muy húmedo; además, pueden reducirse los tiempos y las temperaturas de cocción y de cheddarizado para retener más humedad.</li>
+<li><em>Consecuencias.</em>
+<ul>
+<li><em>Textura:</em> con menos calcio, las fibras de paracaseína quedan hidratadas e hinchadas tras el hilado, y el queso joven es más seco al tacto, más blando y más gomoso; puede costar rallarlo si no se mantienen bajas la humedad y la grasa, pero no necesita madurar antes de rallarse.</li>
+<li><em>Fundido:</em> recién hecho funde con más fluidez y elasticidad, sin soltar suero, de modo que no necesita maduración para alcanzar esas propiedades, y estas cambian muy despacio en refrigeración; el queso con fermento suele necesitar 1–3 semanas.</li>
+<li><em>Pardeamiento:</em> sin fermento, la proteólisis secundaria en refrigeración es limitada; aunque el queso tiene mucha lactosa residual, la escasez de grupos amino libres limita las reacciones de Maillard y el queso apenas pardea al hornearse.</li>
+<li><em>Sabor:</em> faltan los compuestos de aroma que produce el fermento y aparece el sabor del acidulante.</li>
+<li><em>Rendimiento:</em> es menor, porque se pierden con el suero más minerales (fosfato cálcico) y más caseína soluble.</li>
+</ul></li>
+</ol>
+<p><strong>Comentario.</strong></p>
+<ul>
+<li><em>El orden de la acidificación y del desuerado.</em> La acidificación directa lleva todo el descenso del pH al principio, antes del cuajo y del desuerado. El calcio que se solubiliza sale con el suero, y el queso queda menos mineralizado (<a href="010-biorreactor.html#sec-conducir-reactor">Dos maneras de conducir el reactor</a> y <a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a>). Con el mismo pH objetivo, el perfil del pH en el tiempo cambia la trayectoria y el queso.</li>
+<li><em>El fermento es más que una fuente de ácido.</em> El caso muestra todas las funciones del biocatalizador vivo. Además de producir ácido de forma gradual, consume lactosa y deja menos azúcar residual; aporta enzimas que continúan la proteólisis durante la conservación; y produce compuestos de aroma. Al sustituirlo por un reactivo químico desaparecen todas a la vez (<a href="150-sintesis.html#sec-sintesis-cinetica">Cinética</a>).</li>
+<li><em>Un balance de materia distinto.</em> Las pérdidas de minerales y de caseína soluble muestran que el modo de acidificar cambia también el reparto de la materia entre el queso y el suero (<a href="150-sintesis.html#sec-sintesis-balances">Balances</a>).</li>
+<li><em>Control.</em> La acidificación directa sustituye una variable de control biológica, con su variabilidad, por una dosificación química precisa. Gana regularidad, pero cambia el producto (<a href="150-sintesis.html#sec-sintesis-control">Control del biorreactor</a>).</li>
+</ul>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list" style="display: none">
+<div id="ref-Banks2007Cuerpo" class="csl-entry" role="listitem">
+Banks, J. M. (2007a). Cheese is weak bodied. What strategies could be adopted to produce a firmer cheese and what are the effects of each treatment? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 202-203). Woodhead Publishing.
+</div>
+<div id="ref-Banks2007Rendimiento" class="csl-entry" role="listitem">
+Banks, J. M. (2007b). What factors under the control of the cheesemaker affect yield? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 110-114). Woodhead Publishing.
+</div>
+<div id="ref-Banks2007Composicion" class="csl-entry" role="listitem">
+Banks, J. M. (2007c). Why is it important to control the composition of Cheddar cheese to ensure high quality? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 221-222). Woodhead Publishing.
+</div>
+<div id="ref-Beresford2007Fagos" class="csl-entry" role="listitem">
+Beresford, T. (2007). What are bacteriophage and what strategies should be used to avoid phage infection? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 42-46). Woodhead Publishing.
+</div>
+<div id="ref-Farkye2007QuesoCrema" class="csl-entry" role="listitem">
+Farkye, N. Y. (2007). Free oil forms in Cream cheese at the outlet of the heat exchanger. How can this problem be resolved? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (p. 350). Woodhead Publishing.
+</div>
+<div id="ref-Guinee2007Salmuera" class="csl-entry" role="listitem">
+Guinee, T. P. (2007a). How should cheese brine be prepared and maintained? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 94-95). Woodhead Publishing.
+</div>
+<div id="ref-Guinee2007Corteza" class="csl-entry" role="listitem">
+Guinee, T. P. (2007b). What causes the outside of brine-salted cheese to become slimy and sticky? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 92-93). Woodhead Publishing.
+</div>
+<div id="ref-Guinee2007CaCl2" class="csl-entry" role="listitem">
+Guinee, T. P. (2007c). Why is <span>CaCl₂</span> often added to cheesemilk? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 69-71). Woodhead Publishing.
+</div>
+<div id="ref-Kelly2007Celulas" class="csl-entry" role="listitem">
+Kelly, A. L. (2007). Why do elevated somatic cell counts cause difficulty in cheesemaking? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 16-17). Woodhead Publishing.
+</div>
+<div id="ref-Kindstedt2007Acidificacion" class="csl-entry" role="listitem">
+Kindstedt, P. S. (2007). I recently changed from bacterial to direct acidification. Why is my LMMC different? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 305-306). Woodhead Publishing.
+</div>
+<div id="ref-McSweeney2007" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (Ed.). (2007a). <em>Cheese Problems Solved</em>. Woodhead Publishing.
+</div>
+<div id="ref-McSweeney2007Amargor" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (2007b). How can the problem of bitterness in cheese be solved? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 194-195). Woodhead Publishing.
+</div>
+<div id="ref-McSweeney2007Sobrepasteurizada" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (2007c). How does one improve the cheesemaking properties of over-pasteurised milk? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 24-25). Woodhead Publishing.
+</div>
+<div id="ref-McSweeney2007RCT" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (2007d). What factors affect rennet coagulation time? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 60-62). Woodhead Publishing.
+</div>
+<div id="ref-McSweeney2007Endurecimiento" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (2007e). What is case hardening and what problems does it cause? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (p. 79). Woodhead Publishing.
+</div>
+<div id="ref-McSweeney2007Sineresis" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (2007f). What processing variables affect syneresis? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 75-76). Woodhead Publishing.
+</div>
+<div id="ref-Sheehan2007Antibioticos" class="csl-entry" role="listitem">
+Sheehan, J. J. (2007). What problems are caused by antibiotic residues in milk? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 38-39). Woodhead Publishing.
+</div>
+<div id="ref-Spinnler2007Camembert" class="csl-entry" role="listitem">
+Spinnler, H.-E. y Leclercq-Perlat, M.-N. (2007). Why does the surface pH in Camembert cheese not increase adequately? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 270-272). Woodhead Publishing.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./910-cuestiones.html" class="pagination-link" aria-label="Cuestiones de repaso">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./920-referencias.html" class="pagination-link" aria-label="Referencias">
+        <span class="nav-page-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Referencias</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Juan Riera · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://talamera.com">talamera.com</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

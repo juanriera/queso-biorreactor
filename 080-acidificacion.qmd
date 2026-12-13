@@ -23,7 +23,7 @@ Esta curva controla tres procesos con consecuencias directas sobre el queso:
 - **El control microbiológico.** El descenso del pH es la barrera frente a microorganismos patógenos e indeseables (*Listeria*, *Staphylococcus aureus*, coliformes). La velocidad del descenso importa tanto como el pH final.
 - **La maduración.** El perfil de acidificación condiciona la proteólisis posterior.
 
-## Modelos sigmoides y sus parámetros
+## Modelos sigmoides y sus parámetros {#sec-modelos-acidificacion}
 
 Reducir una curva de 10 o 20 medidas a cuatro o cinco parámetros con significado tecnológico permite comparar fabricaciones, cepas o condiciones de proceso. Se usan tres modelos de complejidad creciente [@Zwietering1990].
 
@@ -104,7 +104,7 @@ En el fermento TA050, $K$ es muy sensible a la temperatura: más de 0,5 unidades
 
 El modelo de Richards tiene un parámetro más que el logístico y el de Gompertz, y solo se estima bien si los datos cubren el arranque, el descenso y el talón de la curva. Con pocas medidas, como en el control manual en planta, el modelo logístico es más estable y basta para estimar $K$ y $t_i$.
 
-## Efecto de las variables de proceso
+## Efecto de las variables de proceso {#sec-variables-acidificacion}
 
 | Variable | Efecto sobre la curva |
 |:---|:---|
@@ -149,12 +149,25 @@ Los parámetros del ajuste tienen varias aplicaciones prácticas:
 - **Límites operativos.** Un intervalo admisible para $K$; umbrales para $V_{max}$ (demasiado lenta compromete la seguridad, demasiado rápida la textura); una ventana para $t_i$ compatible con la planificación; un valor de referencia de $A$ para la leche.
 - **Sustitución de cepas.** $t_i$ y $V_{max}$ determinan la compatibilidad con la planificación y pueden ajustarse con la temperatura o la dosis. El procedimiento propuesto consiste en al menos tres fabricaciones paralelas (referencia y candidato), ajuste del modelo y comparación de los parámetros con sus intervalos de confianza. Para atribuir las diferencias solo al fermento, la leche debe tener una composición estandarizada (capacidad tampón constante) y las condiciones deben reproducir las de fabricación [@Mietton1994]. El mismo procedimiento sirve para un cambio de formato del fermento (liofilizado frente a congelado, DVS frente a fermento madre).
 
-## Riesgos de una acidificación mal controlada
+## Riesgos de una acidificación mal controlada {#sec-riesgos-acidificacion}
 
 - **Acidificación demasiado lenta.** Es una causa importante de quesos de mala calidad [@Fox2017, p. 160].
 - **Acidificación excesiva.** Lleva la cuajada hacia el extremo láctico: más desmineralizada y con una pasta más frágil [@Mietton1994, tabla 16].
 - **Acidificación detenida.** Por bacteriófagos, la causa más importante, o por inhibidores en la leche [@Fox2017, p. 160]. Compromete el lote. La forma de la curva orienta el diagnóstico: con fagos la acidificación arranca con normalidad y se frena o se detiene más tarde; con antibióticos es lenta o nula desde el principio [@HillFerrer2021, cap. 12].
 - **Postacidificación.** La acidificación continúa después del desmoldeo y del salado si la cuajada conserva más lactosa de la necesaria para llegar al pH buscado (capítulo [El salado](#sec-postacidificacion)).
+
+::: {.callout-note}
+## Caso práctico: ¿qué problemas causan los residuos de antibióticos en la leche?
+
+Sheehan [-@Sheehan2007Antibioticos] analiza qué ocurre cuando la leche de quesería contiene residuos de antibióticos, por un tiempo de espera insuficiente tras el tratamiento de las vacas o por una dosis mal administrada.
+
+1. ¿Sobre qué actúan los residuos y de qué depende la intensidad del efecto?
+2. En un queso tipo Cheddar, ¿cómo cambia la acidificación con niveles bajos y con niveles altos de residuos, y qué consecuencias tiene sobre la duración de la fabricación, la humedad y el pH del queso?
+3. En los quesos salados en salmuera, ¿por qué se obtiene una cuajada más húmeda? ¿Qué otras poblaciones microbianas pueden desarrollarse y por qué?
+4. ¿Cómo se detectan los residuos en la leche?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-acidificacion).
+:::
 
 ::: {.callout-tip}
 ## Resumen

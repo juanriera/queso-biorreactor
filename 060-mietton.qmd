@@ -167,7 +167,7 @@ La figura distingue tres zonas que corresponden a tres etapas del proceso. Los c
 
 **La trayectoria 1: procesos secuenciales.** Es la única en que la acidificación y el desuerado no van acoplados. Primero baja verticalmente desde pH ≈ 6,1 hasta ≈ 4,5 sin desuerado: la leche, apenas cuajada, se acidifica en reposo hasta formar el gel láctico. Después el desuerado avanza a pH constante. Es la tecnología de los quesos frescos de cuajada láctica.
 
-## El panel izquierdo: por qué importa el pH
+## El panel izquierdo: por qué importa el pH {#sec-panel-ph}
 
 El panel izquierdo de la figura usa la misma escala de pH y representa el estado de la caseína:
 
@@ -180,7 +180,7 @@ Como se vio en el capítulo [La leche: el sustrato](#sec-leche), los umbrales se
 
 La consecuencia para el proceso es directa: **el calcio que se solubiliza sale con el suero mientras haya desuerado**.
 
-## La curva Ca/ESD: la mineralización del queso
+## La curva Ca/ESD: la mineralización del queso {#sec-ca-esd}
 
 Las líneas discontinuas llevan el final de cada trayectoria hasta la curva Ca/ESD, que expresa el contenido de calcio del queso respecto a su extracto seco desgrasado:
 
@@ -434,6 +434,19 @@ Los propios autores señalan las incoherencias del esquema [@Fox2017, cap. 3]:
 - la pasta hilada y los quesos madurados en salmuera forman familias propias por su tecnología (el hilado y la maduración bajo salmuera), aunque los maduran los mismos agentes que a los quesos de maduración interna por bacterias.
 
 Fox et al. concluyen que ningún esquema de clasificación es del todo satisfactorio ni está aceptado universalmente. La clasificación por familias mezcla en un mismo árbol criterios de naturaleza distinta (el modo de coagulación, el agente de maduración, la consistencia, la presencia de ojos y una tecnología concreta); la de Lenoir sigue el orden de las operaciones, y la del Codex se limita a la composición. Cada una responde a una finalidad distinta, y conviene saber cuál se está usando en cada caso.
+
+::: {.callout-note}
+## Caso práctico: el queso tiene poco cuerpo: ¿cómo se obtiene un queso más firme?
+
+Banks [-@Banks2007Cuerpo] plantea qué estrategias pueden adoptarse para dar más firmeza a un queso de poco cuerpo y qué efectos tiene cada una.
+
+1. ¿Cuál es la causa estructural de un queso de poco cuerpo?
+2. Clasifica las medidas que propone Banks según actúen sobre la composición de la leche, sobre el desuerado, sobre la mineralización o sobre la proteólisis durante la maduración.
+3. ¿Por qué un pH más alto al desuerado da un queso más firme?
+4. ¿Qué efectos secundarios tienen algunas de estas medidas?
+
+La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-mietton).
+:::
 
 ::: {.callout-tip}
 ## Resumen
