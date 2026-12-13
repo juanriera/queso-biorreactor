@@ -11,9 +11,9 @@
 
 ## Qué es un biorreactor {#sec-que-es-biorreactor}
 
-Un biorreactor es el recipiente en el que células o enzimas transforman un sustrato en un producto. Su función es mantener el medio en las condiciones en que el biocatalizador trabaja mejor: temperatura, pH, oxígeno disuelto, velocidad de agitación o caudal de alimentación. Para ello se miden las variables del proceso y se actúa cuando se desvían del valor deseado, a mano o con un lazo de control automático [@Doran2013, sección 14.4].
+Un biorreactor es el recipiente en el que células o enzimas transforman un sustrato en un producto. Su función es mantener el medio en las condiciones en que el biocatalizador trabaja mejor: temperatura, pH, oxígeno disuelto, velocidad de agitación o caudal de alimentación. Para ello se miden las variables del proceso y se actúa cuando se desvían del valor deseado, a mano o con un lazo de control automático [@Doran2013, sec. 14.4].
 
-Según cómo entra y sale la materia, se distinguen cuatro modos de operación [@Doran2013, sección 4.1]:
+Según cómo entra y sale la materia, se distinguen cuatro modos de operación [@Doran2013, sec. 4.1]:
 
 - **discontinuo** (por lotes): todo se carga al principio, el sistema se cierra y los productos se retiran al terminar;
 - **semicontinuo**: admite entradas o salidas de materia durante el proceso;
@@ -41,7 +41,7 @@ El modo de operación también cambia. Mientras se siembra, coagula y empieza a 
 
 Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.
 
-El resultado de esa operación es un producto que se conserva mucho más que la leche. Walstra et al. [@Walstra2006] atribuyen esa estabilidad a la suma de varias barreras creadas durante la fabricación: una concentración alta de ácido láctico a pH bajo, un potencial redox muy bajo (el oxígeno que penetra lo consumen enseguida las bacterias lácticas), la ausencia de azúcar fermentable para la mayoría de las bacterias, la sal y la corteza cerrada, que impide la contaminación del interior. A ello se añade que el queso es un sólido: las bacterias están inmovilizadas y las moléculas difunden con lentitud.
+El resultado de esa operación es un producto que se conserva mucho más que la leche. Walstra et al. [-@Walstra2006] atribuyen esa estabilidad a la suma de varias barreras creadas durante la fabricación: una concentración alta de ácido láctico a pH bajo, un potencial redox muy bajo (el oxígeno que penetra lo consumen enseguida las bacterias lácticas), la ausencia de azúcar fermentable para la mayoría de las bacterias, la sal y la corteza cerrada, que impide la contaminación del interior. A ello se añade que el queso es un sólido: las bacterias están inmovilizadas y las moléculas difunden con lentitud.
 
 La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Schmidt y Tourneur la formularon en 1985 en un trabajo titulado precisamente *La maîtrise du bioréacteur fromage* («El control del biorreactor queso») [@Lenoir1985], del que procede también la clasificación tecnológica de los quesos que se presenta en el capítulo [El mapa tecnológico del queso](#sec-clasificacion-tecnologica). El último capítulo, [El queso como biorreactor: síntesis](#sec-sintesis), vuelve sobre esta definición a la luz de todo el libro.
 
@@ -51,12 +51,12 @@ La cuba de quesería se parece a un fermentador industrial en lo esencial: un bi
 
 | | Fermentador industrial | Cuba de quesería |
 |:---|:---|:---|
-| **Asepsia** | Con frecuencia, cultivo puro: el medio y el aire se esterilizan [@Doran2013, sección 14.6] | La leche se pasteuriza, pero no es estéril: el fermento convive con la flora que queda y está expuesto a los bacteriófagos, la principal causa de acidificación lenta [@Fox2017, p. 160] |
+| **Asepsia** | Con frecuencia, cultivo puro: el medio y el aire se esterilizan [@Doran2013, sec. 14.6] | La leche se pasteuriza, pero no es estéril: el fermento convive con la flora que queda y está expuesto a los bacteriófagos, la principal causa de acidificación lenta [@Fox2017, p. 160] |
 | **Oxígeno** | Muchos procesos son aerobios y necesitan aireación | Las bacterias lácticas carecen de sistema respiratorio funcional: obtienen la energía por fermentación y la mayoría crece bien en presencia de aire [@Fox2017, p. 152] |
 | **Producto** | Se separa del caldo en etapas posteriores | El producto es la propia cuajada, con el ácido láctico dentro; el suero es un coproducto |
 | **Cultivo** | Una cepa | Mezcla de cepas o de especies que interaccionan [@Mayo2021] (capítulo [Los biocatalizadores: coagulantes y fermentos](#sec-biocatalizadores)) |
 | **Fase** | Líquida y homogénea, con agitación durante todo el proceso | Líquida, después gel y finalmente sólida; la agitación solo dura mientras la cuajada está en el suero |
-| **Control** | El pH y el oxígeno se miden y se corrigen en lazo cerrado [@Doran2013, sección 14.4] | El pH no se corrige: el técnico fija la temperatura, las dosis, los tiempos y la acción mecánica, y con ellas la relación entre acidificación y desuerado (capítulo [El mapa tecnológico del queso](#sec-mietton)) |
+| **Control** | El pH y el oxígeno se miden y se corrigen en lazo cerrado [@Doran2013, sec. 14.4] | El pH no se corrige: el técnico fija la temperatura, las dosis, los tiempos y la acción mecánica, y con ellas la relación entre acidificación y desuerado (capítulo [El mapa tecnológico del queso](#sec-mietton)) |
 : Diferencias entre un fermentador industrial y la cuba de quesería. {#tbl-cuba-fermentador}
 
 ## Balance global
@@ -72,7 +72,7 @@ $$
 
 Es la ecuación general de balance aplicada a la masa total de un lote. La @fig-caja-global la representa como lo hacen los textos de ingeniería de bioprocesos: una caja que delimita el sistema, las corrientes que cruzan su frontera y, dentro, lo que se genera y se consume. La masa total se conserva; la lactosa no, porque una parte se transforma en ácido láctico dentro del sistema. Al terminar el lote todo ha salido de la quesería, de modo que la acumulación es nula.
 
-![Balance global de un lote de queso: entradas y salidas que cruzan la frontera del sistema. Elaboración propia, según el esquema de Doran [@Doran2013, sección 4.2].](imagenes/010/caja_balance_global.svg){#fig-caja-global width=85%}
+![Balance global de un lote de queso: entradas y salidas que cruzan la frontera del sistema. Elaboración propia, según el esquema de Doran [-@Doran2013, sec. 4.2].](imagenes/010/caja_balance_global.svg){#fig-caja-global width=85%}
 
 La @fig-caja-subprocesos divide el sistema en dos subsistemas: la cuba, donde la leche pasa de líquido a gel, y el queso sólido, que agrupa el moldeo, el prensado, el salado y la maduración. La cuajada es la salida del primero y la entrada del segundo. El suero y las pérdidas salen de los dos (en la cuba, por ejemplo, la leche derramada y los finos de cuajada; en el queso sólido, los quesos defectuosos), y la sal y la merma de maduración solo afectan al segundo. El ácido láctico se genera en ambos, porque la acidificación continúa después del moldeo.
 
@@ -116,13 +116,13 @@ La idea central del curso es que el quesero **no controla el pH y la humedad por
 
 ## Dos maneras de conducir el reactor {#sec-conducir-reactor}
 
-Mietton et al. [@Mietton1994] resumen esta idea con dos esquemas. El primero (@fig-cuajadas-orden) distingue los dos tipos extremos de cuajada por el **orden** en que ocurren los dos procesos. En la cuajada láctica, la leche se acidifica primero hasta formar un gel láctico, que se desuera a pH ≤ 4,6. En la cuajada enzimática, el gel de cuajo se desuera primero, a pH > 6,55, y la acidificación viene después. Entre ambas están las cuajadas mixtas, en las que los dos procesos ocurren más o menos a la vez.
+Mietton et al. [-@Mietton1994] resumen esta idea con dos esquemas. El primero (@fig-cuajadas-orden) distingue los dos tipos extremos de cuajada por el **orden** en que ocurren los dos procesos. En la cuajada láctica, la leche se acidifica primero hasta formar un gel láctico, que se desuera a pH ≤ 4,6. En la cuajada enzimática, el gel de cuajo se desuera primero, a pH > 6,55, y la acidificación viene después. Entre ambas están las cuajadas mixtas, en las que los dos procesos ocurren más o menos a la vez.
 
-![Orden de la acidificación y del desuerado en la obtención de la cuajada láctica y de la cuajada enzimática. Las flechas discontinuas unen el mismo proceso en las dos ramas. Adaptado de Mietton et al. [@Mietton1994, figura 23].](imagenes/010/cuajadas_orden.svg){#fig-cuajadas-orden width=75%}
+![Orden de la acidificación y del desuerado en la obtención de la cuajada láctica y de la cuajada enzimática. Las flechas discontinuas unen el mismo proceso en las dos ramas. Adaptado de Mietton et al. [-@Mietton1994, fig. 23].](imagenes/010/cuajadas_orden.svg){#fig-cuajadas-orden width=75%}
 
-El segundo esquema (@fig-cuajadas-ph) sitúa los tres tipos de cuajada en el plano pH–desuerado. Sus dos zonas coinciden con los dos subsistemas de la @fig-caja-subprocesos, y por eso llevan los mismos colores: el desuerado en cuba con acciones mecánicas corresponde a la cuba, y el desuerado en molde, al queso sólido. El moldeo (M) es el paso de la cuajada de un subsistema al otro. La cuajada enzimática pierde la mayor parte del suero en la cuba y se acidifica después en el molde; la cuajada láctica se desuera ya acidificada, a pH constante, sin pasar por el desuerado mecánico en cuba. En muchos quesos lácticos ese desuerado no se hace en molde, sino por centrifugación o en filtros, como los filtros Berge [@AlmenaAliste2014, figura 1 y tabla 3]. Las cuajadas mixtas se reparten entre los dos subsistemas.
+El segundo esquema (@fig-cuajadas-ph) sitúa los tres tipos de cuajada en el plano pH–desuerado. Sus dos zonas coinciden con los dos subsistemas de la @fig-caja-subprocesos, y por eso llevan los mismos colores: el desuerado en cuba con acciones mecánicas corresponde a la cuba, y el desuerado en molde, al queso sólido. El moldeo (M) es el paso de la cuajada de un subsistema al otro. La cuajada enzimática pierde la mayor parte del suero en la cuba y se acidifica después en el molde; la cuajada láctica se desuera ya acidificada, a pH constante, sin pasar por el desuerado mecánico en cuba. En muchos quesos lácticos ese desuerado no se hace en molde, sino por centrifugación o en filtros, como los filtros Berge [@AlmenaAliste2014, fig. 1 y tabla 3]. Las cuajadas mixtas se reparten entre los dos subsistemas.
 
-![Obtención de los distintos tipos de cuajada según la posición y la intensidad relativas de la acidificación y del desuerado. Azul: desuerado en cuba (subsistema cuba); beige: desuerado en molde (subsistema queso sólido). Ejes cualitativos. Adaptado de Mietton et al. [@Mietton1994, figura 24, de Mietton, 1991].](imagenes/010/cuajadas_ph_desuerado.svg){#fig-cuajadas-ph width=90%}
+![Obtención de los distintos tipos de cuajada según la posición y la intensidad relativas de la acidificación y del desuerado. Azul: desuerado en cuba (subsistema cuba); beige: desuerado en molde (subsistema queso sólido). Ejes cualitativos. Adaptado de Mietton et al. [-@Mietton1994, fig. 24, de Mietton, 1991].](imagenes/010/cuajadas_ph_desuerado.svg){#fig-cuajadas-ph width=90%}
 
 Mietton et al. concluyen que la posición y la intensidad relativas de la acidificación y del desuerado son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Dicho en los términos de este capítulo: la forma de conducir el reactor decide qué recorrido sigue el subsistema del queso sólido. El capítulo [El mapa tecnológico del queso](#sec-mietton) desarrolla este esquema en siete trayectorias tecnológicas, con los ejes graduados.
 
@@ -220,7 +220,7 @@ flowchart TD
 
 La @tbl-balance-global desglosa cada corriente en sus componentes, etapa por etapa. Una corriente intermedia aparece dos veces: como salida de la etapa que la produce y como entrada de la que la recibe. En cada etapa la masa que entra es igual a la que sale, y en el conjunto la suma de las entradas coincide con la de los productos finales y las pérdidas.
 
-Este balance es más sencillo que los que se plantean en ingeniería de bioprocesos. Allí es habitual seguir cada compuesto y hacer balances elementales (de carbono, hidrógeno, oxígeno y nitrógeno) que relacionan el sustrato consumido con la biomasa y los productos formados [@Doran2013, sección 4.6]. En quesería basta con seguir las fracciones que determinan la composición y el rendimiento del queso: agua, grasa, proteína, lactosa, minerales y sal. Por eso la lactosa y el lactato se agrupan en una sola fracción: lo que interesa no es cuánta lactosa se ha transformado, sino cuánta de esa materia queda en el queso y cuánta sale con el suero. La [hoja de cálculo del balance](datos/balance_general_proceso.xlsx) permite repetir el cálculo con otros valores; los datos de partida son estimados, porque en una quesería real cambian en cada fabricación.
+Este balance es más sencillo que los que se plantean en ingeniería de bioprocesos. Allí es habitual seguir cada compuesto y hacer balances elementales (de carbono, hidrógeno, oxígeno y nitrógeno) que relacionan el sustrato consumido con la biomasa y los productos formados [@Doran2013, sec. 4.6]. En quesería basta con seguir las fracciones que determinan la composición y el rendimiento del queso: agua, grasa, proteína, lactosa, minerales y sal. Por eso la lactosa y el lactato se agrupan en una sola fracción: lo que interesa no es cuánta lactosa se ha transformado, sino cuánta de esa materia queda en el queso y cuánta sale con el suero. La [hoja de cálculo del balance](datos/balance_general_proceso.xlsx) permite repetir el cálculo con otros valores; los datos de partida son estimados, porque en una quesería real cambian en cada fabricación.
 
 ```{=typst}
 #[

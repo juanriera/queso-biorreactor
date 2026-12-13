@@ -21,7 +21,9 @@ format:
             if(body != []){ block(inset: 1pt, width: 100%, block(fill: body_background_color, width: 100%, inset: 8pt, body)) })
         }
 bibliography: referencias.bib
-csl: estilos/vancouver-superscript.csl
+csl: estilos/apa-es.csl
+filters:
+  - filtros/citas-apa.lua
 ---
 
 ```{=typst}

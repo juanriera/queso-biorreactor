@@ -43,9 +43,9 @@ Desde el punto de vista físico, la leche es un sistema de tres fases superpuest
 
 ![La leche como emulsión, suspensión coloidal y disolución. Elaboración propia.](imagenes/020/leche_emulsion_suspension.svg){#fig-emulsion width=95%}
 
-Los componentes de la leche difieren en varios órdenes de magnitud de tamaño (@fig-tamanos). Los glóbulos grasos miden de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm, y las micelas de caseína de 50 a 500 nm, con una media de unos 150 nm [@TetraPak2025]. Un litro de leche contiene del orden de 10^13^ glóbulos grasos, con una superficie total de unos 100 m², y del orden de 10^16^ micelas, con una superficie de unos 1000 m². Esas diferencias de tamaño son las que aprovechan las técnicas de separación por membranas: la microfiltración retiene las bacterias, la grasa y las micelas; la ultrafiltración, además, las proteínas séricas; la nanofiltración, la lactosa, y la ósmosis inversa, también las sales, de modo que solo deja pasar el agua.
+Los componentes de la leche difieren en varios órdenes de magnitud de tamaño (@fig-tamanos). Los glóbulos grasos miden de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm, y las micelas de caseína de 50 a 500 nm, con una media de unos 150 nm [@TetraPak2025, cap. 16]. Un litro de leche contiene del orden de 10^13^ glóbulos grasos, con una superficie total de unos 100 m², y del orden de 10^16^ micelas, con una superficie de unos 1000 m². Esas diferencias de tamaño son las que aprovechan las técnicas de separación por membranas: la microfiltración retiene las bacterias, la grasa y las micelas; la ultrafiltración, además, las proteínas séricas; la nanofiltración, la lactosa, y la ósmosis inversa, también las sales, de modo que solo deja pasar el agua.
 
-![Tamaño orientativo de los componentes de la leche, tipo de dispersión y membranas de separación con el intervalo de tamaño de poro y lo que retiene cada una. Elaboración propia; tamaños de los glóbulos grasos y de las micelas según Tetra Pak [@TetraPak2025].](imagenes/020/tamanos_membranas.svg){#fig-tamanos width=100%}
+![Tamaño orientativo de los componentes de la leche, tipo de dispersión y membranas de separación con el intervalo de tamaño de poro y lo que retiene cada una. Elaboración propia; tamaños de los glóbulos grasos y de las micelas según Tetra Pak [-@TetraPak2025, cap. 16].](imagenes/020/tamanos_membranas.svg){#fig-tamanos width=100%}
 
 Desde el punto de vista quesero, **la caseína es el componente estructural** y la **grasa es el principal componente de relleno**. El queso es, en esencia, una red de caseína que atrapa grasa y agua.
 
@@ -64,7 +64,7 @@ En la leche, las caseínas no están en disolución sino organizadas en **micela
 
 El modelo de estructura más aceptado hoy es el de los **nanoagregados de fosfato cálcico** (@fig-micela): las caseínas αs1, αs2 y β se unen por sus grupos fosfoserina a pequeños agregados de fosfato cálcico distribuidos por toda la micela, y entre sí por interacciones hidrófobas; la κ-caseína, que apenas está fosforilada, queda en la superficie [@Dalgleish2011].
 
-![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [@Dalgleish2011].](imagenes/020/micela_caseina.svg){#fig-micela width=85%}
+![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [-@Dalgleish2011].](imagenes/020/micela_caseina.svg){#fig-micela width=85%}
 
 Dos rasgos de su estructura son decisivos para la quesería:
 
@@ -95,7 +95,7 @@ Las sales están en **equilibrio dinámico** entre la disolución, el fosfato co
 - **La adición de NaCl** aumenta ligeramente el calcio iónico y reduce el fosfato de las micelas.
 - **El citrato** forma complejos con el calcio: a pH constante, aumenta el calcio disuelto y reduce el calcio iónico y el fosfato de las micelas. Por eso el pH, por sí solo, no basta para conocer la mineralización de la micela.
 
-![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [@Walstra2006].](imagenes/020/equilibrio_mineral.svg){#fig-equilibrio-mineral width=90%}
+![Equilibrio mineral de la leche entre la fase soluble y la fase coloidal y factores que lo desplazan. Elaboración propia a partir de Walstra et al. [-@Walstra2006].](imagenes/020/equilibrio_mineral.svg){#fig-equilibrio-mineral width=90%}
 
 El calentamiento intenso forma además depósitos de proteínas séricas desnaturalizadas y de fosfato cálcico en los intercambiadores de calor; los ricos en fosfato cálcico, la llamada piedra de leche, se forman sobre todo por encima de 100 °C. Los depósitos de proteína se forman tanto más deprisa cuanto más bajo es el pH de la leche, y una leche agriada puede llegar a obstruir el intercambiador [@Walstra2006]. En la práctica, no conviene pasteurizar leche con un pH inferior a 6,30.
 
@@ -103,7 +103,7 @@ En quesería, el factor más importante es la acidificación:
 
 - A pH 6,6–6,7, el pH normal de la leche, una parte importante del calcio está en forma coloidal.
 - Al acidificar, el fosfato cálcico coloidal pasa progresivamente a la fase soluble.
-- La solubilización es completa a un pH que depende de la temperatura. Mietton et al. [@Mietton1994] la sitúan en pH 5,2 a 40 °C, pH 5,0 a 20 °C y pH 4,6 a 4 °C.
+- La solubilización es completa a un pH que depende de la temperatura. Mietton et al. [-@Mietton1994] la sitúan en pH 5,2 a 40 °C, pH 5,0 a 20 °C y pH 4,6 a 4 °C.
 - En el **pH isoeléctrico de las caseínas, en torno a 4,6**, su carga neta se anula y precipitan.
 
 La consecuencia tecnológica es que **el pH al que la cuajada pierde su suero determina cuánto calcio conserva el queso**. Esta idea es la base de la clasificación tecnológica del capítulo [El mapa tecnológico del queso](#sec-mietton).
@@ -121,9 +121,9 @@ Las proteínas séricas siguen solubles a pH 4,6, el pH al que precipitan las ca
 | Otras, incluidas las proteosas-peptonas | 0,8 |
 | Total | 6,4 |
 
-: Proteínas séricas de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.5 [@TetraPak2025]. {#tbl-sericas}
+: Proteínas séricas de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.5 [@TetraPak2025, cap. 16]. {#tbl-sericas}
 
-Son termosensibles. La desnaturalización de la β-lactoglobulina empieza a 65 °C y es casi total a 90 °C durante 5 minutos; la proteína desnaturalizada se une a la κ-caseína de la superficie de la micela mediante puentes disulfuro, de forma irreversible [@TetraPak2025]. Esto tiene dos efectos contrarios:
+Son termosensibles. La desnaturalización de la β-lactoglobulina empieza a 65 °C y es casi total a 90 °C durante 5 minutos; la proteína desnaturalizada se une a la κ-caseína de la superficie de la micela mediante puentes disulfuro, de forma irreversible [@TetraPak2025, cap. 16]. Esto tiene dos efectos contrarios:
 
 - aumenta el rendimiento, porque esas proteínas quedan retenidas en la cuajada;
 - dificulta la coagulación por cuajo y el desuerado, porque interfieren en la agregación de las micelas.
@@ -132,7 +132,7 @@ Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a 
 
 ## La grasa
 
-Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos [@TetraPak2025]. Está emulsionada en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm [@TetraPak2025], rodeados de una membrana; otros autores dan un intervalo de 1 a 15 µm [@HillFerrer2021, cap. 10]. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
+Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos [@TetraPak2025, cap. 16]. Está emulsionada en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm [@TetraPak2025, cap. 16], rodeados de una membrana; otros autores dan un intervalo de 1 a 15 µm [@HillFerrer2021, cap. 10]. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
 
 La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
 
@@ -155,9 +155,9 @@ Los ácidos grasos de la leche de vaca son mayoritariamente saturados y de caden
 | C18:2 | Linoleico | 1,2–1,7 |
 | C18:3 | Linolénico | 0,9–1,2 |
 
-: Ácidos grasos principales de la grasa de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.4 [@TetraPak2025]. {#tbl-acidos-grasos}
+: Ácidos grasos principales de la grasa de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.4 [@TetraPak2025, cap. 16]. {#tbl-acidos-grasos}
 
-Por ese predominio de ácidos grasos saturados, una parte de la grasa cristaliza cuando la leche o la nata se enfrían. La cristalización no es inmediata: en una nata enfriada de 60 a 5 °C necesita al menos dos horas. La grasa cristalizada ocupa menos volumen que la líquida, lo que crea tensiones en el glóbulo y lo hace más inestable [@TetraPak2025]. Además, la agitación, la formación de espuma y los cambios de temperatura estimulan la acción de la lipasa de la leche, lo que se conoce como lipólisis inducida [@Chilliard2003]. Por las dos razones conviene evitar el bombeo y la agitación excesivos de la leche refrigerada.
+Por ese predominio de ácidos grasos saturados, una parte de la grasa cristaliza cuando la leche o la nata se enfrían. La cristalización no es inmediata: en una nata enfriada de 60 a 5 °C necesita al menos dos horas. La grasa cristalizada ocupa menos volumen que la líquida, lo que crea tensiones en el glóbulo y lo hace más inestable [@TetraPak2025, cap. 16]. Además, la agitación, la formación de espuma y los cambios de temperatura estimulan la acción de la lipasa de la leche, lo que se conoce como lipólisis inducida [@Chilliard2003]. Por las dos razones conviene evitar el bombeo y la agitación excesivos de la leche refrigerada.
 
 La especie también condiciona el aroma del queso, sobre todo a través de la grasa. La grasa de las leches de oveja y de cabra es rica en triglicéridos de cadena corta y media, y los de cadena corta son responsables de su sabor característico [@Roy2020]. Frente a la de vaca, la leche de cabra es más rica en ácido caprílico (C8:0) y, sobre todo, en cáprico (C10:0), mientras que la de vaca contiene más butírico (C4:0) [@Chilliard2003]. En la de cabra, los ácidos C6:0, C8:0 y C10:0 suponen entre el 15 y el 18 % de los ácidos grasos, frente al 5–9 % en la de vaca [@Gallier2020]. Las leches de los pequeños rumiantes contienen además dos ácidos grasos ramificados volátiles, el 4-metiloctanoico y el 4-etiloctanoico, que contribuyen de forma específica al sabor a cabra; el 4-etiloctanoico tiene el umbral de percepción más bajo de los determinados para un ácido graso [@Chilliard2003]. Sus concentraciones son más altas en la leche y el queso de cabra (190–480 µg/g de grasa) que en los de oveja (78–220 µg/g) [@Kaffarnik2014].
 
@@ -193,7 +193,7 @@ donde $L$, $G$ y $C$ son los contenidos de lactosa, grasa y caseína de la leche
 | Presión osmótica a 20 °C | unos 700 kPa |
 | Actividad de agua | unos 0,995 |
 
-: Propiedades físicas de la leche de vaca. Fuentes: Walstra et al. [@Walstra2006]; punto de congelación, Tetra Pak [@TetraPak2025]. {#tbl-propiedades}
+: Propiedades físicas de la leche de vaca. Fuentes: Walstra et al. [-@Walstra2006]; punto de congelación, Tetra Pak [-@TetraPak2025, cap. 16]. {#tbl-propiedades}
 
 La leche resiste los cambios de pH: tiene **capacidad tampón**, que se debe sobre todo a las proteínas y a los fosfatos; la grasa apenas contribuye [@Walstra2006]. Cada componente tampona en el entorno del pK de sus grupos ácidos: el ácido fosfórico tiene pK de 2,1, 7,1 y 12,4; el cítrico, de 3,0, 4,5 y 4,9; el carbónico, de 6,3 y 10,0, y el láctico, de unos 3,9 [@Walstra2006]. Al acidificar se disuelve además el fosfato cálcico coloidal, y al volver a subir el pH no regresa a las micelas, de modo que la curva de valoración depende del historial de pH de la leche [@Walstra2006].
 

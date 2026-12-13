@@ -13,9 +13,9 @@
 
 ## El planteamiento {#sec-mietton-planteamiento}
 
-Mietton et al. [@Mietton1994] propusieron una clasificación tecnológica de los quesos basada en la **dinámica de la fabricación**: no en la forma, el origen o la apariencia del queso, sino en cómo evolucionan simultáneamente su pH y su extracto seco desde la leche hasta el final del desuerado.
+Mietton et al. [-@Mietton1994] propusieron una clasificación tecnológica de los quesos basada en la **dinámica de la fabricación**: no en la forma, el origen o la apariencia del queso, sino en cómo evolucionan simultáneamente su pH y su extracto seco desde la leche hasta el final del desuerado.
 
-![Clasificación tecnológica de los quesos en el plano pH–extracto seco. Adaptado de Mietton et al. [@Mietton1994, figura 39].](imagenes/060/mietton_tecnologias.svg){#fig-mietton}
+![Clasificación tecnológica de los quesos en el plano pH–extracto seco. Adaptado de Mietton et al. [-@Mietton1994, fig. 39].](imagenes/060/mietton_tecnologias.svg){#fig-mietton}
 
 La figura representa:
 
@@ -36,13 +36,13 @@ Cada tecnología es una **trayectoria** en este plano. Todas parten de la leche 
 
 ## El origen del mapa: cuajadas lácticas, enzimáticas y mixtas
 
-La figura de las siete trayectorias es la forma desarrollada de un esquema más simple que Mietton et al. [@Mietton1994] presentan al tratar el desuerado. Igual que se distingue un gel láctico de un gel enzimático según el modo de coagulación (capítulo [La coagulación](#sec-coagulacion)), puede distinguirse una **cuajada láctica** de una **cuajada enzimática** (*caillé présure*) según el **orden** en que ocurren la acidificación y el desuerado:
+La figura de las siete trayectorias es la forma desarrollada de un esquema más simple que Mietton et al. [-@Mietton1994] presentan al tratar el desuerado. Igual que se distingue un gel láctico de un gel enzimático según el modo de coagulación (capítulo [La coagulación](#sec-coagulacion)), puede distinguirse una **cuajada láctica** de una **cuajada enzimática** (*caillé présure*) según el **orden** en que ocurren la acidificación y el desuerado:
 
 - **Cuajada láctica:** la acidificación precede al desuerado. La leche, con fermentos y una dosis baja de cuajo, se acidifica hasta formar un gel láctico, que se desuera a pH ≤ 4,6.
 - **Cuajada enzimática:** el desuerado precede a la acidificación. La leche, con fermentos y cuajo, forma un gel enzimático que se desuera a pH > 6,55; la acidificación viene después.
 - **Cuajada mixta:** la acidificación y el desuerado ocurren de forma más o menos simultánea.
 
-Mietton et al. [@Mietton1994] concluyen que **la posición y la intensidad relativas del desuerado y de la acidificación** son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Su figura 24 (Mietton, 1991), que el capítulo [El queso como biorreactor](#sec-conducir-reactor) reproduce simplificada (@fig-cuajadas-ph), representa estos tres tipos en el plano pH–desuerado, ordenados a lo largo del **pH al desmoldeo**. La @fig-mietton (figura 39 del mismo capítulo) la contiene con más detalle: las mismas zonas de desuerado en cuba y en molde y el mismo punto de moldeo, pero con las siete familias tecnológicas, los ejes graduados, la zona de oreo, la curva Ca/ESD y el panel de la caseína. Según la correspondencia que los mismos autores establecen entre tipos de cuajada y de pasta (pastas frescas, cuajada láctica; pastas blandas, cuajada mixta; pastas prensadas, cuajada enzimática), la trayectoria 1 corresponde a la cuajada láctica, las trayectorias 2 a 4 a cuajadas mixtas y las trayectorias 5 a 7 a cuajadas enzimáticas.
+Mietton et al. [-@Mietton1994] concluyen que **la posición y la intensidad relativas del desuerado y de la acidificación** son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Su figura 24 (Mietton, 1991), que el capítulo [El queso como biorreactor](#sec-conducir-reactor) reproduce simplificada (@fig-cuajadas-ph), representa estos tres tipos en el plano pH–desuerado, ordenados a lo largo del **pH al desmoldeo**. La @fig-mietton (figura 39 del mismo capítulo) la contiene con más detalle: las mismas zonas de desuerado en cuba y en molde y el mismo punto de moldeo, pero con las siete familias tecnológicas, los ejes graduados, la zona de oreo, la curva Ca/ESD y el panel de la caseína. Según la correspondencia que los mismos autores establecen entre tipos de cuajada y de pasta (pastas frescas, cuajada láctica; pastas blandas, cuajada mixta; pastas prensadas, cuajada enzimática), la trayectoria 1 corresponde a la cuajada láctica, las trayectorias 2 a 4 a cuajadas mixtas y las trayectorias 5 a 7 a cuajadas enzimáticas.
 
 ### Las dos cuajadas extremas
 
@@ -58,11 +58,11 @@ Mietton et al. [@Mietton1994] concluyen que **la posición y la intensidad relat
 | **Poder tampón** | Bajo | Alto |
 | **Conservación** | Algunos días; algunas semanas si se madura | Varios meses, hasta más de un año |
 
-*Fuente: Mietton et al. [@Mietton1994], tabla 16 (Mietton, 1991).*
+*Fuente: Mietton et al. [-@Mietton1994], tabla 16 (Mietton, 1991).*
 
 ### La regla de la cinética de desuerado
 
-Mietton et al. [@Mietton1994] formulan la relación entre los dos procesos de forma muy precisa:
+Mietton et al. [-@Mietton1994] formulan la relación entre los dos procesos de forma muy precisa:
 
 - **A igual velocidad de acidificación**, todo factor que ralentiza la sinéresis aumenta la desmineralización y refuerza el carácter láctico de la cuajada al desmoldeo; todo factor que acentúa la sinéresis refuerza el carácter enzimático.
 - **A igual nivel de sinéresis**, ralentizar la acidificación refuerza el carácter enzimático, y acelerarla refuerza el carácter láctico.
@@ -71,7 +71,7 @@ Es la versión cualitativa de la pendiente dpH/dESD que se trata en la @sec-pend
 
 ### Factores que refuerzan el carácter láctico o enzimático
 
-La tabla siguiente resume la tabla 17 de Mietton et al. [@Mietton1994]. Indica qué variación de cada factor refuerza el carácter láctico o el enzimático de la cuajada y con qué intensidad (de + a +++). Las dos columnas del carácter enzimático reproducen las dos subcolumnas del original («±» y «+»).
+La tabla siguiente resume la tabla 17 de Mietton et al. [-@Mietton1994]. Indica qué variación de cada factor refuerza el carácter láctico o el enzimático de la cuajada y con qué intensidad (de + a +++). Las dos columnas del carácter enzimático reproducen las dos subcolumnas del original («±» y «+»).
 
 | Etapa | Factor (variación) | Láctico | Enzimático (±) | Enzimático (+) | Explicación |
 |:---|:---|:---|:---|:---|:---|
@@ -104,11 +104,11 @@ La tabla siguiente resume la tabla 17 de Mietton et al. [@Mietton1994]. Indica q
 | Molde | Más volteos | | + | | |
 | Molde | Más prensado | | | + | |
 
-*Fuente: Mietton et al. [@Mietton1994], tabla 17 (Mietton, 1991). Transcripción condensada.*
+*Fuente: Mietton et al. [-@Mietton1994], tabla 17 (Mietton, 1991). Transcripción condensada.*
 
-Hill y Ferrer [@HillFerrer2021, fig. 1.2] resumen en un cuadro análogo (@fig-hill-parametros) el efecto de dieciséis variables de proceso sobre el pH al desuerado, el pH mínimo, el calcio retenido, la sinéresis, la HFD y el cuajo retenido en el queso. En los factores comunes (tratamiento térmico de la leche, dosis de coagulante, temperatura de cuajado, tamaño del grano y cocción) sus tendencias coinciden con las de la tabla anterior. La excepción es el cloruro cálcico: ambos coinciden en que aumenta el calcio retenido, pero Hill y Ferrer le atribuyen una ligera disminución de la sinéresis y un aumento de la HFD, mientras que Mietton lo sitúa entre los factores que refuerzan el carácter enzimático.
+Hill y Ferrer [-@HillFerrer2021, fig. 1.2] resumen en un cuadro análogo (@fig-hill-parametros) el efecto de dieciséis variables de proceso sobre el pH al desuerado, el pH mínimo, el calcio retenido, la sinéresis, la HFD y el cuajo retenido en el queso. En los factores comunes (tratamiento térmico de la leche, dosis de coagulante, temperatura de cuajado, tamaño del grano y cocción) sus tendencias coinciden con las de la tabla anterior. La excepción es el cloruro cálcico: ambos coinciden en que aumenta el calcio retenido, pero Hill y Ferrer le atribuyen una ligera disminución de la sinéresis y un aumento de la HFD, mientras que Mietton lo sitúa entre los factores que refuerzan el carácter enzimático.
 
-![Efecto de distintas condiciones de proceso, con los demás factores constantes, sobre el pH al desuerado, el pH mínimo durante los primeros días de maduración, el calcio retenido, la velocidad de sinéresis, la HFD (*MNFS*) y la actividad del cuajo retenida en el queso. Las líneas indican el sentido de la variación al aumentar la variable de la fila. UE: efecto desconocido, probablemente pequeño; NE: sin efecto; NA: no aplicable. (1) Tiempo entre la siembra y el cuajo; (2) tiempo total entre el corte y el desuerado; (3) tiempo entre el desuerado y el salado, en quesos salados en masa. Reproducida sin modificaciones de Hill y Ferrer [@HillFerrer2021, fig. 1.2], adaptada de Hill (2007); licencia CC BY-NC-ND 4.0.](imagenes/060/hill_fig1-2_parametros.png){#fig-hill-parametros width=85%}
+![Efecto de distintas condiciones de proceso, con los demás factores constantes, sobre el pH al desuerado, el pH mínimo durante los primeros días de maduración, el calcio retenido, la velocidad de sinéresis, la HFD (*MNFS*) y la actividad del cuajo retenida en el queso. Las líneas indican el sentido de la variación al aumentar la variable de la fila. UE: efecto desconocido, probablemente pequeño; NE: sin efecto; NA: no aplicable. (1) Tiempo entre la siembra y el cuajo; (2) tiempo total entre el corte y el desuerado; (3) tiempo entre el desuerado y el salado, en quesos salados en masa. Reproducida sin modificaciones de Hill y Ferrer [-@HillFerrer2021, fig. 1.2], adaptada de Hill (2007); licencia CC BY-NC-ND 4.0.](imagenes/060/hill_fig1-2_parametros.png){#fig-hill-parametros width=85%}
 
 La misma lógica explica las diferencias entre especies. Los quesos de leche de cabra, pobre en caseína, tienen normalmente un carácter láctico muy marcado; para obtener una cuajada mixta hay que desuerar con más intensidad mecánica y térmica que con leche de vaca. Al contrario, la leche de vaca enriquecida en proteína por ultrafiltración y las leches de búfala y de oveja, ricas en caseína, dan quesos de carácter enzimático más marcado. Para obtener con ellas productos semejantes a los de leche de vaca hay que reforzar el carácter láctico: bajar la temperatura o el pH de cuajado, alargar el endurecimiento del gel, cortarlo en trozos más grandes o limitar la agitación [@Mietton1994].
 
@@ -116,7 +116,7 @@ El desuerado en cuba actúa también sobre la acidificación posterior, porque f
 
 ### Un ejemplo: tres cuajadas durante el desuerado en molde
 
-Mietton et al. [@Mietton1994, figura 25] comparan la evolución de una cuajada mixta (Carré de l'Est) y dos enzimáticas (Morbier y Comté) entre el moldeo y el desmoldeo, unas 10 horas:
+Mietton et al. [-@Mietton1994, fig. 25] comparan la evolución de una cuajada mixta (Carré de l'Est) y dos enzimáticas (Morbier y Comté) entre el moldeo y el desmoldeo, unas 10 horas:
 
 | | Carré de l'Est | Morbier | Comté |
 |:---|:---|:---|:---|
@@ -163,7 +163,7 @@ La figura distingue tres zonas que corresponden a tres etapas del proceso. Los c
 
 **Desmoldeo (cruz).** La cruz al final de cada diagonal está en la frontera entre la zona de molde y la de oreo; corresponde al desmoldeo.
 
-**Oreo–secado (zona blanca).** Los tramos discontinuos atraviesan esta zona: el queso sigue perdiendo agua a pH prácticamente constante. El desuerado no termina bruscamente con el desmoldeo; Mietton et al. [@Mietton1994] indican que la acidificación, al aumentar la permeabilidad del gel, permite que continúe hasta el final del salado.
+**Oreo–secado (zona blanca).** Los tramos discontinuos atraviesan esta zona: el queso sigue perdiendo agua a pH prácticamente constante. El desuerado no termina bruscamente con el desmoldeo; Mietton et al. [-@Mietton1994] indican que la acidificación, al aumentar la permeabilidad del gel, permite que continúe hasta el final del salado.
 
 **La trayectoria 1: procesos secuenciales.** Es la única en que la acidificación y el desuerado no van acoplados. Primero baja verticalmente desde pH ≈ 6,1 hasta ≈ 4,5 sin desuerado: la leche, apenas cuajada, se acidifica en reposo hasta formar el gel láctico. Después el desuerado avanza a pH constante. Es la tecnología de los quesos frescos de cuajada láctica.
 
@@ -198,17 +198,17 @@ $$ \mathrm{Ca/ESD} = \frac{\mathrm{Ca}}{\mathrm{EST} - \mathrm{MG}} \times 100 $
 
 **El pH al desmoldeo condiciona la mineralización del queso.** Las tecnologías que desmoldean a pH bajo (quesos frescos, Camembert tradicional) dan quesos desmineralizados; las que desmoldean a pH alto (pastas prensadas) dan quesos muy mineralizados. Entre los extremos hay un factor de 6 a 7. La relación no es lineal porque sigue la curva de solubilización del fosfato cálcico coloidal.
 
-La mineralización condiciona la estructura de la red de caseína. Una red rica en calcio es más cohesiva y elástica; una red desmineralizada es más frágil y friable. Según Mietton et al. [@Mietton1994], los contenidos de agua y de calcio de la cuajada condicionan en gran parte la evolución posterior del queso.
+La mineralización condiciona la estructura de la red de caseína. Una red rica en calcio es más cohesiva y elástica; una red desmineralizada es más frágil y friable. Según Mietton et al. [-@Mietton1994], los contenidos de agua y de calcio de la cuajada condicionan en gran parte la evolución posterior del queso.
 
 ## Agua y minerales: los indicadores de caracterización del queso {#sec-agua-minerales}
 
-Según Mietton et al. [@Mietton1994], las condiciones de coagulación y de desuerado son las que fijan el contenido de agua, de minerales y de lactato de la cuajada, y estas tres magnitudes condicionan las características finales del queso.
+Según Mietton et al. [-@Mietton1994], las condiciones de coagulación y de desuerado son las que fijan el contenido de agua, de minerales y de lactato de la cuajada, y estas tres magnitudes condicionan las características finales del queso.
 
 ### El agua
 
 La grasa prácticamente no fija agua, de modo que el grado de desuerado no debe medirse con el agua referida al extracto seco total, que incluye la grasa, sino con el agua referida al **extracto seco desgrasado** (magro). Se expresa como **H₂O/ESD** (g de agua por g de ESD) o, en porcentaje, como humedad del queso desgrasado o magro, **HQD**. En este texto se usará la sigla francesa **HFD** (*humidité du fromage dégraissé*), por costumbre y porque es la que se emplea en la bibliografía; en la bibliografía en inglés es la **MNFS** (*moisture in the non-fat substance*).
 
-La consecuencia práctica es que, **a igual EST, un queso más graso tiene la misma humedad, pero una HFD más alta**, porque la misma agua se reparte sobre menos extracto seco desgrasado. El ejemplo de Mietton et al. [@Mietton1994], con un Camembert de referencia (n.º 2):
+La consecuencia práctica es que, **a igual EST, un queso más graso tiene la misma humedad, pero una HFD más alta**, porque la misma agua se reparte sobre menos extracto seco desgrasado. El ejemplo de Mietton et al. [-@Mietton1994], con un Camembert de referencia (n.º 2):
 
 | Queso | EST (%) | MG (%) | G/ES (%) | H₂O/ESD (g/g) | HFD (%) |
 |:---|---:|---:|---:|---:|---:|
@@ -221,7 +221,7 @@ La consecuencia práctica es que, **a igual EST, un queso más graso tiene la mi
 | 2 | 44 | 19,8 | 45 | 2,31 | 69,8 |
 | 3′ | 46,4 | 23,2 | 50 | 2,31 | 69,8 |
 
-*Fuente: Mietton et al. [@Mietton1994], tabla 18. G/ES: grasa sobre extracto seco.*
+*Fuente: Mietton et al. [-@Mietton1994], tabla 18. G/ES: grasa sobre extracto seco.*
 
 Por tanto, **si se quiere aumentar la relación grasa/extracto seco de un queso manteniendo su grado de desuerado, hay que aumentar también su EST**, y al revés.
 
@@ -229,7 +229,7 @@ El contenido de agua y el de sal son los factores principales de la **actividad 
 
 ### Los minerales
 
-El calcio y el fósforo influyen mucho en la textura de la pasta y en su poder tampón. Mietton et al. [@Mietton1994] recomiendan usar dos relaciones, más estables a lo largo de la vida del queso que los contenidos absolutos:
+El calcio y el fósforo influyen mucho en la textura de la pasta y en su poder tampón. Mietton et al. [-@Mietton1994] recomiendan usar dos relaciones, más estables a lo largo de la vida del queso que los contenidos absolutos:
 
 - **Ca/ESD**, que elimina el efecto de la grasa y del grado de desuerado;
 - **Ca/P**, que refleja mejor el efecto de la preparación de la leche (ultrafiltración, diafiltración, pH de cuajado, adición de CaCl₂) y del deslactosado en cuba.
@@ -242,11 +242,11 @@ Tres quesos tipo ilustran la relación entre la composición al desmoldeo y la m
 | Saint-Paulin | 66 | 0,65 | 0,35 | 2,4 | 1,8 | 5,2 | 7–9 semanas | 6,0–6,5 |
 | Comté | 54 | 1,00 | 0,60 | 3,0 | 1,7 | 5,3 | ≥ 5 meses | 5,7–5,8 |
 
-*Fuente: Mietton et al. [@Mietton1994], tabla 19.*
+*Fuente: Mietton et al. [-@Mietton1994], tabla 19.*
 
-El Comté madura a mayor temperatura y desmoldea a un pH más alto que los otros dos, condiciones en principio más favorables a la actividad microbiana y enzimática. Sin embargo, su pH evoluciona más despacio, por su menor HFD. Además, alcanza el mismo nivel de proteólisis que los otros quesos (NS/NT = 25 %) a un pH mucho más bajo, porque está más tamponado al estar más mineralizado [@Mietton1994, figura 27].
+El Comté madura a mayor temperatura y desmoldea a un pH más alto que los otros dos, condiciones en principio más favorables a la actividad microbiana y enzimática. Sin embargo, su pH evoluciona más despacio, por su menor HFD. Además, alcanza el mismo nivel de proteólisis que los otros quesos (NS/NT = 25 %) a un pH mucho más bajo, porque está más tamponado al estar más mineralizado [@Mietton1994, fig. 27].
 
-Hill y Ferrer [@HillFerrer2021, cap. 15] expresan la misma idea con el calcio referido al extracto seco magro. En los quesos de tipo suizo, desuerados a pH 6,3–6,5, hay unos 750 mmol de Ca por kilogramo de extracto seco magro y la micela de caseína se conserva casi intacta; en el Feta, con unos 400 mmol/kg, las micelas están muy desintegradas. Su clasificación por familias da intervalos coherentes con el mapa: 400–600 mmol/kg en las pastas blandas ácidas, 500–700 en las pastas prensadas lavadas y 600–800 en las pastas duras cocidas [@HillFerrer2021, tabla 3.1]. De ahí una consecuencia práctica que resume bien la lógica de las trayectorias: la estructura básica del queso queda fijada cuando la cuajada sale del suero. De una misma cuajada ácida y desmineralizada pueden salir un Feta o una pasta blanda enmohecida, pero de una cuajada de Emmental no puede salir un queso de otra familia [@HillFerrer2021, cap. 15].
+Hill y Ferrer [-@HillFerrer2021, cap. 15] expresan la misma idea con el calcio referido al extracto seco magro. En los quesos de tipo suizo, desuerados a pH 6,3–6,5, hay unos 750 mmol de Ca por kilogramo de extracto seco magro y la micela de caseína se conserva casi intacta; en el Feta, con unos 400 mmol/kg, las micelas están muy desintegradas. Su clasificación por familias da intervalos coherentes con el mapa: 400–600 mmol/kg en las pastas blandas ácidas, 500–700 en las pastas prensadas lavadas y 600–800 en las pastas duras cocidas [@HillFerrer2021, tabla 3.1]. De ahí una consecuencia práctica que resume bien la lógica de las trayectorias: la estructura básica del queso queda fijada cuando la cuajada sale del suero. De una misma cuajada ácida y desmineralizada pueden salir un Feta o una pasta blanda enmohecida, pero de una cuajada de Emmental no puede salir un queso de otra familia [@HillFerrer2021, cap. 15].
 
 Los valores de HFD que dan para cada tipo de queso confirman los de Mietton: 71,8 % en el Camembert, 70,1 % en el Brie, 59,7 % en el Gouda y 54,8 % en el Emmental [@HillFerrer2021, tabla 11.1].
 
@@ -361,10 +361,10 @@ Estas clasificaciones son útiles para el comercio y el etiquetado, pero no expl
 
 ## La clasificación tecnológica de los quesos {#sec-clasificacion-tecnologica}
 
-La clasificación tecnológica ordena los quesos según las operaciones que los originan. La más usada en la tradición francesa es la de Lenoir et al. [@Lenoir1985], publicada en un trabajo cuyo título, *La maîtrise du bioréacteur fromage*, es el origen del planteamiento de este libro. La @fig-clasificacion-lenoir reproduce su versión adaptada por Almena-Aliste y Mietton [@AlmenaAliste2014].
+La clasificación tecnológica ordena los quesos según las operaciones que los originan. La más usada en la tradición francesa es la de Lenoir et al. [-@Lenoir1985], publicada en un trabajo cuyo título, *La maîtrise du bioréacteur fromage*, es el origen del planteamiento de este libro. La @fig-clasificacion-lenoir reproduce su versión adaptada por Almena-Aliste y Mietton [-@AlmenaAliste2014].
 
 :::: {.content-visible when-format="html"}
-![Clasificación tecnológica de los quesos según Lenoir et al., aplicada a quesos franceses. Los asteriscos indican términos añadidos en la traducción para evitar confusiones: *pâte molle*, literalmente «pasta blanda», designa una tecnología sin prensado durante la elaboración. Adaptada de Almena-Aliste y Mietton [@AlmenaAliste2014], a partir de Lenoir et al. [@Lenoir1985].](imagenes/060/clasificacion_quesos_lenoir.svg){#fig-clasificacion-lenoir width=100%}
+![Clasificación tecnológica de los quesos según Lenoir et al., aplicada a quesos franceses. Los asteriscos indican términos añadidos en la traducción para evitar confusiones: *pâte molle*, literalmente «pasta blanda», designa una tecnología sin prensado durante la elaboración. Adaptada de Almena-Aliste y Mietton [-@AlmenaAliste2014], a partir de Lenoir et al. [-@Lenoir1985].](imagenes/060/clasificacion_quesos_lenoir.svg){#fig-clasificacion-lenoir width=100%}
 
 ::::
 
@@ -373,7 +373,7 @@ La clasificación tecnológica ordena los quesos según las operaciones que los 
 #pagebreak(weak: true)
 ```
 
-![Clasificación tecnológica de los quesos según Lenoir et al., aplicada a quesos franceses. Los asteriscos indican términos añadidos en la traducción para evitar confusiones: *pâte molle*, literalmente «pasta blanda», designa una tecnología sin prensado durante la elaboración. Adaptada de Almena-Aliste y Mietton [@AlmenaAliste2014], a partir de Lenoir et al. [@Lenoir1985].](imagenes/060/clasificacion_quesos_lenoir_vertical.svg){#fig-clasificacion-lenoir height=21cm}
+![Clasificación tecnológica de los quesos según Lenoir et al., aplicada a quesos franceses. Los asteriscos indican términos añadidos en la traducción para evitar confusiones: *pâte molle*, literalmente «pasta blanda», designa una tecnología sin prensado durante la elaboración. Adaptada de Almena-Aliste y Mietton [-@AlmenaAliste2014], a partir de Lenoir et al. [-@Lenoir1985].](imagenes/060/clasificacion_quesos_lenoir_vertical.svg){#fig-clasificacion-lenoir height=21cm}
 
 ```{=typst}
 #pagebreak(weak: true)
@@ -390,11 +390,11 @@ La figura se lee de arriba abajo, siguiendo el orden de la fabricación:
 
 La última fila conecta esta clasificación con el mapa de Mietton. Cuanto más se favorece el desuerado frente a la acidificación, más seco y más mineralizado sale el queso; las ramas de la figura son, en la práctica, grupos de trayectorias en el plano pH–extracto seco. Por eso el análisis de un queso (HFD y Ca/ESD) permite situarlo en su familia tecnológica, como se ha visto en el apartado anterior.
 
-Almena-Aliste y Mietton [@AlmenaAliste2014] señalan que, aplicada fuera de Francia, la clasificación de Lenoir es incompleta: no contempla la coagulación por calor y ácido ni otras materias primas que la leche (suero, nata o calostro), carece de la categoría de pasta hilada y encaja mal los quesos lácticos de maduración corta, como los de tipo Chaource o Époisses. Por eso proponen ampliarla.
+Almena-Aliste y Mietton [-@AlmenaAliste2014] señalan que, aplicada fuera de Francia, la clasificación de Lenoir es incompleta: no contempla la coagulación por calor y ácido ni otras materias primas que la leche (suero, nata o calostro), carece de la categoría de pasta hilada y encaja mal los quesos lácticos de maduración corta, como los de tipo Chaource o Époisses. Por eso proponen ampliarla.
 
-Almena-Aliste y Mietton [@AlmenaAliste2014] presentan también la clasificación de Ottogalli, una de las más completas propuestas hasta ahora [@Fox2017, cap. 3]. Se basa sobre todo en criterios microbiológicos, aunque integra también características tecnológicas, químicas y sensoriales, y agrupa los productos en tres grandes conjuntos: *Lacticinia*, los obtenidos por coagulación ácida de leche, nata, suero o mazada, con o sin calentamiento; *Formatica*, los quesos de coagulación por cuajo; y *Miscellanea*, que reúne los quesos fundidos, ahumados, rallados o en salmuera, los que llevan ingredientes no lácteos, los análogos y los elaborados por ultrafiltración. Cada conjunto se divide en clases y familias; en el de *Formatica*, las clases se distinguen esencialmente por el contenido de humedad y la duración de la maduración [@Fox2017, cap. 3]. Almena-Aliste y Mietton adaptan este esquema para clasificar los quesos artesanos de Vermont.
+Almena-Aliste y Mietton [-@AlmenaAliste2014] presentan también la clasificación de Ottogalli, una de las más completas propuestas hasta ahora [@Fox2017, cap. 3]. Se basa sobre todo en criterios microbiológicos, aunque integra también características tecnológicas, químicas y sensoriales, y agrupa los productos en tres grandes conjuntos: *Lacticinia*, los obtenidos por coagulación ácida de leche, nata, suero o mazada, con o sin calentamiento; *Formatica*, los quesos de coagulación por cuajo; y *Miscellanea*, que reúne los quesos fundidos, ahumados, rallados o en salmuera, los que llevan ingredientes no lácteos, los análogos y los elaborados por ultrafiltración. Cada conjunto se divide en clases y familias; en el de *Formatica*, las clases se distinguen esencialmente por el contenido de humedad y la duración de la maduración [@Fox2017, cap. 3]. Almena-Aliste y Mietton adaptan este esquema para clasificar los quesos artesanos de Vermont.
 
-Walstra et al. [@Walstra2006] usan otro indicador para ordenar los quesos: la **relación agua/proteína** ($A/P$). Señalan que determina sobre todo la vida útil. Con una misma cuajada, es decir, con la misma tecnología, los quesos de mayor tamaño quedan más secos, porque se enfrían más despacio durante el prensado y la sinéresis continúa; no ocurre así con las cuajadas agitadas hasta quedar muy secas, como la del Cheddar [@Walstra2006, sec. 24.5]. Distinguen los quesos frescos ($A/P \approx 4$ o más, se conservan hasta una semana), los blandos (≈ 2,5, en torno a un mes), los semiduros (1,5–2, varios meses) y los duros (menos de 1,2, varios años).
+Walstra et al. [-@Walstra2006] usan otro indicador para ordenar los quesos: la **relación agua/proteína** ($A/P$). Señalan que determina sobre todo la vida útil. Con una misma cuajada, es decir, con la misma tecnología, los quesos de mayor tamaño quedan más secos, porque se enfrían más despacio durante el prensado y la sinéresis continúa; no ocurre así con las cuajadas agitadas hasta quedar muy secas, como la del Cheddar [@Walstra2006, sec. 24.5]. Distinguen los quesos frescos ($A/P \approx 4$ o más, se conservan hasta una semana), los blandos (≈ 2,5, en torno a un mes), los semiduros (1,5–2, varios meses) y los duros (menos de 1,2, varios años).
 
 En este libro se usa la HFD, que contiene la misma información referida al queso desgrasado. Si $f$ es la proporción de proteína en el ESM:
 
@@ -407,22 +407,22 @@ $$ \text{HFD} = \frac{f\,(A/P)}{1 + f\,(A/P)} $$
 | Semiduro | 1,5–2 | Meses | 55–62 | Firme o semiduro, 54–69 |
 | Duro | < 1,2 | Años | < 49 | Duro y extraduro, < 51–56 |
 
-: Clasificación por la relación agua/proteína según Walstra et al. [@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = 0{,}8$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
+: Clasificación por la relación agua/proteína según Walstra et al. [-@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = 0{,}8$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
 
 Las correspondencias con los límites del Codex (@tbl-codex-consistencia) son razonables, lo que confirma que la humedad referida a la materia no grasa es el criterio de fondo de todas estas clasificaciones.
 
 ## Las familias de quesos {#sec-familias-quesos}
 
-En la bibliografía anglosajona es habitual otra forma de ordenar los quesos: por familias. Fox et al. [@Fox2017, cap. 3] los agrupan primero en cuatro superfamilias según el modo de coagulación de la leche:
+En la bibliografía anglosajona es habitual otra forma de ordenar los quesos: por familias. Fox et al. [-@Fox2017, cap. 3] los agrupan primero en cuatro superfamilias según el modo de coagulación de la leche:
 
 - por cuajo, que reúne la mayoría de las variedades de importancia internacional y en torno al 75 % de la producción mundial;
 - ácida (Cottage, Quark);
 - por calor y ácido (Ricotta);
 - por concentración y cristalización, con la que se elaboran en Noruega «quesos de suero» como el Mysost.
 
-Los quesos de cuajo se dividen después en grupos relativamente homogéneos según el agente principal de la maduración o una tecnología característica. La @fig-familias-quesos reproduce el esquema en la versión de Mayo et al. [@Mayo2021], que incorpora ejemplos de quesos españoles.
+Los quesos de cuajo se dividen después en grupos relativamente homogéneos según el agente principal de la maduración o una tecnología característica. La @fig-familias-quesos reproduce el esquema en la versión de Mayo et al. [-@Mayo2021], que incorpora ejemplos de quesos españoles.
 
-![Clasificación de los quesos por familias. Primero según el modo de coagulación y, en los quesos de cuajo, según el agente principal de la maduración y la consistencia o una tecnología característica. Adaptada de Mayo et al. [@Mayo2021], figura 1 (CC BY 4.0), con las ramas de coagulación por calor y ácido y por concentración y cristalización y los mecanismos de formación de ojos tomados de Fox et al. [@Fox2017, fig. 3.1].](imagenes/060/familias_quesos_fox.svg){#fig-familias-quesos width=100%}
+![Clasificación de los quesos por familias. Primero según el modo de coagulación y, en los quesos de cuajo, según el agente principal de la maduración y la consistencia o una tecnología característica. Adaptada de Mayo et al. [-@Mayo2021], figura 1 (CC BY 4.0), con las ramas de coagulación por calor y ácido y por concentración y cristalización y los mecanismos de formación de ojos tomados de Fox et al. [-@Fox2017, fig. 3.1].](imagenes/060/familias_quesos_fox.svg){#fig-familias-quesos width=100%}
 
 El grupo más diverso es el de maduración interna por bacterias, que reúne la mayoría de los quesos duros y semiduros y se subdivide por el contenido de humedad y por la presencia de ojos. Los ojos del Emmental proceden del CO₂ de la fermentación del lactato por *Propionibacterium freudenreichii*; los del Edam y el Gouda, del CO₂ de la fermentación del citrato por un componente del fermento. Fox et al. advierten que el término «maduración interna por bacterias» puede inducir a error, porque las enzimas propias de la leche y el coagulante residual también intervienen en la maduración de estos quesos [@Fox2017, cap. 3].
 

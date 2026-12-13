@@ -288,7 +288,7 @@ de donde B = 1193 L y A = 2207 L. En esta secuencia se juega buena parte del ren
 
 ### Factores tecnológicos que reducen el rendimiento
 
-Walstra et al. [@Walstra2006] cuantifican el efecto de varios factores sobre el rendimiento. Son pérdidas relativas, no puntos porcentuales, y dan el orden de magnitud de lo que explica una desviación del coeficiente ESM/MP o de la recuperación de grasa:
+Walstra et al. [-@Walstra2006] cuantifican el efecto de varios factores sobre el rendimiento. Son pérdidas relativas, no puntos porcentuales, y dan el orden de magnitud de lo que explica una desviación del coeficiente ESM/MP o de la recuperación de grasa:
 
 | Factor | Efecto sobre el rendimiento |
 |:---|:---|
@@ -299,9 +299,9 @@ Walstra et al. [@Walstra2006] cuantifican el efecto de varios factores sobre el 
 | Adición de CaCl₂ (≈ 1 mmol/L) | +0,3 % |
 | Grasa y finos que pasan al suero en el corte y la agitación | 5–12 % de la grasa y 0,2–1 % de la paracaseína de la leche |
 
-: Efecto de algunos factores tecnológicos sobre el rendimiento quesero, según Walstra et al. [@Walstra2006]. Valores orientativos. {#tbl-walstra-rendimiento}
+: Efecto de algunos factores tecnológicos sobre el rendimiento quesero, según Walstra et al. [-@Walstra2006]. Valores orientativos. {#tbl-walstra-rendimiento}
 
-A estos factores se añade el **pH de la cuajada al prensado**. Cuanto más bajo es, más fosfato cálcico coloidal se disuelve y se pierde con el suero. Según la curva de Walstra et al. [@Walstra2006, fig. 24.24], la paracaseína retiene unos 6–7 g de minerales por 100 g a pH 6,3–6,4, cercano al pH al desuerado del Emmental y del Gouda (@tbl-perfiles-ph); unos 2 g a pH 5,5 y menos de 1 g a pH 5,0. Entre una cuajada prensada a pH ≈ 6,35 y otra a pH ≈ 5,5, la diferencia es de unos 4–5 g por 100 g de paracaseína, y repercute directamente en el ESM del queso. Es la traducción económica de la mineralización que describe el mapa de Mietton.
+A estos factores se añade el **pH de la cuajada al prensado**. Cuanto más bajo es, más fosfato cálcico coloidal se disuelve y se pierde con el suero. Según la curva de Walstra et al. [-@Walstra2006, fig. 24.24], la paracaseína retiene unos 6–7 g de minerales por 100 g a pH 6,3–6,4, cercano al pH al desuerado del Emmental y del Gouda (@tbl-perfiles-ph); unos 2 g a pH 5,5 y menos de 1 g a pH 5,0. Entre una cuajada prensada a pH ≈ 6,35 y otra a pH ≈ 5,5, la diferencia es de unos 4–5 g por 100 g de paracaseína, y repercute directamente en el ESM del queso. Es la traducción económica de la mineralización que describe el mapa de Mietton.
 
 ## Análisis de las desviaciones de una fabricación {#sec-desviaciones}
 
@@ -400,7 +400,7 @@ Calculada así, la interacción es un término pequeño (producto de dos desviac
 
 Aquí enlaza el análisis económico con el capítulo [El mapa tecnológico del queso](#sec-mietton): una desviación del extracto seco al desmoldeo es una desviación de la trayectoria tecnológica, y su corrección pasa por ajustar la relación entre la acidificación y el desuerado. Y enlaza también con el capítulo [La coagulación](#sec-coagulacion): la firmeza del gel al corte condiciona la formación de finos y, con ella, la recuperación de grasa y proteína.
 
-La regularidad tiene también un valor económico directo. Si la humedad varía mucho de una cuba a otra, el quesero tiene que fijar un objetivo de humedad más bajo para que las cubas más húmedas no superen el límite legal o la especificación del producto, y pierde rendimiento en todas las demás. En el ejemplo que recogen Hill y Ferrer [@HillFerrer2021, cap. 20], a partir de Lacroix et al. (1991), una fábrica con una desviación típica de 0,55 puntos de humedad trabajaba en el objetivo, mientras que otra con 0,96 puntos se quedaba 1,8 puntos por debajo. Reducir la variabilidad permite subir el objetivo sin riesgo, y eso se traduce en rendimiento.
+La regularidad tiene también un valor económico directo. Si la humedad varía mucho de una cuba a otra, el quesero tiene que fijar un objetivo de humedad más bajo para que las cubas más húmedas no superen el límite legal o la especificación del producto, y pierde rendimiento en todas las demás. En el ejemplo que recogen Hill y Ferrer [-@HillFerrer2021, cap. 20], a partir de Lacroix et al. (1991), una fábrica con una desviación típica de 0,55 puntos de humedad trabajaba en el objetivo, mientras que otra con 0,96 puntos se quedaba 1,8 puntos por debajo. Reducir la variabilidad permite subir el objetivo sin riesgo, y eso se traduce en rendimiento.
 
 ## Rendimientos y coeficientes de recuperación en la bibliografía {#sec-rendimientos-biblio}
 
@@ -428,7 +428,7 @@ Tres conclusiones de @Mietton1994:
 - **Al aumentar el carácter láctico** de un queso tienden a aumentar sus rendimientos y coeficientes de recuperación; **al aumentar el carácter enzimático** tienden a reducirse, y con ello aumenta el coste de materia de la fabricación.
 - El rendimiento en kilos por 100 kg de leche varía de 8,5 a 45 según la tecnología, sobre todo por la humedad del queso. Es otra forma de ver por qué no sirve para comparar fabricaciones.
 
-En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el **estándar técnico propio**, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición. Walstra et al. [@Walstra2006] llegan a la misma conclusión: los parámetros de cualquier fórmula de rendimiento dependen mucho del tipo de queso y del proceso, y recomiendan controlar el rendimiento comparándolo con una referencia construida con las fabricaciones anteriores de la propia quesería.
+En la bibliografía existen también fórmulas que predicen el rendimiento a partir de la composición de la leche, como la de Van Slyke, establecida para un tipo de queso concreto; para el control de una quesería es preferible el **estándar técnico propio**, construido con los datos reales del proceso, porque refleja lo que la instalación es capaz de hacer y permite analizar las desviaciones en términos de recuperación y composición. Walstra et al. [-@Walstra2006] llegan a la misma conclusión: los parámetros de cualquier fórmula de rendimiento dependen mucho del tipo de queso y del proceso, y recomiendan controlar el rendimiento comparándolo con una referencia construida con las fabricaciones anteriores de la propia quesería.
 
 ## El balance por etapas con pérdidas {#sec-balance-perdidas}
 

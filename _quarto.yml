@@ -50,7 +50,9 @@ language:
 number-depth: 2
 
 bibliography: referencias.bib
-csl: estilos/vancouver-superscript.csl
+csl: estilos/apa-es.csl
+filters:
+  - filtros/citas-apa.lua
 
 format:
   html:
