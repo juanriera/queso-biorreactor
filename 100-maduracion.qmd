@@ -283,7 +283,7 @@ Estas palancas son conclusiones razonadas a partir de los mecanismos y de los da
 | Variable | Efecto |
 |:---|:---|
 | **Temperatura** | Controla la velocidad de todas las reacciones y el crecimiento microbiano |
-| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14]; para las pastas blandas tipo Camembert las fuentes no coinciden (@tbl-camaras) |
+| **Humedad relativa** | Controla la pérdida de agua (merma) y la formación de corteza; 85–90 % en quesos con flora fúngica (pastas blandas enmohecidas y azules), 90–95 % en quesos de corteza lavada y 80–85 % en quesos de corteza seca [@HillFerrer2021, cap. 14]; en los azules otras fuentes dan valores más altos, del 95 % en el Roquefort (@tbl-camaras) y de más del 90 % en el Cabrales (@tbl-cabrales-gamoneu); para las pastas blandas tipo Camembert las fuentes no coinciden (@tbl-camaras) |
 | **Ventilación y atmósfera** | Aporta oxígeno a la flora de superficie y elimina CO₂ y amoníaco |
 | **Tiempo** | Desde días (pastas blandas) hasta meses o años (pastas prensadas cocidas) |
 | **Manipulación** | Volteos, cepillados, lavados de la corteza, pinchado |

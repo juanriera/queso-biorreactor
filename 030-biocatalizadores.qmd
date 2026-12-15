@@ -37,7 +37,7 @@ La leche contiene unas 60 enzimas propias. En la maduración del queso importan 
 | Enzima | Acción en el queso | Resistencia al calor |
 |:---|:---|:---|
 | Plasmina | Hidroliza la β- y la αs2-caseína y forma γ-caseínas y proteosas-peptonas; pH óptimo ≈ 7,5 | Resiste la pasteurización |
-| Catepsina D | Especificidad parecida a la de la quimosina; pH óptimo de 4,0; papel menor | Se inactiva por completo a 70 °C en 10 min |
+| Catepsina D | Especificidad parecida a la de la quimosina; pH óptimo de 4,0; papel menor | Las fuentes no coinciden: se inactiva por completo a 70 °C en 10 min [@McSweeney2000, p. 306]; a 68 °C durante 10 min no pierde actividad de forma apreciable [@Moatsou2008] |
 | Lipoproteína lipasa | Libera ácidos grasos, sobre todo de cadena corta y media | La pasteurización la inactiva en gran parte; por completo, con el equivalente a 78 °C durante 10 s |
 
 : Enzimas propias de la leche con acción sobre las proteínas y la grasa del queso. Fuente: Fox et al. [-@Fox2017, pp. 408 y 420]. {#tbl-enzimas-leche}
