@@ -350,7 +350,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">13 de diciembre de 2026</p>
+      <p class="date-modified">14 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -495,7 +495,7 @@ Tabla&nbsp;15.1: Las etapas de la fabricación de queso como una secuencia de re
 <img src="imagenes/150/secuencia_reactores.svg" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sintesis-secuencia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;15.1: La elaboración del queso como secuencia de reactores: fase, situación del biocatalizador, modo de operación, fenómeno que gobierna la velocidad, régimen y control en cada etapa. Azul: subsistema cuba; beige: subsistema queso sólido, como en la <a href="010-biorreactor.html#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.2</span></a>. Elaboración propia.
+Figura&nbsp;15.1: La elaboración del queso como secuencia de reactores: fase, situación del biocatalizador, modo de operación, fenómeno que gobierna la velocidad, régimen y control en cada etapa. Azul: subsistema cuba; beige: subsistema queso sólido, como en la <a href="010-biorreactor.html#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.2</span></a>. La preparación de la leche puede hacerse en equipos continuos o discontinuos, según la instalación. El modo semicontinuo se refiere a la masa de cuajada o de queso como sistema. Elaboración propia.
 </figcaption>
 </figure>
 </div>
@@ -508,12 +508,12 @@ Figura&nbsp;15.1: La elaboración del queso como secuencia de reactores: fase, s
 <li>los fermentos, mezclados con la leche antes de coagular, quedan repartidos en ella. Su dosis fija la carga de biocatalizador del gel.</li>
 </ul>
 La flora de superficie crece después sobre el queso, que le sirve de soporte biológicamente activo.</li>
-<li><strong>De modo de operación.</strong> La cuba es discontinua mientras se siembra y coagula, y semicontinua desde que sale el primer suero o se añade agua de lavado. El molde, el saladero y la cámara solo admiten salidas de suero y de agua y entradas de sal, nunca nuevo sustrato. Las operaciones continuas quedan en los extremos de la línea, en la preparación de la leche y en el tratamiento del suero (capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a>). Desde la cuba hasta la cámara, el proceso es transitorio: ninguna de estas etapas trabaja en estado estacionario.</li>
+<li><strong>De modo de operación.</strong> La cuba es discontinua mientras se siembra y coagula, y semicontinua desde que sale el primer suero o se añade agua de lavado. El molde, el saladero y la cámara solo admiten salidas de suero, de agua y de gases y entradas de sal; el único sustrato nuevo es el oxígeno que toma la flora de superficie. Las operaciones continuas quedan en los extremos de la línea, en la preparación de la leche y en el tratamiento del suero (capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a>). Desde la cuba hasta la cámara, el proceso es transitorio: ninguna de estas etapas trabaja en estado estacionario.</li>
 </ul>
 </section>
 <section id="sec-sintesis-balances" class="level2" data-number="15.3">
 <h2 data-number="15.3" class="anchored" data-anchor-id="sec-sintesis-balances"><span class="header-section-number">15.3</span> Balances</h2>
-<p>La herramienta básica de análisis de cualquier proceso es el balance de materia: lo que entra, menos lo que sale, más lo que se genera, menos lo que se consume, es igual a lo que se acumula <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.2)</span>. En un proceso discontinuo o semicontinuo, el balance se plantea entre el principio y el final de la operación, como balance integral <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.2)</span>.</p>
+<p>La herramienta básica de análisis de cualquier proceso es el balance de materia: lo que entra, menos lo que sale, más lo que se genera, menos lo que se consume, es igual a lo que se acumula <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.2)</span>. En un proceso discontinuo o semicontinuo, el balance se plantea entre el principio y el final de la operación, como balance integral <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.2)</span>. En el balance de la masa total no hay generación ni consumo; esos términos aparecen en el balance de un componente que reacciona: en la cuba, la lactosa se consume y el ácido láctico se genera, mientras que la masa total solo cambia por lo que entra y lo que sale.</p>
 <p>En el queso, el balance se ha aplicado en tres niveles:</p>
 <ul>
 <li><strong>El lote.</strong> En el capítulo <a href="010-biorreactor.html">El queso como biorreactor</a>, el balance sigue cómo se reparten la grasa, la proteína y el agua de la leche entre el queso y el suero.</li>
@@ -524,7 +524,7 @@ La flora de superficie crece después sobre el queso, que le sirve de soporte bi
 <section id="sec-sintesis-cinetica" class="level2" data-number="15.4">
 <h2 data-number="15.4" class="anchored" data-anchor-id="sec-sintesis-cinetica"><span class="header-section-number">15.4</span> Cinética</h2>
 <p><strong>Crecimiento.</strong> En un cultivo discontinuo, la biomasa pasa por una fase de latencia, una exponencial y una estacionaria. En la fase exponencial crece con una velocidad específica <span class="math inline">\(\mu\)</span> constante, <span class="math inline">\(X = X_0\,e^{\mu t}\)</span> <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;12.8.1)</span>. Es el esquema que siguen los fermentos en la leche (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores</a>).</p>
-<p><strong>Formación de producto.</strong> Los productos microbianos se clasifican según su relación con el crecimiento. Los asociados al crecimiento se forman a la vez que la biomasa. Los no asociados se forman en la fase estacionaria. Los de asociación mixta se forman durante el crecimiento lento y la fase estacionaria y siguen la ecuación de Luedeking–Piret, <span class="math inline">\(q_P = \alpha\,\mu + \beta\)</span> <span class="citation" data-cites="ShulerKargi2002">(<a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">Shuler y Kargi, 2002</a>, pp.&nbsp;166–168)</span>. El ácido láctico es un producto de asociación mixta. El anexo <a href="890-anexo-cinetica.html">Cinética de la acidificación y postacidificación</a> desarrolla este modelo y su aplicación a la postacidificación. La curva de pH de la cuba, que es su consecuencia medible, se describe con modelos sigmoides empíricos, como el logístico, el de Gompertz o el de Richards (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
+<p><strong>Formación de producto.</strong> Los productos microbianos se clasifican según su relación con el crecimiento. La distinción es cinética. Los asociados al crecimiento se forman a una velocidad proporcional a la de formación de biomasa; los no asociados, a una velocidad proporcional a la biomasa presente, crezca o no, y por eso dominan en la fase estacionaria; los de asociación mixta combinan los dos términos y siguen la ecuación de Luedeking–Piret, <span class="math inline">\(q_P = \alpha\,\mu + \beta\)</span> <span class="citation" data-cites="ShulerKargi2002">(<a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">Shuler y Kargi, 2002</a>, pp.&nbsp;166–168)</span>. El término de mantenimiento, <span class="math inline">\(\beta\)</span>, contribuye a la producción también mientras la biomasa crece. El ácido láctico es un producto de asociación mixta. El anexo <a href="890-anexo-cinetica.html">Cinética de la acidificación y postacidificación</a> desarrolla este modelo y su aplicación a la postacidificación. La curva de pH de la cuba, que es su consecuencia medible, se describe con modelos sigmoides empíricos, como el logístico, el de Gompertz o el de Richards (capítulo <a href="080-acidificacion.html">La acidificación</a>).</p>
 <p><strong>Modelos empíricos.</strong> En los sistemas complejos, y en particular en las fermentaciones en fase sólida, es frecuente recurrir a ecuaciones cinéticas de tipo fundamentalmente empírico, entre ellas la logística <span class="citation" data-cites="Diaz2012">(<a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">Díaz Fernández, 2012</a>, p.&nbsp;340)</span>. El libro ha usado modelos de los dos tipos:</p>
 <ul>
 <li><strong>Mecanísticos.</strong> Sus parámetros tienen sentido físico: el balance de materia, la ley de Darcy o la de Fick.</li>
@@ -584,7 +584,7 @@ La flora de superficie crece después sobre el queso, que le sirve de soporte bi
 <li><strong>La inmovilización es espontánea</strong> y la matriz se forma a partir del sustrato.</li>
 <li><strong>Los gradientes forman parte del producto.</strong> El diseño de un biorreactor procura reducir las limitaciones de transporte <span class="citation" data-cites="Diaz2012 Doran2013">(<a href="920-referencias.html#ref-Diaz2012" role="doc-biblioref">Díaz Fernández, 2012</a>, p.&nbsp;339; <a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;13.8.1)</span>. En el queso, los gradientes de sal, de humedad y de pH entre la corteza y el centro, y la sucesión de floras que provocan, son la forma en que madura.</li>
 <li><strong>El cultivo es mixto, no estéril y actúa en sucesión.</strong> Pequeñas variaciones del proceso, como un 0,2 % de sal o 0,05 unidades de pH al desmoldeo, cambian el equilibrio entre las floras (capítulo <a href="100-maduracion.html">La maduración</a>).</li>
-<li><strong>El control se hace por condiciones iniciales y por trayectorias,</strong> no en lazo cerrado.</li>
+<li><strong>El control se hace sobre todo por condiciones iniciales y por trayectorias.</strong> Las variables de operación, como la temperatura de la cuba o de la cámara, pueden regularse en lazo cerrado, pero las variables de estado del queso (pH, extracto seco, calcio) no se corrigen durante la operación: se siguen con mediciones y se alcanzan conduciendo la trayectoria.</li>
 </ol>
 <p>El análisis tiene también límites. Varias partes del proceso se han descrito en el libro solo de forma cualitativa, con tablas de agentes, de efectos y de interacciones, pero sin ecuaciones de velocidad:</p>
 <ul>
@@ -608,7 +608,7 @@ La flora de superficie crece después sobre el queso, que le sirve de soporte bi
 <img src="imagenes/150/acoplamiento_acidificacion_desuerado.svg" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sintesis-acoplamiento-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;15.2: Acoplamiento entre la acidificación y el desuerado. Las ecuaciones indican solo la forma general de un modelo conjunto, que el libro no desarrolla; las influencias mutuas y las reglas de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span> son cualitativas, y la trayectoria es ilustrativa. Elaboración propia.
+Figura&nbsp;15.2: Acoplamiento entre la acidificación y el desuerado. <em>S</em>: lactosa disponible; <em>a</em>: tamaño característico del grano. El ESD aparece en las dos ecuaciones porque el desuerado reduce la lactosa que queda en la cuajada y porque la sinéresis depende del grado de desuerado alcanzado. Las ecuaciones indican solo la forma general de un modelo conjunto, que el libro no desarrolla; las influencias mutuas y las reglas de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span> son cualitativas, y la trayectoria es ilustrativa. Elaboración propia.
 </figcaption>
 </figure>
 </div>
@@ -625,7 +625,7 @@ Figura&nbsp;15.2: Acoplamiento entre la acidificación y el desuerado. Las ecuac
 <img src="imagenes/150/difusion_reaccion_geometria.svg" class="img-fluid figure-img" style="width:100.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-sintesis-geometria-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;15.3: Difusión y reacción en un catalizador inmovilizado clásico <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;13.2)</span> y en un queso de corteza enmohecida. Perfiles cualitativos, sin escala. Elaboración propia.
+Figura&nbsp;15.3: Difusión y reacción en un catalizador inmovilizado clásico <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;13.2)</span> y en un queso de corteza enmohecida. Perfiles cualitativos, sin escala; en el queso, corresponden a una etapa de la maduración con desacidificación de la superficie. Elaboración propia.
 </figcaption>
 </figure>
 </div>
@@ -660,17 +660,17 @@ Tabla&nbsp;15.2: El marco de análisis del queso como biorreactor. Elaboración 
 </tr>
 <tr class="even">
 <td style="text-align: left;">Fase del reactor</td>
-<td style="text-align: left;">Líquida en la cuba, gel tras la coagulación, sólida desde el moldeo</td>
+<td style="text-align: left;">Líquida en la cuba; gel de paracaseína tras la coagulación; matriz sólida hidratada, cada vez más desuerada, desde el moldeo</td>
 <td style="text-align: left;"><a href="010-biorreactor.html">El queso como biorreactor</a></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Inmovilización</td>
-<td style="text-align: left;">Atrapamiento de los fermentos en el gel de paracaseína; crecimiento de la flora de superficie sobre el queso</td>
+<td style="text-align: left;">Atrapamiento de los fermentos en el gel de paracaseína; la flora de superficie no se inmoviliza por atrapamiento, sino que coloniza el queso</td>
 <td style="text-align: left;"><a href="050-coagulacion.html">La coagulación</a>; <a href="100-maduracion.html">La maduración</a></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Modo de operación</td>
-<td style="text-align: left;">Discontinuo y después semicontinuo; transitorio desde la cuba hasta la cámara</td>
+<td style="text-align: left;">Modo de operación y régimen</td>
+<td style="text-align: left;">Modo: discontinuo en la coagulación y semicontinuo después, tomando como sistema la masa de cuajada o de queso (salen suero y agua, entra sal). Régimen: transitorio desde la cuba hasta la cámara</td>
 <td style="text-align: left;"><a href="010-biorreactor.html">El queso como biorreactor</a></td>
 </tr>
 <tr class="odd">
@@ -695,7 +695,7 @@ Tabla&nbsp;15.2: El marco de análisis del queso como biorreactor. Elaboración 
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Fermentación en fase sólida</td>
-<td style="text-align: left;">El queso desde el moldeo: sin convección, con actividad de agua regulada por el desuerado, la sal y el secado</td>
+<td style="text-align: left;">El queso desde el moldeo: matriz sólida hidratada sin mezcla convectiva, en la que predominan la difusión y las transformaciones bioquímicas, con actividad de agua regulada por el desuerado, la sal y el secado</td>
 <td style="text-align: left;"><a href="090-salado.html">El salado</a>; <a href="100-maduracion.html">La maduración</a></td>
 </tr>
 <tr class="even">
@@ -771,7 +771,7 @@ Tabla&nbsp;15.2: El marco de análisis del queso como biorreactor. Elaboración 
 <li>la inmovilización es espontánea;</li>
 <li>los gradientes forman parte del producto;</li>
 <li>el cultivo es mixto y actúa en sucesión;</li>
-<li>el control se hace por condiciones iniciales y por trayectorias.</li>
+<li>el control se hace sobre todo por condiciones iniciales y por trayectorias, con lazo cerrado solo en algunas variables de operación.</li>
 </ul></li>
 </ul>
 </div>

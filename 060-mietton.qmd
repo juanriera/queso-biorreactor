@@ -7,7 +7,7 @@
 - Interpretar la fabricación de un queso como una trayectoria en el plano pH–extracto seco.
 - Distinguir las etapas de desuerado en cuba, en molde y de oreo.
 - Relacionar el pH al desmoldeo con la mineralización del queso.
-- Usar la figura para reconstruir la tecnología de un queso a partir de su análisis.
+- Usar la figura para formular hipótesis sobre la tecnología de un queso a partir de su análisis.
 - Conocer la clasificación oficial de los quesos y relacionarla con su clasificación tecnológica y con la clasificación por familias.
 :::
 
@@ -15,7 +15,7 @@
 
 Mietton et al. [-@Mietton1994] propusieron una clasificación tecnológica de los quesos basada en la **dinámica de la fabricación**: no en la forma, el origen o la apariencia del queso, sino en cómo evolucionan simultáneamente su pH y su extracto seco desde la leche hasta el final del desuerado.
 
-![Clasificación tecnológica de los quesos en el plano pH–extracto seco. Adaptado de Mietton et al. [-@Mietton1994, fig. 39].](imagenes/060/mietton_tecnologias.svg){#fig-mietton}
+![Clasificación tecnológica de los quesos en el plano pH–extracto seco. Las escalas horizontales de ESD y de HFD son orientativas: la correspondencia entre ellas depende del contenido de grasa (apartado [Las dos escalas horizontales](#sec-dos-escalas)). Adaptado de Mietton et al. [-@Mietton1994, fig. 39].](imagenes/060/mietton_tecnologias.svg){#fig-mietton}
 
 La figura representa:
 
@@ -182,7 +182,7 @@ La consecuencia para el proceso es directa: **el calcio que se solubiliza sale c
 
 ## La curva Ca/ESD: la mineralización del queso {#sec-ca-esd}
 
-Las líneas discontinuas llevan el final de cada trayectoria hasta la curva Ca/ESD, que expresa el contenido de calcio del queso respecto a su extracto seco desgrasado:
+Las líneas discontinuas llevan el final de cada trayectoria hasta la curva Ca/ESD, que expresa el contenido de calcio del queso respecto a su extracto seco desgrasado. Los valores corresponden al queso al final de la trayectoria; la figura no representa la evolución del calcio a lo largo de ella:
 
 $$ \mathrm{Ca/ESD} = \frac{\mathrm{Ca}}{\mathrm{EST} - \mathrm{MG}} \times 100 $$
 
@@ -196,7 +196,7 @@ $$ \mathrm{Ca/ESD} = \frac{\mathrm{Ca}}{\mathrm{EST} - \mathrm{MG}} \times 100 $
 | 6 | 5,3 | 2,6–3,0 |
 | 7 | 5,3 | 2,9–3,1 |
 
-**El pH al desmoldeo condiciona la mineralización del queso.** Las tecnologías que desmoldean a pH bajo (quesos frescos, Camembert tradicional) dan quesos desmineralizados; las que desmoldean a pH alto (pastas prensadas) dan quesos muy mineralizados. Entre los extremos hay un factor de 6 a 7. La relación no es lineal porque sigue la curva de solubilización del fosfato cálcico coloidal.
+**El pH al que sale el suero condiciona la mineralización del queso.** El calcio solubilizado solo abandona el queso con el suero, de modo que el Ca/ESD es un resultado acumulado de la trayectoria: depende del pH que tenía la cuajada mientras salía cada fracción de suero, no solo del pH final. El pH al desmoldeo es una buena aproximación cuando la mayor parte del suero sale cerca de ese momento, y explica el orden general de la tabla: las tecnologías que desmoldean a pH bajo (quesos frescos, Camembert tradicional) dan quesos desmineralizados, y las que desmoldean a pH alto (pastas prensadas), quesos muy mineralizados. Entre los extremos hay un factor de 6 a 7, y la relación no es lineal porque sigue la curva de solubilización del fosfato cálcico coloidal. Pero no es una relación única: con un pH al desmoldeo parecido, el Ca/ESD cambia según cuánto suero haya perdido la cuajada antes de acidificarse (compárese la trayectoria 2 con el Camembert de la tabla del apartado siguiente), y un queso que se acidifica cuando ya ha perdido casi todo el suero conserva su calcio aunque su pH baje, como el Comté del ejemplo anterior.
 
 La mineralización condiciona la estructura de la red de caseína. Una red rica en calcio es más cohesiva y elástica; una red desmineralizada es más frágil y friable. Según Mietton et al. [-@Mietton1994], los contenidos de agua y de calcio de la cuajada condicionan en gran parte la evolución posterior del queso.
 
@@ -300,7 +300,7 @@ La @tbl-indicadores-ordenes da los órdenes de magnitud de estos indicadores al 
 
 : Intervalos habituales de HFD y de sal en el agua del queso. {#tbl-hfd-sal}
 
-## Las dos escalas horizontales
+## Las dos escalas horizontales {#sec-dos-escalas}
 
 La escala horizontal inferior es la **humedad del queso desgrasado (HFD)**:
 
@@ -312,13 +312,13 @@ Como la grasa referida al total aumenta a medida que avanza el desuerado, las es
 
 ## Uso inverso de la figura
 
-La figura puede usarse al revés. A partir del análisis de un queso (HFD y, sobre todo, Ca/ESD) se estiman su pH al desmoldeo, la cinética de desuerado que ha seguido la cuajada y el pH de cuajado. Con eso puede clasificarse el queso en una familia tecnológica y, si interesa, reproducirse.
+La figura puede usarse al revés. A partir del análisis de un queso (HFD y, sobre todo, Ca/ESD) se sitúa en una familia tecnológica y se formulan hipótesis sobre su pH al desmoldeo, la cinética de desuerado que ha seguido la cuajada y el pH de cuajado, que sirven de punto de partida si se quiere reproducir. Son estimaciones, no una reconstrucción del proceso: trayectorias distintas, con otras combinaciones de acidificación, temperatura, corte, agitación o prensado, pueden llevar a composiciones finales parecidas, de modo que conviene contrastarlas con lo que se sepa de la fabricación.
 
 **Ejemplo [@Mietton1994].** Un queso con aspecto de pasta blanda, de 2 kg, da en el análisis EST = 51 %, MG = 28 % y Ca = 0,53 %.
 
-$$ \mathrm{HFD} = \frac{100 - 51}{100 - 28} \times 100 = 68{,}1\ \% $$
+$$ \mathrm{HFD} = \frac{100 - 51}{100 - 28} \times 100 = 68\text{,}1\ \% $$
 
-$$ \mathrm{Ca/ESD} = \frac{0{,}53}{51 - 28} \times 100 = 2{,}3\ \% $$
+$$ \mathrm{Ca/ESD} = \frac{0\text{,}53}{51 - 28} \times 100 = 2\text{,}3\ \% $$
 
 La figura indica:
 
@@ -326,7 +326,7 @@ La figura indica:
 - una tecnología intermedia entre las pastas blandas estabilizadas y las pastas prensadas, con moldeo hacia un ESD del 17–18 %;
 - un pH de cuajado de ≈ 6,50.
 
-Para reproducir el queso bastará con ajustar los factores de desuerado que permitan obtener esos valores de HFD y Ca/ESD.
+Para intentar reproducir el queso, el punto de partida es ajustar los factores de desuerado que permitan obtener esos valores de HFD y Ca/ESD.
 
 ## La clasificación oficial de los quesos {#sec-clasificacion-oficial}
 
@@ -407,7 +407,7 @@ $$ \text{HFD} = \frac{f\,(A/P)}{1 + f\,(A/P)} $$
 | Semiduro | 1,5–2 | Meses | 55–62 | Firme o semiduro, 54–69 |
 | Duro | < 1,2 | Años | < 49 | Duro y extraduro, < 51–56 |
 
-: Clasificación por la relación agua/proteína según Walstra et al. [-@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = 0{,}8$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
+: Clasificación por la relación agua/proteína según Walstra et al. [-@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = 0\text{,}8$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
 
 Las correspondencias con los límites del Codex (@tbl-codex-consistencia) son razonables, lo que confirma que la humedad referida a la materia no grasa es el criterio de fondo de todas estas clasificaciones.
 
@@ -451,5 +451,5 @@ La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-mietto
 ::: {.callout-tip}
 ## Resumen
 
-La posición y la intensidad relativas de la acidificación y del desuerado distinguen las cuajadas láctica, enzimática y mixta. Cada tecnología quesera es una trayectoria en el plano pH–ESD, cuya forma depende de la relación entre la velocidad de acidificación y la de desuerado. El proceso se divide en desuerado en cuba, desuerado en molde y oreo; el moldeo y el desmoldeo son los puntos de cambio. El pH al desmoldeo fija la mineralización del queso (Ca/ESD), que condiciona su textura y su evolución. El grado de desuerado se mide con H₂O/ESD o HFD, y la mineralización con Ca/ESD y Ca/P, porque son independientes de la grasa. La clasificación oficial del Codex designa los quesos por su HFD y su grasa sobre el extracto seco, mientras que la clasificación tecnológica de Lenoir los ordena por la coagulación, el desuerado y la maduración; ambas se relacionan a través del contenido de agua y de calcio del queso. La clasificación por familias de Fox et al. combina el modo de coagulación con el agente de maduración y la consistencia; como las demás, tiene incoherencias, y ninguna es del todo satisfactoria.
+La posición y la intensidad relativas de la acidificación y del desuerado distinguen las cuajadas láctica, enzimática y mixta. Cada tecnología quesera es una trayectoria en el plano pH–ESD, cuya forma depende de la relación entre la velocidad de acidificación y la de desuerado. El proceso se divide en desuerado en cuba, desuerado en molde y oreo; el moldeo y el desmoldeo son los puntos de cambio. El pH al que sale el suero, que el pH al desmoldeo resume de forma aproximada, fija la mineralización del queso (Ca/ESD), que condiciona su textura y su evolución. El grado de desuerado se mide con H₂O/ESD o HFD, y la mineralización con Ca/ESD y Ca/P, porque son independientes de la grasa. La clasificación oficial del Codex designa los quesos por su HFD y su grasa sobre el extracto seco, mientras que la clasificación tecnológica de Lenoir los ordena por la coagulación, el desuerado y la maduración; ambas se relacionan a través del contenido de agua y de calcio del queso. La clasificación por familias de Fox et al. combina el modo de coagulación con el agente de maduración y la consistencia; como las demás, tiene incoherencias, y ninguna es del todo satisfactoria.
 :::

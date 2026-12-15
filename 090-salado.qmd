@@ -88,7 +88,7 @@ Como referencia de condiciones de trabajo, en la fabricación piloto de Camember
 
 ## El salado como transferencia de materia {#sec-salado-transferencia}
 
-La entrada de sal y la salida de agua son un proceso de **difusión en contracorriente**. Si la sal no se incorpora a la masa antes del moldeo, la toma de sal da lugar a un **gradiente de concentración** que tiende al equilibrio con más o menos lentitud según el tipo de cuajada [@Mietton1994]:
+La entrada de sal y la salida de agua se producen a la vez y en sentidos opuestos: la sal difunde hacia el interior y el agua pasa a la salmuera. Los dos movimientos están acoplados, pero responden a fuerzas impulsoras distintas, como se explica más adelante. Si la sal no se incorpora a la masa antes del moldeo, la toma de sal da lugar a un **gradiente de concentración** que tiende al equilibrio con más o menos lentitud según el tipo de cuajada [@Mietton1994]:
 
 | Queso y método | Tiempo hasta el equilibrio |
 |:---|:---|
@@ -97,7 +97,7 @@ La entrada de sal y la salida de agua son un proceso de **difusión en contracor
 | Roquefort | ≈ 15 semanas |
 | Quesos grandes tipo Gruyère | No llega a alcanzarse |
 
-Los tiempos de permanencia en la salmuera varían mucho con el formato y la composición del queso (@tbl-tiempos-salmuera). Como la sal absorbida crece con la raíz cuadrada del tiempo, respetar los tiempos y el orden de entrada y salida de los quesos es tanto más importante cuanto más corto es el salado.
+Los tiempos de permanencia en la salmuera varían mucho con el formato y la composición del queso (@tbl-tiempos-salmuera). Como en las primeras etapas del salado la sal absorbida crece con la raíz cuadrada del tiempo, respetar los tiempos y el orden de entrada y salida de los quesos es tanto más importante cuanto más corto es el salado.
 
 | Queso | Tiempo en salmuera |
 |:---|:---|
@@ -118,7 +118,7 @@ $$ \frac{\partial C}{\partial t} = D^{*}\,\frac{\partial^2 C}{\partial x^2} $$
 
 donde $C$ es la concentración de sal en la fase acuosa del queso y $D^{*}$ un **coeficiente de difusión aparente (seudodifusión)**, mucho menor que el de la sal en agua libre porque la red de caseína y los glóbulos de grasa obstaculizan el movimiento de los iones. Depende de la humedad, la grasa, la temperatura y el pH del queso. En la humedad del queso, a 12 °C, $D^{*}$ vale 0,1–0,3 cm²/día, frente a 1,0 cm²/día para la sal en agua [@Fox2017]. Aumenta casi linealmente con la humedad del queso: de unos 0,14 cm²/día en un Emmental (≈ 37 % de humedad) a unos 0,22 cm²/día en un queso azul (≈ 50 %). En cambio, apenas depende de la concentración de la salmuera.
 
-Una consecuencia de la ley de Fick es que la profundidad de penetración crece con la raíz cuadrada del tiempo:
+Una consecuencia de la ley de Fick es que, mientras la sal no ha llegado al centro del queso, la profundidad de penetración crece con la raíz cuadrada del tiempo:
 
 $$ x \propto \sqrt{D^{*}\,t} $$
 
@@ -128,9 +128,9 @@ Para una superficie plana en contacto con la salmuera, la integración de la ley
 
 $$ M_t = 2\,(C' - C_0)\,\sqrt{\frac{D^{*}\,t}{\pi}}\;A $$
 
-donde $M_t$ es la sal absorbida (g/cm²) en el tiempo $t$ (días), $C'$ la concentración de sal en la salmuera y $C_0$ la inicial en la humedad del queso (g/mL), y $A$ el contenido de humedad del queso expresado como fracción. Para un queso entero de superficie $S$ (cm²) y peso $G$ (g), el contenido de sal en % es aproximadamente $100\,M_t\,S/G$, si la curvatura es pequeña. En superficies curvas la proporcionalidad con $\sqrt{t}$ se pierde con el tiempo; a igual volumen y composición, la absorción es más rápida en un queso de forma rectangular que en uno cilíndrico, y en este que en uno esférico [@Fox2017].
+donde $M_t$ es la sal absorbida (g/cm²) en el tiempo $t$ (días), $C'$ la concentración de sal en la salmuera y $C_0$ la inicial en la humedad del queso (g/mL), y $A$ el contenido de humedad del queso expresado como fracción. Para un queso entero de superficie $S$ (cm²) y peso $G$ (g), el contenido de sal en % es aproximadamente $100\,M_t\,S/G$, si la curvatura es pequeña. La ecuación supone que el queso se comporta como un medio semiinfinito, es decir, que la sal todavía no ha llegado al centro; cuando llega, la diferencia de concentración disminuye, la absorción se frena y el sistema tiende al equilibrio. En superficies curvas la proporcionalidad con $\sqrt{t}$ se pierde con el tiempo; a igual volumen y composición, la absorción es más rápida en un queso de forma rectangular que en uno cilíndrico, y en este que en uno esférico [@Fox2017].
 
-La entrada de sal y la salida de agua están ligadas: en el salado en salmuera el queso pierde en torno a 2 g de agua por cada gramo de sal que absorbe [@Fox2017]. Por eso el salado no debe usarse para corregir la humedad del queso.
+La entrada de sal y la salida de agua están ligadas: en el salado en salmuera el queso pierde en torno a 2 g de agua por cada gramo de sal que absorbe [@Fox2017]. Los dos flujos, sin embargo, no tienen el mismo origen. La sal entra por difusión, impulsada por la diferencia de concentración entre la salmuera y la fase acuosa del queso; el agua sale para restablecer el equilibrio osmótico, y sale más agua que sal entra por el menor tamaño de sus moléculas y por las distintas interacciones de los iones con la matriz del queso [@Guinee2007Corteza]. La ecuación anterior describe solo la entrada de sal. Por eso el salado no debe usarse para corregir la humedad del queso.
 
 ## Sal, actividad de agua y microorganismos
 
@@ -167,7 +167,7 @@ Los fermentos termófilos (*S. thermophilus*) son los más sensibles a la sal; l
 
 La HFD se usa a menudo como estimador indirecto de la a~w~, y tiene fundamento: la grasa no influye en la actividad de agua [@Walstra2006], de modo que la humedad que cuenta es la del queso desgrasado, no la humedad total. Dentro de una misma tecnología, con un salado y una maduración parecidos, una HFD mayor significa solutos más diluidos y, por tanto, una a~w~ más alta. En ese marco, la HFD sirve para comparar quesos o fabricaciones de un mismo tipo.
 
-Pero la HFD no basta. La a~w~ depende de la cantidad de agua y también de lo que lleva disuelto: la sal y, a medida que avanza la maduración, el lactato, los péptidos y los aminoácidos. Dos quesos con la misma HFD pueden tener actividades de agua distintas si uno tiene el doble de sal en la humedad o está mucho más madurado. Por eso, entre tecnologías distintas, la HFD sola puede llevar a error, y hay que conocer también la relación NaCl/H₂O [@Mietton1994]. La HFD es un estimador necesario, porque fija el agua disponible, pero incompleto.
+Pero la HFD no basta. La a~w~ depende de la cantidad de agua y también de lo que lleva disuelto: la sal y, a medida que avanza la maduración, el lactato, los péptidos y los aminoácidos. Dos quesos con la misma HFD pueden tener actividades de agua distintas si uno tiene el doble de sal en la humedad o está mucho más madurado. Por eso, entre tecnologías distintas, la HFD sola puede llevar a error, y hay que conocer también la relación NaCl/H₂O [@Mietton1994]. La HFD es un indicador útil de la cantidad de agua del queso, pero no basta por sí sola para estimar la actividad de agua, sobre todo cuando se comparan tecnologías o grados de maduración distintos; la a~w~ puede medirse directamente.
 
 Los intervalos por tipo de queso muestran el solapamiento (@tbl-aw-hfd): para una misma HFD, la a~w~ puede variar varias centésimas.
 
@@ -212,7 +212,7 @@ En las pastas blandas, la lactosa residual condiciona el grado de postacidificac
 
 ## El momento del salado
 
-El momento del salado condiciona la mineralización de la cuajada y el pH al inicio de la maduración, porque frena o detiene la acidificación [@Mietton1994]:
+El momento del salado condiciona la mineralización de la cuajada y el pH al inicio de la maduración, porque frena la acidificación o, con contenidos de sal muy altos, la detiene [@Mietton1994] (apartado [El fenómeno de la postacidificación](#sec-postacidificacion)):
 
 - **Salado precoz** (sal en la leche, como en la tecnología Domiati). Por un lado desmineraliza la cuajada por intercambio entre calcio y sodio y acentúa su carácter láctico. Por otro, frena mucho el desarrollo bacteriano. En la tecnología Domiati tradicional (Egipto), la leche se sala por encima del 7 %; flocula, se limita la proliferación de microorganismos indeseables y de bacterias lácticas, y la acidificación la hacen bacterias halotolerantes.
 - **El salado como control del pH.** En el Bleu de Gex, al pasar al saladero el pH se estabiliza en 5,3 para llegar a 4,9–4,95 cuatro días después.

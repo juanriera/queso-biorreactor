@@ -52,7 +52,7 @@ En la práctica casi todos los quesos son de coagulación mixta, porque la acidi
 | Cuajo dominante | 20–40 | 6,55–6,75 | 30–40 | 25–45 min | ≥ 6,50 | Pastas blandas estabilizadas, prensadas |
 | Cuajo puro | 40–50 | 6,7–6,8 | 40–45 | 10–15 min | Sin desuerado | Leches cuajadas aromatizadas |
 
-: Tipos de gel según el peso relativo de la acidificación y del cuajo (selección de columnas). {#tbl-tipos-gel}
+: Tipos de gel según el peso relativo de la acidificación y del cuajo (selección de columnas). Las dosis en volumen dependen de la actividad del extracto de cuajo: sirven para comparar los tipos de gel entre sí, no como dosis aplicables a cualquier coagulante. {#tbl-tipos-gel}
 
 Incluso en los quesos frescos de cuajada láctica se añade una pequeña dosis de coagulante (1–2 mL de extracto por 100 L): forma primero un gel enzimático débil que después se desmineraliza por completo, y el resultado es un gel más firme y más fácil de desuerar que un gel láctico puro [@Mietton1994].
 

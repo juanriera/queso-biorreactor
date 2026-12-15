@@ -353,7 +353,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">13 de diciembre de 2026</p>
+      <p class="date-modified">14 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -424,7 +424,7 @@ Figura&nbsp;C.2: Detalle de la imagen de control: contornos detectados (en rojo)
 <li><strong>Perímetro</strong> (<span class="math inline">\(P\)</span>), como longitud del contorno, contando <span class="math inline">\(\sqrt{2}\)</span> píxeles en cada paso diagonal. Contar simplemente los píxeles del borde subestima el perímetro y da circularidades mayores que 1.</li>
 <li><strong>Anchura mínima</strong>, o diámetro de Feret mínimo: la menor distancia entre dos rectas paralelas tangentes al contorno. Es la dimensión que decide si un grano pasa por una abertura, y por tanto la más próxima a lo que clasifica un tamiz; en un grano cúbico coincide con la arista.</li>
 <li><strong>Eje mayor</strong> y <strong>excentricidad</strong> de la elipse equivalente, que describen el alargamiento.</li>
-<li><strong>Circularidad</strong>, <span class="math inline">\(C = 4\pi A/P^2\)</span>, la misma que usan Aldalur et al. <span class="citation" data-cites="Aldalur2019">(<a href="920-referencias.html#ref-Aldalur2019" role="doc-biblioref">2019</a>)</span>. Vale 1 en un círculo y disminuye cuanto más se aleja el contorno de esa forma. Un cuadrado perfecto tiene <span class="math inline">\(C = \pi/4 \approx 0{,}785\)</span>; un grano cúbico de esquinas redondeadas queda algo por encima.</li>
+<li><strong>Circularidad</strong>, <span class="math inline">\(C = 4\pi A/P^2\)</span>, la misma que usan Aldalur et al. <span class="citation" data-cites="Aldalur2019">(<a href="920-referencias.html#ref-Aldalur2019" role="doc-biblioref">2019</a>)</span>. Vale 1 en un círculo y disminuye cuanto más se aleja el contorno de esa forma. Un cuadrado perfecto tiene <span class="math inline">\(C = \pi/4 \approx 0\text{,}785\)</span>; un grano cúbico de esquinas redondeadas queda algo por encima.</li>
 <li><strong>Brillo</strong>: el percentil 99 de la luminancia del objeto, que sirve para reconocer los reflejos.</li>
 </ul>
 <p>Los objetos de menos de 0,2 mm² no se miden, porque ocupan muy pocos píxeles. Ese límite corresponde a un diámetro equivalente de 0,5 mm. Como es el mismo en todas las imágenes, no impide compararlas entre sí, pero el método no informa de los finos más pequeños y no sirve para dar el tamaño mínimo de los finos.</p>

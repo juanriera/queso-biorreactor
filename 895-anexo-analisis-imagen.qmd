@@ -45,7 +45,7 @@ Para cada objeto, el script mide en el plano de la imagen:
 - **Perímetro** ($P$), como longitud del contorno, contando $\sqrt{2}$ píxeles en cada paso diagonal. Contar simplemente los píxeles del borde subestima el perímetro y da circularidades mayores que 1.
 - **Anchura mínima**, o diámetro de Feret mínimo: la menor distancia entre dos rectas paralelas tangentes al contorno. Es la dimensión que decide si un grano pasa por una abertura, y por tanto la más próxima a lo que clasifica un tamiz; en un grano cúbico coincide con la arista.
 - **Eje mayor** y **excentricidad** de la elipse equivalente, que describen el alargamiento.
-- **Circularidad**, $C = 4\pi A/P^2$, la misma que usan Aldalur et al. [-@Aldalur2019]. Vale 1 en un círculo y disminuye cuanto más se aleja el contorno de esa forma. Un cuadrado perfecto tiene $C = \pi/4 \approx 0{,}785$; un grano cúbico de esquinas redondeadas queda algo por encima.
+- **Circularidad**, $C = 4\pi A/P^2$, la misma que usan Aldalur et al. [-@Aldalur2019]. Vale 1 en un círculo y disminuye cuanto más se aleja el contorno de esa forma. Un cuadrado perfecto tiene $C = \pi/4 \approx 0\text{,}785$; un grano cúbico de esquinas redondeadas queda algo por encima.
 - **Brillo**: el percentil 99 de la luminancia del objeto, que sirve para reconocer los reflejos.
 
 Los objetos de menos de 0,2 mm² no se miden, porque ocupan muy pocos píxeles. Ese límite corresponde a un diámetro equivalente de 0,5 mm. Como es el mismo en todas las imágenes, no impide compararlas entre sí, pero el método no informa de los finos más pequeños y no sirve para dar el tamaño mínimo de los finos.
