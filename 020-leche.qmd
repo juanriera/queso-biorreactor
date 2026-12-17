@@ -15,10 +15,10 @@ La composición de la leche de vaca varía con la raza, la alimentación, la fas
 | Componente | Contenido típico (g/100 g) | Destino principal en quesería |
 |:---|:---|:---|
 | Agua | 86–88 | Mayoritariamente al suero |
-| Grasa | 3,5–4,5 | Retenida en la cuajada (en su mayor parte) |
 | Proteína total | 3,1–3,6 | — |
 | — Caseínas | ≈ 80 % de la proteína | Forman la red del queso |
 | — Proteínas séricas | ≈ 20 % de la proteína | Mayoritariamente al suero |
+| Grasa | 3,5–4,5 | Retenida en la cuajada (en su mayor parte) |
 | Lactosa | 4,6–4,9 | Al suero; la fracción retenida se fermenta |
 | Minerales (cenizas) | ≈ 0,7 | Repartidos entre cuajada y suero según el pH |
 
@@ -71,6 +71,88 @@ Dos rasgos de su estructura son decisivos para la quesería:
 1. **La κ-caseína está en la superficie.** Su extremo C-terminal, hidrófilo y con carga negativa, sobresale de la micela como una capa «pilosa» que la estabiliza por repulsión estérica y electrostática. Si esa capa se elimina, las micelas pueden agregarse. Esto es lo que hace el cuajo (capítulo [La coagulación](#sec-coagulacion)).
 2. **El fosfato cálcico coloidal actúa como cemento.** Une entre sí las caseínas a través de los nanoagregados. Cuando el pH baja, este fosfato se solubiliza y la micela pierde su elemento de cohesión. Esto es lo que hace la acidificación (capítulo [La acidificación](#sec-acidificacion)).
 
+## Las proteínas séricas
+
+Las proteínas séricas siguen solubles a pH 4,6, el pH al que precipitan las caseínas, y en la elaboración tradicional se pierden casi por completo con el suero. La principal es la β-lactoglobulina, que supone alrededor de la mitad (@tbl-sericas).
+
+| Proteína | Contenido en la leche (g/kg) |
+|:---|---:|
+| β-lactoglobulina | 3,2 |
+| α-lactoalbúmina | 1,2 |
+| Inmunoglobulinas | 0,8 |
+| Seroalbúmina | 0,4 |
+| Otras, incluidas las proteosas-peptonas | 0,8 |
+| Total | 6,4 |
+
+: Proteínas séricas de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.5 [@TetraPak2025, cap. 2]. {#tbl-sericas}
+
+Son termosensibles. La desnaturalización de la β-lactoglobulina empieza a 65 °C y es casi total a 90 °C durante 5 minutos; la proteína desnaturalizada se une a la κ-caseína de la superficie de la micela mediante puentes disulfuro, de forma irreversible [@TetraPak2025, cap. 2]. Esto tiene dos efectos contrarios:
+
+- aumenta el rendimiento, porque esas proteínas quedan retenidas en la cuajada;
+- dificulta la coagulación por cuajo y el desuerado, porque interfieren en la agregación de las micelas.
+
+Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a tratamientos térmicos más intensos que la pasteurización.
+
+## Los lípidos (la grasa) {#sec-grasa}
+
+Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos [@TetraPak2025, cap. 2]. Está emulsionada en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm [@TetraPak2025, cap. 2], rodeados de una membrana; otros autores dan un intervalo de 1 a 15 µm [@HillFerrer2021, cap. 10]. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
+
+La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
+
+![Estructura simplificada de la membrana del glóbulo graso de la leche. Elaboración propia.](imagenes/020/membrana_globulo_graso.svg){#fig-membrana width=90%}
+
+
+Los ácidos grasos de la leche de vaca son mayoritariamente saturados y de cadena larga; los más abundantes son el palmítico, el oleico, el esteárico y el mirístico (@tbl-acidos-grasos). Los de cadena corta (butírico a cáprico), aunque minoritarios, son importantes para el aroma, como se verá más adelante.
+
+| Ácido graso | Nombre | % de los ácidos grasos totales |
+|:---|:---|---:|
+| C4:0 | Butírico | 3,1–4,4 |
+| C6:0 | Caproico | 1,8–2,7 |
+| C8:0 | Caprílico | 1,0–1,7 |
+| C10:0 | Cáprico | 2,2–3,8 |
+| C12:0 | Láurico | 2,6–4,2 |
+| C14:0 | Mirístico | 9,1–11,9 |
+| C16:0 | Palmítico | 23,6–31,4 |
+| C18:0 | Esteárico | 10,4–14,6 |
+| C18:1 | Oleico | 14,9–22,0 |
+| C18:2 | Linoleico | 1,2–1,7 |
+| C18:3 | Linolénico | 0,9–1,2 |
+
+: Ácidos grasos principales de la grasa de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.4 [@TetraPak2025, cap. 2]. {#tbl-acidos-grasos}
+
+Por ese predominio de ácidos grasos saturados, una parte de la grasa cristaliza cuando la leche o la nata se enfrían. La cristalización no es inmediata: en una nata enfriada de 60 a 5 °C necesita al menos dos horas. La grasa cristalizada ocupa menos volumen que la líquida, lo que crea tensiones en el glóbulo y lo hace más inestable [@TetraPak2025, cap. 2]. Además, la agitación, la formación de espuma y los cambios de temperatura estimulan la acción de la lipasa de la leche, lo que se conoce como lipólisis inducida [@Chilliard2003]. Por las dos razones conviene evitar el bombeo y la agitación excesivos de la leche refrigerada.
+
+La especie también condiciona el aroma del queso, sobre todo a través de la grasa. La grasa de las leches de oveja y de cabra es rica en triglicéridos de cadena corta y media, y los de cadena corta son responsables de su sabor característico [@Roy2020]. Frente a la de vaca, la leche de cabra es más rica en ácido caprílico (C8:0) y, sobre todo, en cáprico (C10:0), mientras que la de vaca contiene más butírico (C4:0) [@Chilliard2003]. En la de cabra, los ácidos C6:0, C8:0 y C10:0 suponen entre el 15 y el 18 % de los ácidos grasos, frente al 5–9 % en la de vaca [@Gallier2020]. Las leches de los pequeños rumiantes contienen además dos ácidos grasos ramificados volátiles, el 4-metiloctanoico y el 4-etiloctanoico, que contribuyen de forma específica al sabor a cabra; el 4-etiloctanoico tiene el umbral de percepción más bajo de los determinados para un ácido graso [@Chilliard2003]. Sus concentraciones son más altas en la leche y el queso de cabra (190–480 µg/g de grasa) que en los de oveja (78–220 µg/g) [@Kaffarnik2014].
+
+Estos ácidos grasos solo influyen en el aroma cuando la lipólisis los libera de los triglicéridos. En la leche, la lipólisis espontánea se debe a la lipoproteína lipasa propia de la leche, que un tratamiento térmico suave destruye; en los productos que se conservan largo tiempo puede sumarse una lipólisis de origen microbiano [@Chilliard2003]. El sistema lipolítico de la leche de cabra difiere del de la de vaca: su lipasa es menos activa, pero está más ligada a los glóbulos grasos, y la lipólisis espontánea se correlaciona mejor con ella. El sabor a cabra aparece con niveles de lipólisis mucho más bajos que los que producen el sabor rancio, debido a una liberación excesiva de ácido butírico. La lipólisis y el sabor a cabra varían con la raza, el genotipo de la caseína α~s1~, el estado de lactación y la alimentación; los suplementos de grasa en la ración, por ejemplo, los reducen [@Chilliard2003]. La formación del aroma durante la maduración se trata en [La maduración](#sec-maduracion).
+
+## La lactosa y otros carbohidratos
+
+La lactosa es el **sustrato de la fermentación láctica**, la carga de sustrato del biorreactor: determina la producción potencial de ácido láctico y, con ella, el pH, el contenido de agua y las propiedades del queso [@Walstra2006, p. 583]. La mayor parte se pierde con el suero; la que queda retenida en la cuajada se fermenta durante las primeras horas o días. Su contenido residual en el queso y la velocidad a la que se consume condicionan el pH final y la evolución posterior. Las bacterias lácticas la hidrolizan en glucosa y galactosa antes de fermentarla. Interviene también en la reacción de Maillard, responsable del pardeamiento por calor.
+
+Para comparar leches de especies distintas hay que tener en cuenta sobre qué base se expresa la lactosa. Toda la lactosa está disuelta en la fase acuosa, pero el análisis la refiere a la leche entera, y la grasa y la caseína forman parte de esa masa sin contener lactosa. La cuajada retiene agua con la concentración de lactosa del suero, de modo que la producción potencial de ácido depende, en rigor, de la lactosa referida a la leche sin grasa ni caseína [@Walstra2006, p. 583]:
+
+$$
+L_{\text{fase acuosa}} = \frac{L}{1 - (G + C)/100}
+$$
+
+donde $L$, $G$ y $C$ son los contenidos de lactosa, grasa y caseína de la leche, en %. Con el mismo contenido de lactosa en la leche, la fase acuosa de la leche de oveja es más rica en lactosa que la de vaca (@tbl-lactosa-fase-acuosa), y el agua retenida en la cuajada aporta más sustrato a los fermentos. Esa diferencia ayuda a interpretar comportamientos distintos en la acidificación de leches con la misma lactosa analítica, aunque el pH que se alcanza depende también de la capacidad tampón del extracto seco, que depende sobre todo de la relación entre el fosfato cálcico coloidal y la caseína [@Walstra2006, p. 583].
+
+| Leche | Lactosa en la leche (%) | Grasa + caseína (%) | Lactosa en la fase acuosa (%) |
+|:--------|:--------:|:--------------:|:--------:|
+| Vaca | 4,8 | 3,8 + 2,6 = 6,4 | 4,8 / 0,936 ≈ 5,1 |
+| Oveja | 4,8 | 7,0 + 4,5 = 11,5 | 4,8 / 0,885 ≈ 5,4 |
+
+: Lactosa referida a la leche entera y a la fase acuosa para leches de vaca y oveja con el mismo contenido de lactosa. Valores redondeados con fines ilustrativos; elaboración propia. {#tbl-lactosa-fase-acuosa}
+
+La leche contiene además otros carbohidratos en cantidades muy pequeñas: glucosa y galactosa libres, y oligosacáridos. Los oligosacáridos suman entre 30 y 60 mg por litro en la leche de vaca, entre 20 y 40 en la de oveja y entre 60 y 350 en la de cabra [@vanleeuwen2020].
+
+## Vitaminas y enzimas
+
+Las vitaminas apenas influyen en la elaboración, pero sí en el valor nutritivo del queso y del suero. Las **liposolubles** (A, D, E y K) acompañan a la grasa y quedan en su mayor parte en la cuajada; las **hidrosolubles** (grupo B y C) están en la fase acuosa y se van sobre todo con el suero. La A y la D resisten bien el calor; la riboflavina (B2), un pigmento amarillo verdoso, se degrada con la luz [@TetraPak2025, cap. 2].
+
+Las enzimas propias de la leche se tratan con los demás biocatalizadores, en [Enzimas propias de la leche](#sec-enzimas-leche).
+
 ## El equilibrio mineral y el pH {#sec-equilibrio-mineral}
 
 Las sales de la leche no están todas disueltas. Una parte se encuentra en las micelas de caseína: los contraiones de la caseína (Ca, Mg, K y Na) y el llamado **fosfato cálcico coloidal**, que contiene también algo de citrato y supone unos 7 g por cada 100 g de caseína seca. La leche está sobresaturada en fosfato cálcico, y la caseína es la que permite mantener en forma coloidal esa cantidad de calcio y de fosfato [@Walstra2006]. El reparto entre la fase soluble y la micela es muy distinto según el elemento (@tbl-sales): casi todo el sodio, el potasio, el cloruro y el citrato están disueltos, mientras que alrededor de dos tercios del calcio y la mitad del fosfato inorgánico están en las micelas. Por su papel en la estructura de la micela, el calcio, el fósforo y el magnesio se denominan a veces minerales estructurantes, y el sodio, el potasio y el cloruro, desestructurantes.
@@ -107,84 +189,6 @@ En quesería, el factor más importante es la acidificación:
 - En el **pH isoeléctrico de las caseínas, en torno a 4,6**, su carga neta se anula y precipitan.
 
 La consecuencia tecnológica es que **el pH al que la cuajada pierde su suero determina cuánto calcio conserva el queso**. Esta idea es la base de la clasificación tecnológica del capítulo [El mapa tecnológico del queso](#sec-mietton).
-
-## Las proteínas séricas
-
-Las proteínas séricas siguen solubles a pH 4,6, el pH al que precipitan las caseínas, y en la elaboración tradicional se pierden casi por completo con el suero. La principal es la β-lactoglobulina, que supone alrededor de la mitad (@tbl-sericas).
-
-| Proteína | Contenido en la leche (g/kg) |
-|:---|---:|
-| β-lactoglobulina | 3,2 |
-| α-lactoalbúmina | 1,2 |
-| Inmunoglobulinas | 0,8 |
-| Seroalbúmina | 0,4 |
-| Otras, incluidas las proteosas-peptonas | 0,8 |
-| Total | 6,4 |
-
-: Proteínas séricas de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.5 [@TetraPak2025, cap. 2]. {#tbl-sericas}
-
-Son termosensibles. La desnaturalización de la β-lactoglobulina empieza a 65 °C y es casi total a 90 °C durante 5 minutos; la proteína desnaturalizada se une a la κ-caseína de la superficie de la micela mediante puentes disulfuro, de forma irreversible [@TetraPak2025, cap. 2]. Esto tiene dos efectos contrarios:
-
-- aumenta el rendimiento, porque esas proteínas quedan retenidas en la cuajada;
-- dificulta la coagulación por cuajo y el desuerado, porque interfieren en la agregación de las micelas.
-
-Por eso la leche destinada a quesos de cuajada enzimática no suele someterse a tratamientos térmicos más intensos que la pasteurización.
-
-## La grasa {#sec-grasa}
-
-Casi el 99 % de la grasa de la leche son glicéridos, sobre todo triglicéridos [@TetraPak2025, cap. 2]. Está emulsionada en **glóbulos** de 0,1 a 20 µm, con un diámetro medio de 3 a 4 µm [@TetraPak2025, cap. 2], rodeados de una membrana; otros autores dan un intervalo de 1 a 15 µm [@HillFerrer2021, cap. 10]. En el gel quedan atrapados mecánicamente en las mallas de la red de caseína. Su recuperación en la cuajada es alta, pero no completa: una parte se pierde en el suero, sobre todo si los glóbulos se dañan por bombeo o agitación excesivos, o si el corte es demasiado brusco.
-
-La membrana del glóbulo graso es una estructura compleja, de origen celular (@fig-membrana): una monocapa interna de fosfolípidos, procedente del retículo endoplásmico de la célula secretora, y una bicapa externa, procedente de su membrana plasmática, con proteínas y glicoproteínas específicas y dominios ricos en esfingomielina y colesterol. Es la que protege la grasa de la lipólisis mientras está intacta.
-
-![Estructura simplificada de la membrana del glóbulo graso de la leche. Elaboración propia.](imagenes/020/membrana_globulo_graso.svg){#fig-membrana width=90%}
-
-
-Los ácidos grasos de la leche de vaca son mayoritariamente saturados y de cadena larga; los más abundantes son el palmítico, el oleico, el esteárico y el mirístico (@tbl-acidos-grasos). Los de cadena corta (butírico a cáprico), aunque minoritarios, son importantes para el aroma, como se verá más adelante.
-
-| Ácido graso | Nombre | % de los ácidos grasos totales |
-|:---|:---|---:|
-| C4:0 | Butírico | 3,1–4,4 |
-| C6:0 | Caproico | 1,8–2,7 |
-| C8:0 | Caprílico | 1,0–1,7 |
-| C10:0 | Cáprico | 2,2–3,8 |
-| C12:0 | Láurico | 2,6–4,2 |
-| C14:0 | Mirístico | 9,1–11,9 |
-| C16:0 | Palmítico | 23,6–31,4 |
-| C18:0 | Esteárico | 10,4–14,6 |
-| C18:1 | Oleico | 14,9–22,0 |
-| C18:2 | Linoleico | 1,2–1,7 |
-| C18:3 | Linolénico | 0,9–1,2 |
-
-: Ácidos grasos principales de la grasa de la leche de vaca. Fuente: Tetra Pak, *Dairy Processing Handbook*, tabla 2.4 [@TetraPak2025, cap. 2]. {#tbl-acidos-grasos}
-
-Por ese predominio de ácidos grasos saturados, una parte de la grasa cristaliza cuando la leche o la nata se enfrían. La cristalización no es inmediata: en una nata enfriada de 60 a 5 °C necesita al menos dos horas. La grasa cristalizada ocupa menos volumen que la líquida, lo que crea tensiones en el glóbulo y lo hace más inestable [@TetraPak2025, cap. 2]. Además, la agitación, la formación de espuma y los cambios de temperatura estimulan la acción de la lipasa de la leche, lo que se conoce como lipólisis inducida [@Chilliard2003]. Por las dos razones conviene evitar el bombeo y la agitación excesivos de la leche refrigerada.
-
-La especie también condiciona el aroma del queso, sobre todo a través de la grasa. La grasa de las leches de oveja y de cabra es rica en triglicéridos de cadena corta y media, y los de cadena corta son responsables de su sabor característico [@Roy2020]. Frente a la de vaca, la leche de cabra es más rica en ácido caprílico (C8:0) y, sobre todo, en cáprico (C10:0), mientras que la de vaca contiene más butírico (C4:0) [@Chilliard2003]. En la de cabra, los ácidos C6:0, C8:0 y C10:0 suponen entre el 15 y el 18 % de los ácidos grasos, frente al 5–9 % en la de vaca [@Gallier2020]. Las leches de los pequeños rumiantes contienen además dos ácidos grasos ramificados volátiles, el 4-metiloctanoico y el 4-etiloctanoico, que contribuyen de forma específica al sabor a cabra; el 4-etiloctanoico tiene el umbral de percepción más bajo de los determinados para un ácido graso [@Chilliard2003]. Sus concentraciones son más altas en la leche y el queso de cabra (190–480 µg/g de grasa) que en los de oveja (78–220 µg/g) [@Kaffarnik2014].
-
-Estos ácidos grasos solo influyen en el aroma cuando la lipólisis los libera de los triglicéridos. En la leche, la lipólisis espontánea se debe a la lipoproteína lipasa propia de la leche, que un tratamiento térmico suave destruye; en los productos que se conservan largo tiempo puede sumarse una lipólisis de origen microbiano [@Chilliard2003]. El sistema lipolítico de la leche de cabra difiere del de la de vaca: su lipasa es menos activa, pero está más ligada a los glóbulos grasos, y la lipólisis espontánea se correlaciona mejor con ella. El sabor a cabra aparece con niveles de lipólisis mucho más bajos que los que producen el sabor rancio, debido a una liberación excesiva de ácido butírico. La lipólisis y el sabor a cabra varían con la raza, el genotipo de la caseína α~s1~, el estado de lactación y la alimentación; los suplementos de grasa en la ración, por ejemplo, los reducen [@Chilliard2003]. La formación del aroma durante la maduración se trata en [La maduración](#sec-maduracion).
-
-## La lactosa
-
-La lactosa es el **sustrato de la fermentación láctica**, la carga de sustrato del biorreactor: determina la producción potencial de ácido láctico y, con ella, el pH, el contenido de agua y las propiedades del queso [@Walstra2006, p. 583]. La mayor parte se pierde con el suero; la que queda retenida en la cuajada se fermenta durante las primeras horas o días. Su contenido residual en el queso y la velocidad a la que se consume condicionan el pH final y la evolución posterior. Las bacterias lácticas la hidrolizan en glucosa y galactosa antes de fermentarla. Interviene también en la reacción de Maillard, responsable del pardeamiento por calor.
-
-Para comparar leches de especies distintas hay que tener en cuenta sobre qué base se expresa la lactosa. Toda la lactosa está disuelta en la fase acuosa, pero el análisis la refiere a la leche entera, y la grasa y la caseína forman parte de esa masa sin contener lactosa. La cuajada retiene agua con la concentración de lactosa del suero, de modo que la producción potencial de ácido depende, en rigor, de la lactosa referida a la leche sin grasa ni caseína [@Walstra2006, p. 583]:
-
-$$
-L_{\text{fase acuosa}} = \frac{L}{1 - (G + C)/100}
-$$
-
-donde $L$, $G$ y $C$ son los contenidos de lactosa, grasa y caseína de la leche, en %. Con el mismo contenido de lactosa en la leche, la fase acuosa de la leche de oveja es más rica en lactosa que la de vaca (@tbl-lactosa-fase-acuosa), y el agua retenida en la cuajada aporta más sustrato a los fermentos. Esa diferencia ayuda a interpretar comportamientos distintos en la acidificación de leches con la misma lactosa analítica, aunque el pH que se alcanza depende también de la capacidad tampón del extracto seco, que depende sobre todo de la relación entre el fosfato cálcico coloidal y la caseína [@Walstra2006, p. 583].
-
-| Leche | Lactosa en la leche (%) | Grasa + caseína (%) | Lactosa en la fase acuosa (%) |
-|:--------|:--------:|:--------------:|:--------:|
-| Vaca | 4,8 | 3,8 + 2,6 = 6,4 | 4,8 / 0,936 ≈ 5,1 |
-| Oveja | 4,8 | 7,0 + 4,5 = 11,5 | 4,8 / 0,885 ≈ 5,4 |
-
-: Lactosa referida a la leche entera y a la fase acuosa para leches de vaca y oveja con el mismo contenido de lactosa. Valores redondeados con fines ilustrativos; elaboración propia. {#tbl-lactosa-fase-acuosa}
-
-## Las vitaminas
-
-Las vitaminas apenas influyen en la elaboración, pero sí en el valor nutritivo del queso y del suero. Las **liposolubles** (A, D, E y K) acompañan a la grasa y quedan en su mayor parte en la cuajada; las **hidrosolubles** (grupo B y C) están en la fase acuosa y se van sobre todo con el suero. La A y la D resisten bien el calor; la riboflavina (B2), un pigmento amarillo verdoso, se degrada con la luz [@TetraPak2025, cap. 2].
 
 ## Propiedades físicas y capacidad tampón {#sec-capacidad-tampon}
 
