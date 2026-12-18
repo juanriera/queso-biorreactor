@@ -37,7 +37,7 @@ Un biorreactor se describe por la fase en la que trabaja, por la situación del 
 
 **El modo de operación.** Un proceso **discontinuo** trabaja como sistema cerrado: todo se carga al principio y los productos se retiran al final. Un proceso **semicontinuo** admite entradas o salidas de materia; uno **alimentado**, solo entradas; uno **continuo**, entradas y salidas. Los procesos discontinuos y semicontinuos no alcanzan nunca el estado estacionario: son procesos transitorios [@Doran2013, secs. 4.1.1 y 4.1.2].
 
-**La fermentación en fase sólida.** Es el crecimiento de microorganismos sobre un sustrato sólido húmedo, en el que la mayor parte del agua está retenida en el propio sólido [@Mitchell2023]. Trabaja con contenidos de agua del 40 al 90 % [@Diaz2012, p. 338], frente a más del 95 % de un cultivo sumergido [@ShulerKargi2002]. La baja actividad de agua favorece a los mohos, porque las bacterias y las levaduras la toleran peor [@Diaz2012, p. 338]. Su principal inconveniente es la heterogeneidad del medio, que dificulta el control del pH, del oxígeno y de la temperatura [@ShulerKargi2002, p. 276]. Entre sus variables de diseño están la actividad de agua, la temperatura, el pH, el tamaño de partícula, el tamaño del inóculo y la mezcla [@Diaz2012, p. 338].
+**La fermentación en fase sólida.** Es el crecimiento de microorganismos sobre un sustrato sólido húmedo, en el que la mayor parte del agua está retenida en el propio sólido [@Mitchell2023]. Trabaja con humedades del 40 al 80 %, frente a más del 95 % de un cultivo sumergido. La baja actividad de agua favorece a los mohos, aunque hay fermentaciones en fase sólida de bacterias y levaduras con humedades más altas, del 75 al 90 % [@ShulerKargi2002, p. 276]. Su principal inconveniente es la heterogeneidad del medio, que dificulta el control del pH, del oxígeno y de la temperatura [@ShulerKargi2002, p. 276]. Entre sus variables de diseño están la actividad de agua, la temperatura, el pH, el tamaño de partícula, el tamaño del inóculo y la mezcla [@Diaz2012, p. 338].
 
 El queso es un caso particular: una masa continua en la que las bacterias crecen inmovilizadas, en forma de colonias [@Jeanson2015]. Por eso este libro lo llama **reactor en estado sólido**.
 
@@ -100,7 +100,7 @@ En el queso, el balance se ha aplicado en tres niveles:
 - **Mecanísticos.** Sus parámetros tienen sentido físico: el balance de materia, la ley de Darcy o la de Fick.
 - **Empíricos.** Describen lo que se mide en la quesería con pocos parámetros: los modelos sigmoides de la acidificación, la regla de Storch y Segelcke del tiempo de coagulación (capítulo [La coagulación](#sec-coagulacion)) o la cinética de primer orden de la sinéresis (capítulo [El desuerado](#sec-desuerado)).
 
-**Cultivos mixtos.** Las interacciones entre dos poblaciones se clasifican según el efecto de cada una sobre la velocidad de crecimiento de la otra. Así se distinguen la competencia, el neutralismo, el mutualismo, el comensalismo, el amensalismo y la depredación [@ShulerKargi2002, tabla 16.1]. En el queso actúan simultáneamente o en sucesión:
+**Cultivos mixtos.** Las interacciones entre dos poblaciones se clasifican según el efecto de cada una sobre la velocidad de crecimiento de la otra. Así se distinguen la competencia, el neutralismo, el mutualismo, el comensalismo, el amensalismo y la depredación [@ShulerKargi2002, p. 476]. En el queso actúan simultáneamente o en sucesión:
 
 - las cepas del fermento;
 - la flora que sobrevive al tratamiento de la leche;
