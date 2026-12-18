@@ -18,7 +18,7 @@
 
 **Cocción**: calentamiento de la mezcla de granos y suero en la cuba para acelerar el desuerado.
 
-**Coeficiente ESM/MP**: relación entre el extracto seco magro del queso y la proteína de la leche puesta en cuba. No es la recuperación de la proteína, pero en fabricaciones de un mismo queso sus variaciones siguen a las de esta; indicador del rendimiento junto con la recuperación de grasa.
+**Coeficiente ESM/MP**: relación entre el extracto seco magro del queso y la proteína de la leche puesta en cuba, expresada en %. No es la recuperación de la proteína, pero en fabricaciones de un mismo queso sus variaciones siguen a las de esta; indicador del rendimiento junto con la recuperación de grasa.
 
 **Cuajada enzimática**: cuajada en la que el desuerado precede a la acidificación: muy desuerada, mineralizada, de pH alto.
 

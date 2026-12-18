@@ -65,18 +65,19 @@ La @fig-simulacion-postacidificacion ilustra estas ideas con el modelo anterior.
 
 ## Límites del modelo {#sec-anexo-limites}
 
-El modelo explica el fenómeno, pero no permite calcularlo en un queso concreto, por tres razones:
+El modelo explica el fenómeno, pero no permite calcularlo en un queso concreto, por cuatro razones:
 
 - **Predice ácido láctico, no pH.** La relación entre los dos no es lineal, porque depende del poder tampón de la cuajada, que a su vez cambia con la acidificación: cuanto más ácida está la cuajada al moldearla, más fosfato cálcico se ha disuelto y menos sustancia tampón queda en el queso [@Walstra2006, sec. 24.4.5]. Pasar del ácido al pH exige una curva de valoración de la cuajada. Lo mismo afecta a la inhibición: el modelo la expresa con la concentración total de ácido láctico, aunque lo que detiene a los fermentos es el ácido sin disociar, cuya proporción depende del pH. Con un pK de 3,86 [@Belitz2009, sec. 8.10.6], la fracción sin disociar es
 
   $$ \frac{[\mathrm{HLac}]}{[\mathrm{HLac}] + [\mathrm{Lac^-}]} = \frac{1}{1 + 10^{\,\mathrm{pH} - \mathrm{p}K}} $$
 
   y vale un 0,2 % a pH 6,5, un 4,4 % a pH 5,2 y un 15 % a pH 4,6: con la misma cantidad de ácido total, la forma que inhibe se multiplica por 3,5 entre pH 5,2 y 4,6. Usar el ácido total equivale a suponer una relación fija entre las dos formas; representar la inhibición con el ácido sin disociar exigiría acoplar el modelo a la curva de valoración. Es lo que hacen los modelos desarrollados para cultivos de laboratorio de *Lactobacillus helveticus*, que introducen la inhibición por el ácido láctico sin disociar, relacionado con el pH mediante la ecuación de Henderson–Hasselbalch [@Balannec2007], y la limitación por la lactosa, responsable de que cese la producción [@Bouguettoucha2008].
+- **No tiene salida de lactosa con el suero.** En el modelo, la lactosa solo desaparece porque la consumen los fermentos. En la fabricación, una gran parte sale con el suero mientras dura el desuerado, de modo que el modelo solo representa la cuajada ya desuerada, con la lactosa que conserva como valor inicial.
 - **Supone una cuajada homogénea.** En los quesos salados en salmuera, la sal entra desde la superficie y tarda días en llegar al centro (capítulo [El salado](#sec-salado)); el factor $g$ varía con la posición y con el tiempo, y el modelo tendría que combinarse con la ecuación de difusión.
 - **Sus parámetros no están medidos en cuajada.** El libro no dispone de datos de biomasa ni de constantes como $K_S$, $P_X$ o $P_P$ para los fermentos queseros; las curvas de acidificación de que se dispone son de pH (capítulo [La acidificación](#sec-acidificacion)).
 
 ::: {.callout-tip}
 ## Resumen
 
-La ecuación de Luedeking–Piret describe la producción de ácido láctico con un término ligado al crecimiento y otro ligado al mantenimiento, y este segundo término explica que la fermentación continúe cuando las bacterias ya no crecen. Acoplada al crecimiento logístico y al consumo de lactosa, y ampliada con la limitación por sustrato y con una inhibición gradual por el ácido y por la sal, permite entender la postacidificación: la acidificación termina por agotamiento de la lactosa o por inhibición completa, y el pH final lo decide cuál de las dos ocurre primero. A las concentraciones habituales, la sal solo frena el proceso; el pH final se controla con la lactosa de la cuajada. El modelo es conceptual: predice ácido y no pH, supone una cuajada homogénea y no tiene parámetros medidos en queso.
+La ecuación de Luedeking–Piret describe la producción de ácido láctico con un término ligado al crecimiento y otro ligado al mantenimiento, y este segundo término explica que la fermentación continúe cuando las bacterias ya no crecen. Acoplada al crecimiento logístico y al consumo de lactosa, y ampliada con la limitación por sustrato y con una inhibición gradual por el ácido y por la sal, permite entender la postacidificación: la acidificación termina por agotamiento de la lactosa o por inhibición completa, y el pH final lo decide cuál de las dos ocurre primero. A las concentraciones habituales, la sal solo frena el proceso; el pH final se controla con la lactosa de la cuajada. El modelo es conceptual: predice ácido y no pH, no incluye la salida de lactosa con el suero, supone una cuajada homogénea y no tiene parámetros medidos en queso.
 :::

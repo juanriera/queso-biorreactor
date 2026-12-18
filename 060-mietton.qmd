@@ -128,9 +128,11 @@ El Comté llega al molde con la mayor parte del desuerado hecha: aunque su pH ba
 
 ## Lectura técnica: la pendiente de la trayectoria {#sec-pendiente}
 
-La pendiente local de una trayectoria, dpH/dESD, es el cociente entre la velocidad de acidificación y la velocidad de desuerado:
+La pendiente local de una trayectoria, dpH/dESD, es el cociente entre la velocidad de descenso del pH y la velocidad de desuerado:
 
 $$ \frac{d\,\mathrm{pH}}{d\,\mathrm{ESD}} = \frac{d\,\mathrm{pH}/dt}{d\,\mathrm{ESD}/dt} $$
+
+El descenso del pH no depende solo del ácido producido, sino también de la capacidad tampón, que cambia durante el desuerado. Para comparar trayectorias, el pH debe medirse siempre a la misma temperatura.
 
 - **Una trayectoria horizontal** indica que el desuerado avanza sin que cambie el pH: domina la separación.
 - **Una trayectoria vertical** indica que el pH baja sin que salga suero: domina la acidificación.

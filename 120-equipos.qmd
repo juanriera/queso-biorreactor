@@ -32,7 +32,7 @@ La filtración o clarificación, la estandarización de la grasa y, en su caso, 
 
 ## La cuba: coagulación y desuerado en cuba
 
-La cuba es el reactor discontinuo del proceso: en ella se cuaja la leche, se corta el gel, se agita y, en su caso, se cuece y se lava la cuajada. Es la zona gris oscura del mapa de Mietton. En las pastas prensadas, donde la mayor parte del desuerado ocurre aquí, es el equipo principal (V-401 en la @fig-pfd).
+La cuba es el reactor del proceso: en ella se cuaja la leche, se corta el gel, se agita y, en su caso, se cuece y se lava la cuajada. Es la zona gris oscura del mapa de Mietton. En las pastas prensadas, donde la mayor parte del desuerado ocurre aquí, es el equipo principal (V-401 en la @fig-pfd).
 
 ### De la cuba abierta a la cuba cerrada
 
@@ -144,5 +144,5 @@ La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-equipo
 ::: {.callout-tip}
 ## Resumen
 
-La preparación de la leche usa equipos de proceso continuo (centrífugas, membranas, intercambiadores de placas) para obtener una leche de composición constante. La cuba, abierta o cerrada, de uno o dos ejes, es el reactor discontinuo donde se cuaja y se desuera; su diseño y su programa de corte condicionan el grano, la humedad y las pérdidas. El moldeo y el prensado se adaptan al grado de desuerado de la cuajada: preprensado bajo suero y prensas en las pastas prensadas, llenadoras y volteadores en las blandas. Cada familia tecnológica reparte el desuerado entre la cuba, el molde y el oreo, y su línea de equipos refleja ese reparto.
+La preparación de la leche usa equipos de proceso continuo (centrífugas, membranas, intercambiadores de placas) para obtener una leche de composición constante. La cuba, abierta o cerrada, de uno o dos ejes, es el reactor donde se cuaja y se desuera; su diseño y su programa de corte condicionan el grano, la humedad y las pérdidas. El moldeo y el prensado se adaptan al grado de desuerado de la cuajada: preprensado bajo suero y prensas en las pastas prensadas, llenadoras y volteadores en las blandas. Cada familia tecnológica reparte el desuerado entre la cuba, el molde y el oreo, y su línea de equipos refleja ese reparto.
 :::
