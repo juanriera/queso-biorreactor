@@ -102,8 +102,8 @@ Planteamiento: capítulo [El mapa tecnológico del queso](#sec-mietton), caso pr
    - *Sobre la composición de la leche:* estandarizar a una relación caseína/grasa más alta, que reduce la grasa en el extracto seco y da una red más compacta (hay que ajustar el proceso para mantener la MNFS, la sal en la humedad y el pH); añadir cloruro cálcico, que mejora la formación del gel y la sinéresis.
    - *Sobre el desuerado:* aumentar la dosis de fermento o prolongar la maduración de la leche (mejora ligera de la expulsión del suero); cortar el gel en cubos más pequeños; aumentar la temperatura de cocción; prolongar la agitación; en el Cheddar, reducir el tamaño de las partículas en el molido y aumentar la sal añadida.
    - *Sobre la mineralización:* aumentar el pH al desuerado, que aumenta el calcio de la cuajada.
-   - *Sobre la proteólisis:* el pH más alto al desuerado reduce la retención de quimosina y de plasmina; una sal en la humedad más alta y una temperatura de maduración más baja frenan la actividad del cuajo residual y de la plasmina y conservan más caseína intacta.
-3. *El pH al desuerado.* Un pH más alto deja más calcio en la cuajada y reduce la retención de quimosina y de plasmina, de modo que la caseína se degrada menos durante la maduración.
+   - *Sobre la proteólisis:* el pH más alto al desuerado reduce la retención de quimosina; una sal en la humedad más alta y una temperatura de maduración más baja frenan la actividad del cuajo residual y de la plasmina y conservan más caseína intacta.
+3. *El pH al desuerado.* Un pH más alto deja más calcio en la cuajada y reduce la retención de quimosina, de modo que la caseína se degrada menos durante la maduración.
 4. *Efectos secundarios.* Un exceso de cloruro cálcico da amargor durante la maduración; un corte más fino puede aumentar las pérdidas de grasa y de finos; la sal en la humedad es crítica porque controla la actividad del cuajo residual y de la plasmina; una temperatura de maduración más baja puede frenar el desarrollo del sabor.
 
 **Comentario.**

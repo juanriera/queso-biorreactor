@@ -17,7 +17,7 @@
 <line x1="215" y1="42" x2="850" y2="42" stroke="#222" stroke-width="2" marker-end="url(#fl)"/><text x="215" y="30" text-anchor="middle">0</text><text x="838" y="30">+</text><text x="520" y="30" text-anchor="middle" font-weight="bold">DESUERADO</text>
 <rect x="184" y="83.1" width="15" height="19.7" fill="#4a6f94" stroke="#222"/><text x="177" y="98.0" text-anchor="end" font-style="italic">gel de cuajo</text>
 <rect x="184" y="110.0" width="15" height="89.6" fill="#9db8d2" stroke="#222"/><text x="177" y="159.8" text-anchor="end" font-style="italic">gel mixto</text>
-<rect x="184" y="367.9" width="15" height="100.3" fill="#ead2a2" stroke="#222"/><text x="177" y="423.0" text-anchor="end" font-style="italic">gel láctico</text>
+<rect x="184" y="258.6" width="15" height="209.6" fill="#ead2a2" stroke="#222"/><text x="177" y="368.4" text-anchor="end" font-style="italic">gel láctico</text>
 <path id="tray_lactica" d="M215.0,92.0 L215.0,471.8 L513.4,471.8" fill="none" stroke="#222" stroke-width="3.4" marker-end="url(#ft)" stroke-linejoin="miter"/>
 <path id="tray_enzimatica" d="M215.0,92.0 L672.5,92.0 L758.5,330.5" fill="none" stroke="#222" stroke-width="3.4" marker-end="url(#ft)"/>
 <path id="limite_mixtas_der" d="M215.0,106.4 L559.0,106.4 L716.4,342.2" fill="none" stroke="#222" stroke-width="3.4" marker-end="url(#ft)" stroke-dasharray="11 7"/>
