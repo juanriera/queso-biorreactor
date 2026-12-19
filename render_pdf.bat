@@ -1,1 +1,0 @@
-quarto render documento-typst.qmd --profile typst

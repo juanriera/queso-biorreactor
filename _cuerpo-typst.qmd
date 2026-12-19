@@ -1,40 +1,10 @@
----
-lang: es
-format:
-  typst:
-    output-file: queso-biorreactor.pdf
-    papersize: a4
-    margin:
-      x: 2.5cm
-      y: 2.5cm
-    fontsize: 11pt
-    toc: false
-    section-numbering: 1.1.
-    include-in-header:
-      text: |
-        #set document(title: "El queso como biorreactor. Introducción a la tecnología quesera", author: "Juan Riera")
-        #show table.cell: set par(justify: false)
-        #set table(column-gutter: 0.6em)
-        #show bibliography: it => { show "?.": "?"; it }
-        #let callout(body: [], title: "Callout", background_color: rgb("#dddddd"), icon: none, icon_color: black, body_background_color: white) = {
-          block(breakable: true, fill: background_color, stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"), width: 100%, radius: 2pt,
-            block(inset: 1pt, width: 100%, below: 0pt, block(fill: background_color, width: 100%, inset: 8pt)[#text(icon_color, weight: 900)[#icon] #title]) +
-            if(body != []){ block(inset: 1pt, width: 100%, block(fill: body_background_color, width: 100%, inset: 8pt, body)) })
-        }
-bibliography: referencias.bib
-csl: estilos/apa-es.csl
-filters:
-  - filtros/citas-apa.lua
----
-
 ```{=typst}
-#let azul = rgb("#1F4E79")
 #set page(numbering: none)
 #align(center)[
   #v(6cm)
   #text(size: 30pt, weight: "bold")[El queso como biorreactor]
   #v(0.6cm)
-  #text(size: 17pt)[Introducción a la tecnología quesera]
+  #text(size: 17pt)[La tecnología quesera \ desde la ingeniería de bioprocesos]
   #v(3cm)
   #text(size: 15pt)[Juan Riera]
   #v(0.4cm)
@@ -44,7 +14,7 @@ filters:
 #set par(justify: false)
 #v(1fr)
 #text(size: 13pt, weight: "bold", fill: azul)[El queso como biorreactor] \
-Introducción a la tecnología quesera \
+La tecnología quesera desde la ingeniería de bioprocesos \
 #v(0.2cm)
 Juan Riera \
 2026
@@ -77,176 +47,173 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #pagebreak()
 #set par(justify: true)
 #outline(title: [Índice], depth: 2, indent: 1.5em)
-#pagebreak()
+#salto()
 #set page(numbering: "1")
 #counter(page).update(1)
-```
-
-```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#show heading.where(level: 1): titulo-capitulo
+#v(15mm)
 ```
 
 {{< include index.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 010-biorreactor.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 020-leche.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 030-biocatalizadores.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 040-preparacion.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 050-coagulacion.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 060-mietton.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 070-desuerado.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 080-acidificacion.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 090-salado.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 100-maduracion.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 110-suero.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 120-equipos.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 130-calidad.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 140-economia.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 150-sintesis.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
+#salto()
 #v(8cm)
-#align(center)[#[#show heading: set text(size: 26pt); #heading(level: 1, numbering: none)[Apéndices]]]
-#pagebreak()
+#align(center)[#heading(level: 1, numbering: none)[Apéndices]]
+#salto()
 #counter(heading).update(0)
 #set heading(numbering: (..n) => {
   let nums = n.pos()
   if nums.len() == 1 { "Apéndice " + numbering("A.", ..nums) } else { numbering("A.1.", ..nums) }
 })
-#v(4cm)
+#v(15mm)
 ```
 
 {{< include 890-anexo-cinetica.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 893-anexo-tamizado.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 895-anexo-analisis-imagen.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 900-glosario.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 910-cuestiones.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 912-casos-practicos.qmd >}}
 
 ```{=typst}
-#pagebreak(weak: true)
-#v(4cm)
+#salto()
+#v(15mm)
 ```
 
 {{< include 920-referencias.qmd >}}

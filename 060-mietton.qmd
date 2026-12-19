@@ -85,7 +85,7 @@ La tabla siguiente resume la tabla 17 de Mietton et al. [-@Mietton1994]. Indica 
 | Leche | Almacenamiento en frío | +++ | | | Acción sobre los equilibrios micelares |
 | Leche | Maduración física en frío / en caliente | | +++ / ++ | | Acción sobre los equilibrios micelares |
 | Leche | Tratamiento térmico < 65 °C | | + | | |
-| Leche | Tratamiento térmico > 72 °C | + a +++ | | | Inmoviliza proteínas séricas y minerales |
+| Leche | Tratamiento térmico > 72 °C | +&nbsp;a&nbsp;+++ | | | Inmoviliza proteínas séricas y minerales |
 | Coagulación | Más temperatura de cuajado | | +++ | | Mayor organización del gel |
 | Coagulación | Más dosis de coagulante | | + | | Mayor organización del gel |
 | Coagulación | Más NaCl | + | | | Menor organización del gel |

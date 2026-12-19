@@ -1,0 +1,91 @@
+---
+lang: es
+format:
+  typst:
+    output-file: queso-biorreactor-imprenta.pdf
+    papersize: a4
+    margin:
+      x: 2.5cm
+      y: 2.5cm
+    fontsize: 11pt
+    toc: false
+    section-numbering: 1.1.
+    include-in-header:
+      text: |
+        #set document(title: "El queso como biorreactor. La tecnología quesera desde la ingeniería de bioprocesos", author: "Juan Riera")
+        #show table.cell: set par(justify: false)
+        #show table: set text(size: 8.5pt, hyphenate: true)
+        #set table(column-gutter: 0pt, inset: (x: 3pt, y: 4pt))
+        #set bibliography(title: none)
+        #show bibliography: it => { heading(level: 2, numbering: none)[Bibliografía]; show "?.": "?"; it }
+        #let callout(body: [], title: "Callout", background_color: rgb("#dddddd"), icon: none, icon_color: black, body_background_color: white) = {
+          block(breakable: true, fill: background_color, stroke: (paint: icon_color, thickness: 0.5pt, cap: "round"), width: 100%, radius: 2pt,
+            block(breakable: false, width: 100%, below: 0pt, block(inset: 1pt, width: 100%, below: 0pt, block(fill: background_color, width: 100%, inset: 8pt)[#text(icon_color, weight: 900)[#icon] #title]) + v(45pt)) + v(-45pt) +
+            if(body != []){ block(inset: 1pt, width: 100%, block(fill: body_background_color, width: 100%, inset: 8pt, body)) })
+        }
+bibliography: referencias.bib
+csl: estilos/apa-es.csl
+filters:
+  - filtros/citas-apa.lua
+---
+
+```{=typst}
+// Versión para imprenta: 170 × 240 mm más 3 mm de sangrado arriba, abajo y por fuera
+#let azul = rgb("#1F4E79")
+#let blanco = 60mm
+#let sangrado = 3mm
+#set page(
+  width: 170mm + sangrado, height: 240mm + 2 * sangrado,
+  margin: (inside: 22mm, outside: 17mm + sangrado, top: 20mm + sangrado, bottom: 20mm + sangrado),
+)
+// Los capítulos empiezan en página impar; la página en blanco no lleva número
+#let salto() = {
+  pagebreak(weak: true)
+  set page(numbering: none)
+  pagebreak(weak: true, to: "odd")
+}
+// Anchura máxima de las imágenes que no llegan a 250 ppp a mayor tamaño
+#let anchura-maxima = (
+  "tp16-09_coagulacion_sensor.png": 121mm,
+  "hill_fig1-2_parametros.png": 96mm,
+  "salado_salmuera_parmigiano.jpg": 86mm,
+  "tp16-10_cuba_horizontal.png": 121mm,
+)
+// Reduce lo que no cabe en la caja de texto (figuras y fórmulas)
+#let encajar(it, ancho: none, alto: none, fijo: true) = layout(hueco => {
+  let m = if fijo { measure(it) } else { measure(width: hueco.width, it) }
+  let w = if ancho == none { hueco.width } else { calc.min(ancho, hueco.width) }
+  let k = calc.min(1, w / m.width)
+  if alto != none { k = calc.min(k, alto / m.height) }
+  if k < 0.999 { scale(k * 100%, reflow: true, if fijo { box(it) } else { box(width: hueco.width, align(center, it)) }) } else { it }
+})
+#let absoluta(x) = type(x) == length or (type(x) == relative and x.ratio == 0%)
+#show image: it => {
+  let ancho = none
+  for (nombre, valor) in anchura-maxima {
+    if type(it.source) == str and it.source.ends-with(nombre) { ancho = valor }
+  }
+  encajar(it, ancho: ancho, alto: 175mm, fijo: absoluta(it.width) or (it.width == auto and absoluta(it.height)))
+}
+#show math.equation.where(block: true): it => encajar(it)
+// Título de capítulo: rótulo pequeño, título grande y un cuarto de página en blanco
+#let titulo-capitulo(it) = {
+  set par(justify: false, leading: 0.45em, first-line-indent: 0pt)
+  set text(hyphenate: false, weight: "bold")
+  let num = none
+  if it.numbering != none {
+    num = counter(heading).display(it.numbering).replace("Apéndice ", "").trim(".", at: end)
+  }
+  let es-capitulo = num != none and num.match(regex("^[0-9]+$")) != none
+  block(width: 100%, sticky: true, above: 0pt, below: 0pt, {
+    if num != none {
+      let rotulo = if es-capitulo { "Capítulo" } else { "Apéndice" }
+      block(below: 5mm, text(size: 14pt, weight: "regular", fill: azul)[#rotulo #num])
+    }
+    block(above: 0pt, text(size: 26pt, it.body))
+  })
+  v(if es-capitulo { blanco } else { 15mm })
+}
+```
+
+{{< include _cuerpo-typst.qmd >}}

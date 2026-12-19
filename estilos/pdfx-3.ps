@@ -1,0 +1,31 @@
+%!
+% Datos de PDF/X-3 para Ghostscript
+% Busca el perfil CMYK de Ghostscript en sus ubicaciones habituales
+/perfil null def
+[ (%rom%iccprofiles/default_cmyk.icc)
+  (/usr/share/color/icc/ghostscript/default_cmyk.icc)
+  (iccprofiles/default_cmyk.icc)
+  (../iccprofiles/default_cmyk.icc)
+  (default_cmyk.icc) ]
+{
+  perfil null eq {
+    findlibfile { /perfil exch def pop } { pop } ifelse
+  } { pop } ifelse
+} forall
+
+[ /GTS_PDFXVersion (PDF/X-3:2002) /Trapped /False /DOCINFO pdfmark
+perfil null eq {
+  (AVISO: no se encuentra el perfil CMYK. El archivo no sera un PDF/X-3 valido.) =
+} {
+  [ /_objdef {icc_PDFX} /type /stream /OBJ pdfmark
+  [ {icc_PDFX} << /N 4 >> /PUT pdfmark
+  [ {icc_PDFX} perfil /PUT pdfmark
+  [ /_objdef {OutputIntent_PDFX} /type /dict /OBJ pdfmark
+  [ {OutputIntent_PDFX} <<
+    /Type /OutputIntent /S /GTS_PDFX
+    /OutputCondition (CMYK) /OutputConditionIdentifier (Custom) /Info (CMYK)
+    /RegistryName (http://www.color.org)
+    /DestOutputProfile {icc_PDFX}
+  >> /PUT pdfmark
+  [ {Catalog} << /OutputIntents [ {OutputIntent_PDFX} ] >> /PUT pdfmark
+} ifelse

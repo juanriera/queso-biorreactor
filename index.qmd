@@ -7,7 +7,3 @@ Se da por supuesto que el lector maneja balances de materia, cinética química 
 Los valores numéricos que aparecen son **órdenes de magnitud o intervalos típicos** de la bibliografía de referencia. Cada tecnología concreta, cada leche y cada instalación tienen sus propios valores.
 
 Los apéndices recogen un glosario, cuestiones de repaso y las referencias bibliográficas.
-
-::: {.content-visible when-format="html"}
-El libro también puede descargarse completo en [PDF](queso-biorreactor.pdf).
-:::

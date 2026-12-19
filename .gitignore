@@ -4,7 +4,10 @@
 /_documentos/
 /_claude/
 /_guion_clase/
-documento-typst.typ
+documento-typst-*.typ
+/imprenta/
+/_A4/
+/_pdf_tmp/
 
 # R y RStudio
 .Rproj.user/
