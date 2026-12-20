@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 985" width="1160" height="985" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<style>.h{font-size:24px;font-weight:bold} .i{font-size:20px;font-style:italic;fill:#333} .t{font-size:20px;fill:#222} .b{font-size:20px;font-weight:bold;fill:#222} .r{font-size:20px;font-weight:bold;fill:#555} .ar{stroke:#444;stroke-width:2.2;fill:none} .d{stroke:#c0392b;stroke-width:2.2;stroke-dasharray:7 5;fill:none} .dt{font-size:20px;font-style:italic;fill:#c0392b}</style>
+<defs><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<rect width="1160" height="985" fill="#fff"/>
+<text x="290" y="38" class="h" fill="#1f3f8f" text-anchor="middle">Cultivo en leche</text><text x="290" y="68" class="i" text-anchor="middle">lattoinnesto</text>
+<text x="630" y="38" class="h" fill="#b8860b" text-anchor="middle">Suero fermentado</text><text x="630" y="68" class="i" text-anchor="middle">siero-innesto</text>
+<text x="970" y="38" class="h" fill="#2e8b57" text-anchor="middle">Suero desproteinizado</text><text x="970" y="68" class="i" text-anchor="middle">scotta-innesto</text>
+<text x="8" y="163.0" class="r">Sustrato</text>
+<rect x="160" y="100" width="260" height="112" rx="8" fill="#eaf0fb" stroke="#1f3f8f" stroke-width="2" />
+<text x="290" y="149" class="b" text-anchor="middle">Leche cruda</text>
+<text x="290" y="177" class="t" text-anchor="middle">10<tspan dy="-7" font-size="14">4</tspan><tspan dy="7"> </tspan>–10<tspan dy="-7" font-size="14">5</tspan><tspan dy="7"> </tspan> ufc/ml</text>
+<line x1="290" y1="212" x2="290" y2="259" class="ar" marker-end="url(#a)"/>
+<rect x="500" y="100" width="260" height="112" rx="8" fill="#fdf5e0" stroke="#b8860b" stroke-width="2" />
+<text x="630" y="149" class="b" text-anchor="middle">Leche de la cuba</text>
+<text x="630" y="177" class="t" text-anchor="middle">10<tspan dy="-7" font-size="14">5</tspan><tspan dy="7"> </tspan> ufc/ml</text>
+<line x1="630" y1="212" x2="630" y2="259" class="ar" marker-end="url(#a)"/>
+<rect x="840" y="100" width="260" height="112" rx="8" fill="#e9f6ee" stroke="#2e8b57" stroke-width="2" />
+<text x="970" y="149" class="b" text-anchor="middle">Suero de quesería</text>
+<text x="970" y="177" class="t" text-anchor="middle">(sobre todo, de oveja)</text>
+<line x1="970" y1="212" x2="970" y2="259" class="ar" marker-end="url(#a)"/>
+<text x="8" y="325.0" class="r">Tratamiento</text>
+<rect x="160" y="262" width="260" height="112" rx="8" fill="#eaf0fb" stroke="#1f3f8f" stroke-width="2" />
+<text x="290" y="297" class="b" text-anchor="middle">Calentamiento</text>
+<text x="290" y="325" class="t" text-anchor="middle">63 °C, 15 min</text>
+<text x="290" y="353" class="t" text-anchor="middle">y enfriamiento</text>
+<line x1="290" y1="374" x2="290" y2="421" class="ar" marker-end="url(#a)"/>
+<rect x="500" y="262" width="260" height="112" rx="8" fill="#fdf5e0" stroke="#b8860b" stroke-width="2" />
+<text x="630" y="297" class="b" text-anchor="middle">Cocción a 54–56 °C</text>
+<text x="630" y="325" class="t" text-anchor="middle">suero: pH 5,9–6,2</text>
+<text x="630" y="353" class="t" text-anchor="middle">10<tspan dy="-7" font-size="14">7</tspan><tspan dy="7"> </tspan> ufc/ml</text>
+<line x1="630" y1="374" x2="630" y2="421" class="ar" marker-end="url(#a)"/>
+<rect x="840" y="262" width="260" height="112" rx="8" fill="#e9f6ee" stroke="#2e8b57" stroke-width="2" />
+<text x="970" y="297" class="b" text-anchor="middle">Elaboración de ricotta</text>
+<text x="970" y="325" class="t" text-anchor="middle">queda un suero</text>
+<text x="970" y="353" class="t" text-anchor="middle">desproteinizado</text>
+<line x1="970" y1="374" x2="970" y2="421" class="ar" marker-end="url(#a)"/>
+<text x="8" y="487.0" class="r">Incubación</text>
+<rect x="160" y="424" width="260" height="112" rx="8" fill="#eaf0fb" stroke="#1f3f8f" stroke-width="2" />
+<text x="290" y="473" class="t" text-anchor="middle">42–46 °C</text>
+<text x="290" y="501" class="t" text-anchor="middle">2–8 h</text>
+<line x1="290" y1="536" x2="290" y2="583" class="ar" marker-end="url(#a)"/>
+<rect x="500" y="424" width="260" height="112" rx="8" fill="#fdf5e0" stroke="#b8860b" stroke-width="2" />
+<text x="630" y="459" class="t" text-anchor="middle">desde 55 °C, bajando</text>
+<text x="630" y="487" class="t" text-anchor="middle">hasta 45 °C o ambiente</text>
+<text x="630" y="515" class="t" text-anchor="middle">16–18 h</text>
+<line x1="630" y1="536" x2="630" y2="583" class="ar" marker-end="url(#a)"/>
+<rect x="840" y="424" width="260" height="112" rx="8" fill="#e9f6ee" stroke="#2e8b57" stroke-width="2" />
+<text x="970" y="473" class="t" text-anchor="middle">37–42 °C</text>
+<text x="970" y="501" class="t" text-anchor="middle">2–8 h</text>
+<line x1="970" y1="536" x2="970" y2="583" class="ar" marker-end="url(#a)"/>
+<text x="8" y="649.0" class="r">Cultivo</text>
+<rect x="160" y="586" width="260" height="112" rx="40" fill="#eaf0fb" stroke="#1f3f8f" stroke-width="3.5" />
+<text x="290" y="621" class="b" text-anchor="middle">pH 4,0–5,0</text>
+<text x="290" y="649" class="t" text-anchor="middle">10<tspan dy="-7" font-size="14">8</tspan><tspan dy="7"> </tspan>–10<tspan dy="-7" font-size="14">9</tspan><tspan dy="7"> </tspan> ufc/ml</text>
+<text x="290" y="677" class="t" text-anchor="middle">(1–2 días a 4 °C)</text>
+<rect x="500" y="586" width="260" height="112" rx="40" fill="#fdf5e0" stroke="#b8860b" stroke-width="3.5" />
+<text x="630" y="621" class="b" text-anchor="middle">pH 3,2–3,6</text>
+<text x="630" y="649" class="t" text-anchor="middle">10<tspan dy="-7" font-size="14">8</tspan><tspan dy="7"> </tspan>–10<tspan dy="-7" font-size="14">9</tspan><tspan dy="7"> </tspan> ufc/ml</text>
+<text x="630" y="677" class="t" text-anchor="middle">dosis: 2,5–3,5 %</text>
+<rect x="840" y="586" width="260" height="112" rx="40" fill="#e9f6ee" stroke="#2e8b57" stroke-width="3.5" />
+<text x="970" y="635" class="t" text-anchor="middle">(la fuente no da</text>
+<text x="970" y="663" class="t" text-anchor="middle">pH ni recuento)</text>
+<text x="8" y="811.0" class="r">Flora</text>
+<rect x="160" y="748" width="260" height="112" rx="8" fill="#fff" stroke="#1f3f8f" stroke-width="2" stroke-dasharray='3 4'/>
+<text x="290" y="797" class="i" text-anchor="middle">S. thermophilus</text>
+<text x="290" y="825" class="t" text-anchor="middle">y otras termófilas</text>
+<rect x="500" y="748" width="260" height="112" rx="8" fill="#fff" stroke="#b8860b" stroke-width="2" stroke-dasharray='3 4'/>
+<text x="630" y="783" class="i" text-anchor="middle">Lb. helveticus</text>
+<text x="630" y="811" class="t" text-anchor="middle">(más del 85 % de las</text>
+<text x="630" y="839" class="t" text-anchor="middle">BAL cultivables)</text>
+<rect x="840" y="748" width="260" height="112" rx="8" fill="#fff" stroke="#2e8b57" stroke-width="2" stroke-dasharray='3 4'/>
+<text x="970" y="783" class="i" text-anchor="middle">Lb. helveticus,</text>
+<text x="970" y="811" class="i" text-anchor="middle">Lb. delbrueckii; </text>
+<text x="970" y="839" class="t" text-anchor="middle">estreptococos &lt; 42 °C</text>
+<text x="8" y="947" class="r">Uso</text><rect x="160" y="910" width="940" height="60" rx="8" fill="#f4f4f4" stroke="#444" stroke-width="2"/><text x="630" y="947" class="b" text-anchor="middle">Siembra de la leche de la fabricación siguiente</text>
+<line x1="290" y1="860" x2="290" y2="907" class="ar" marker-end="url(#a)"/>
+<line x1="630" y1="860" x2="630" y2="907" class="ar" marker-end="url(#a)"/>
+<line x1="970" y1="860" x2="970" y2="907" class="ar" marker-end="url(#a)"/>
+<path d="M420,642 H452 V156 H424" class="d" marker-end="url(#c)"/><text transform="translate(446 400) rotate(-90)" class="dt" text-anchor="middle">resiembra</text>
+<path d="M760,642 H792 V156 H764" class="d" marker-end="url(#c)"/><text transform="translate(786 400) rotate(-90)" class="dt" text-anchor="middle">resiembra</text>
+</svg>
