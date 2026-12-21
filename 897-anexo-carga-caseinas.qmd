@@ -88,12 +88,9 @@ resultados <- curvas |>
 ## Resultados {#sec-anexo-carga-resultados}
 
 ```{r}
-#| label: fig-carga-caseinas
-#| fig-cap: "Carga neta de las caseínas en función del pH, calculada con la ecuación de Henderson–Hasselbalch a partir de su composición en aminoácidos [@Walstra2006]. Los puntos marcan el pH isoeléctrico de cada una."
-#| fig-width: 7
-#| fig-height: 4.5
+#| label: carga-figura
 #| code-fold: true
-ggplot(curvas, aes(pH, carga, colour = caseina)) +
+grafico <- ggplot(curvas, aes(pH, carga, colour = caseina)) +
   geom_hline(yintercept = 0, colour = "grey40") +
   geom_line(linewidth = 0.8) +
   geom_point(data = resultados, aes(x = pI, y = 0), size = 2.5) +
@@ -102,7 +99,13 @@ ggplot(curvas, aes(pH, carga, colour = caseina)) +
   labs(x = "pH", y = "Carga neta (cargas por molécula)", colour = NULL) +
   theme_bw() +
   theme(legend.position = "bottom")
+
+dir.create("imagenes/897", showWarnings = FALSE)
+ggsave("imagenes/897/carga_caseinas.png", grafico,
+       width = 7, height = 4.5, dpi = 300)
 ```
+
+![Carga neta de las caseínas en función del pH, calculada con la ecuación de Henderson–Hasselbalch a partir de su composición en aminoácidos [@Walstra2006]. Los puntos marcan el pH isoeléctrico de cada una.](imagenes/897/carga_caseinas.png){#fig-carga-caseinas width=100%}
 
 ```{r}
 #| label: tbl-carga-resultados
