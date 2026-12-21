@@ -32,6 +32,8 @@ filters:
 ```{=typst}
 // Versión para imprenta: 170 × 240 mm más 3 mm de sangrado arriba, abajo y por fuera
 #let azul = rgb("#1F4E79")
+// Tablas grandes flotantes: si no caben, pasan a la página siguiente y el texto sigue
+#let flotantes = true
 #let blanco = 60mm
 #let sangrado = 3mm
 #set page(

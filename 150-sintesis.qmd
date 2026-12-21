@@ -44,9 +44,8 @@ El queso es un caso particular: una masa continua en la que las bacterias crecen
 Con estos conceptos, la elaboración del queso se describe como una secuencia de reactores y de operaciones unitarias (@tbl-sintesis-reactores). No todas las etapas son reactores: la preparación de la leche y el desuerado son sobre todo operaciones de separación, y el salado, de transferencia de materia; los biocatalizadores dominan la coagulación, la acidificación y la maduración.
 
 ```{=typst}
-#pagebreak(weak: true)
 // Tabla girada a página completa; se reduce solo si no cabe (versión de imprenta)
-#layout(hueco => { let tabla = [
+#let tabla-secuencia = [
 #set text(size: 8.5pt)
 #show table: set text(size: 8pt, font: ("Arial", "Liberation Sans", "DejaVu Sans"))
 #show table: set par(justify: false)
@@ -67,11 +66,16 @@ Con estos conceptos, la elaboración del queso se describe como una secuencia de
 
 ```{=typst}
 ]
-let alto = measure(block(width: hueco.height, tabla)).height
-let k = calc.min(1, hueco.width / alto)
-rotate(-90deg, reflow: true, scale(k * 100%, reflow: true, block(width: hueco.height / k, tabla)))
+#let girada = layout(hueco => {
+  let alto = measure(block(width: hueco.height, tabla-secuencia)).height
+  let k = calc.min(1, hueco.width / alto)
+  rotate(-90deg, reflow: true, scale(k * 100%, reflow: true, block(width: hueco.height / k, tabla-secuencia)))
 })
-#pagebreak(weak: true)
+#if flotantes {
+  place(top, float: true, clearance: 0pt, block(height: 100%, girada))
+} else {
+  pagebreak(weak: true); girada; pagebreak(weak: true)
+}
 ```
 
 ![La elaboración del queso como secuencia de reactores y operaciones: fase, situación del biocatalizador, modo de operación, fenómeno que gobierna la velocidad, régimen y control en cada etapa. Azul: subsistema cuba; beige: subsistema queso sólido, como en la @fig-caja-subprocesos. La preparación de la leche puede hacerse en equipos continuos o discontinuos, según la instalación. El modo semicontinuo se refiere a la masa de cuajada o de queso como sistema. Elaboración propia.](imagenes/150/secuencia_reactores.svg){#fig-sintesis-secuencia width=100%}
@@ -117,6 +121,8 @@ Un ejemplo es la simbiosis entre estreptococos y lactobacilos que se busca en la
 
 ## Transporte y reacción en sólidos {#sec-sintesis-transporte}
 
+La difusión no aparece solo en el sólido. Ya en la leche líquida, la hidrólisis de la κ-caseína por la quimosina está limitada por la difusión de la enzima hasta las micelas, aunque la cuba esté bien mezclada (capítulo [La coagulación](#sec-coagulacion)).
+
 En un sólido sin convección, la concentración de un componente cambia por difusión y por reacción [@Diaz2012, p. 339]:
 
 $$ \frac{\partial c_i}{\partial t} = D_{i,ef}\,\frac{\partial^2 c_i}{\partial z^2} + r_i $$
@@ -134,13 +140,13 @@ donde $k_1$ es la constante de velocidad y $D_{Ae}$ el coeficiente de difusión 
 
 Su cuadrado, $b^2 k_1/D_{Ae}$, es el cociente entre un tiempo de difusión, $b^2/D_{Ae}$, y uno de reacción, $1/k_1$. Por eso reducir el tamaño de la partícula es la forma más eficaz de reducir la limitación por difusión [@Doran2013, sec. 13.8.1].
 
-En el queso, estos conceptos explican el cambio que se produce desde el corte. Antes, la velocidad la marca la cinética: la hidrólisis de la κ-caseína y el crecimiento de los fermentos. Después, el transporte gobierna el desuerado y el salado, y los tiempos crecen aproximadamente con el cuadrado de la distancia. La acidificación, en cambio, sigue dependiendo sobre todo de los fermentos y de la temperatura. En un queso modelo con colonias de menos de 150 µm de radio, la difusión del ácido láctico no limitaba el crecimiento ni se formaban microgradientes de pH alrededor de las colonias; en colonias de más de 200 µm sí aparecen limitaciones por difusión [@Jeanson2015]. Las dosis de siembra habituales dan colonias pequeñas y próximas (capítulo [El queso como biorreactor](#sec-biorreactor)). Son resultados de un queso modelo: en quesos con otro tamaño, humedad, composición, salinidad o grado de maduración, la difusión puede tener otro peso. Además, la ausencia de gradientes a la escala de las colonias no excluye que los haya a la escala de la pieza, como los de sal y de pH entre la corteza y el centro (capítulos [El salado](#sec-salado) y [La maduración](#sec-maduracion)). El libro ha aplicado los conceptos de transporte en tres etapas:
+En el queso, estos conceptos explican el cambio que se produce desde el corte. Antes, la velocidad la marca la cinética: la hidrólisis de la κ-caseína y el crecimiento de los fermentos. Después, el transporte gobierna el desuerado y el salado, y los tiempos crecen aproximadamente con el cuadrado de la distancia. La acidificación, en cambio, sigue dependiendo sobre todo de los fermentos y de la temperatura. En un queso modelo con colonias de menos de 150 µm de radio, la difusión del ácido láctico no limitaba el crecimiento ni se formaban microgradientes de pH alrededor de las colonias; en colonias de más de 200 µm sí aparecen limitaciones por difusión [@Jeanson2015]. Las dosis de siembra habituales dan colonias pequeñas y próximas (capítulo [El queso como biorreactor](#sec-biorreactor)). Son resultados de un queso modelo: en quesos con otro tamaño, humedad, composición, salinidad o grado de maduración, la difusión puede tener otro peso. Además, la ausencia de gradientes a la escala de las colonias no excluye que los haya a la escala de la pieza, como los de sal y de pH entre la corteza y el centro (capítulos [El salado](#sec-salado) y [La maduración](#sec-maduracion)). También puede haberlos a una escala intermedia: el suero que queda atrapado entre los granos durante el prensado lleva lactosa, que al fermentar deja zonas de pH más bajo y de color más claro que el resto del queso [@JohnsonLaw2010, pp. 82–83]. El libro ha aplicado los conceptos de transporte en tres etapas:
 
 - **El desuerado.** El corte reduce el tamaño del grano y acorta el recorrido del suero, que fluye a través de la cuajada según la ley de Darcy (capítulo [El desuerado](#sec-desuerado)).
 - **El salado.** La sal penetra por difusión según la ley de Fick. Es el caso de la ecuación anterior con $r_i = 0$, porque la sal no se consume ni se forma. Eso no significa que no tenga efectos: reduce la actividad de agua y, con ella, la velocidad de las reacciones microbianas y enzimáticas (capítulo [El salado](#sec-salado)).
 - **La maduración.** El término de reacción ya no se puede despreciar. El lactato, por ejemplo, migra hacia la corteza, donde lo consume la flora de superficie, y el gradiente de pH que se forma gobierna la sucesión de floras y el ablandamiento de la pasta (capítulo [La maduración](#sec-maduracion)).
 
-La producción de gas también tiene su equivalente. En las pastas con ojos, el CO₂ de la fermentación propiónica abre cavidades en la matriz, en una medida que depende de su producción y su solubilidad, de los núcleos y de la elasticidad de la pasta (capítulo [La maduración](#sec-maduracion)).
+La producción de gas también tiene su equivalente. En las pastas con ojos, el CO₂ de la fermentación propiónica abre cavidades en la matriz, en una medida que depende de su producción y su solubilidad, de los núcleos y de la elasticidad de la pasta (capítulo [La maduración](#sec-maduracion)). El Emmental permite hacer el balance de esa fase gaseosa: durante la maduración se producen 130–150 L de CO₂ por 100 kg de queso, de los que alrededor de la mitad queda disuelto en la matriz, un 15–20 % ocupa los ojos y un 30 % sale por la corteza, que actúa como barrera y permite que la pasta se abra. La solubilidad del CO₂ en el queso es de unos 34–36 mmol/kg; con unos 60 mmol/kg, la pasta queda sobresaturada, con una sobrepresión de 0,1–0,15 MPa [@Thierry2010, pp. 364–365].
 
 ## Control del biorreactor {#sec-sintesis-control}
 
@@ -156,6 +162,7 @@ La cuba de quesería se controla de esta última manera:
 
 - **El pH no se corrige durante la fabricación.** No se añade ácido ni base para mantenerlo, como en un fermentador. Puede ajustarse antes, en la leche, hasta el pH de cuajado (capítulo [La preparación de la leche para quesería](#sec-preparacion-leche)). Después, el técnico fija las condiciones iniciales y la secuencia de operaciones: la composición de la leche, la dosis y el tipo de fermento y de coagulante, el perfil de temperaturas, el tamaño de corte, la agitación y los tiempos.
 - **Las mediciones sirven para seguir la fabricación.** El pH, la acidez y el extracto seco comprueban que la acidificación y el desuerado avanzan con la relación prevista. Las correcciones durante la operación son pocas: ajustar el corte a la firmeza del gel o el final de la agitación a la humedad buscada. El pH sirve además como señal de decisión: la entrada en la salmuera puede esperar a que el pH, medido en uno o varios quesos, alcance el valor previsto. El prensado, en cambio, sigue un ciclo preestablecido para cada tecnología.
+- **Algunas correcciones se calculan antes de cuajar.** En la quesería moderna interesa cortar siempre a la misma hora con la firmeza óptima. Qvist ajustó un modelo de superficie de respuesta que predice el tiempo necesario para alcanzar una firmeza dada a partir de la aptitud de la leche para coagular, medida con una dosis de referencia, y de tres variables de control: la dosis de cuajo, el agua añadida y el cloruro cálcico. El modelo explicaba el 99 % de la variación y permite elegir la receta que da la firmeza buscada en el tiempo fijado [@Janhoj2010, pp. 152–153]. Es un control anticipativo: se mide la leche y se corrige la receta antes de que la perturbación llegue al producto.
 - **El mapa tecnológico representa el control.** Lo hace como una trayectoria en el plano pH–extracto seco, cuya pendiente es el cociente entre la velocidad de descenso del pH y la de desuerado (capítulo [El mapa tecnológico del queso](#sec-mietton)). Las variables de estado del queso (pH, extracto seco y calcio) son el resultado de esa trayectoria; la sal solo se añade a ellas al final de la cuba en los quesos salados en masa.
 - **En la maduración, el control del interior del queso es indirecto.** El técnico regula las condiciones de contorno, la temperatura, la humedad relativa y la ventilación de la cámara, y actúa sobre el queso con operaciones de manejo, como el volteo, el lavado de la corteza o el pinchado de los azules. No puede corregir el pH ni la actividad enzimática del interior, pero esas condiciones y operaciones gobiernan su evolución.
 
@@ -208,6 +215,13 @@ Hay además dos esquemas que podrían servir de guía:
 
 La @tbl-sintesis-marco resume el marco de análisis: para cada concepto, su aplicación al queso y los capítulos en que se ha desarrollado.
 
+```{=typst}
+#let tabla-marco = [
+#show figure: set block(breakable: true)
+#show table: set text(size: 9pt)
+#show table: set par(justify: false)
+```
+
 | Concepto | En el queso | Capítulos |
 |:---|:---|:---|
 | Bioproceso de transformación de un material biológico | La leche se transforma en cuajada por vía enzimática, microbiana y estructural; el producto es el material transformado | [La leche: el sustrato](#sec-leche); [La coagulación](#sec-coagulacion) |
@@ -224,7 +238,14 @@ La @tbl-sintesis-marco resume el marco de análisis: para cada concepto, su apli
 : El marco de análisis del queso como biorreactor. Elaboración propia. {#tbl-sintesis-marco}
 
 ```{=typst}
-#pagebreak(weak: true)
+]
+#if flotantes {
+  layout(hueco => {
+    if measure(block(width: hueco.width, tabla-marco)).height <= hueco.height {
+      place(top, float: true, tabla-marco)
+    } else { tabla-marco }
+  })
+} else { tabla-marco; pagebreak(weak: true) }
 ```
 
 Con este marco, el queso puede formularse así:
@@ -232,7 +253,7 @@ Con este marco, el queso puede formularse así:
 ::: {.callout-important}
 ## El queso como biorreactor
 
-La fabricación de queso es un bioproceso de transformación de un material biológico, la leche, que es a la vez sustrato, medio de reacción y, tras la coagulación, matriz en la que quedan inmovilizados los biocatalizadores. Se conduce como una secuencia de reactores y operaciones, discontinuos y después semicontinuos, siempre en régimen transitorio, en la que el sistema pasa de la fase líquida a la sólida y de una reacción homogénea, gobernada por la cinética, a una heterogénea, en la que gana peso el transporte. El producto no se separa del reactor: es la estructura que resulta de él. El técnico lo controla, más que corrigiendo su estado sobre la marcha, eligiendo las condiciones iniciales y la secuencia de operaciones que fijan la trayectoria de la acidificación y del desuerado y, con ella, el punto de partida de la maduración, que transcurre en un reactor en estado sólido con un cultivo mixto. La expresión «queso como biorreactor» designa, por tanto, un marco de análisis, no una equivalencia con un fermentador convencional ni con una fermentación en estado sólido clásica.
+La fabricación de queso es un bioproceso de transformación de un material biológico, la leche, que es a la vez sustrato, medio de reacción y, tras la coagulación, matriz en la que quedan inmovilizados los biocatalizadores. Se conduce como una secuencia de reactores y operaciones, discontinuos y después semicontinuos, siempre en régimen transitorio, en la que el sistema pasa de la fase líquida a la sólida y de una reacción homogénea, gobernada sobre todo por la cinética, a una heterogénea, en la que gana peso el transporte. El producto no se separa del reactor: es la estructura que resulta de él. El técnico lo controla, más que corrigiendo su estado sobre la marcha, eligiendo las condiciones iniciales y la secuencia de operaciones que fijan la trayectoria de la acidificación y del desuerado y, con ella, el punto de partida de la maduración, que transcurre en un reactor en estado sólido con un cultivo mixto. La expresión «queso como biorreactor» designa, por tanto, un marco de análisis, no una equivalencia con un fermentador convencional ni con una fermentación en estado sólido clásica.
 :::
 
 Lenoir et al. [-@Lenoir1985] titularon su trabajo *El control del biorreactor queso*. El recorrido del libro permite precisar qué quiere decir ese control. El quesero elige:

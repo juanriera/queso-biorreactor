@@ -195,6 +195,13 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #v(15mm)
 ```
 
+{{< include 897-anexo-carga-caseinas.qmd >}}
+
+```{=typst}
+#salto()
+#v(15mm)
+```
+
 {{< include 900-glosario.qmd >}}
 
 ```{=typst}

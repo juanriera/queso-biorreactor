@@ -31,6 +31,8 @@ filters:
 ```{=typst}
 // Versión A4: pantalla y corrección
 #let azul = rgb("#1F4E79")
+// Tablas grandes en su sitio, con salto de página (en imprenta van flotantes)
+#let flotantes = false
 #let blanco = 74mm
 #let salto() = pagebreak(weak: true)
 // Título de capítulo: rótulo pequeño, título grande y un cuarto de página en blanco

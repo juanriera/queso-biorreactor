@@ -1,0 +1,172 @@
+# Carga neta de las caseínas y punto isoeléctrico {#sec-anexo-carga}
+
+Las caseínas precipitan en torno a pH 4,6, su pH isoeléctrico, porque a ese pH su carga neta se anula (capítulo [La leche: el sustrato](#sec-leche)). Este anexo calcula esa carga en función del pH para cada caseína con la ecuación de Henderson–Hasselbalch, a partir de su composición en aminoácidos, y compara el pH isoeléctrico que resulta con el que dan Walstra et al. [-@Walstra2006, p. 74].
+
+## Fundamento {#sec-anexo-carga-fundamento}
+
+La carga de una proteína procede de los grupos ionizables de sus cadenas laterales y de sus extremos. Cada grupo se reparte entre una forma protonada y otra desprotonada según la ecuación de Henderson–Hasselbalch:
+
+$$ \mathrm{pH} = \mathrm{p}K_a + \log \frac{[\mathrm{A^-}]}{[\mathrm{HA}]} $$
+
+De ella se deduce la carga media de cada grupo:
+
+- un **grupo ácido** (carboxilo, fosfato), neutro cuando está protonado, tiene una carga media $z = -1/(1 + 10^{\mathrm{p}K_a - \mathrm{pH}})$;
+- un **grupo básico** (amino, guanidino, imidazol), positivo cuando está protonado, tiene una carga media $z = +1/(1 + 10^{\mathrm{pH} - \mathrm{p}K_a})$.
+
+La carga neta de la molécula es la suma de las cargas de todos sus grupos, cada una multiplicada por el número de grupos de ese tipo:
+
+$$ Z(\mathrm{pH}) = \sum_i n_i \, z_i(\mathrm{pH}) $$
+
+El pH isoeléctrico (pI) es el pH al que $Z = 0$. La fosfoserina tiene dos disociaciones, de modo que se trata como dos grupos ácidos: su carga pasa de −1 a pH bajo a −2 por encima de pH 6,5.
+
+## Datos {#sec-anexo-carga-datos}
+
+Los p*K*~a~ proceden de Walstra et al. [-@Walstra2006, pp. 66–67] (@tbl-anexo-pka), y la composición de cada caseína, en mol de residuo por kg de proteína, de su tabla A.5 [@Walstra2006, pp. 748–749]. El número de residuos por molécula se obtiene multiplicando ese contenido por la masa molar; el fósforo corresponde a los residuos de fosfoserina. Los datos están en `datos/caseinas_pka.csv` y `datos/caseinas_composicion.csv`.
+
+| Grupo | Tipo | p*K*~a~ |
+|:---|:---|---:|
+| Aspártico (Asp) | Ácido | 4,0 |
+| Glutámico (Glu) | Ácido | 4,5 |
+| Fosfoserina (SerP), primera y segunda disociación | Ácido | 1,5 y 6,5 |
+| Carboxilo terminal | Ácido | 3,6 |
+| Histidina (His) | Básico | 6,4 |
+| Lisina (Lys) | Básico | 10,6 |
+| Arginina (Arg) | Básico | 12,0 |
+| Amino terminal | Básico | 7,6 |
+
+: Grupos ionizables de las proteínas y su p*K*~a~ aproximado en cadenas peptídicas desplegadas [@Walstra2006, pp. 66–67]. {#tbl-anexo-pka}
+
+## Cálculo {#sec-anexo-carga-calculo}
+
+El código lee los dos archivos, calcula los residuos ionizables de cada caseína, obtiene su carga neta entre pH 2 y 8 y estima el pI por interpolación lineal en el punto en que la carga cambia de signo.
+
+```{r}
+#| label: carga-calculo
+#| code-fold: true
+#| message: false
+library(tidyverse)
+
+pka  <- read_csv2("datos/caseinas_pka.csv",
+                  locale = locale(encoding = "ISO-8859-1"), show_col_types = FALSE)
+comp <- read_csv2("datos/caseinas_composicion.csv",
+                  locale = locale(encoding = "ISO-8859-1"), show_col_types = FALSE)
+
+nombres <- c(entera = "Caseína entera", as1 = "αs1-caseína", as2 = "αs2-caseína",
+             beta = "β-caseína", kappa = "κ-caseína")
+
+# Residuos ionizables por molécula: mol/kg × masa molar (kg/mol).
+# La fosfoserina cuenta dos veces (dos disociaciones) y se añaden los extremos.
+grupos <- comp |>
+  mutate(across(Asp:P, \(x) x * M / 1000),
+         SerP_1 = P, SerP_2 = P, COOH_terminal = 1, NH2_terminal = 1) |>
+  select(-P, -M, -pI_Walstra) |>
+  pivot_longer(-caseina, names_to = "grupo", values_to = "n") |>
+  left_join(pka, by = "grupo")
+
+# Carga media de un grupo según Henderson–Hasselbalch
+carga_grupo <- function(pH, pKa, tipo) {
+  if_else(tipo == "acido", -1 / (1 + 10^(pKa - pH)), 1 / (1 + 10^(pH - pKa)))
+}
+
+# Carga neta de cada caseína entre pH 2 y 8
+curvas <- grupos |>
+  cross_join(tibble(pH = seq(2, 8, by = 0.01))) |>
+  group_by(caseina, pH) |>
+  reframe(carga = sum(n * carga_grupo(pH, pKa, tipo))) |>
+  mutate(caseina = factor(nombres[caseina], levels = nombres))
+
+# pH isoeléctrico (carga = 0) y carga a pH 6,6
+resultados <- curvas |>
+  group_by(caseina) |>
+  reframe(pI = approx(carga, pH, xout = 0)$y,
+          carga_66 = carga[near(pH, 6.6)]) |>
+  left_join(comp |> transmute(caseina = factor(nombres[caseina], levels = nombres),
+                              pI_Walstra),
+            by = "caseina")
+```
+
+## Resultados {#sec-anexo-carga-resultados}
+
+```{r}
+#| label: fig-carga-caseinas
+#| fig-cap: "Carga neta de las caseínas en función del pH, calculada con la ecuación de Henderson–Hasselbalch a partir de su composición en aminoácidos [@Walstra2006]. Los puntos marcan el pH isoeléctrico de cada una."
+#| fig-width: 7
+#| fig-height: 4.5
+#| code-fold: true
+ggplot(curvas, aes(pH, carga, colour = caseina)) +
+  geom_hline(yintercept = 0, colour = "grey40") +
+  geom_line(linewidth = 0.8) +
+  geom_point(data = resultados, aes(x = pI, y = 0), size = 2.5) +
+  scale_x_continuous(breaks = 2:8) +
+  scale_y_continuous(labels = scales::label_number(decimal.mark = ",")) +
+  labs(x = "pH", y = "Carga neta (cargas por molécula)", colour = NULL) +
+  theme_bw() +
+  theme(legend.position = "bottom")
+```
+
+```{r}
+#| label: tbl-carga-resultados
+#| tbl-cap: "pH isoeléctrico calculado y según Walstra et al. [-@Walstra2006, p. 74], y carga neta calculada a pH 6,6."
+#| code-fold: true
+resultados |>
+  select(caseina, pI, pI_Walstra, carga_66) |>
+  mutate(across(c(pI, pI_Walstra), \(x) format(round(x, 2), decimal.mark = ",")),
+         carga_66 = format(round(carga_66, 1), decimal.mark = ",")) |>
+  knitr::kable(col.names = c("Caseína", "pI calculado", "pI (Walstra)",
+                             "Carga a pH 6,6"),
+               align = "lrrr")
+```
+
+El cálculo reproduce los pH isoeléctricos de Walstra et al. con diferencias de una o dos décimas, y muestra varias diferencias entre las caseínas:
+
+- **Las αs-caseínas tienen la carga más negativa.** A pH 6,6, la αs1-caseína tiene unas −23 cargas por molécula: es la más fosforilada después de la αs2 y la más rica en grupos carboxilo. Walstra et al. [-@Walstra2006, p. 74] dan −0,10 cargas por residuo, unas −20 por molécula.
+- **La κ-caseína apenas tiene carga a pH 6,6 y su pI es el más alto.** Solo tiene una fosfoserina. El cálculo no incluye los azúcares del caseinomacropéptido, que añaden carga negativa en las formas glicosiladas.
+- **La caseína entera se anula hacia pH 4,7**, cerca del pH 4,6 al que precipitan las caseínas en la leche.
+
+## Límites del modelo {#sec-anexo-carga-limites}
+
+El modelo es una aproximación. Usa p*K*~a~ medios de los grupos en cadenas peptídicas desplegadas [@Walstra2006, p. 67], cuando el p*K*~a~ real de cada grupo depende de sus vecinos y de la estructura de la proteína. Tampoco tiene en cuenta la fuerza iónica ni la unión del calcio a las fosfoserinas, que reduce su carga negativa. Por eso el pH isoeléctrico de la micela en la leche no es exactamente el de las caseínas aisladas, aunque esté muy cerca.
+
+## Ejercicio {#sec-anexo-carga-ejercicio}
+
+1. Calcula la carga neta de la caseína entera a pH 6,6, 6,0, 5,2 y 4,6. ¿Cómo cambia la repulsión entre las micelas durante la acidificación?
+2. Calcula el pI y la carga a pH 6,6 de la αs1-caseína si se eliminan sus fosfatos. ¿Qué parte de su carga negativa se debe a las fosfoserinas?
+
+### Solución {#sec-anexo-carga-solucion}
+
+```{r}
+#| label: carga-solucion
+#| code-fold: true
+# 1. Carga de la caseína entera a varios pH
+curvas |>
+  filter(caseina == "Caseína entera",
+         near(pH, 6.6) | near(pH, 6.0) | near(pH, 5.2) | near(pH, 4.6)) |>
+  arrange(desc(pH)) |>
+  mutate(pH = format(pH, nsmall = 1, decimal.mark = ","),
+         carga = format(round(carga, 1), decimal.mark = ",")) |>
+  knitr::kable(col.names = c("Caseína", "pH", "Carga neta"), align = "lrr")
+
+# 2. αs1-caseína sin fosfatos
+as1_sin_p <- grupos |>
+  filter(caseina == "as1") |>
+  mutate(n = if_else(str_starts(grupo, "SerP"), 0, n)) |>
+  cross_join(tibble(pH = seq(2, 8, by = 0.01))) |>
+  group_by(pH) |>
+  reframe(carga = sum(n * carga_grupo(pH, pKa, tipo)))
+
+as1_sin_p |>
+  reframe(pI = approx(carga, pH, xout = 0)$y,
+          carga_66 = carga[near(pH, 6.6)]) |>
+  mutate(pI = format(round(pI, 2), decimal.mark = ","),
+         carga_66 = format(round(carga_66, 1), decimal.mark = ",")) |>
+  knitr::kable(col.names = c("pI sin fosfatos", "Carga a pH 6,6"), align = "rr")
+```
+
+1. La carga neta de la caseína entera pasa de unas −15 cargas por molécula a pH 6,6 a unas −11 a pH 6,0 y −6 a pH 5,2, y es ligeramente positiva a pH 4,6. Al acidificar, la repulsión electrostática entre las micelas disminuye, y hacia pH 4,6 desaparece: las caseínas se asocian y forman el gel ácido (capítulo [La coagulación](#sec-coagulacion)).
+2. Sin fosfatos, el pI de la αs1-caseína sube de 4,4 a 4,9, y su carga a pH 6,6 pasa de unas −23 a unas −10 cargas por molécula. Las ocho fosfoserinas aportan, por tanto, algo más de la mitad de su carga negativa a pH 6,6. Son también los grupos que unen el calcio, lo que explica que las caseínas más fosforiladas sean las más sensibles a él.
+
+::: {.callout-tip}
+## Resumen
+
+La carga neta de una caseína puede calcularse sumando la carga media de sus grupos ionizables, que da la ecuación de Henderson–Hasselbalch, con los p*K*~a~ de cada grupo y la composición en aminoácidos. El cálculo reproduce los pH isoeléctricos de Walstra et al. con diferencias de una o dos décimas. Las αs-caseínas, muy fosforiladas, tienen la carga más negativa a pH 6,6; la κ-caseína apenas tiene carga y su pI es el más alto. Las fosfoserinas aportan más de la mitad de la carga negativa de la αs1-caseína. El modelo usa p*K*~a~ medios y no tiene en cuenta la fuerza iónica ni la unión del calcio, de modo que sus resultados son aproximados.
+:::

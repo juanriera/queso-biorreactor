@@ -1,0 +1,10 @@
+grupo;tipo;pKa
+Asp;acido;4,0
+Glu;acido;4,5
+SerP_1;acido;1,5
+SerP_2;acido;6,5
+COOH_terminal;acido;3,6
+His;base;6,4
+Lys;base;10,6
+Arg;base;12,0
+NH2_terminal;base;7,6
