@@ -6,7 +6,7 @@
 - Distinguir la coagulación enzimática y la ácida, los geles mixtos que resultan de combinarlas y las propiedades de cada gel.
 - Describir las fases de la coagulación enzimática y su cinética.
 - Conocer los factores que controlan la coagulación.
-- Entender el punto de corte como decisión de control y los métodos para medir la coagulación.
+- Entender el punto de corte como decisión de control y conocer cómo se mide la coagulación con el lactodinamógrafo.
 :::
 
 ## Dos modos de coagulación
@@ -134,7 +134,7 @@ El momento de cortar el gel es una de las decisiones de control más importantes
 
 Las diferencias de rendimiento por cortar a una firmeza inadecuada pueden ser del 4–5 % de la grasa y del 3 % de la caseína [@Mietton1994]. Tradicionalmente, el quesero decide el corte por la apariencia del gel y su comportamiento al introducir un dedo o un cuchillo (@fig-gel-cuajo); en las queserías grandes, con cubas programadas, se corta por tiempo. Lo correcto es cortar a una **firmeza** determinada, y para eso hay que medirla. Como orientación, Walstra et al. [-@Walstra2006] sitúan el inicio del corte cuando el módulo elástico del gel ronda los 30 Pa.
 
-El criterio del quesero no corresponde, sin embargo, a una firmeza fija. López et al. midieron el módulo elástico del gel en el momento en que un quesero decidía cortar, con distintas dosis de cuajo y distintos pH de la leche: la firmeza en el corte cambiaba con las condiciones, pero el momento elegido se correlacionaba con el máximo de la velocidad de endurecimiento del gel, d*G*′/d*t*. Cuando se corta siempre a la misma hora, en cambio, la firmeza en el corte varía con la aptitud de la leche, y con ella la humedad del queso: en los ensayos de Qvist, cada unidad más de firmeza en el Formagraph, que es el lactodinamógrafo descrito más adelante (@sec-lactodinamografo), reducía la humedad del queso de 24 h en unos 0,1 puntos [@Janhoj2010, p. 151].
+El criterio del quesero no corresponde, sin embargo, a una firmeza fija. López et al. midieron el módulo elástico del gel en el momento en que un quesero decidía cortar, con distintas dosis de cuajo y distintos pH de la leche: la firmeza en el corte cambiaba con las condiciones, pero el momento elegido se correlacionaba con el máximo de la velocidad de endurecimiento del gel, d*G*′/d*t*. Cuando se corta siempre a la misma hora, en cambio, la firmeza en el corte varía con la aptitud de la leche, y con ella la humedad del queso: en los ensayos de Qvist, cada unidad más de firmeza en el Formagraph, que es el lactodinamógrafo descrito más adelante (@sec-medida-coagulacion), reducía la humedad del queso de 24 h en unos 0,1 puntos [@Janhoj2010, p. 151].
 
 En la práctica francesa, el tiempo que se deja al gel desde el tiempo de toma hasta el corte, o tiempo de endurecimiento (*T*~d~), se expresa como un múltiplo del tiempo de toma (*T*~p~): *T*~d~ = *X*·*T*~p~, de modo que el tiempo total de coagulación es *T*~p~(1 + *X*). El factor *X* depende de la tecnología (@tbl-factor-x). Cuanto mayor es, más organizado y firme está el gel al cortarlo, más despacio sale el suero y más láctica y desmineralizada resulta la cuajada; un *X* bajo favorece un desuerado intenso en cuba, una HFD baja y una mineralización alta [@IdeleORQUAL]. La orientación de Fox et al. citada al principio de este apartado corresponde a *X* ≈ 1.
 
@@ -148,9 +148,7 @@ En la práctica francesa, el tiempo que se deja al gel desde el tiempo de toma h
 
 : Factor *X* (tiempo de endurecimiento/tiempo de toma) según la tecnología. Fuente: Idele y Actilait [@IdeleORQUAL]. {#tbl-factor-x}
 
-## Medida de la coagulación {#sec-medida-coagulacion}
-
-### El lactodinamógrafo {#sec-lactodinamografo}
+## Medida de la coagulación: el lactodinamógrafo {#sec-medida-coagulacion}
 
 ![Lactodinamógrafo (Lattodinamografo). (a) Principio de medida: mientras la leche es líquida el péndulo apenas se desplaza; cuando gelifica, el gel lo arrastra con la oscilación del bloque. (b) Trazados con el tiempo en el eje vertical, hacia abajo. En el trazado A se indican los parámetros: * adición del cuajo; *r*, tiempo de coagulación; *k*~20~, tiempo desde el inicio de la gelificación hasta una anchura del trazo de 20 mm; *a*~t~, anchura del trazo a un tiempo *t* desde la adición del cuajo (habitualmente *a*~30~), y anchura máxima, que corresponde a la firmeza máxima del gel. El trazado B corresponde a una leche de coagulación lenta. Esquema cualitativo, sin escala. Elaboración propia; parámetros según Fox et al. [-@Fox2017].](imagenes/050/lactodinamografo.svg){#fig-lactodinamografo}
 
@@ -166,13 +164,7 @@ Una leche con buena aptitud a la coagulación tiene un *r* corto, un *k*~20~ baj
 
 Los parámetros del lactodinamógrafo no tienen un significado reológico preciso, a diferencia del módulo elástico *G*′ que se obtiene con un reómetro oscilatorio. Sin embargo, el método reproduce la gelificación en reposo de la cuba, no depende del juicio del operador y describe la evolución de la firmeza, no un único instante [@Fox2017].
 
-### Reometría y sensores en cuba
-
-La reometría oscilatoria de baja amplitud mide directamente el módulo elástico *G*′ del gel. De la curva de *G*′ frente al tiempo se obtienen parámetros objetivos: el tiempo de gelificación (cuando *G*′ alcanza un umbral, por ejemplo 0,2 Pa), la velocidad máxima de endurecimiento y el **tiempo de corte a una firmeza dada**, por ejemplo 40 Pa [@Fox2017]. Es la base para definir el punto de corte de forma objetiva.
-
-En planta se usan sensores instalados en la cuba: de hilo caliente, que detectan el aumento de viscosidad porque el hilo deja de disipar calor por convección, y ópticos, que miden la luz infrarroja dispersada por la grasa y las micelas, que aumenta al agregarse la paracaseína [@Fox2017]. La @fig-sensor muestra el tipo de registro que proporcionan.
-
-![Ejemplo de gráfica del proceso de coagulación registrada con un sensor óptico de reflectancia en la cuba, con el tiempo t~max~ y el momento de corte. Fuente: Tetra Pak [-@TetraPak2025, fig. 16.9].](imagenes/050/tp16-09_coagulacion_sensor.png){#fig-sensor}
+El lactodinamógrafo es un aparato de laboratorio. Existen también sensores que siguen la coagulación en la propia cuba, de hilo caliente u ópticos [@Fox2017].
 
 ## La coagulación ácida
 
@@ -200,5 +192,5 @@ La solución está en el anexo [Casos prácticos resueltos](#sec-solucion-coagul
 ::: {.callout-tip}
 ## Resumen
 
-El cuajo elimina la capa estabilizadora de la micela y permite su agregación con ayuda del calcio cuando la hidrólisis de la κ-caseína es casi completa; da un gel blando, elástico, mineralizado y muy contráctil. La acidificación disuelve el fosfato cálcico coloidal y lleva las caseínas a su punto isoeléctrico; da un gel rígido, friable, desmineralizado y poco contráctil. La coagulación depende sobre todo de la dosis de cuajo, la temperatura, el pH, el calcio y la proteína. El punto de corte debe fijarse por firmeza, que puede medirse con el lactodinamógrafo, con reómetros o con sensores en la cuba.
+El cuajo elimina la capa estabilizadora de la micela y permite su agregación con ayuda del calcio cuando la hidrólisis de la κ-caseína es casi completa; da un gel blando, elástico, mineralizado y muy contráctil. La acidificación disuelve el fosfato cálcico coloidal y lleva las caseínas a su punto isoeléctrico; da un gel rígido, friable, desmineralizado y poco contráctil. La coagulación depende sobre todo de la dosis de cuajo, la temperatura, el pH, el calcio y la proteína. El punto de corte debe fijarse por firmeza, que puede medirse en el laboratorio con el lactodinamógrafo.
 :::
