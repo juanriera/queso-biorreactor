@@ -328,15 +328,15 @@ window.Quarto = {
     <h2 id="toc-title">Tabla de contenidos</h2>
    
   <ul>
-  <li><a href="#sec-que-es-biorreactor" id="toc-sec-que-es-biorreactor" class="nav-link active" data-scroll-target="#sec-que-es-biorreactor"><span class="header-section-number">1.1</span> Qué es un biorreactor</a></li>
-  <li><a href="#un-reactor-que-cambia-de-naturaleza" id="toc-un-reactor-que-cambia-de-naturaleza" class="nav-link" data-scroll-target="#un-reactor-que-cambia-de-naturaleza"><span class="header-section-number">1.2</span> Un reactor que cambia de naturaleza</a></li>
-  <li><a href="#sec-cuba-fermentador" id="toc-sec-cuba-fermentador" class="nav-link" data-scroll-target="#sec-cuba-fermentador"><span class="header-section-number">1.3</span> En qué se diferencia la cuba de un fermentador</a></li>
-  <li><a href="#balance-global" id="toc-balance-global" class="nav-link" data-scroll-target="#balance-global"><span class="header-section-number">1.4</span> Balance global</a></li>
-  <li><a href="#sec-variables-estado" id="toc-sec-variables-estado" class="nav-link" data-scroll-target="#sec-variables-estado"><span class="header-section-number">1.5</span> Variables de estado y variables de control</a></li>
-  <li><a href="#sec-conducir-reactor" id="toc-sec-conducir-reactor" class="nav-link" data-scroll-target="#sec-conducir-reactor"><span class="header-section-number">1.6</span> Dos maneras de conducir el reactor</a></li>
-  <li><a href="#las-etapas-del-proceso" id="toc-las-etapas-del-proceso" class="nav-link" data-scroll-target="#las-etapas-del-proceso"><span class="header-section-number">1.7</span> Las etapas del proceso</a></li>
-  <li><a href="#sec-pfd" id="toc-sec-pfd" class="nav-link" data-scroll-target="#sec-pfd"><span class="header-section-number">1.8</span> Diagrama de flujo de una quesería</a></li>
-  <li><a href="#sec-balance-etapas" id="toc-sec-balance-etapas" class="nav-link" data-scroll-target="#sec-balance-etapas"><span class="header-section-number">1.9</span> Balance de materia por etapas</a></li>
+  <li><a href="#sec-etapas" id="toc-sec-etapas" class="nav-link active" data-scroll-target="#sec-etapas"><span class="header-section-number">1.1</span> Qué es el queso y cómo se elabora</a></li>
+  <li><a href="#sec-que-es-biorreactor" id="toc-sec-que-es-biorreactor" class="nav-link" data-scroll-target="#sec-que-es-biorreactor"><span class="header-section-number">1.2</span> Qué es un biorreactor</a></li>
+  <li><a href="#un-reactor-que-cambia-de-naturaleza" id="toc-un-reactor-que-cambia-de-naturaleza" class="nav-link" data-scroll-target="#un-reactor-que-cambia-de-naturaleza"><span class="header-section-number">1.3</span> Un reactor que cambia de naturaleza</a></li>
+  <li><a href="#sec-cuba-fermentador" id="toc-sec-cuba-fermentador" class="nav-link" data-scroll-target="#sec-cuba-fermentador"><span class="header-section-number">1.4</span> En qué se diferencia la cuba de un fermentador</a></li>
+  <li><a href="#balance-global" id="toc-balance-global" class="nav-link" data-scroll-target="#balance-global"><span class="header-section-number">1.5</span> Balance global</a></li>
+  <li><a href="#sec-variables-estado" id="toc-sec-variables-estado" class="nav-link" data-scroll-target="#sec-variables-estado"><span class="header-section-number">1.6</span> Variables de estado y variables de control</a></li>
+  <li><a href="#sec-conducir-reactor" id="toc-sec-conducir-reactor" class="nav-link" data-scroll-target="#sec-conducir-reactor"><span class="header-section-number">1.7</span> Dos maneras de conducir el reactor</a></li>
+  <li><a href="#sec-balance-etapas" id="toc-sec-balance-etapas" class="nav-link" data-scroll-target="#sec-balance-etapas"><span class="header-section-number">1.8</span> Balance de materia por etapas</a></li>
+  <li><a href="#sec-pfd" id="toc-sec-pfd" class="nav-link" data-scroll-target="#sec-pfd"><span class="header-section-number">1.9</span> Diagrama de flujo de una quesería</a></li>
   </ul>
 </nav>
     </div>
@@ -357,7 +357,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Fecha de última modificación</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">21 de diciembre de 2026</p>
+      <p class="date-modified">22 de diciembre de 2026</p>
     </div>
   </div>
     
@@ -380,209 +380,36 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <ul>
 <li>Entender la fabricación de queso como un proceso de transformación con entradas, salidas y variables de estado.</li>
-<li>Situar la cuba de quesería entre los modos de operación de un biorreactor y reconocer en qué se diferencia de un fermentador industrial.</li>
 <li>Identificar las etapas del proceso y su equivalente en términos de operaciones unitarias.</li>
+<li>Situar la cuba de quesería entre los modos de operación de un biorreactor y reconocer en qué se diferencia de un fermentador industrial.</li>
 <li>Reconocer los dos procesos que gobiernan la tecnología quesera: la acidificación y el desuerado.</li>
 </ul>
 </div>
 </div>
-<section id="sec-que-es-biorreactor" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="sec-que-es-biorreactor"><span class="header-section-number">1.1</span> Qué es un biorreactor</h2>
-<p>Un biorreactor es el recipiente en el que células o enzimas transforman un sustrato en un producto. Su función es mantener el medio en las condiciones en que el biocatalizador trabaja mejor: temperatura, pH, oxígeno disuelto, velocidad de agitación o caudal de alimentación. Para ello se miden las variables del proceso y se actúa cuando se desvían del valor deseado, a mano o con un lazo de control automático <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;14.4)</span>.</p>
-<p>Según cómo entra y sale la materia, se distinguen cuatro modos de operación <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.1.1)</span>:</p>
+<section id="sec-etapas" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-etapas"><span class="header-section-number">1.1</span> Qué es el queso y cómo se elabora</h2>
+<p>El queso es el producto, fresco o madurado, que se obtiene al coagular la leche y separar una parte del suero. La norma general del Codex Alimentarius añade dos condiciones: que la elaboración concentre la proteína de la leche, sobre todo la caseína, y que la proporción de proteínas séricas respecto a la caseína no supere la de la leche <span class="citation" data-cites="Codex283">(<a href="920-referencias.html#ref-Codex283" role="doc-biblioref">Codex Alimentarius, 1978</a>)</span>.</p>
+<p>Fabricar queso consiste, por tanto, en concentrar la caseína y la grasa eliminando la mayor parte del agua, que sale de dos formas:</p>
 <ul>
-<li><strong>discontinuo</strong> (por lotes): todo se carga al principio, el sistema se cierra y los productos se retiran al terminar;</li>
-<li><strong>semicontinuo</strong>: admite entradas o salidas de materia durante el proceso;</li>
-<li><strong>alimentado</strong> (<em>fed-batch</em>): admite entradas, pero no salidas;</li>
-<li><strong>continuo</strong>: la materia entra y sale durante todo el proceso; si los dos caudales son iguales, puede funcionar indefinidamente.</li>
+<li><strong>como suero</strong>, durante la fabricación; con él se van la mayor parte de la lactosa y de las proteínas séricas, parte de los minerales y algo de grasa;</li>
+<li><strong>por evaporación</strong>, durante el oreo y la maduración.</li>
 </ul>
-<p>Cualquiera que sea el modo de operación, el reactor cumple la ecuación general de balance de materia <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, ec. 4.1)</span>:</p>
-<p><span class="math display">\[
-\text{entrada} - \text{salida} + \text{generación} - \text{consumo} = \text{acumulación}
-\]</span></p>
-<p>El balance puede plantearse para la masa total o para un componente: agua, grasa, lactosa o ácido láctico. En el balance de la masa total, la generación y el consumo se anulan, porque la masa se conserva; en el de un componente que reacciona, como la lactosa que se transforma en ácido láctico, no.</p>
-</section>
-<section id="un-reactor-que-cambia-de-naturaleza" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="un-reactor-que-cambia-de-naturaleza"><span class="header-section-number">1.2</span> Un reactor que cambia de naturaleza</h2>
-<p>La fabricación de un queso puede describirse como la operación de un biorreactor que, a lo largo del proceso, cambia de naturaleza:</p>
-<ol type="1">
-<li><strong>Al principio es un reactor homogéneo en fase líquida.</strong> «Homogéneo» se entiende aquí en el sentido de la ingeniería de reacciones y de bioprocesos: el biocatalizador está en la misma fase que el medio y no forma parte de un sólido; la reacción es heterogénea cuando el biocatalizador está en una fase sólida <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;13.1)</span>. Desde el punto de vista fisicoquímico, la leche no es homogénea: es una mezcla compleja de una emulsión de glóbulos de grasa, una suspensión coloidal de micelas de caseína y una disolución de lactosa, sales y proteínas séricas, como se detalla en el capítulo <a href="020-leche.html">La leche: el sustrato</a>. Contiene el sustrato (lactosa) y recibe los biocatalizadores (fermentos lácticos y coagulante).</li>
-<li><strong>La coagulación lo convierte en un gel.</strong> Las micelas de caseína forman una red tridimensional que inmoviliza la fase acuosa, la grasa y las bacterias. A partir de aquí, los microorganismos son <strong>células inmovilizadas</strong> en una matriz proteica, en la que crecen formando microcolonias. En un queso modelo sembrado con una cepa de <em>Lactococcus lactis</em>, la distribución de las colonias fue compatible con que cada célula del inóculo diera lugar a una; la población final fue la misma con siembras de 10<sup>5</sup> a 10<sup>7</sup> ufc/ml, y al aumentar la dosis las colonias fueron más numerosas, más pequeñas y más próximas, con una distancia media que bajó de 123 a 34 µm <span class="citation" data-cites="Jeanson2015">(<a href="920-referencias.html#ref-Jeanson2015" role="doc-biblioref">Jeanson et&nbsp;al., 2015</a>)</span>. Son resultados de un sistema experimental: en un queso real, la organización de las colonias depende de la cepa, del estado del cultivo (células sueltas, cadenas o agregados) y de las condiciones de elaboración. La lactosa, por su pequeño tamaño, puede transportarse por la fase acuosa de la matriz. El transporte de macromoléculas es más restringido, y no depende solo de su tamaño: también de sus propiedades fisicoquímicas y de la estructura del gel. En el modelo estudiado por Jeanson et al. <span class="citation" data-cites="Jeanson2015">(<a href="920-referencias.html#ref-Jeanson2015" role="doc-biblioref">2015</a>)</span>, las proteínas analizadas (albúmina sérica, lactoferrina y αs1-caseína) no penetraban en el interior de las microcolonias en las condiciones del ensayo, mientras que dextranos de tamaño comparable sí lo hacían.</li>
-<li><strong>El desuerado separa dos fases.</strong> La red de caseína se contrae y expulsa el suero. La operación es una separación sólido–líquido: la fase sólida (la cuajada) concentra la caseína y la grasa, y la fase líquida (el suero) arrastra la mayor parte del agua, la lactosa, las proteínas séricas y una parte de los minerales.</li>
-<li><strong>El queso es un reactor en estado sólido.</strong> El paso es gradual. Desde el moldeo ya no hay agitación, aunque en el molde todavía sale suero; la maduración transcurre por completo en estado sólido. El queso es entonces un sistema heterogéneo, con gradientes de concentración (sal, agua, pH) y de actividad biológica, que evoluciona durante semanas o meses bajo condiciones ambientales controladas. El capítulo <a href="150-sintesis.html">El queso como biorreactor: síntesis</a> precisa en qué se parece y en qué se diferencia de una fermentación en estado sólido.</li>
-</ol>
-<p>El modo de operación también cambia, y para clasificarlo hay que fijar antes la frontera del sistema, que puede ser real, como las paredes de la cuba, o imaginaria <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.1.1)</span>. En este libro, el sistema es la masa de leche, de cuajada o de queso de un lote. Mientras se siembra, coagula y empieza a acidificar, funciona como un reactor <strong>discontinuo</strong>: la leche se ha cargado al principio y nada sale. El cloruro cálcico y el cuajo se añaden después, pero son adiciones puntuales de volumen despreciable frente al de la leche, y no cambian el modo de operación. Desde que se saca el primer suero, o se añade agua para lavar la cuajada, el sistema es abierto: su masa cambia durante el proceso, y pasa a funcionar como <strong>semicontinuo</strong>. El molde, el saladero y la cámara siguen el mismo esquema: el queso pierde suero y agua y gana sal, sin que se vuelva a cargar sustrato.</p>
-<p>«Semicontinuo» se usa aquí en ese sentido: un sistema abierto cuya masa cambia, sin estado estacionario. No implica caudales sostenidos, porque el suero sale por tandas, e incluye los casos en que entra y sale materia a la vez, como el lavado de la cuajada o el salado, que la definición de Doran no distingue. Tampoco debe confundirse con el modo en que trabaja la instalación: una línea de varias cubas puede funcionar en continuo, aunque cada lote de cuajada siga siendo un sistema por lotes (capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a>).</p>
-<p>Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.</p>
-<p>El resultado de esa operación es un producto que se conserva mucho más que la leche. Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>, p.&nbsp;582)</span> atribuyen esa estabilidad a la suma de varias barreras creadas durante la fabricación: una concentración alta de ácido láctico a pH bajo, un potencial redox muy bajo (el oxígeno que difunde hacia el interior lo consumen enseguida las bacterias lácticas del fermento; en los quesos con flora de superficie, lo consumen también los mohos y las levaduras de la corteza), la ausencia de azúcar fermentable para la mayoría de las bacterias, la sal y la corteza cerrada, que impide la contaminación del interior. A ello se añade que el queso es un sólido: las bacterias están inmovilizadas y las moléculas difunden con lentitud.</p>
-<p>La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Schmidt y Tourneur la formularon en 1985 en un trabajo titulado precisamente <em>La maîtrise du bioréacteur fromage</em> («El control del biorreactor queso») <span class="citation" data-cites="Lenoir1985">(<a href="920-referencias.html#ref-Lenoir1985" role="doc-biblioref">Lenoir et&nbsp;al., 1985</a>)</span>, del que procede también la clasificación tecnológica de los quesos que se presenta en el capítulo <a href="060-mietton.html#sec-clasificacion-tecnologica">El mapa tecnológico del queso</a>. En este libro, la expresión se usa como marco de análisis: sirve para aplicar al queso las herramientas de la ingeniería de bioprocesos, no para afirmar que sea equivalente a un fermentador convencional. El último capítulo, <a href="150-sintesis.html">El queso como biorreactor: síntesis</a>, vuelve sobre esta definición a la luz de todo el libro.</p>
-</section>
-<section id="sec-cuba-fermentador" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="sec-cuba-fermentador"><span class="header-section-number">1.3</span> En qué se diferencia la cuba de un fermentador</h2>
-<p>La cuba de quesería se parece a un fermentador industrial convencional, de cultivo sumergido, en lo esencial: un biocatalizador transforma un sustrato en condiciones que el técnico controla. En casi todo lo demás es distinta (<a href="#tbl-cuba-fermentador" class="quarto-xref">Tabla&nbsp;<span>1.1</span></a>).</p>
-<div id="tbl-cuba-fermentador" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cuba-fermentador-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;1.1: Diferencias habituales entre un fermentador convencional de cultivo sumergido y la cuba de quesería.
-</figcaption>
-<div aria-describedby="tbl-cuba-fermentador-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;"></th>
-<th style="text-align: left;">Fermentador convencional</th>
-<th style="text-align: left;">Cuba de quesería</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Asepsia</strong></td>
-<td style="text-align: left;">Con frecuencia, cultivo puro: el medio y el aire se esterilizan <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;14.6)</span></td>
-<td style="text-align: left;">La leche se pasteuriza, pero no es estéril: el fermento convive con la flora que queda y está expuesto a los bacteriófagos, la principal causa de acidificación lenta <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>, p.&nbsp;160)</span></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Oxígeno</strong></td>
-<td style="text-align: left;">Muchos procesos son aerobios y necesitan aireación</td>
-<td style="text-align: left;">Las bacterias lácticas no necesitan aireación: obtienen la energía por fermentación, y la mayoría crece bien en presencia de aire <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>, p.&nbsp;152)</span></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Producto</strong></td>
-<td style="text-align: left;">Se separa del caldo en etapas posteriores</td>
-<td style="text-align: left;">El producto es la propia cuajada, con el ácido láctico dentro; el suero es un coproducto</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Cultivo</strong></td>
-<td style="text-align: left;">Con frecuencia, una sola cepa</td>
-<td style="text-align: left;">Mezcla de cepas o de especies que interaccionan <span class="citation" data-cites="Mayo2021">(<a href="920-referencias.html#ref-Mayo2021" role="doc-biblioref">Mayo et&nbsp;al., 2021</a>)</span> (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><strong>Fase</strong></td>
-<td style="text-align: left;">Líquida, con las células en suspensión y agitación durante todo el proceso</td>
-<td style="text-align: left;">Líquida, después gel y finalmente sólida; la agitación solo dura mientras la cuajada está en el suero</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><strong>Control</strong></td>
-<td style="text-align: left;">Casi siempre se miden y se corrigen en lazo cerrado el pH, la temperatura y, en los procesos aerobios, el oxígeno disuelto <span class="citation" data-cites="Doran2013 ShulerKargi2002">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;14.4; <a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">Shuler y Kargi, 2002</a>, p.&nbsp;307)</span></td>
-<td style="text-align: left;">El pH no se corrige durante la fabricación añadiendo ácido o base. Puede ajustarse antes, en la leche, hasta el pH de cuajado (capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>); después, el técnico fija la temperatura, las dosis, los tiempos y la acción mecánica, y con ellas la relación entre acidificación y desuerado (capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>). La medida del pH sirve para decidir el momento de la entrada en la salmuera</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-</section>
-<section id="balance-global" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="balance-global"><span class="header-section-number">1.4</span> Balance global</h2>
-<p>En su forma más simple, el proceso transforma leche en queso y suero:</p>
-<p><span class="math display">\[
-\begin{aligned}
-&amp; \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow \\
-&amp; \qquad \text{Queso} + \text{Suero} + \text{Merma de maduración} + \text{Pérdidas}
-\end{aligned}
-\]</span></p>
-<p>Es la ecuación general de balance aplicada a la masa total de un lote. La <a href="#fig-caja-global" class="quarto-xref">Figura&nbsp;<span>1.1</span></a> la representa como lo hacen los textos de ingeniería de bioprocesos: una caja que delimita el sistema, las corrientes que cruzan su frontera y, dentro, lo que se genera y se consume. La masa total se conserva siempre que la caja recoja todas las corrientes, también las gaseosas; la lactosa no, porque una parte se transforma dentro del sistema. Con los fermentos más habituales, homofermentativos, el producto es casi solo ácido láctico; los heterofermentativos producen además CO₂. Es el caso de <em>Leuconostoc</em>, que se añade a algunos quesos, como los azules, porque su CO₂ abre la pasta y facilita el desarrollo del <em>Penicillium</em> en el interior <span class="citation" data-cites="LopezDiaz2023">(<a href="920-referencias.html#ref-LopezDiaz2023" role="doc-biblioref">López-Díaz et&nbsp;al., 2023</a>)</span>. Al terminar el lote todo ha salido de la quesería, de modo que la acumulación es nula.</p>
-<div id="fig-caja-global" class="quarto-float quarto-figure quarto-figure-center anchored">
+<p>La <a href="#fig-etapas" class="quarto-xref">Figura&nbsp;<span>1.1</span></a> resume las etapas y señala en cuáles sale suero o agua.</p>
+<div id="fig-etapas" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-caja-global-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/010/caja_balance_global.svg" class="img-fluid figure-img" style="width:85.0%">
+<div aria-describedby="fig-etapas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/etapas_elaboracion.jpg" class="img-fluid figure-img" style="width:88.0%">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-caja-global-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.1: Balance global de un lote de queso: entradas y salidas que cruzan la frontera del sistema. En azul y trazo punteado, las corrientes y transformaciones que el balance de quesería no sigue. La generación y el consumo se refieren a componentes, como la lactosa, el ácido láctico o la biomasa: la masa total del lote no se crea ni se destruye. Elaboración propia, según el esquema de Doran <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">2013</a>, sec.&nbsp;4.2)</span>.
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-etapas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.1: Etapas de la elaboración de un queso. En azul claro, al pie de cada etapa, la salida de suero o de agua. Es un esquema general: no todos los quesos pasan por todas ellas. Elaboración propia.
 </figcaption>
 </figure>
 </div>
-<p>La <a href="#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.2</span></a> divide el sistema en dos subsistemas: la cuba, donde la leche pasa de líquido a gel, y el queso sólido, que agrupa el moldeo, el prensado, el salado y la maduración. La cuajada es la salida del primero y la entrada del segundo. El suero y las pérdidas salen de los dos (en la cuba, por ejemplo, la leche derramada y los finos de cuajada; en el queso sólido, los quesos defectuosos), y la sal, la merma de maduración y los intercambios de gases solo afectan al segundo. El ácido láctico se genera en ambos, porque la acidificación continúa después del moldeo.</p>
-<div id="fig-caja-subprocesos" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-caja-subprocesos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/010/caja_balance_subprocesos.svg" class="img-fluid figure-img" style="width:100.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-caja-subprocesos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.2: Balance de un lote de queso dividido en dos subsistemas, la cuba y el queso sólido. Trazo discontinuo: el agua de lavado, que solo existe en los quesos de cuajada lavada, y las pérdidas. En azul y trazo punteado, las corrientes y transformaciones que el balance de quesería no sigue. Elaboración propia.
-</figcaption>
-</figure>
-</div>
-<p>La merma de maduración es sobre todo el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (<a href="100-maduracion.html#sec-afinado-camembert" class="quarto-xref"><span>Sección 10.9</span></a>). Las pérdidas son la materia que sale del proceso sin llegar a ningún producto (leche derramada, finos de cuajada arrastrados con el suero, queso defectuoso); el capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> explica cómo se calculan.</p>
-<p><strong>El sistema completo y el balance de quesería.</strong> Las dos figuras representan el sistema completo, como lo haría un balance estricto de biorreactor. Además de la leche, los fermentos, el coagulante y la sal, el queso intercambia gases con el aire de la cámara. La flora de superficie (levaduras, mohos, micrococos) consume oxígeno y oxida el lactato a CO₂ y agua; las bacterias propiónicas producen CO₂ en el interior de los quesos de tipo suizo, y el catabolismo de los aminoácidos libera amoníaco, que da a las cámaras de maduración su olor característico (capítulo <a href="100-maduracion.html">La maduración</a>). Esa flora forma además biomasa a partir de componentes del queso y del oxígeno: crece sobre el queso y sale con él, pero no es queso. Con todas estas corrientes, la masa se conserva. Sin ellas, el balance no cierra exactamente: durante la maduración, una parte del extracto seco sale del queso como CO₂ y amoníaco, y la merma no es solo agua.</p>
-<p>La quesería no mide estas corrientes, y para sus fines no necesita hacerlo. Su balance sigue el agua (o el extracto seco), la grasa y el extracto seco desgrasado, y esa simplificación se justifica con el propio método de la ingeniería de bioprocesos:</p>
-<ul>
-<li><strong>La frontera y los componentes se eligen según el objetivo.</strong> Un balance empieza por dibujar una caja con todas las corrientes que entran y salen, y exige enunciar con precisión las hipótesis que se adoptan, para que se sepa en qué condiciones valen los resultados <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.3)</span>. Dejar fuera una corriente es legítimo si se dice y si su efecto es despreciable para lo que se quiere calcular. El objetivo de la quesería es la composición y el rendimiento del queso, no la estequiometría de la flora.</li>
-<li><strong>La grasa se comporta como un componente de enlace.</strong> Doran llama así (<em>tie component</em>) a un material que no reacciona y pasa directamente de unas corrientes a otras; su balance es sencillo y facilita el resto del cálculo <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.4)</span>. La grasa se reparte entre el queso, el suero y las pérdidas, y en la mayoría de los quesos no se transforma en cantidad apreciable: la lipólisis libera ácidos grasos que, en su mayor parte, siguen en la fracción grasa. Por eso la recuperación de grasa es el indicador más sólido del rendimiento (capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a>).</li>
-<li><strong>Lo que se desprecia es pequeño frente a lo que se mide.</strong> Cuando la flora de superficie oxida el lactato, el extracto seco que se pierde es, como máximo, la masa de lactato oxidado (el oxígeno que se incorpora sale como CO₂ y agua). Ese término, y el del amoníaco, son pequeños frente al agua que el queso pierde por evaporación y, más aún, frente al suero. Asignar toda la merma al agua, como hace la <a href="#tbl-balance-global" class="quarto-xref">Tabla&nbsp;<span>1.3</span></a>, introduce un pequeño error en el extracto seco del queso curado y ninguno en la grasa.</li>
-</ul>
-<p>La analogía con el biorreactor no se debilita por ello: lo que se simplifica es el balance, no el sistema. Un balance estricto seguiría también el oxígeno, el CO₂, el amoníaco y la biomasa de superficie; el balance de quesería los deja fuera porque no alteran de forma apreciable la composición ni el rendimiento, que son sus objetivos. Esas corrientes vuelven a importar cuando el objetivo es otro, por ejemplo la conducción de la ventilación en las cámaras de maduración.</p>
-<p>La cantidad de queso que se obtiene de una cantidad de leche depende de tres factores:</p>
-<ul>
-<li>la <strong>composición de la leche</strong>, sobre todo su contenido en caseína y grasa;</li>
-<li>la <strong>eficacia de recuperación</strong> de esos componentes en la cuajada;</li>
-<li>la <strong>humedad</strong> del queso.</li>
-</ul>
-<p>La <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.3</span></a> muestra el resultado de ese reparto para un litro de leche de vaca: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.</p>
-<div id="fig-composicion" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/010/composicion_leche_queso_suero.svg" class="img-fluid figure-img" style="width:80.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.3: Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.
-</figcaption>
-</figure>
-</div>
-<p>Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la <strong>fracción de la proteína y de la grasa de la leche que se recupera en el queso</strong>. El capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> desarrolla el balance y esta forma de medir el rendimiento. El apartado <a href="#sec-balance-etapas">Balance de materia por etapas</a>, al final de este capítulo, sigue ese litro de leche hasta los productos finales.</p>
-</section>
-<section id="sec-variables-estado" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="sec-variables-estado"><span class="header-section-number">1.5</span> Variables de estado y variables de control</h2>
-<p>Desde el punto de vista del técnico, interesan dos tipos de variables:</p>
-<p><strong>Variables de estado</strong> del producto:</p>
-<ul>
-<li><strong>pH</strong>, que resulta de la fermentación láctica;</li>
-<li><strong>extracto seco</strong> (o su complemento, la humedad), que resulta del desuerado;</li>
-<li><strong>contenido mineral</strong>, en particular el calcio, que no depende solo del estado final, sino de cómo han avanzado los dos anteriores: el calcio solubilizado solo sale con el suero, de modo que su contenido final depende del pH que tenía la cuajada mientras se desueraba;</li>
-<li><strong>contenido de sal</strong>.</li>
-</ul>
-<p><strong>Variables de control</strong> del proceso:</p>
-<ul>
-<li>temperatura en cada etapa;</li>
-<li>tipo y dosis de fermento;</li>
-<li>tipo y dosis de coagulante;</li>
-<li>tiempos de cada operación;</li>
-<li>acciones mecánicas: corte, agitación, prensado;</li>
-<li>condiciones de salado y de maduración.</li>
-</ul>
-<p>La idea central del curso es que el quesero <strong>no controla el pH y la humedad por separado</strong>. Controla la velocidad relativa de dos procesos simultáneos, la acidificación y el desuerado, y esa relación determina el tipo de queso. El capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a> desarrolla esta idea con una herramienta gráfica.</p>
-</section>
-<section id="sec-conducir-reactor" class="level2" data-number="1.6">
-<h2 data-number="1.6" class="anchored" data-anchor-id="sec-conducir-reactor"><span class="header-section-number">1.6</span> Dos maneras de conducir el reactor</h2>
-<p>Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span> resumen esta idea con dos esquemas. El primero (<a href="#fig-cuajadas-orden" class="quarto-xref">Figura&nbsp;<span>1.4</span></a>) distingue los dos tipos extremos de cuajada por el <strong>orden</strong> en que ocurren los dos procesos. En la cuajada láctica, la leche se acidifica primero hasta formar un gel láctico, que se desuera a pH ≤ 4,6. En la cuajada enzimática, el gel de cuajo se desuera primero, a pH &gt; 6,55, y la acidificación viene después. Entre ambas están las cuajadas mixtas, en las que los dos procesos ocurren más o menos a la vez.</p>
-<div id="fig-cuajadas-orden" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-cuajadas-orden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/010/cuajadas_orden.svg" class="img-fluid figure-img" style="width:75.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cuajadas-orden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.4: Orden de la acidificación y del desuerado en la obtención de la cuajada láctica y de la cuajada enzimática. Las flechas discontinuas unen el mismo proceso en las dos ramas. Adaptado de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>, fig.&nbsp;23)</span>.
-</figcaption>
-</figure>
-</div>
-<p>El segundo esquema (<a href="#fig-cuajadas-ph" class="quarto-xref">Figura&nbsp;<span>1.5</span></a>) sitúa los tres tipos de cuajada en el plano pH–desuerado. Sus dos zonas coinciden con los dos subsistemas de la <a href="#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.2</span></a>, y por eso llevan los mismos colores: el desuerado en cuba con acciones mecánicas corresponde a la cuba, y el desuerado en molde, al queso sólido. El moldeo (M) es el paso de la cuajada de un subsistema al otro. La cuajada enzimática pierde la mayor parte del suero en la cuba y se acidifica después en el molde; la cuajada láctica se desuera ya acidificada, a pH constante, sin pasar por el desuerado mecánico en cuba. En muchos quesos lácticos ese desuerado no se hace en molde, sino por centrifugación o en filtros, como los filtros Berge <span class="citation" data-cites="AlmenaAliste2014">(<a href="920-referencias.html#ref-AlmenaAliste2014" role="doc-biblioref">Almena-Aliste y Mietton, 2014</a>, fig.&nbsp;1 y tabla 3)</span>. Las cuajadas mixtas se reparten entre los dos subsistemas.</p>
-<div id="fig-cuajadas-ph" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-cuajadas-ph-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/010/cuajadas_ph_desuerado.svg" class="img-fluid figure-img" style="width:90.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cuajadas-ph-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.5: Obtención de los distintos tipos de cuajada según la posición y la intensidad relativas de la acidificación y del desuerado. Azul: desuerado en cuba (subsistema cuba); beige: desuerado en molde (subsistema queso sólido). Ejes cualitativos. Adaptado de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>, fig.&nbsp;24, de Mietton, 1991)</span>; intervalo de pH del gel láctico, según la versión posterior de Almena-Aliste y Mietton <span class="citation" data-cites="AlmenaAliste2014">(<a href="920-referencias.html#ref-AlmenaAliste2014" role="doc-biblioref">2014</a>, fig.&nbsp;3)</span>.
-</figcaption>
-</figure>
-</div>
-<p>Mietton et al.&nbsp;concluyen que la posición y la intensidad relativas de la acidificación y del desuerado son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Dicho en los términos de este capítulo: la forma de conducir el reactor decide qué recorrido sigue el subsistema del queso sólido. El capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a> desarrolla este esquema en siete trayectorias tecnológicas, con los ejes graduados.</p>
-</section>
-<section id="las-etapas-del-proceso" class="level2" data-number="1.7">
-<h2 data-number="1.7" class="anchored" data-anchor-id="las-etapas-del-proceso"><span class="header-section-number">1.7</span> Las etapas del proceso</h2>
+<p>La figura no muestra la <strong>acidificación</strong> porque no es una etapa separada: los fermentos transforman la lactosa en ácido láctico desde la siembra, y siguen haciéndolo durante el desuerado y en el molde. La <a href="#tbl-etapas" class="quarto-xref">Tabla&nbsp;<span>1.1</span></a> detalla la secuencia e indica la naturaleza de cada operación.</p>
 <div id="tbl-etapas" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-etapas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;1.2: Etapas del proceso quesero y su naturaleza.
+Tabla&nbsp;1.1: Etapas del proceso quesero y su naturaleza.
 </figcaption>
 <div aria-describedby="tbl-etapas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -642,7 +469,93 @@ Tabla&nbsp;1.2: Etapas del proceso quesero y su naturaleza.
 <tr class="odd">
 <td style="text-align: left;">Maduración</td>
 <td style="text-align: left;">Transformaciones bioquímicas</td>
-<td style="text-align: left;">Reactor en estado sólido</td>
+<td style="text-align: left;">Reacciones enzimáticas y microbianas en un sólido</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>En esta secuencia, unos microorganismos y unas enzimas transforman la leche en condiciones controladas. Es lo que hace un biorreactor, y con ese enfoque se estudia el queso en este libro.</p>
+</section>
+<section id="sec-que-es-biorreactor" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-que-es-biorreactor"><span class="header-section-number">1.2</span> Qué es un biorreactor</h2>
+<p>Un biorreactor es el recipiente en el que células o enzimas transforman un sustrato en un producto. Su función es mantener el medio en las condiciones en que el biocatalizador trabaja mejor: temperatura, pH, oxígeno disuelto, velocidad de agitación o caudal de alimentación. Para ello se miden las variables del proceso y se actúa cuando se desvían del valor deseado, a mano o con un lazo de control automático <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;14.4)</span>.</p>
+<p>Según cómo entra y sale la materia, se distinguen cuatro modos de operación <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.1.1)</span>:</p>
+<ul>
+<li><strong>discontinuo</strong> (por lotes): todo se carga al principio, el sistema se cierra y los productos se retiran al terminar;</li>
+<li><strong>semicontinuo</strong>: admite entradas o salidas de materia durante el proceso;</li>
+<li><strong>alimentado</strong> (<em>fed-batch</em>): admite entradas, pero no salidas;</li>
+<li><strong>continuo</strong>: la materia entra y sale durante todo el proceso; si los dos caudales son iguales, puede funcionar indefinidamente.</li>
+</ul>
+<p>Cualquiera que sea el modo de operación, el reactor cumple la ecuación general de balance de materia <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, ec. 4.1)</span>:</p>
+<p><span class="math display">\[
+\text{entrada} - \text{salida} + \text{generación} - \text{consumo} = \text{acumulación}
+\]</span></p>
+<p>El balance puede plantearse para la masa total o para un componente: agua, grasa, lactosa o ácido láctico. En el balance de la masa total, la generación y el consumo se anulan, porque la masa se conserva; en el de un componente que reacciona, como la lactosa que se transforma en ácido láctico, no.</p>
+</section>
+<section id="un-reactor-que-cambia-de-naturaleza" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="un-reactor-que-cambia-de-naturaleza"><span class="header-section-number">1.3</span> Un reactor que cambia de naturaleza</h2>
+<p>La fabricación de un queso puede describirse como la operación de un biorreactor que, a lo largo del proceso, cambia de naturaleza:</p>
+<ol type="1">
+<li><strong>Al principio es un reactor homogéneo en fase líquida.</strong> «Homogéneo» se entiende aquí en el sentido de la ingeniería de reacciones y de bioprocesos: el biocatalizador está en la misma fase que el medio y no forma parte de un sólido; la reacción es heterogénea cuando el biocatalizador está en una fase sólida <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;13.1)</span>. Desde el punto de vista fisicoquímico, la leche no es homogénea: es una mezcla compleja de una emulsión de glóbulos de grasa, una suspensión coloidal de micelas de caseína y una disolución de lactosa, sales y proteínas séricas, como se detalla en el capítulo <a href="020-leche.html">La leche: el sustrato</a>. Contiene el sustrato (lactosa) y recibe los biocatalizadores (fermentos lácticos y coagulante).</li>
+<li><strong>La coagulación lo convierte en un gel.</strong> Las micelas de caseína forman una red tridimensional que inmoviliza la fase acuosa, la grasa y las bacterias. A partir de aquí, los microorganismos son <strong>células inmovilizadas</strong> en una matriz proteica, en la que crecen formando microcolonias. En un queso modelo sembrado con una cepa de <em>Lactococcus lactis</em>, la distribución de las colonias fue compatible con que cada célula del inóculo diera lugar a una; la población final fue la misma con siembras de 10<sup>5</sup> a 10<sup>7</sup> ufc/ml, y al aumentar la dosis las colonias fueron más numerosas, más pequeñas y más próximas, con una distancia media que bajó de 123 a 34 µm <span class="citation" data-cites="Jeanson2015">(<a href="920-referencias.html#ref-Jeanson2015" role="doc-biblioref">Jeanson et&nbsp;al., 2015</a>)</span>. Son resultados de un sistema experimental: en un queso real, la organización de las colonias depende de la cepa, del estado del cultivo (células sueltas, cadenas o agregados) y de las condiciones de elaboración. La lactosa, por su pequeño tamaño, puede transportarse por la fase acuosa de la matriz. El transporte de macromoléculas es más restringido, y no depende solo de su tamaño: también de sus propiedades fisicoquímicas y de la estructura del gel. En el modelo estudiado por Jeanson et al. <span class="citation" data-cites="Jeanson2015">(<a href="920-referencias.html#ref-Jeanson2015" role="doc-biblioref">2015</a>)</span>, las proteínas analizadas (albúmina sérica, lactoferrina y αs1-caseína) no penetraban en el interior de las microcolonias en las condiciones del ensayo, mientras que dextranos de tamaño comparable sí lo hacían.</li>
+<li><strong>El desuerado separa dos fases.</strong> La red de caseína se contrae y expulsa el suero. La operación es una separación sólido–líquido: la fase sólida (la cuajada) concentra la caseína y la grasa, y la fase líquida (el suero) arrastra la mayor parte del agua, la lactosa, las proteínas séricas y una parte de los minerales.</li>
+<li><strong>El queso es un reactor en estado sólido.</strong> El paso es gradual. Desde el moldeo ya no hay agitación, aunque en el molde todavía sale suero; la maduración transcurre por completo en estado sólido. El queso es entonces un sistema heterogéneo, con gradientes de concentración (sal, agua, pH) y de actividad biológica, que evoluciona durante semanas o meses bajo condiciones ambientales controladas. El capítulo <a href="150-sintesis.html">El queso como biorreactor: síntesis</a> precisa en qué se parece y en qué se diferencia de una fermentación en estado sólido.</li>
+</ol>
+<p>El modo de operación también cambia, y para clasificarlo hay que fijar antes la frontera del sistema, que puede ser real, como las paredes de la cuba, o imaginaria <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.1.1)</span>. En este libro, el sistema es la masa de leche, de cuajada o de queso de un lote. Mientras se siembra, coagula y empieza a acidificar, funciona como un reactor <strong>discontinuo</strong>: la leche se ha cargado al principio y nada sale. El cloruro cálcico y el cuajo se añaden después, pero son adiciones puntuales de volumen despreciable frente al de la leche, y no cambian el modo de operación. Desde que se saca el primer suero, o se añade agua para lavar la cuajada, el sistema es abierto: su masa cambia durante el proceso, y pasa a funcionar como <strong>semicontinuo</strong>. El molde, el saladero y la cámara siguen el mismo esquema: el queso pierde suero y agua y gana sal, sin que se vuelva a cargar sustrato.</p>
+<p>«Semicontinuo» se usa aquí en ese sentido: un sistema abierto cuya masa cambia, sin estado estacionario. No implica caudales sostenidos, porque el suero sale por tandas, e incluye los casos en que entra y sale materia a la vez, como el lavado de la cuajada o el salado, que la definición de Doran no distingue. Tampoco debe confundirse con el modo en que trabaja la instalación: una línea de varias cubas puede funcionar en continuo, aunque cada lote de cuajada siga siendo un sistema por lotes (capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a>).</p>
+<p>Esta progresión explica por qué la tecnología quesera combina conocimientos tan dispares: química de coloides, cinética enzimática, microbiología, transferencia de materia y control ambiental.</p>
+<p>El resultado de esa operación es un producto que se conserva mucho más que la leche. Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>, p.&nbsp;582)</span> atribuyen esa estabilidad a la suma de varias barreras creadas durante la fabricación: una concentración alta de ácido láctico a pH bajo, un potencial redox muy bajo (el oxígeno que difunde hacia el interior lo consumen enseguida las bacterias lácticas del fermento; en los quesos con flora de superficie, lo consumen también los mohos y las levaduras de la corteza), la ausencia de azúcar fermentable para la mayoría de las bacterias, la sal y la corteza cerrada, que impide la contaminación del interior. A ello se añade que el queso es un sólido: las bacterias están inmovilizadas y las moléculas difunden con lentitud.</p>
+<p>La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Schmidt y Tourneur la formularon en 1985 en un trabajo titulado precisamente <em>La maîtrise du bioréacteur fromage</em> («El control del biorreactor queso») <span class="citation" data-cites="Lenoir1985">(<a href="920-referencias.html#ref-Lenoir1985" role="doc-biblioref">Lenoir et&nbsp;al., 1985</a>)</span>, del que procede también la clasificación tecnológica de los quesos que se presenta en el capítulo <a href="060-mietton.html#sec-clasificacion-tecnologica">El mapa tecnológico del queso</a>. En este libro, la expresión se usa como marco de análisis: sirve para aplicar al queso las herramientas de la ingeniería de bioprocesos, no para afirmar que sea equivalente a un fermentador convencional. El último capítulo, <a href="150-sintesis.html">El queso como biorreactor: síntesis</a>, vuelve sobre esta definición a la luz de todo el libro.</p>
+</section>
+<section id="sec-cuba-fermentador" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-cuba-fermentador"><span class="header-section-number">1.4</span> En qué se diferencia la cuba de un fermentador</h2>
+<p>La cuba de quesería se parece a un fermentador industrial convencional, de cultivo sumergido, en lo esencial: un biocatalizador transforma un sustrato en condiciones que el técnico controla. En casi todo lo demás es distinta (<a href="#tbl-cuba-fermentador" class="quarto-xref">Tabla&nbsp;<span>1.2</span></a>).</p>
+<div id="tbl-cuba-fermentador" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cuba-fermentador-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;1.2: Diferencias habituales entre un fermentador convencional de cultivo sumergido y la cuba de quesería.
+</figcaption>
+<div aria-describedby="tbl-cuba-fermentador-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Fermentador convencional</th>
+<th style="text-align: left;">Cuba de quesería</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Asepsia</strong></td>
+<td style="text-align: left;">Con frecuencia, cultivo puro: el medio y el aire se esterilizan <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;14.6)</span></td>
+<td style="text-align: left;">La leche se pasteuriza, pero no es estéril: el fermento convive con la flora que queda y está expuesto a los bacteriófagos, la principal causa de acidificación lenta <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>, p.&nbsp;160)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Oxígeno</strong></td>
+<td style="text-align: left;">Muchos procesos son aerobios y necesitan aireación</td>
+<td style="text-align: left;">Las bacterias lácticas no necesitan aireación: obtienen la energía por fermentación, y la mayoría crece bien en presencia de aire <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>, p.&nbsp;152)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Producto</strong></td>
+<td style="text-align: left;">Se separa del caldo en etapas posteriores</td>
+<td style="text-align: left;">El producto es la propia cuajada, con el ácido láctico dentro; el suero es un coproducto</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Cultivo</strong></td>
+<td style="text-align: left;">Con frecuencia, una sola cepa</td>
+<td style="text-align: left;">Mezcla de cepas o de especies que interaccionan <span class="citation" data-cites="Mayo2021">(<a href="920-referencias.html#ref-Mayo2021" role="doc-biblioref">Mayo et&nbsp;al., 2021</a>)</span> (capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Fase</strong></td>
+<td style="text-align: left;">Líquida, con las células en suspensión y agitación durante todo el proceso</td>
+<td style="text-align: left;">Líquida, después gel y finalmente sólida; la agitación solo dura mientras la cuajada está en el suero</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Control</strong></td>
+<td style="text-align: left;">Casi siempre se miden y se corrigen en lazo cerrado el pH, la temperatura y, en los procesos aerobios, el oxígeno disuelto <span class="citation" data-cites="Doran2013 ShulerKargi2002">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;14.4; <a href="920-referencias.html#ref-ShulerKargi2002" role="doc-biblioref">Shuler y Kargi, 2002</a>, p.&nbsp;307)</span></td>
+<td style="text-align: left;">El pH no se corrige durante la fabricación añadiendo ácido o base. Puede ajustarse antes, en la leche, hasta el pH de cuajado (capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>); después, el técnico fija la temperatura, las dosis, los tiempos y la acción mecánica, y con ellas la relación entre acidificación y desuerado (capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>). La medida del pH sirve para decidir el momento de la entrada en la salmuera</td>
 </tr>
 </tbody>
 </table>
@@ -650,33 +563,116 @@ Tabla&nbsp;1.2: Etapas del proceso quesero y su naturaleza.
 </figure>
 </div>
 </section>
-<section id="sec-pfd" class="level2" data-number="1.8">
-<h2 data-number="1.8" class="anchored" data-anchor-id="sec-pfd"><span class="header-section-number">1.8</span> Diagrama de flujo de una quesería</h2>
-<p>La <a href="#fig-pfd" class="quarto-xref">Figura&nbsp;<span>1.6</span></a> representa esas etapas como lo haría un técnico de proceso: equipos con su código (tag), líneas de proceso, instrumentos y destinos de cada corriente. Corresponde a una quesería de pasta prensada que recibe leche entera y nata, estandariza la leche con desnatado y ultrafiltración, prepara sus propios fermentos y recupera la nata del suero. El dibujo sigue de forma simplificada la simbología de la norma ISO 10628-2.</p>
-<div id="fig-pfd" class="quarto-float quarto-figure quarto-figure-center anchored">
+<section id="balance-global" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="balance-global"><span class="header-section-number">1.5</span> Balance global</h2>
+<p>En su forma más simple, el proceso transforma leche en queso y suero:</p>
+<p><span class="math display">\[
+\begin{aligned}
+&amp; \text{Leche} + \text{coagulante} + \text{fermentos} + \text{sal} \;\longrightarrow \\
+&amp; \qquad \text{Queso} + \text{Suero} + \text{Merma de maduración} + \text{Pérdidas}
+\end{aligned}
+\]</span></p>
+<p>Es la ecuación general de balance aplicada a la masa total de un lote. La <a href="#fig-caja-global" class="quarto-xref">Figura&nbsp;<span>1.2</span></a> la representa como lo hacen los textos de ingeniería de bioprocesos: una caja que delimita el sistema, las corrientes que cruzan su frontera y, dentro, lo que se genera y se consume. La masa total se conserva siempre que la caja recoja todas las corrientes, también las gaseosas; la lactosa no, porque una parte se transforma dentro del sistema. Con los fermentos más habituales, homofermentativos, el producto es casi solo ácido láctico; los heterofermentativos producen además CO₂. Es el caso de <em>Leuconostoc</em>, que se añade a algunos quesos, como los azules, porque su CO₂ abre la pasta y facilita el desarrollo del <em>Penicillium</em> en el interior <span class="citation" data-cites="LopezDiaz2023">(<a href="920-referencias.html#ref-LopezDiaz2023" role="doc-biblioref">López-Díaz et&nbsp;al., 2023</a>)</span>. Al terminar el lote todo ha salido de la quesería, de modo que la acumulación es nula.</p>
+<div id="fig-caja-global" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-pfd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="imagenes/010/pfd_queseria.svg" class="img-fluid figure-img">
+<div aria-describedby="fig-caja-global-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/caja_balance_global.svg" class="img-fluid figure-img" style="width:85.0%">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pfd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;1.6: Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-caja-global-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.2: Balance global de un lote de queso: entradas y salidas que cruzan la frontera del sistema. En azul y trazo punteado, las corrientes y transformaciones que el balance de quesería no sigue. La generación y el consumo se refieren a componentes, como la lactosa, el ácido láctico o la biomasa: la masa total del lote no se crea ni se destruye. Elaboración propia, según el esquema de Doran <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">2013</a>, sec.&nbsp;4.2)</span>.
 </figcaption>
 </figure>
 </div>
-<p>El diagrama se organiza en cinco bloques:</p>
-<ol type="1">
-<li><strong>Recepción y almacenamiento.</strong> La leche y la nata llegan en cisternas, se filtran, se miden (FQ, caudal totalizado), se enfrían y se almacenan en silos separados según su origen (T-101 a T-103).</li>
-<li><strong>Preparación de la leche.</strong> La desnatadora estandarizadora (S-201) separa nata y leche desnatada; el módulo de ultrafiltración (M-201) concentra la proteína de una parte de la leche desnatada. Los excedentes y el permeado salen del proceso.</li>
-<li><strong>Fermentos.</strong> Se preparan a partir de leche en polvo reconstituida en un mezclador (X-301) y se cultivan en tanques con agitación y control de temperatura y pH (T-301, T-302).</li>
-<li><strong>Fabricación.</strong> Las corrientes se mezclan en el colector de estandarización en la proporción calculada, la mezcla se pasteuriza (E-401) y pasa a la cuba (V-401), donde se añaden el fermento y el cuajo. La cuajada se desuera, se moldea y se prensa, se sala en salmuera (B-501), madura en cámara (C-601) y se envasa (EN-701).</li>
-<li><strong>Tratamiento del suero.</strong> El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.</li>
-</ol>
-<p>Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en <a href="020-leche.html">La leche: el sustrato</a>, la cuba en <a href="050-coagulacion.html">La coagulación</a> y <a href="070-desuerado.html">El desuerado</a>, el saladero en <a href="090-salado.html">El salado</a> y la cámara en <a href="100-maduracion.html">La maduración</a>. El capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a> describe los equipos, y el capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> usa el mismo esquema para plantear el balance de materia.</p>
+<p>La <a href="#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.3</span></a> divide el sistema en dos subsistemas: la cuba, donde la leche pasa de líquido a gel, y el queso sólido, que agrupa el moldeo, el prensado, el salado y la maduración. La cuajada es la salida del primero y la entrada del segundo. El suero y las pérdidas salen de los dos (en la cuba, por ejemplo, la leche derramada y los finos de cuajada; en el queso sólido, los quesos defectuosos), y la sal, la merma de maduración y los intercambios de gases solo afectan al segundo. El ácido láctico se genera en ambos, porque la acidificación continúa después del moldeo.</p>
+<div id="fig-caja-subprocesos" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-caja-subprocesos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/caja_balance_subprocesos.svg" class="img-fluid figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-caja-subprocesos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.3: Balance de un lote de queso dividido en dos subsistemas, la cuba y el queso sólido. Trazo discontinuo: el agua de lavado, que solo existe en los quesos de cuajada lavada, y las pérdidas. En azul y trazo punteado, las corrientes y transformaciones que el balance de quesería no sigue. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p>La merma de maduración es sobre todo el agua que el queso pierde por evaporación desde la superficie durante el oreo y el afinado; en el afinado de Camembert descrito por Sicard, los quesos perdían de media un 12 % de su masa (<a href="100-maduracion.html#sec-afinado-camembert" class="quarto-xref"><span>Sección 10.9</span></a>). Las pérdidas son la materia que sale del proceso sin llegar a ningún producto (leche derramada, finos de cuajada arrastrados con el suero, queso defectuoso); el capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> explica cómo se calculan.</p>
+<p><strong>El sistema completo y el balance de quesería.</strong> Las dos figuras representan el sistema completo, como lo haría un balance estricto de biorreactor. Además de la leche, los fermentos, el coagulante y la sal, el queso intercambia gases con el aire de la cámara. La flora de superficie (levaduras, mohos, micrococos) consume oxígeno y oxida el lactato a CO₂ y agua; las bacterias propiónicas producen CO₂ en el interior de los quesos de tipo suizo, y el catabolismo de los aminoácidos libera amoníaco, que da a las cámaras de maduración su olor característico (capítulo <a href="100-maduracion.html">La maduración</a>). Esa flora forma además biomasa a partir de componentes del queso y del oxígeno: crece sobre el queso y sale con él, pero no es queso. Con todas estas corrientes, la masa se conserva. Sin ellas, el balance no cierra exactamente: durante la maduración, una parte del extracto seco sale del queso como CO₂ y amoníaco, y la merma no es solo agua.</p>
+<p>La quesería no mide estas corrientes, y para sus fines no necesita hacerlo. Su balance sigue el agua (o el extracto seco), la grasa y el extracto seco desgrasado, y esa simplificación se justifica con el propio método de la ingeniería de bioprocesos:</p>
+<ul>
+<li><strong>La frontera y los componentes se eligen según el objetivo.</strong> Un balance empieza por dibujar una caja con todas las corrientes que entran y salen, y exige enunciar con precisión las hipótesis que se adoptan, para que se sepa en qué condiciones valen los resultados <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.3)</span>. Dejar fuera una corriente es legítimo si se dice y si su efecto es despreciable para lo que se quiere calcular. El objetivo de la quesería es la composición y el rendimiento del queso, no la estequiometría de la flora.</li>
+<li><strong>La grasa se comporta como un componente de enlace.</strong> Doran llama así (<em>tie component</em>) a un material que no reacciona y pasa directamente de unas corrientes a otras; su balance es sencillo y facilita el resto del cálculo <span class="citation" data-cites="Doran2013">(<a href="920-referencias.html#ref-Doran2013" role="doc-biblioref">Doran, 2013</a>, sec.&nbsp;4.4)</span>. La grasa se reparte entre el queso, el suero y las pérdidas, y en la mayoría de los quesos no se transforma en cantidad apreciable: la lipólisis libera ácidos grasos que, en su mayor parte, siguen en la fracción grasa. Por eso la recuperación de grasa es el indicador más sólido del rendimiento (capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a>).</li>
+<li><strong>Lo que se desprecia es pequeño frente a lo que se mide.</strong> Cuando la flora de superficie oxida el lactato, el extracto seco que se pierde es, como máximo, la masa de lactato oxidado (el oxígeno que se incorpora sale como CO₂ y agua). Ese término, y el del amoníaco, son pequeños frente al agua que el queso pierde por evaporación y, más aún, frente al suero. Asignar toda la merma al agua, como hace la <a href="#tbl-balance-global" class="quarto-xref">Tabla&nbsp;<span>1.3</span></a>, introduce un pequeño error en el extracto seco del queso curado y ninguno en la grasa.</li>
+</ul>
+<p>La analogía con el biorreactor no se debilita por ello: lo que se simplifica es el balance, no el sistema. Un balance estricto seguiría también el oxígeno, el CO₂, el amoníaco y la biomasa de superficie; el balance de quesería los deja fuera porque no alteran de forma apreciable la composición ni el rendimiento, que son sus objetivos. Esas corrientes vuelven a importar cuando el objetivo es otro, por ejemplo la conducción de la ventilación en las cámaras de maduración.</p>
+<p>La cantidad de queso que se obtiene de una cantidad de leche depende de tres factores:</p>
+<ul>
+<li>la <strong>composición de la leche</strong>, sobre todo su contenido en caseína y grasa;</li>
+<li>la <strong>eficacia de recuperación</strong> de esos componentes en la cuajada;</li>
+<li>la <strong>humedad</strong> del queso.</li>
+</ul>
+<p>La <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.4</span></a> muestra el resultado de ese reparto para un litro de leche de vaca: casi toda la grasa y la mayor parte de la proteína pasan al queso, y casi toda el agua y la lactosa, al suero.</p>
+<div id="fig-composicion" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/composicion_leche_queso_suero.svg" class="img-fluid figure-img" style="width:80.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-composicion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.4: Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p>Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la <strong>fracción de la proteína y de la grasa de la leche que se recupera en el queso</strong>. El capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> desarrolla el balance y esta forma de medir el rendimiento. El apartado <a href="#sec-balance-etapas">Balance de materia por etapas</a>, más adelante en este capítulo, sigue ese litro de leche hasta los productos finales.</p>
 </section>
-<section id="sec-balance-etapas" class="level2" data-number="1.9">
-<h2 data-number="1.9" class="anchored" data-anchor-id="sec-balance-etapas"><span class="header-section-number">1.9</span> Balance de materia por etapas</h2>
-<p>La <a href="#fig-flujo-balance" class="quarto-xref">Figura&nbsp;<span>1.7</span></a> sigue el litro de leche de vaca de la <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.3</span></a> a lo largo de cuatro etapas. Lo que sale de una etapa entra en la siguiente, hasta llegar a los productos finales (queso curado, nata de suero y suero en polvo) y a las dos pérdidas de agua (la merma de maduración y el agua evaporada en el secado del suero).</p>
-<p>Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería de la <a href="#fig-pfd" class="quarto-xref">Figura&nbsp;<span>1.6</span></a> vuelva al colector de estandarización; del mismo modo, el suero desnatado se sigue hasta su secado. El balance recoge así el destino más sencillo del suero, el suero en polvo. Hoy una parte importante del suero se fracciona por membranas para obtener concentrados de proteína, lactosa y permeado, como se explica en el capítulo <a href="110-suero.html">El suero: de residuo a materia prima</a>; esas rutas no se incluyen aquí para no complicar el diagrama.</p>
+<section id="sec-variables-estado" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="sec-variables-estado"><span class="header-section-number">1.6</span> Variables de estado y variables de control</h2>
+<p>Desde el punto de vista del técnico, interesan dos tipos de variables:</p>
+<p><strong>Variables de estado</strong> del producto:</p>
+<ul>
+<li><strong>pH</strong>, que resulta de la fermentación láctica;</li>
+<li><strong>extracto seco</strong> (o su complemento, la humedad), que resulta del desuerado;</li>
+<li><strong>contenido mineral</strong>, en particular el calcio, que no depende solo del estado final, sino de cómo han avanzado los dos anteriores: el calcio solubilizado solo sale con el suero, de modo que su contenido final depende del pH que tenía la cuajada mientras se desueraba;</li>
+<li><strong>contenido de sal</strong>.</li>
+</ul>
+<p><strong>Variables de control</strong> del proceso:</p>
+<ul>
+<li>temperatura en cada etapa;</li>
+<li>tipo y dosis de fermento;</li>
+<li>tipo y dosis de coagulante;</li>
+<li>tiempos de cada operación;</li>
+<li>acciones mecánicas: corte, agitación, prensado;</li>
+<li>condiciones de salado y de maduración.</li>
+</ul>
+<p>La idea central del curso es que el quesero <strong>no controla el pH y la humedad por separado</strong>. Controla la velocidad relativa de dos procesos simultáneos, la acidificación y el desuerado, y esa relación determina el tipo de queso. El capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a> desarrolla esta idea con una herramienta gráfica.</p>
+</section>
+<section id="sec-conducir-reactor" class="level2" data-number="1.7">
+<h2 data-number="1.7" class="anchored" data-anchor-id="sec-conducir-reactor"><span class="header-section-number">1.7</span> Dos maneras de conducir el reactor</h2>
+<p>Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span> resumen esta idea con dos esquemas. El primero (<a href="#fig-cuajadas-orden" class="quarto-xref">Figura&nbsp;<span>1.5</span></a>) distingue los dos tipos extremos de cuajada por el <strong>orden</strong> en que ocurren los dos procesos. En la cuajada láctica, la leche se acidifica primero hasta formar un gel láctico, que se desuera a pH ≤ 4,6. En la cuajada enzimática, el gel de cuajo se desuera primero, a pH &gt; 6,55, y la acidificación viene después. Entre ambas están las cuajadas mixtas, en las que los dos procesos ocurren más o menos a la vez.</p>
+<div id="fig-cuajadas-orden" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cuajadas-orden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/cuajadas_orden.svg" class="img-fluid figure-img" style="width:75.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cuajadas-orden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.5: Orden de la acidificación y del desuerado en la obtención de la cuajada láctica y de la cuajada enzimática. Las flechas discontinuas unen el mismo proceso en las dos ramas. Adaptado de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>, fig.&nbsp;23)</span>.
+</figcaption>
+</figure>
+</div>
+<p>El segundo esquema (<a href="#fig-cuajadas-ph" class="quarto-xref">Figura&nbsp;<span>1.6</span></a>) sitúa los tres tipos de cuajada en el plano pH–desuerado. Sus dos zonas coinciden con los dos subsistemas de la <a href="#fig-caja-subprocesos" class="quarto-xref">Figura&nbsp;<span>1.3</span></a>, y por eso llevan los mismos colores: el desuerado en cuba con acciones mecánicas corresponde a la cuba, y el desuerado en molde, al queso sólido. El moldeo (M) es el paso de la cuajada de un subsistema al otro. La cuajada enzimática pierde la mayor parte del suero en la cuba y se acidifica después en el molde; la cuajada láctica se desuera ya acidificada, a pH constante, sin pasar por el desuerado mecánico en cuba. En muchos quesos lácticos ese desuerado no se hace en molde, sino por centrifugación o en filtros, como los filtros Berge <span class="citation" data-cites="AlmenaAliste2014">(<a href="920-referencias.html#ref-AlmenaAliste2014" role="doc-biblioref">Almena-Aliste y Mietton, 2014</a>, fig.&nbsp;1 y tabla 3)</span>. Las cuajadas mixtas se reparten entre los dos subsistemas.</p>
+<div id="fig-cuajadas-ph" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cuajadas-ph-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/cuajadas_ph_desuerado.svg" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cuajadas-ph-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.6: Obtención de los distintos tipos de cuajada según la posición y la intensidad relativas de la acidificación y del desuerado. Azul: desuerado en cuba (subsistema cuba); beige: desuerado en molde (subsistema queso sólido). Ejes cualitativos. Adaptado de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>, fig.&nbsp;24, de Mietton, 1991)</span>; intervalo de pH del gel láctico, según la versión posterior de Almena-Aliste y Mietton <span class="citation" data-cites="AlmenaAliste2014">(<a href="920-referencias.html#ref-AlmenaAliste2014" role="doc-biblioref">2014</a>, fig.&nbsp;3)</span>.
+</figcaption>
+</figure>
+</div>
+<p>Mietton et al.&nbsp;concluyen que la posición y la intensidad relativas de la acidificación y del desuerado son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Dicho en los términos de este capítulo: la forma de conducir el reactor decide qué recorrido sigue el subsistema del queso sólido. El capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a> desarrolla este esquema en siete trayectorias tecnológicas, con los ejes graduados.</p>
+</section>
+<section id="sec-balance-etapas" class="level2" data-number="1.8">
+<h2 data-number="1.8" class="anchored" data-anchor-id="sec-balance-etapas"><span class="header-section-number">1.8</span> Balance de materia por etapas</h2>
+<p>La <a href="#fig-flujo-balance" class="quarto-xref">Figura&nbsp;<span>1.7</span></a> sigue el litro de leche de vaca de la <a href="#fig-composicion" class="quarto-xref">Figura&nbsp;<span>1.4</span></a> a lo largo de cuatro etapas. Lo que sale de una etapa entra en la siguiente, hasta llegar a los productos finales (queso curado, nata de suero y suero en polvo) y a las dos pérdidas de agua (la merma de maduración y el agua evaporada en el secado del suero).</p>
+<p>Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería del apartado siguiente (<a href="#fig-pfd" class="quarto-xref">Figura&nbsp;<span>1.8</span></a>) vuelva al colector donde se estandariza la leche; del mismo modo, el suero desnatado se sigue hasta su secado. El balance recoge así el destino más sencillo del suero, el suero en polvo. Hoy una parte importante del suero se fracciona por membranas para obtener concentrados de proteína, lactosa y permeado, como se explica en el capítulo <a href="110-suero.html">El suero: de residuo a materia prima</a>; esas rutas no se incluyen aquí para no complicar el diagrama.</p>
 <div class="cell" data-fig-width="5.5" data-layout-align="default">
 <div class="cell-output-display">
 <div id="fig-flujo-balance" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -958,6 +954,29 @@ Tabla&nbsp;1.3: Balance de materia (g) por etapas de un lote tipo de queso de va
 </div>
 </figure>
 </div>
+</section>
+<section id="sec-pfd" class="level2" data-number="1.9">
+<h2 data-number="1.9" class="anchored" data-anchor-id="sec-pfd"><span class="header-section-number">1.9</span> Diagrama de flujo de una quesería</h2>
+<p>La <a href="#fig-pfd" class="quarto-xref">Figura&nbsp;<span>1.8</span></a> representa las etapas de la <a href="#tbl-etapas" class="quarto-xref">Tabla&nbsp;<span>1.1</span></a> como lo haría un técnico de proceso: equipos con su código (tag), líneas de proceso, instrumentos y destinos de cada corriente. Corresponde a una quesería de pasta prensada que recibe leche entera y nata, estandariza la leche con desnatado y ultrafiltración, prepara sus propios fermentos y recupera la nata del suero. El dibujo sigue de forma simplificada la simbología de la norma ISO 10628-2.</p>
+<div id="fig-pfd" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pfd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="imagenes/010/pfd_queseria.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pfd-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;1.8: Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.
+</figcaption>
+</figure>
+</div>
+<p>El diagrama se organiza en cinco bloques:</p>
+<ol type="1">
+<li><strong>Recepción y almacenamiento.</strong> La leche y la nata llegan en cisternas, se filtran, se miden (FQ, caudal totalizado), se enfrían y se almacenan en silos separados según su origen (T-101 a T-103).</li>
+<li><strong>Preparación de la leche.</strong> La desnatadora estandarizadora (S-201) separa nata y leche desnatada; el módulo de ultrafiltración (M-201) concentra la proteína de una parte de la leche desnatada. Los excedentes y el permeado salen del proceso.</li>
+<li><strong>Fermentos.</strong> Se preparan a partir de leche en polvo reconstituida en un mezclador (X-301) y se cultivan en tanques con agitación y control de temperatura y pH (T-301, T-302).</li>
+<li><strong>Fabricación.</strong> Las corrientes se mezclan en el colector de estandarización en la proporción calculada, la mezcla se pasteuriza (E-401) y pasa a la cuba (V-401), donde se añaden el fermento y el cuajo. La cuajada se desuera, se moldea y se prensa, se sala en salmuera (B-501), madura en cámara (C-601) y se envasa (EN-701).</li>
+<li><strong>Tratamiento del suero.</strong> El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.</li>
+</ol>
+<p>Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en <a href="040-preparacion.html">La preparación de la leche para quesería</a>, la cuba en <a href="050-coagulacion.html">La coagulación</a> y <a href="070-desuerado.html">El desuerado</a>, el saladero en <a href="090-salado.html">El salado</a> y la cámara en <a href="100-maduracion.html">La maduración</a>. El capítulo <a href="120-equipos.html">Equipos y líneas de proceso</a> describe los equipos, y el capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> usa el mismo esquema para plantear el balance de materia.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -999,6 +1018,9 @@ Almena-Aliste, M. y Mietton, B. (2014). Cheese classification, characterization,
 </div>
 <div id="ref-Banks2007Composicion" class="csl-entry" role="listitem">
 Banks, J. M. (2007). Why is it important to control the composition of Cheddar cheese to ensure high quality? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 221-222). Woodhead Publishing.
+</div>
+<div id="ref-Codex283" class="csl-entry" role="listitem">
+Codex Alimentarius. (1978). <em>Norma general para el queso (CXS 283-1978)</em>. FAO/OMS.
 </div>
 <div id="ref-Doran2013" class="csl-entry" role="listitem">
 Doran, P. M. (2013). <em>Bioprocess Engineering Principles</em> (2.ª ed.). Academic Press.

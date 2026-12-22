@@ -4,10 +4,40 @@
 ## Objetivos del capítulo
 
 - Entender la fabricación de queso como un proceso de transformación con entradas, salidas y variables de estado.
-- Situar la cuba de quesería entre los modos de operación de un biorreactor y reconocer en qué se diferencia de un fermentador industrial.
 - Identificar las etapas del proceso y su equivalente en términos de operaciones unitarias.
+- Situar la cuba de quesería entre los modos de operación de un biorreactor y reconocer en qué se diferencia de un fermentador industrial.
 - Reconocer los dos procesos que gobiernan la tecnología quesera: la acidificación y el desuerado.
 :::
+
+## Qué es el queso y cómo se elabora {#sec-etapas}
+
+El queso es el producto, fresco o madurado, que se obtiene al coagular la leche y separar una parte del suero. La norma general del Codex Alimentarius añade dos condiciones: que la elaboración concentre la proteína de la leche, sobre todo la caseína, y que la proporción de proteínas séricas respecto a la caseína no supere la de la leche [@Codex283].
+
+Fabricar queso consiste, por tanto, en concentrar la caseína y la grasa eliminando la mayor parte del agua, que sale de dos formas:
+
+- **como suero**, durante la fabricación; con él se van la mayor parte de la lactosa y de las proteínas séricas, parte de los minerales y algo de grasa;
+- **por evaporación**, durante el oreo y la maduración.
+
+La @fig-etapas resume las etapas y señala en cuáles sale suero o agua.
+
+![Etapas de la elaboración de un queso. En azul claro, al pie de cada etapa, la salida de suero o de agua. Es un esquema general: no todos los quesos pasan por todas ellas. Elaboración propia.](imagenes/010/etapas_elaboracion.jpg){#fig-etapas width=88%}
+
+La figura no muestra la **acidificación** porque no es una etapa separada: los fermentos transforman la lactosa en ácido láctico desde la siembra, y siguen haciéndolo durante el desuerado y en el molde. La @tbl-etapas detalla la secuencia e indica la naturaleza de cada operación.
+
+| Etapa | Qué ocurre | Naturaleza |
+|:---|:---|:---|
+| Recepción y preparación de la leche | Estandarización, tratamiento térmico, adición de calcio | Operaciones de preparación |
+| Siembra y maduración de la leche | Inicio del crecimiento de los fermentos | Reacción biológica |
+| Coagulación | Formación del gel | Reacción enzimática y agregación coloidal |
+| Corte, agitación, cocción | Inicio del desuerado en cuba | Separación sólido–líquido |
+| Moldeo, desuerado en molde, prensado | Continuación del desuerado | Separación sólido–líquido |
+| Acidificación | Producción de ácido láctico | Fermentación (simultánea a las anteriores) |
+| Desmoldeo y oreo | Fin del desuerado, primera pérdida de humedad superficial | Secado |
+| Salado | Entrada de sal, salida de agua | Transferencia de materia |
+| Maduración | Transformaciones bioquímicas | Reacciones enzimáticas y microbianas en un sólido |
+: Etapas del proceso quesero y su naturaleza. {#tbl-etapas}
+
+En esta secuencia, unos microorganismos y unas enzimas transforman la leche en condiciones controladas. Es lo que hace un biorreactor, y con ese enfoque se estudia el queso en este libro.
 
 ## Qué es un biorreactor {#sec-que-es-biorreactor}
 
@@ -102,7 +132,7 @@ La @fig-composicion muestra el resultado de ese reparto para un litro de leche d
 
 ![Composición del queso y del suero obtenidos a partir de 1 L de leche de vaca. La sal del queso (1,77 g) no procede de la leche: se añade en el salado. Elaboración propia.](imagenes/010/composicion_leche_queso_suero.svg){#fig-composicion width=80%}
 
-Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento. El apartado [Balance de materia por etapas](#sec-balance-etapas), al final de este capítulo, sigue ese litro de leche hasta los productos finales.
+Por eso el rendimiento no se mide bien con los kilos de queso por 100 kg de leche ni con los litros por kilo, que dependen de la humedad del queso. Se mide con la **fracción de la proteína y de la grasa de la leche que se recupera en el queso**. El capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) desarrolla el balance y esta forma de medir el rendimiento. El apartado [Balance de materia por etapas](#sec-balance-etapas), más adelante en este capítulo, sigue ese litro de leche hasta los productos finales.
 
 ## Variables de estado y variables de control {#sec-variables-estado}
 
@@ -138,58 +168,11 @@ El segundo esquema (@fig-cuajadas-ph) sitúa los tres tipos de cuajada en el pla
 
 Mietton et al. concluyen que la posición y la intensidad relativas de la acidificación y del desuerado son las que permiten obtener cuajadas, y por tanto quesos, de características diferentes. Dicho en los términos de este capítulo: la forma de conducir el reactor decide qué recorrido sigue el subsistema del queso sólido. El capítulo [El mapa tecnológico del queso](#sec-mietton) desarrolla este esquema en siete trayectorias tecnológicas, con los ejes graduados.
 
-## Las etapas del proceso
-
-| Etapa | Qué ocurre | Naturaleza |
-|:---|:---|:---|
-| Recepción y preparación de la leche | Estandarización, tratamiento térmico, adición de calcio | Operaciones de preparación |
-| Siembra y maduración de la leche | Inicio del crecimiento de los fermentos | Reacción biológica |
-| Coagulación | Formación del gel | Reacción enzimática y agregación coloidal |
-| Corte, agitación, cocción | Inicio del desuerado en cuba | Separación sólido–líquido |
-| Moldeo, desuerado en molde, prensado | Continuación del desuerado | Separación sólido–líquido |
-| Acidificación | Producción de ácido láctico | Fermentación (simultánea a las anteriores) |
-| Desmoldeo y oreo | Fin del desuerado, primera pérdida de humedad superficial | Secado |
-| Salado | Entrada de sal, salida de agua | Transferencia de materia |
-| Maduración | Transformaciones bioquímicas | Reactor en estado sólido |
-: Etapas del proceso quesero y su naturaleza. {#tbl-etapas}
-
-## Diagrama de flujo de una quesería {#sec-pfd}
-
-La @fig-pfd representa esas etapas como lo haría un técnico de proceso: equipos con su código (tag), líneas de proceso, instrumentos y destinos de cada corriente. Corresponde a una quesería de pasta prensada que recibe leche entera y nata, estandariza la leche con desnatado y ultrafiltración, prepara sus propios fermentos y recupera la nata del suero. El dibujo sigue de forma simplificada la simbología de la norma ISO 10628-2.
-
-::: {.content-visible when-format="html"}
-![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/010/pfd_queseria.svg){#fig-pfd}
-
-:::
-
-::: {.content-visible unless-format="html"}
-```{=typst}
-#pagebreak(weak: true)
-```
-
-![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/010/pfd_queseria_vertical.svg){#fig-pfd height=22cm}
-
-```{=typst}
-#pagebreak(weak: true)
-```
-
-:::
-
-El diagrama se organiza en cinco bloques:
-
-1. **Recepción y almacenamiento.** La leche y la nata llegan en cisternas, se filtran, se miden (FQ, caudal totalizado), se enfrían y se almacenan en silos separados según su origen (T-101 a T-103).
-2. **Preparación de la leche.** La desnatadora estandarizadora (S-201) separa nata y leche desnatada; el módulo de ultrafiltración (M-201) concentra la proteína de una parte de la leche desnatada. Los excedentes y el permeado salen del proceso.
-3. **Fermentos.** Se preparan a partir de leche en polvo reconstituida en un mezclador (X-301) y se cultivan en tanques con agitación y control de temperatura y pH (T-301, T-302).
-4. **Fabricación.** Las corrientes se mezclan en el colector de estandarización en la proporción calculada, la mezcla se pasteuriza (E-401) y pasa a la cuba (V-401), donde se añaden el fermento y el cuajo. La cuajada se desuera, se moldea y se prensa, se sala en salmuera (B-501), madura en cámara (C-601) y se envasa (EN-701).
-5. **Tratamiento del suero.** El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.
-
-Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en [La leche: el sustrato](#sec-leche), la cuba en [La coagulación](#sec-coagulacion) y [El desuerado](#sec-desuerado), el saladero en [El salado](#sec-salado) y la cámara en [La maduración](#sec-maduracion). El capítulo [Equipos y líneas de proceso](#sec-equipos) describe los equipos, y el capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) usa el mismo esquema para plantear el balance de materia.
-
 ## Balance de materia por etapas {#sec-balance-etapas}
 
 La @fig-flujo-balance sigue el litro de leche de vaca de la @fig-composicion a lo largo de cuatro etapas. Lo que sale de una etapa entra en la siguiente, hasta llegar a los productos finales (queso curado, nata de suero y suero en polvo) y a las dos pérdidas de agua (la merma de maduración y el agua evaporada en el secado del suero).
 
-Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería de la @fig-pfd vuelva al colector de estandarización; del mismo modo, el suero desnatado se sigue hasta su secado. El balance recoge así el destino más sencillo del suero, el suero en polvo. Hoy una parte importante del suero se fracciona por membranas para obtener concentrados de proteína, lactosa y permeado, como se explica en el capítulo [El suero: de residuo a materia prima](#sec-suero); esas rutas no se incluyen aquí para no complicar el diagrama.
+Desde el punto de vista del balance de materia, la nata de suero es un producto obtenido, aunque en la quesería del apartado siguiente (@fig-pfd) vuelva al colector donde se estandariza la leche; del mismo modo, el suero desnatado se sigue hasta su secado. El balance recoge así el destino más sencillo del suero, el suero en polvo. Hoy una parte importante del suero se fracciona por membranas para obtener concentrados de proteína, lactosa y permeado, como se explica en el capítulo [El suero: de residuo a materia prima](#sec-suero); esas rutas no se incluyen aquí para no complicar el diagrama.
 
 ::: {.content-visible when-format="html"}
 ```{mermaid}
@@ -269,6 +252,38 @@ Este balance es más sencillo que los que se plantean en ingeniería de bioproce
 ```{=typst}
 ]
 ```
+
+## Diagrama de flujo de una quesería {#sec-pfd}
+
+La @fig-pfd representa las etapas de la @tbl-etapas como lo haría un técnico de proceso: equipos con su código (tag), líneas de proceso, instrumentos y destinos de cada corriente. Corresponde a una quesería de pasta prensada que recibe leche entera y nata, estandariza la leche con desnatado y ultrafiltración, prepara sus propios fermentos y recupera la nata del suero. El dibujo sigue de forma simplificada la simbología de la norma ISO 10628-2.
+
+::: {.content-visible when-format="html"}
+![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/010/pfd_queseria.svg){#fig-pfd}
+
+:::
+
+::: {.content-visible unless-format="html"}
+```{=typst}
+#pagebreak(weak: true)
+```
+
+![Diagrama de flujo de proceso de una quesería de pasta prensada con estandarización, ultrafiltración y recuperación de nata de suero. Elaboración propia.](imagenes/010/pfd_queseria_vertical.svg){#fig-pfd height=22cm}
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+:::
+
+El diagrama se organiza en cinco bloques:
+
+1. **Recepción y almacenamiento.** La leche y la nata llegan en cisternas, se filtran, se miden (FQ, caudal totalizado), se enfrían y se almacenan en silos separados según su origen (T-101 a T-103).
+2. **Preparación de la leche.** La desnatadora estandarizadora (S-201) separa nata y leche desnatada; el módulo de ultrafiltración (M-201) concentra la proteína de una parte de la leche desnatada. Los excedentes y el permeado salen del proceso.
+3. **Fermentos.** Se preparan a partir de leche en polvo reconstituida en un mezclador (X-301) y se cultivan en tanques con agitación y control de temperatura y pH (T-301, T-302).
+4. **Fabricación.** Las corrientes se mezclan en el colector de estandarización en la proporción calculada, la mezcla se pasteuriza (E-401) y pasa a la cuba (V-401), donde se añaden el fermento y el cuajo. La cuajada se desuera, se moldea y se prensa, se sala en salmuera (B-501), madura en cámara (C-601) y se envasa (EN-701).
+5. **Tratamiento del suero.** El suero se filtra para retener los finos (F-801) y se desnata (S-801); la nata de suero vuelve al colector y el suero desnatado sale como coproducto.
+
+Cada bloque reaparece en los capítulos siguientes: la preparación de la leche en [La preparación de la leche para quesería](#sec-preparacion-leche), la cuba en [La coagulación](#sec-coagulacion) y [El desuerado](#sec-desuerado), el saladero en [El salado](#sec-salado) y la cámara en [La maduración](#sec-maduracion). El capítulo [Equipos y líneas de proceso](#sec-equipos) describe los equipos, y el capítulo [Economía del proceso: precio, balance y rendimiento](#sec-economia) usa el mismo esquema para plantear el balance de materia.
 
 ::: {.callout-note}
 ## Caso práctico: ¿por qué hay que controlar la composición del Cheddar para asegurar su calidad?
