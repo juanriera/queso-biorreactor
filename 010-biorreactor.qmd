@@ -81,8 +81,15 @@ La idea de tratar el queso como un biorreactor no es nueva. Lenoir, Lambert, Sch
 
 La cuba de quesería se parece a un fermentador industrial convencional, de cultivo sumergido, en lo esencial: un biocatalizador transforma un sustrato en condiciones que el técnico controla. En casi todo lo demás es distinta (@tbl-cuba-fermentador).
 
+```{=typst}
+// Tabla flotante: va arriba o abajo de la página en que quepa, y el texto sigue
+#place(auto, float: true)[
+#show table: set text(size: 8.5pt)
+#show table: set par(justify: false)
+```
+
 | | Fermentador convencional | Cuba de quesería |
-|:---|:---|:---|
+|:------|:-----------------|:---------------------------|
 | **Asepsia** | Con frecuencia, cultivo puro: el medio y el aire se esterilizan [@Doran2013, sec. 14.6] | La leche se pasteuriza, pero no es estéril: el fermento convive con la flora que queda y está expuesto a los bacteriófagos, la principal causa de acidificación lenta [@Fox2017, p. 160] |
 | **Oxígeno** | Muchos procesos son aerobios y necesitan aireación | Las bacterias lácticas no necesitan aireación: obtienen la energía por fermentación, y la mayoría crece bien en presencia de aire [@Fox2017, p. 152] |
 | **Producto** | Se separa del caldo en etapas posteriores | El producto es la propia cuajada, con el ácido láctico dentro; el suero es un coproducto |
@@ -90,6 +97,10 @@ La cuba de quesería se parece a un fermentador industrial convencional, de cult
 | **Fase** | Líquida, con las células en suspensión y agitación durante todo el proceso | Líquida, después gel y finalmente sólida; la agitación solo dura mientras la cuajada está en el suero |
 | **Control** | Casi siempre se miden y se corrigen en lazo cerrado el pH, la temperatura y, en los procesos aerobios, el oxígeno disuelto [@Doran2013, sec. 14.4; @ShulerKargi2002, p. 307] | El pH no se corrige durante la fabricación añadiendo ácido o base. Puede ajustarse antes, en la leche, hasta el pH de cuajado (capítulo [La preparación de la leche para quesería](#sec-preparacion-leche)); después, el técnico fija la temperatura, las dosis, los tiempos y la acción mecánica, y con ellas la relación entre acidificación y desuerado (capítulo [El mapa tecnológico del queso](#sec-mietton)). La medida del pH sirve para decidir el momento de la entrada en la salmuera |
 : Diferencias habituales entre un fermentador convencional de cultivo sumergido y la cuba de quesería. {#tbl-cuba-fermentador}
+
+```{=typst}
+]
+```
 
 ## Balance global
 

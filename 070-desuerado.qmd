@@ -178,17 +178,20 @@ Las operaciones en cuba son [@Mietton1994]:
    - se mantiene la agitación un tiempo, durante el cual la lactosa difunde desde el interior del grano, donde está más concentrada, hacia el suero diluido;
    - se evacua la mezcla de suero y agua, en la propia cuba o al separar el grano en el moldeo.
 
-   En el Brick, por ejemplo, se retira el suero hasta unos 2,5 cm por encima de la cuajada, se añade agua a 36 °C (un 50 % del peso inicial de la leche, aproximadamente lo mismo que el suero retirado) y se agita con suavidad durante 15 minutos. Si el tiempo es corto, el queso queda ácido; si es demasiado largo o se añade agua en exceso, queda insípido [@HillFerrer2021, cap. 28].
+   Dos ejemplos muestran que las condiciones dependen de la tecnología:
+
+   - En el **Gouda**, el Edam o el Maasdammer se retira, después del corte, un volumen de suero equivalente al 30–45 % del volumen de leche, y se sustituye por agua caliente, a 55–60 °C [@GuineeOCallaghan2010, p. 296]. El agua caliente contribuye además a secar el grano [@HillFerrer2021, cap. 13].
+   - En el **Brick** se retira el suero hasta unos 2,5 cm por encima de la cuajada, se añade agua a 36 °C (un 50 % del peso inicial de la leche, aproximadamente lo mismo que el suero retirado) y se agita con suavidad durante 15 minutos. Si el tiempo es corto, el queso queda ácido; si es demasiado largo o se añade agua en exceso, queda insípido [@HillFerrer2021, cap. 28].
 
    Es una extracción sólido–líquido (lixiviación) [@HillFerrer2021, cap. 13]. Recuerda a una diafiltración discontinua, porque también se sustituye fase acuosa por agua para eliminar solutos pequeños, pero aquí no hay membrana: la proteína y la grasa las retiene la red de paracaseína.
 
    Con menos lactosa se limita la acidificación posterior, y pueden fabricarse quesos relativamente húmedos sin que el pH baje demasiado: la mayoría de los quesos con más de un 40 % de humedad y un pH mínimo superior a 5,0 son lavados. La temperatura del agua regula además la humedad de la cuajada [@HillFerrer2021, cap. 13]. La lactosa que se retira depende sobre todo de la proporción de agua, que es propia de cada tecnología. La concentración tiende a igualarse dentro y fuera del grano, pero el equilibrio rara vez se alcanza [@Walstra2006].
 
-   La cantidad de agua de lavado se calcula con un balance de la lactosa [@GuineeOCallaghan2010, pp. 295–296]. Si $L_1$ es la lactosa de la fase acuosa de la leche y $L_2$ la que se busca en la fase acuosa de la cuajada (g/100 g), $C$ la masa de cuajada en el momento de retirar el suero, $S_r$ el suero retirado y $A$ el agua añadida, estas tres en kg por 100 kg de leche:
+   La cantidad de agua de lavado se calcula con un balance de la lactosa [@GuineeOCallaghan2010, pp. 295–296]. Si $L_1$ es la lactosa de la fase acuosa de la leche y $L_2$ la que se busca en la fase acuosa de la cuajada (g/100 g), $C$ la masa de los componentes de la cuajada que no difunden (grasa, proteína y cenizas coloidales), sin el agua del grano, $S_r$ el suero retirado y $A$ el agua añadida, estas tres en kg por 100 kg de leche:
 
    $$ A = \frac{(L_1 - L_2)(100 - C - S_r)}{L_2} $$
 
-   La masa de cuajada se estima a partir de los componentes que no difunden, con factores de recuperación de 0,96 para la grasa y la proteína y de 0,98 para las cenizas coloidales. Es un balance de dilución: supone que la lactosa se reparte por igual entre la fase acuosa de la cuajada y el suero diluido, de modo que da un valor de referencia.
+   El valor de $C$ se estima a partir de la composición de la leche, con factores de recuperación de 0,96 para la grasa y la proteína y de 0,98 para las cenizas coloidales. El término $100 - C - S_r$ es, por tanto, la fase acuosa que queda en la cuba, dentro y fuera del grano. Es un balance de dilución: supone que la lactosa se reparte por igual entre la fase acuosa de la cuajada y el suero diluido, de modo que da un valor de referencia.
 
 <!-- Origen de agitacion_cuba_usda.jpg: Wikimedia Commons, File:20130911-OC-RBN-3864_(9733480935).jpg
      https://commons.wikimedia.org/wiki/File:20130911-OC-RBN-3864_(9733480935).jpg
