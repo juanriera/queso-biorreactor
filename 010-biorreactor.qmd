@@ -299,10 +299,10 @@ Cada bloque reaparece en los capítulos siguientes: la preparación de la leche 
 ::: {.callout-note}
 ## Caso práctico: ¿por qué hay que controlar la composición del Cheddar para asegurar su calidad?
 
-Banks [-@Banks2007Composicion] explica por qué la industria del Cheddar clasifica los quesos por su composición y qué papel tiene cada parámetro en la calidad del queso maduro.
+La relación entre la composición del Cheddar y su calidad está bien establecida, y los quesos que quedan fuera de las especificaciones se desclasifican. Varios factores complican su control. La grasa del queso cambia con la composición estacional de la leche, y la mayoría de los laboratorios de fábrica no pueden analizar la caseína. Además, la composición adecuada depende del tiempo que vaya a madurar el queso. Banks [-@Banks2007Composicion] explica por qué la industria del Cheddar clasifica los quesos por su composición y qué papel tiene cada parámetro en la calidad del queso maduro.
 
 1. ¿Qué parámetros de composición se usan para clasificar el Cheddar y en qué intervalos debe estar un queso de primera calidad? ¿Basta con cumplirlos?
-2. ¿Por qué la humedad del queso desgrasado (*moisture in non-fat substances*, MNFS, equivalente a la HFD) es mejor índice que la humedad, y cómo se controla?
+2. ¿Por qué la humedad del queso desgrasado (HFD; en español, HQD; en inglés, MNFS, *moisture in the non-fat substance*) es mejor índice que la humedad, y cómo se controla?
 3. ¿Qué efecto tiene la acidificación en cuba, y en particular el pH al desuerado, sobre la composición del queso y su maduración?
 4. ¿Qué controla la sal en la humedad?
 

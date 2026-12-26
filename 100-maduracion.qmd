@@ -410,7 +410,7 @@ La última parte del trabajo de Sicard [-@Sicard2010] busca una trayectoria de t
 ::: {.callout-note}
 ## Caso práctico: ¿por qué no sube lo suficiente el pH de la superficie del Camembert?
 
-Spinnler y Leclercq-Perlat [-@Spinnler2007Camembert] analizan por qué, en algunos quesos tipo Camembert, la desacidificación de la superficie durante la maduración es más lenta de lo debido.
+En los quesos tipo Camembert es habitual que el pH de la superficie suba despacio durante los primeros cinco días y pase después de menos de 5 a 7,5 en menos de dos. En el centro sube mucho más despacio. Spinnler y Leclercq-Perlat [-@Spinnler2007Camembert] analizan por qué, en algunos quesos tipo Camembert, la desacidificación de la superficie durante la maduración es más lenta de lo debido.
 
 1. ¿Qué microorganismos suben el pH del Camembert y por qué el pH de su superficie cambia con facilidad?
 2. ¿Por qué el pH del centro sube más despacio que el de la superficie?

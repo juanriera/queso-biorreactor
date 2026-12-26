@@ -132,7 +132,7 @@ Dos líneas completas ilustran los extremos. En la línea de una pasta prensada 
 ::: {.callout-note}
 ## Caso práctico: se forma aceite libre en el queso crema a la salida del intercambiador de calor
 
-Farkye [-@Farkye2007QuesoCrema] analiza un defecto de una línea de queso crema: a la salida del intercambiador de calor aparece grasa libre.
+En la fabricación del queso crema, la mezcla se pasteuriza y se homogeneiza antes de la fermentación y de la formación de la cuajada, y durante el proceso se bombea y se agita. Farkye [-@Farkye2007QuesoCrema] analiza un defecto de una línea de queso crema: a la salida del intercambiador de calor aparece grasa libre.
 
 1. ¿Qué papel tiene la homogeneización de la mezcla en la fabricación del queso crema?
 2. ¿Por qué se separa la grasa?

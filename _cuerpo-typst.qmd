@@ -223,4 +223,11 @@ El libro puede consultarse en línea en #text(fill: azul)[#link("https://juanrie
 #v(15mm)
 ```
 
+{{< include 914-respuestas-cuestiones.qmd >}}
+
+```{=typst}
+#salto()
+#v(15mm)
+```
+
 {{< include 920-referencias.qmd >}}

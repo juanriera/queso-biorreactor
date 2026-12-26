@@ -159,7 +159,7 @@ Los parámetros del ajuste tienen varias aplicaciones prácticas:
 ::: {.callout-note}
 ## Caso práctico: ¿qué problemas causan los residuos de antibióticos en la leche?
 
-Sheehan [-@Sheehan2007Antibioticos] analiza qué ocurre cuando la leche de quesería contiene residuos de antibióticos, por un tiempo de espera insuficiente tras el tratamiento de las vacas o por una dosis mal administrada.
+Los antibióticos se usan para tratar las infecciones de las vacas, entre ellas la mastitis, y todos pasan a la leche en alguna medida. Por eso hay que respetar un tiempo de espera antes de entregarla. Los residuos son un problema de salud pública, por las cepas resistentes y las reacciones alérgicas, y en la quesería causan además problemas tecnológicos. Sheehan [-@Sheehan2007Antibioticos] analiza qué ocurre cuando la leche de quesería contiene residuos de antibióticos, por un tiempo de espera insuficiente tras el tratamiento de las vacas o por una dosis mal administrada.
 
 1. ¿Sobre qué actúan los residuos y de qué depende la intensidad del efecto?
 2. En un queso tipo Cheddar, ¿cómo cambia la acidificación con niveles bajos y con niveles altos de residuos, y qué consecuencias tiene sobre la duración de la fabricación, la humedad y el pH del queso?

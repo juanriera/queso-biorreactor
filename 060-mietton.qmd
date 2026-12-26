@@ -440,7 +440,7 @@ Fox et al. concluyen que ningún esquema de clasificación es del todo satisfact
 ::: {.callout-note}
 ## Caso práctico: el queso tiene poco cuerpo: ¿cómo se obtiene un queso más firme?
 
-Banks [-@Banks2007Cuerpo] plantea qué estrategias pueden adoptarse para dar más firmeza a un queso de poco cuerpo y qué efectos tiene cada una.
+Un queso de poco cuerpo tiene una estructura débil. Para obtener uno más firme se puede actuar en muchos puntos, desde la estandarización de la leche hasta la temperatura de maduración, pasando por el corte, la cocción, la agitación, el desuerado y el salado. No todos los ajustes tienen la misma eficacia, y algunos presentan inconvenientes. Banks [-@Banks2007Cuerpo] plantea qué estrategias pueden adoptarse para dar más firmeza a un queso de poco cuerpo y qué efectos tiene cada una.
 
 1. ¿Cuál es la causa estructural de un queso de poco cuerpo?
 2. Clasifica las medidas que propone Banks según actúen sobre la composición de la leche, sobre el desuerado, sobre la mineralización o sobre la proteólisis durante la maduración.

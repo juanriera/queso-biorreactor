@@ -237,7 +237,7 @@ Estas pérdidas son pérdidas de rendimiento. El capítulo [Economía del proces
 ::: {.callout-note}
 ## Caso práctico: ¿qué es el endurecimiento superficial del grano y qué problemas causa?
 
-McSweeney [-@McSweeney2007Endurecimiento] describe un defecto de la cocción de la cuajada que en inglés se llama *case hardening*: el endurecimiento superficial de los granos.
+Durante la cocción, la cuajada debe perder suero. La velocidad de calentamiento y la temperatura máxima son características de cada variedad de queso. En ocasiones, sin embargo, el exterior del grano se deshidrata y forma una capa de proteína que retiene la humedad en el interior. McSweeney [-@McSweeney2007Endurecimiento] describe un defecto de la cocción de la cuajada que en inglés se llama *case hardening*: el endurecimiento superficial de los granos.
 
 1. ¿Qué causa el endurecimiento superficial del grano?
 2. ¿Por qué una capa superficial deshidratada frena la salida del suero del grano?

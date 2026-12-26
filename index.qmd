@@ -6,4 +6,4 @@ Se da por supuesto que el lector maneja balances de materia, cinética química 
 
 Los valores numéricos que aparecen son **órdenes de magnitud o intervalos típicos** de la bibliografía de referencia. Cada tecnología concreta, cada leche y cada instalación tienen sus propios valores.
 
-Los apéndices recogen un glosario, cuestiones de repaso y las referencias bibliográficas.
+Los apéndices recogen cuatro anexos técnicos, un glosario, cuestiones de repaso, los casos prácticos resueltos, las respuestas a las cuestiones y las referencias bibliográficas.

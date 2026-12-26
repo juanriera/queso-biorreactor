@@ -268,7 +268,7 @@ Con ello entrega, al final de la cuba, un reactor sólido que madurará durante 
 ::: {.callout-note}
 ## Caso práctico: he pasado de la acidificación con fermento a la acidificación directa: ¿por qué es distinta mi mozzarella?
 
-Kindstedt [-@Kindstedt2007Acidificacion] responde a un fabricante de mozzarella de baja humedad que ha sustituido el fermento por la adición directa de un ácido a la leche y obtiene un queso distinto.
+En la mozzarella de baja humedad, el modo de acidificar la leche cambia el queso. Aunque la composición y la edad sean similares, son distintos la textura, el rallado, el fundido, la evolución durante el almacenamiento, el comportamiento en el horno, el sabor y el rendimiento. Algunos de esos cambios son ventajosos y otros no. Kindstedt [-@Kindstedt2007Acidificacion] responde a un fabricante de mozzarella de baja humedad que ha sustituido el fermento por la adición directa de un ácido a la leche y obtiene un queso distinto.
 
 1. ¿En qué se diferencian los dos modos de acidificar?
 2. ¿Por qué la acidificación directa da un queso con menos calcio y que puede retener más humedad?

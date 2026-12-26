@@ -109,7 +109,7 @@ La @fig-premaduracion resume los esquemas de preparación más habituales [@Maha
 ::: {.callout-note}
 ## Caso práctico: ¿cómo se mejoran las propiedades queseras de una leche sobrepasteurizada?
 
-McSweeney [-@McSweeney2007Sobrepasteurizada] plantea qué puede hacerse con una leche que ha recibido un tratamiento térmico más intenso que la pasteurización HTST, por accidente o de forma deliberada.
+Un calentamiento excesivo reduce la aptitud de la leche para la quesería. Hay estrategias para mejorarla, pero su eficacia es distinta y algunas tienen inconvenientes. McSweeney [-@McSweeney2007Sobrepasteurizada] plantea qué puede hacerse con una leche que ha recibido un tratamiento térmico más intenso que la pasteurización HTST, por accidente o de forma deliberada.
 
 1. ¿Qué cambios produce en la leche un tratamiento térmico más intenso que la pasteurización HTST, y qué consecuencias tiene sobre la coagulación y el desuerado?
 2. ¿Por qué puede aplicarse a propósito un tratamiento más intenso?

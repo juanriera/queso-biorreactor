@@ -43,7 +43,7 @@ La leche es una materia prima variable. Parte de esa variación puede compensars
 ::: {.callout-note}
 ## Caso práctico: ¿cómo se resuelve el problema del amargor en el queso?
 
-McSweeney [-@McSweeney2007Amargor] explica el origen del amargor del queso y qué debe revisarse cuando aparece de forma inesperada.
+El amargor es un defecto del sabor que no debe confundirse con la astringencia ni con la acidez. Es un problema serio en los quesos con poca grasa y aparece también en los que tienen poca sal. McSweeney [-@McSweeney2007Amargor] explica el origen del amargor del queso y qué debe revisarse cuando aparece de forma inesperada.
 
 1. ¿Qué compuestos causan el amargor y de qué proteína proceden?
 2. ¿Por qué el amargor es más frecuente en los quesos con poca grasa o con poca sal?

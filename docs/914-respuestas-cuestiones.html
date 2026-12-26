@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Apéndice H — Respuestas a las cuestiones de repaso – El queso como biorreactor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./920-referencias.html" rel="next">
+<link href="./912-casos-practicos.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barra de herramientas">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alternar barra lateral" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./890-anexo-cinetica.html">Apéndices</a></li><li class="breadcrumb-item"><a href="./914-respuestas-cuestiones.html"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">Respuestas a las cuestiones de repaso</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Buscar" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sitio web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">El queso como biorreactor</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Buscar"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Presentación</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./010-biorreactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">El queso como biorreactor</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./020-leche.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">La leche: el sustrato</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./030-biocatalizadores.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Los biocatalizadores: coagulantes y fermentos</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./040-preparacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">La preparación de la leche para quesería</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./050-coagulacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">La coagulación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./060-mietton.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">El mapa tecnológico del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./070-desuerado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">El desuerado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./080-acidificacion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">La acidificación</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./090-salado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">El salado</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./100-maduracion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">La maduración</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./110-suero.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">El suero: de residuo a materia prima</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./120-equipos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Equipos y líneas de proceso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./130-calidad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Factores que determinan la calidad del queso</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./140-economia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Economía del proceso: precio, balance y rendimiento</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./150-sintesis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">El queso como biorreactor: síntesis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Apéndices</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./890-anexo-cinetica.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Cinética de la acidificación y postacidificación</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./893-anexo-tamizado.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Tamizado en húmedo del grano de cuajada</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./895-anexo-analisis-imagen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Análisis de imagen del grano de cuajada</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./897-anexo-carga-caseinas.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">D</span>&nbsp; <span class="chapter-title">Carga neta de las caseínas y punto isoeléctrico</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./900-glosario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">E</span>&nbsp; <span class="chapter-title">Glosario</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./910-cuestiones.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">F</span>&nbsp; <span class="chapter-title">Cuestiones de repaso</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./912-casos-practicos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Casos prácticos resueltos</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./914-respuestas-cuestiones.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">Respuestas a las cuestiones de repaso</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./920-referencias.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">Referencias</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#sec-respuesta-1" id="toc-sec-respuesta-1" class="nav-link active" data-scroll-target="#sec-respuesta-1"><span class="header-section-number">H.1</span> Cuestión 1: cuajo y acidificación, dos mecanismos de desestabilización de la micela</a></li>
+  <li><a href="#sec-respuesta-2" id="toc-sec-respuesta-2" class="nav-link" data-scroll-target="#sec-respuesta-2"><span class="header-section-number">H.2</span> Cuestión 2: coagulación de una leche refrigerada 48 horas</a></li>
+  <li><a href="#sec-respuesta-3" id="toc-sec-respuesta-3" class="nav-link" data-scroll-target="#sec-respuesta-3"><span class="header-section-number">H.3</span> Cuestión 3: pendiente dpH/dESD en el desuerado en molde</a></li>
+  <li><a href="#sec-respuesta-4" id="toc-sec-respuesta-4" class="nav-link" data-scroll-target="#sec-respuesta-4"><span class="header-section-number">H.4</span> Cuestión 4: la trayectoria 4 con el doble de velocidad de acidificación</a></li>
+  <li><a href="#sec-respuesta-5" id="toc-sec-respuesta-5" class="nav-link" data-scroll-target="#sec-respuesta-5"><span class="header-section-number">H.5</span> Cuestión 5: cálculo de la HFD y del Ca/ESD y situación en el mapa</a></li>
+  <li><a href="#sec-respuesta-6" id="toc-sec-respuesta-6" class="nav-link" data-scroll-target="#sec-respuesta-6"><span class="header-section-number">H.6</span> Cuestión 6: un queso ácido que sigue muy mineralizado</a></li>
+  <li><a href="#sec-respuesta-7" id="toc-sec-respuesta-7" class="nav-link" data-scroll-target="#sec-respuesta-7"><span class="header-section-number">H.7</span> Cuestión 7: tiempo de salado de un queso de 15 cm</a></li>
+  <li><a href="#sec-respuesta-8" id="toc-sec-respuesta-8" class="nav-link" data-scroll-target="#sec-respuesta-8"><span class="header-section-number">H.8</span> Cuestión 8: por qué la superficie de un Camembert madura antes que el centro</a></li>
+  <li><a href="#sec-respuesta-9" id="toc-sec-respuesta-9" class="nav-link" data-scroll-target="#sec-respuesta-9"><span class="header-section-number">H.9</span> Cuestión 9: mejor litraje y peor coste de materia</a></li>
+  <li><a href="#sec-respuesta-10" id="toc-sec-respuesta-10" class="nav-link" data-scroll-target="#sec-respuesta-10"><span class="header-section-number">H.10</span> Cuestión 10: coste del kilogramo de grasa y de proteína</a></li>
+  <li><a href="#sec-respuesta-11" id="toc-sec-respuesta-11" class="nav-link" data-scroll-target="#sec-respuesta-11"><span class="header-section-number">H.11</span> Cuestión 11: litraje unitario con un coeficiente ESM/MP del 90 %</a></li>
+  <li><a href="#sec-respuesta-12" id="toc-sec-respuesta-12" class="nav-link" data-scroll-target="#sec-respuesta-12"><span class="header-section-number">H.12</span> Cuestión 12: velocidad máxima de acidificación con el modelo logístico</a></li>
+  <li><a href="#sec-respuesta-13" id="toc-sec-respuesta-13" class="nav-link" data-scroll-target="#sec-respuesta-13"><span class="header-section-number">H.13</span> Cuestión 13: qué parámetro priorizar al sustituir un fermento</a></li>
+  <li><a href="#sec-respuesta-14" id="toc-sec-respuesta-14" class="nav-link" data-scroll-target="#sec-respuesta-14"><span class="header-section-number">H.14</span> Cuestión 14: plan para localizar una pérdida de dos puntos en el coeficiente ESM/MP</a></li>
+  <li><a href="#sec-respuesta-15" id="toc-sec-respuesta-15" class="nav-link" data-scroll-target="#sec-respuesta-15"><span class="header-section-number">H.15</span> Cuestión 15: tamaño del corte y temperatura de cuajado</a></li>
+  <li><a href="#sec-respuesta-16" id="toc-sec-respuesta-16" class="nav-link" data-scroll-target="#sec-respuesta-16"><span class="header-section-number">H.16</span> Cuestión 16: dos Camembert con el mismo EST y distinto G/ES</a></li>
+  <li><a href="#sec-respuesta-17" id="toc-sec-respuesta-17" class="nav-link" data-scroll-target="#sec-respuesta-17"><span class="header-section-number">H.17</span> Cuestión 17: acidificación bajo prensa en el Beaufort y en el Emmental</a></li>
+  <li><a href="#sec-respuesta-18" id="toc-sec-respuesta-18" class="nav-link" data-scroll-target="#sec-respuesta-18"><span class="header-section-number">H.18</span> Cuestión 18: por qué un queso tipo Gruyère no alcanza el equilibrio de sal</a></li>
+  <li><a href="#sec-respuesta-19" id="toc-sec-respuesta-19" class="nav-link" data-scroll-target="#sec-respuesta-19"><span class="header-section-number">H.19</span> Cuestión 19: preparación de una leche refrigerada con más de 10⁵ ufc/mL</a></li>
+  <li><a href="#sec-respuesta-20" id="toc-sec-respuesta-20" class="nav-link" data-scroll-target="#sec-respuesta-20"><span class="header-section-number">H.20</span> Cuestión 20: estandarización de la leche de cabra y de la de vaca</a></li>
+  <li><a href="#sec-respuesta-21" id="toc-sec-respuesta-21" class="nav-link" data-scroll-target="#sec-respuesta-21"><span class="header-section-number">H.21</span> Cuestión 21: leche de final de lactación</a></li>
+  <li><a href="#sec-respuesta-22" id="toc-sec-respuesta-22" class="nav-link" data-scroll-target="#sec-respuesta-22"><span class="header-section-number">H.22</span> Cuestión 22: el amargor en la figura de factores de calidad</a></li>
+  <li><a href="#sec-respuesta-23" id="toc-sec-respuesta-23" class="nav-link" data-scroll-target="#sec-respuesta-23"><span class="header-section-number">H.23</span> Cuestión 23: una pasta prensada cocida cuajada a pH 6,20</a></li>
+  <li><a href="#sec-respuesta-24" id="toc-sec-respuesta-24" class="nav-link" data-scroll-target="#sec-respuesta-24"><span class="header-section-number">H.24</span> Cuestión 24: moldeo a pH alto y desuerado solo por gravedad</a></li>
+  <li><a href="#sec-respuesta-25" id="toc-sec-respuesta-25" class="nav-link" data-scroll-target="#sec-respuesta-25"><span class="header-section-number">H.25</span> Cuestión 25: un Gamonéu con exceso de cuajo rico en pepsina, grano desigual y despizcado</a></li>
+  <li><a href="#sec-respuesta-26" id="toc-sec-respuesta-26" class="nav-link" data-scroll-target="#sec-respuesta-26"><span class="header-section-number">H.26</span> Cuestión 26: un Gamonéu de pasta más blanca</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Hilo de Ariadna"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./890-anexo-cinetica.html">Apéndices</a></li><li class="breadcrumb-item"><a href="./914-respuestas-cuestiones.html"><span class="chapter-number">H</span>&nbsp; <span class="chapter-title">Respuestas a las cuestiones de repaso</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-respuestas" class="quarto-section-identifier">Apéndice H — Respuestas a las cuestiones de repaso</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    <div>
+    <div class="quarto-title-meta-heading">Fecha de última modificación</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">26 de diciembre de 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Este anexo responde a las preguntas del anexo <a href="910-cuestiones.html">Cuestiones de repaso</a>, con la misma numeración. Al final de cada respuesta se indican los apartados donde se trata cada concepto. Los cálculos usan las fórmulas y los datos de los capítulos; cuando un valor se ha leído en una figura, o cuando el cálculo exige una hipótesis adicional, se indica expresamente. En las cuestiones abiertas, la respuesta es una de las posibles: lo que importa es el razonamiento.</p>
+<p>Notación: EST, extracto seco total; MG, materia grasa; ESD, extracto seco desgrasado (ESD = EST − MG); HFD, humedad del queso desgrasado; G/ES, grasa sobre extracto seco; MP, materia proteica; ESM, extracto seco magro del queso, equivalente al ESD. Las composiciones se expresan en g/100 g, salvo indicación contraria.</p>
+<section id="sec-respuesta-1" class="level2" data-number="H.1">
+<h2 data-number="H.1" class="anchored" data-anchor-id="sec-respuesta-1"><span class="header-section-number">H.1</span> Cuestión 1: cuajo y acidificación, dos mecanismos de desestabilización de la micela</h2>
+<p>La micela de caseína se mantiene estable por dos elementos de su estructura, y cada agente coagulante ataca uno distinto.</p>
+<p><strong>El cuajo actúa sobre la κ-caseína de la superficie.</strong> La κ-caseína está sobre todo en la superficie de la micela, y su extremo C-terminal, el caseinomacropéptido (CMP), hidrófilo y con carga negativa, forma una capa pilosa que impide que las micelas se aproximen por repulsión estérica y electrostática. La quimosina rompe el enlace Phe105–Met106: la para-κ-caseína (residuos 1–105) queda unida a la micela y el CMP pasa a la fase acuosa. El potencial zeta baja de unos −10/−20 mV a −5/−7 mV. Cuando la hidrólisis es casi completa (alrededor del 97 % a pH 6,6), las micelas de paracaseína se agregan en presencia de Ca²⁺ y forman un gel. La micela conserva su fosfato cálcico coloidal: el gel de cuajo es mineralizado, elástico, plástico y muy contráctil.</p>
+<p><strong>La acidificación actúa sobre el fosfato cálcico coloidal del interior.</strong> Las caseínas αs1, αs2 y β se unen por sus fosfoserinas a nanoagregados de fosfato cálcico distribuidos por toda la micela; ese fosfato actúa como cemento. Al bajar el pH, el fosfato cálcico coloidal pasa a la fase soluble (la solubilización es completa hacia pH 5,2 a 40 °C, 5,0 a 20 °C y 4,6 a 4 °C, según Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span>), la micela pierde su cohesión, se disgrega en unidades más pequeñas y, al acercarse al pH isoeléctrico (≈ 4,6), las caseínas pierden su carga neta y precipitan. El gel láctico resultante está desmineralizado, tiene enlaces débiles entre minerales y caseína y es firme pero friable, sin elasticidad y poco contráctil.</p>
+<p><strong>Consecuencia.</strong> El cuajo elimina la estabilización superficial sin tocar el cemento interno; el ácido disuelve el cemento interno. Por eso los dos geles tienen propiedades opuestas, y casi todos los quesos son de coagulación mixta, en la que varía el peso relativo de cada agente.</p>
+<p><em>Dónde se explica:</em> capítulo <a href="020-leche.html">La leche: el sustrato</a>, «Las caseínas y la micela»; <a href="020-leche.html#sec-equilibrio-mineral">El equilibrio mineral y el pH</a>; capítulo <a href="050-coagulacion.html">La coagulación</a>, «Dos modos de coagulación»; <a href="050-coagulacion.html#sec-accion-quimosina">Acción de la quimosina sobre la micela</a>.</p>
+</section>
+<section id="sec-respuesta-2" class="level2" data-number="H.2">
+<h2 data-number="H.2" class="anchored" data-anchor-id="sec-respuesta-2"><span class="header-section-number">H.2</span> Cuestión 2: coagulación de una leche refrigerada 48 horas</h2>
+<p><strong>Explicación.</strong> La refrigeración a 3–5 °C durante 48–72 h modifica la leche en tres planos:</p>
+<ul>
+<li><strong>Mineral.</strong> El frío desplaza el equilibrio salino y solubiliza parte del fosfato cálcico coloidal. Tras 24 h a 3 °C, el calcio disuelto aumenta en torno a un 7 % y el fosfato disuelto un 4 %. La disolución alcanza el equilibrio en unas 24 h, de modo que a las 48 h el efecto es completo.</li>
+<li><strong>Caseínas.</strong> Aumenta la caseína soluble, sobre todo la β-caseína, que sale de la micela; las micelas se hacen más pequeñas y más hidratadas.</li>
+<li><strong>Proteólisis.</strong> La plasmina de la leche y las proteasas de los psicrotrofos degradan las caseínas β y κ. <em>Pseudomonas</em> empieza a crecer a 4–5 °C a partir del segundo día.</li>
+</ul>
+<p>El resultado es una coagulación más lenta, un gel menos firme, más finos en el suero y un rendimiento menor. Con datos de Amram et al.&nbsp;(citados por Mahaut et al. <span class="citation" data-cites="Mahaut2003">(<a href="920-referencias.html#ref-Mahaut2003" role="doc-biblioref">2003</a>)</span>), una leche refrigerada 48 h a 3 °C tiene, respecto a la leche fresca, un tiempo de floculación del 111 %, una resistencia a la ruptura del gel del 72 % y unas pérdidas de finos del 119 %.</p>
+<p><strong>Medidas correctoras.</strong> La <a href="040-preparacion.html#tbl-correcciones-leche" class="quarto-xref">Tabla&nbsp;<span>4.2</span></a> compara varias correcciones, con los valores en % de los de la leche fresca. La más eficaz es la <strong>adición de cloruro cálcico</strong> (50–200 mg/L), que aumenta el calcio soluble, el ionizado y el coloidal: con 0,2 g/L, el tiempo de floculación baja al 64 %, la resistencia a la ruptura sube al 200 % y las pérdidas de finos quedan en el 88 %. La acidificación hasta pH 6,5 también corrige bien (74, 164 y 99 %), y la maduración de 15 h a 10 °C devuelve al gel la firmeza de la leche fresca (100 %). Mantener la leche 2 h a 30 °C corrige poco (94 %); según Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>)</span>, hace falta llevar la leche a unos 50 °C o más para revertir casi por completo la disolución del fosfato cálcico, temperatura que se supera en la pasteurización. Si además la leche tiene una carga microbiana alta (más de 10⁵ ufc/mL y más de 2·10⁴ psicrotrofos/mL), debe termizarse antes de almacenarla, porque la proteólisis de los psicrotrofos no se revierte.</p>
+<p><em>Dónde se explica:</em> <a href="020-leche.html#sec-equilibrio-mineral">El equilibrio mineral y el pH</a>; capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>, «Recepción y almacenamiento en frío»; <a href="040-preparacion.html#sec-correcciones-mineral">Correcciones del equilibrio mineral</a>; <a href="050-coagulacion.html#sec-factores-coagulacion">Factores que controlan la coagulación enzimática</a>.</p>
+</section>
+<section id="sec-respuesta-3" class="level2" data-number="H.3">
+<h2 data-number="H.3" class="anchored" data-anchor-id="sec-respuesta-3"><span class="header-section-number">H.3</span> Cuestión 3: pendiente dpH/dESD en el desuerado en molde</h2>
+<p>La pendiente de un tramo es el cociente entre el descenso de pH y el aumento de ESD entre el moldeo (punto M) y el desmoldeo (cruz). Las coordenadas de las trayectorias 2 y 7 están en el texto del capítulo; las de la trayectoria 4 se han leído en la <a href="060-mietton.html#fig-mietton" class="quarto-xref">Figura&nbsp;<span>6.1</span></a>, de modo que son aproximadas.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Trayectoria</th>
+<th style="text-align: left;">Moldeo (ESD; pH)</th>
+<th style="text-align: left;">Desmoldeo (ESD; pH)</th>
+<th style="text-align: right;">ΔESD (puntos)</th>
+<th style="text-align: right;">ΔpH</th>
+<th style="text-align: right;">dpH/dESD (pH por punto de ESD)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">2. Camembert tradicional</td>
+<td style="text-align: left;">10; 6,0</td>
+<td style="text-align: left;">21; 4,7</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">−1,3</td>
+<td style="text-align: right;"><strong>−0,12</strong></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4. Pasta blanda estabilizada</td>
+<td style="text-align: left;">≈ 15,3; ≈ 6,3</td>
+<td style="text-align: left;">≈ 22,9; ≈ 5,0</td>
+<td style="text-align: right;">≈ 7,6</td>
+<td style="text-align: right;">≈ −1,3</td>
+<td style="text-align: right;"><strong>≈ −0,17</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">7. Pasta prensada cocida</td>
+<td style="text-align: left;">31; 6,5</td>
+<td style="text-align: left;">35,5; 5,3</td>
+<td style="text-align: right;">4,5</td>
+<td style="text-align: right;">−1,2</td>
+<td style="text-align: right;"><strong>≈ −0,27</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Por ejemplo, para la trayectoria 7: dpH/dESD = (5,3 − 6,5)/(35,5 − 31) = −1,2/4,5 ≈ −0,27.</p>
+<p>La pendiente es el cociente entre la velocidad de descenso del pH y la de desuerado, dpH/dESD = (dpH/dt)/(dESD/dt). Las tres trayectorias bajan aproximadamente lo mismo de pH en el molde (1,2–1,3 unidades); lo que cambia es cuánto desuerado acompaña a ese descenso:</p>
+<ul>
+<li><strong>Trayectoria 2.</strong> Es la menos inclinada: el queso llega al molde casi sin desuerar (ESD ≈ 10 %, muy próximo al de la leche) y en el molde pierde suero y se acidifica a la par. La acidificación marca el ritmo del desuerado: en un gel mixto la estructura, primero de tipo cuajo, gana permeabilidad a medida que se acidifica, y eso permite que el desuerado continúe. Los dos procesos avanzan acoplados y ninguno limita por sí solo.</li>
+<li><strong>Trayectoria 4.</strong> Situación intermedia: una parte del desuerado se ha hecho en la cuba (el tramo horizontal llega a un ESD ≈ 15 %), y en el molde la acidificación avanza algo más deprisa que el desuerado.</li>
+<li><strong>Trayectoria 7.</strong> Es la más inclinada: el pH baja casi a ESD constante. El proceso limitante en el molde es el <strong>desuerado</strong>, porque la mayor parte ya se hizo en la cuba (corte fino, agitación y cocción). La cuajada, muy desuerada, apenas puede perder más suero (según Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>)</span>, cuando la humedad baja hasta un 55 % aproximadamente, lo que limita la contracción ya no es la permeabilidad, sino la consistencia de la red), y en el molde domina la acidificación.</li>
+</ul>
+<p>Leído de otra forma: cuanto más inclinada es la pendiente, más se acidifica el queso por cada punto de ESD ganado, es decir, más acidificación ocurre después de que el suero haya salido. Por eso el Ca/ESD de la trayectoria 7 (2,9–3,1 %) es mucho mayor que el de la 2 (0,6–0,7 %): el calcio solubilizado en el molde ya no tiene suero con el que salir.</p>
+<p><em>Dónde se explica:</em> <a href="060-mietton.html#sec-pendiente">Lectura técnica: la pendiente de la trayectoria</a>; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «Las tres etapas: cuba, molde y oreo»; capítulo <a href="070-desuerado.html">El desuerado</a>, «Mecanismos del desuerado»; <a href="070-desuerado.html#sec-sineresis-cuantitativa">Una aproximación cuantitativa</a>.</p>
+</section>
+<section id="sec-respuesta-4" class="level2" data-number="H.4">
+<h2 data-number="H.4" class="anchored" data-anchor-id="sec-respuesta-4"><span class="header-section-number">H.4</span> Cuestión 4: la trayectoria 4 con el doble de velocidad de acidificación</h2>
+<p>Si se duplica dpH/dt sin cambiar dESD/dt, la pendiente del tramo en molde se duplica, de ≈ −0,17 a ≈ −0,34 unidades de pH por punto de ESD. Hay dos lecturas posibles, según cómo se decida el desmoldeo.</p>
+<p><strong>a) Desmoldeo al mismo tiempo, es decir, al mismo ESD (≈ 22,9 %).</strong> Extrapolando la recta, el pH bajaría 2,6 unidades, hasta 3,7, lo que es imposible: el descenso está limitado por el pH asintótico de la curva de acidificación (<em>K</em>), que depende del fermento, de la lactosa disponible y de la capacidad tampón. En la práctica la trayectoria se curvaría y se estabilizaría hacia el pH final de las cuajadas mixtas más ácidas (4,7–4,85). El desmoldeo se desplazaría <strong>verticalmente hacia abajo</strong>, hacia la zona de las trayectorias 2 y 3.</p>
+<p><strong>b) Desmoldeo a un pH fijo (≈ 5,0).</strong> El pH objetivo se alcanzaría con menos desuerado: ESD ≈ 15,3 + 1,3/0,34 ≈ 19 % en lugar de ≈ 22,9 %. El desmoldeo se desplazaría <strong>hacia la izquierda</strong>: un queso más húmedo, con una HFD más alta.</p>
+<p><strong>Efecto sobre la Ca/ESD.</strong> En el caso a, el queso pierde suero a un pH más bajo durante todo el desuerado en molde, de modo que sale más calcio con el suero: el Ca/ESD bajaría del intervalo 1,7–2,3 % de la trayectoria 4 hacia el de las trayectorias 3 (1,1–1,5 %) o 2 (0,6–0,7 %). En el caso b el pH al desmoldeo es el mismo, pero el queso sale más húmedo y conserva en ese suero parte del calcio disuelto, que saldrá en la medida en que siga desuerando durante el oreo y el salado, ya a pH bajo.</p>
+<p><strong>Efecto sobre la textura.</strong> Es lo que predice la regla de la cinética de desuerado de Mietton et al.: a igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico. La cuajada sería más desmineralizada, de pasta más plástica, frágil y friable, con menos poder tampón, y se acercaría a la de un Camembert. La propia acidificación más rápida, al aumentar la permeabilidad del gel mixto, tendería además a acelerar algo el desuerado, de modo que la hipótesis de un desuerado constante es una simplificación.</p>
+<p><em>Dónde se explica:</em> capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «La regla de la cinética de desuerado»; <a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a>; <a href="080-acidificacion.html#sec-modelos-acidificacion">Modelos sigmoides y sus parámetros</a>; capítulo <a href="080-acidificacion.html">La acidificación</a>, «Acidificación, desmineralización y textura».</p>
+</section>
+<section id="sec-respuesta-5" class="level2" data-number="H.5">
+<h2 data-number="H.5" class="anchored" data-anchor-id="sec-respuesta-5"><span class="header-section-number">H.5</span> Cuestión 5: cálculo de la HFD y del Ca/ESD y situación en el mapa</h2>
+<p>Datos: EST = 60 %, MG = 30 %, Ca = 0,85 %.</p>
+<p><span class="math display">\[ \mathrm{HFD} = \frac{100 - \mathrm{EST}}{100 - \mathrm{MG}} \times 100 = \frac{40}{70} \times 100 = \text{57,1}\ \% \]</span></p>
+<p><span class="math display">\[ \mathrm{Ca/ESD} = \frac{\mathrm{Ca}}{\mathrm{EST} - \mathrm{MG}} \times 100 = \frac{\text{0,85}}{30} \times 100 = \text{2,83}\ \% \]</span></p>
+<p><span class="math display">\[ \mathrm{G/ES} = \frac{30}{60} \times 100 = 50\ \% \]</span></p>
+<p><strong>Situación en el mapa.</strong> Un Ca/ESD de 2,83 % cae en el intervalo de la trayectoria 6 (2,6–3,0 %) y cerca del de la 7 (2,9–3,1 %), lo que corresponde a un pH al desmoldeo en torno a 5,3. La HFD de 57 % está entre la del Emmental (54–56 %) y la de las pastas prensadas no cocidas con ojos (58–61 %).</p>
+<p><strong>Familia tecnológica.</strong> Es una cuajada <strong>enzimática</strong>, desuerada en la cuba a pH alto y muy mineralizada: una <strong>pasta prensada semicocida</strong>, en el límite con las cocidas. La <a href="060-mietton.html#tbl-indicadores-ordenes" class="quarto-xref">Tabla&nbsp;<span>6.2</span></a> lo confirma: está más desuerado y más mineralizado que la pasta prensada no cocida tipo Edam (HFD 62,5–63 %, Ca/ESD 2,5–2,7 %) y algo menos que la cocida tipo Emmental (HFD 55–56 %, Ca/ESD 2,9–3,1 %). Con un G/ES del 50 % es un queso graso según el Codex (<a href="060-mietton.html#tbl-codex-grasa" class="quarto-xref">Tabla&nbsp;<span>6.5</span></a>).</p>
+<p><strong>Precaución.</strong> Si el análisis corresponde a un queso madurado, la HFD puede haber bajado por la merma de agua durante la maduración, y la HFD al desmoldeo habría sido algo mayor. El Ca/ESD, en cambio, no depende de la pérdida de agua, y por eso es el indicador más útil para formular hipótesis sobre la tecnología. Son hipótesis, no una reconstrucción: trayectorias distintas pueden llevar a composiciones finales parecidas.</p>
+<p><em>Dónde se explica:</em> <a href="060-mietton.html#sec-agua-minerales">Agua y minerales: los indicadores de caracterización del queso</a>; <a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a>; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «Uso inverso de la figura»; <a href="060-mietton.html#sec-clasificacion-oficial">La clasificación oficial de los quesos</a>.</p>
+</section>
+<section id="sec-respuesta-6" class="level2" data-number="H.6">
+<h2 data-number="H.6" class="anchored" data-anchor-id="sec-respuesta-6"><span class="header-section-number">H.6</span> Cuestión 6: un queso ácido que sigue muy mineralizado</h2>
+<p>La acidificación solubiliza el fosfato cálcico coloidal, pero el calcio solubilizado <strong>solo abandona el queso si sale con el suero</strong>. Si el pH baja cuando la cuajada ya se ha desuerado, el calcio pasa de la forma coloidal a la soluble, pero se queda en la fase acuosa del queso. El calcio total del queso, y con él el Ca/ESD, no cambia: lo que cambia es su reparto entre la micela y la disolución.</p>
+<p>El ejemplo de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span> lo muestra con claridad. Durante el desuerado en molde, el Comté pasa de pH ≈ 6,5 a ≈ 5,1, pero su Ca/ESD se mantiene en ≈ 3,0 %, porque llega al molde con un EST ≈ 40 % y apenas pierde suero. El Carré de l’Est, que sigue perdiendo suero mientras se acidifica (EST de ≈ 22 a ≈ 38 %), baja de ≈ 3,25 a ≈ 1,9 % de Ca/ESD.</p>
+<p>Por eso el Ca/ESD es un resultado acumulado de la trayectoria: depende del pH que tenía la cuajada mientras salía cada fracción de suero, no del pH final del queso. El <strong>pH al desmoldeo</strong> es una buena aproximación solo cuando la mayor parte del suero sale cerca de ese momento. Y por eso Fox et al. <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">2017</a>)</span> consideran el contenido de calcio un registro de la acidificación más fiable que el pH del queso maduro: refleja el pH de la cuajada al desuerado.</p>
+<p>Un queso así conserva su poder tampón alto. El Comté, por ejemplo, alcanza el mismo nivel de proteólisis que un Camembert o un Saint-Paulin a un pH mucho más bajo, porque está más tamponado al estar más mineralizado.</p>
+<p><em>Dónde se explica:</em> <a href="020-leche.html#sec-equilibrio-mineral">El equilibrio mineral y el pH</a>; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «Un ejemplo: tres cuajadas durante el desuerado en molde»; <a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a>; capítulo <a href="080-acidificacion.html">La acidificación</a>, «Acidificación, desmineralización y textura»; <a href="130-calidad.html#sec-factores-calidad-control">Los factores y dónde se controlan</a>.</p>
+</section>
+<section id="sec-respuesta-7" class="level2" data-number="H.7">
+<h2 data-number="H.7" class="anchored" data-anchor-id="sec-respuesta-7"><span class="header-section-number">H.7</span> Cuestión 7: tiempo de salado de un queso de 15 cm</h2>
+<p>La penetración de la sal se describe con la segunda ley de Fick, y la profundidad de penetración crece con la raíz cuadrada del tiempo, <span class="math inline">\(x \propto \sqrt{D^{*} t}\)</span>. El tiempo necesario para alcanzar el mismo perfil de sal crece, por tanto, con el cuadrado del espesor:</p>
+<p><span class="math display">\[ t_2 = t_1 \left(\frac{L_2}{L_1}\right)^2 = 48\ \text{h} \times \left(\frac{15}{10}\right)^2 = 48 \times \text{2,25} = 108\ \text{h} \]</span></p>
+<p>Unas <strong>108 h</strong>, 4,5 días, frente a los 2 días del queso de 10 cm. Aumentar el espesor un 50 % multiplica el tiempo por 2,25.</p>
+<p>El mismo resultado se obtiene razonando sobre el contenido medio de sal. La sal absorbida por unidad de superficie es <span class="math inline">\(M_t \propto \sqrt{t}\)</span> <span class="citation" data-cites="Geurts1972">(<a href="920-referencias.html#ref-Geurts1972" role="doc-biblioref">Geurts, 1972</a>)</span>, y el contenido de sal del queso es <span class="math inline">\(100\,M_t\,S/G\)</span>. En una placa salada por las dos caras, <span class="math inline">\(S/G \propto 1/L\)</span>, de modo que el contenido medio de sal es proporcional a <span class="math inline">\(\sqrt{t}/L\)</span>; para mantenerlo constante, <span class="math inline">\(t\)</span> tiene que crecer con <span class="math inline">\(L^2\)</span>.</p>
+<p><strong>Hipótesis del cálculo:</strong></p>
+<ul>
+<li>Misma composición del queso (humedad, grasa, pH) y, por tanto, el mismo coeficiente de difusión aparente <span class="math inline">\(D^{*}\)</span>.</li>
+<li>Misma salmuera: concentración, temperatura y agitación.</li>
+<li>Geometría semejante, con la difusión controlada por el espesor. En un queso cilíndrico que solo cambia de altura, las caras laterales también absorben sal y la proporcionalidad con <span class="math inline">\(L^2\)</span> es solo aproximada; en superficies curvas la relación con <span class="math inline">\(\sqrt{t}\)</span> se pierde con el tiempo.</li>
+<li>Intercambio controlado por la difusión dentro del queso, no por el estado de la superficie (una corteza seca o muy cerrada frena la entrada de sal).</li>
+<li>Se busca el mismo contenido medio de sal o el mismo perfil, no el equilibrio entre superficie y centro, que tarda mucho más.</li>
+</ul>
+<p><em>Dónde se explica:</em> <a href="090-salado.html#sec-salado-transferencia">El salado como transferencia de materia</a>; <a href="090-salado.html#sec-factores-salado">Factores que afectan al salado</a>; <a href="070-desuerado.html#sec-sineresis-cuantitativa">Una aproximación cuantitativa</a> (el mismo razonamiento aplicado al desuerado).</p>
+</section>
+<section id="sec-respuesta-8" class="level2" data-number="H.8">
+<h2 data-number="H.8" class="anchored" data-anchor-id="sec-respuesta-8"><span class="header-section-number">H.8</span> Cuestión 8: por qué la superficie de un Camembert madura antes que el centro</h2>
+<p>El Camembert es un reactor heterogéneo: los agentes de maduración de la superficie no llegan al centro, y lo que llega se desplaza por difusión.</p>
+<ol type="1">
+<li><strong>La flora de superficie desacidifica la corteza.</strong> <em>G. candidum</em> (desde el día 3) y <em>P. camemberti</em> (micelio visible hacia los días 5–6) consumen el lactato. Desde el día 7 el pH de la superficie sube, hasta unos 7,5 hacia el día 10, mientras el centro sigue a pH bajo (≈ 4,8 al comenzar el afinado).</li>
+<li><strong>Los gradientes se transmiten por difusión.</strong> El lactato migra hacia la corteza, donde se consume, y el amoníaco formado en la superficie migra hacia el interior. Con un coeficiente de difusión efectivo de unos 4·10⁻¹⁰ m²/s, una diferencia de concentración a lo largo de 1 cm tarda unos 3 días en reducirse a la mitad, y el tiempo crece con el cuadrado de la distancia (<span class="math inline">\(t \propto L^2/D^{*}\)</span>).</li>
+<li><strong>Las enzimas del moho no migran.</strong> Las moléculas grandes apenas se desplazan en la matriz, de modo que las proteasas de <em>P. camemberti</em> se quedan en la superficie. Lo que llega al interior son las condiciones: la subida del pH favorece la acción de la plasmina, y la proteólisis del interior se debe sobre todo a ella y al coagulante residual.</li>
+<li><strong>El fosfato cálcico migra hacia fuera.</strong> Al subir el pH en la superficie precipitan fosfatos de calcio, y el calcio y el fosfato disueltos del interior migran hacia fuera. En un Camembert maduro, alrededor del 80 % del calcio y del 50 % del fosfato inorgánico están en los pocos milímetros exteriores. El interior se desmineraliza.</li>
+</ol>
+<p>Según Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>)</span>, la pasta se vuelve blanda y casi fluida cuando se cumplen a la vez cuatro condiciones: HFD superior al 67 %, pH superior a 5,2, al menos un 60 % de la αs1-caseína degradada y un contenido de fosfato cálcico no muy alto. Esas condiciones se alcanzan primero bajo la corteza y avanzan hacia el centro como un frente. Mientras los dos frentes no se encuentran, queda en el centro una banda más pálida y firme (<a href="100-maduracion.html#fig-camembert-foto" class="quarto-xref">Figura&nbsp;<span>10.3</span></a>). En el afinado de referencia de Sicard <span class="citation" data-cites="Sicard2010">(<a href="920-referencias.html#ref-Sicard2010" role="doc-biblioref">2010</a>)</span>, a los 40 días el centro aún no estaba afinado.</p>
+<p><em>Dónde se explica:</em> <a href="100-maduracion.html#sec-reactor-solido">Un reactor en estado sólido</a>; <a href="100-maduracion.html#sec-afinado-camembert">El Camembert, de la cuba al afinado</a>; <a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>; <a href="030-biocatalizadores.html#sec-enzimas-leche">Enzimas propias de la leche</a>.</p>
+</section>
+<section id="sec-respuesta-9" class="level2" data-number="H.9">
+<h2 data-number="H.9" class="anchored" data-anchor-id="sec-respuesta-9"><span class="header-section-number">H.9</span> Cuestión 9: mejor litraje y peor coste de materia</h2>
+<p>El litraje unitario mide litros de leche por kilo de <strong>queso húmedo</strong>. No distingue si el queso pesa más porque ha retenido más extracto seco o porque ha retenido más agua, ni qué componentes forman ese extracto seco. Hay tres situaciones en las que puede mejorar el litraje y empeorar el coste de materia.</p>
+<p><strong>a) El queso sale más húmedo.</strong> Se obtienen más kilos con los mismos litros, pero se ha sustituido extracto seco por agua. Es lo que ocurre en la fabricación analizada en el capítulo <a href="140-economia.html">Economía del proceso: precio, balance y rendimiento</a> (<a href="140-economia.html#tbl-comparacion" class="quarto-xref">Tabla&nbsp;<span>14.10</span></a>):</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indicador</th>
+<th style="text-align: right;">Estándar</th>
+<th style="text-align: right;">Real</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Litraje unitario (L/kg)</td>
+<td style="text-align: right;">7,967</td>
+<td style="text-align: right;">7,882</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">EST del queso (%)</td>
+<td style="text-align: right;">52,00</td>
+<td style="text-align: right;">49,95</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Recuperación de MG (%)</td>
+<td style="text-align: right;">83,99</td>
+<td style="text-align: right;">78,65</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coeficiente ESM/MP (%)</td>
+<td style="text-align: right;">92,0</td>
+<td style="text-align: right;">91,5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Consumo de MG (g/kg de queso)</td>
+<td style="text-align: right;">321,5</td>
+<td style="text-align: right;">323,7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Consumo de MP (g/kg de queso)</td>
+<td style="text-align: right;">271,7</td>
+<td style="text-align: right;">267,6</td>
+</tr>
+</tbody>
+</table>
+<p>El litraje es mejor, pero la recuperación de grasa y el coeficiente ESM/MP son peores. Por cada kilo de queso se ha gastado <strong>más grasa</strong> que en el estándar (323,7 frente a 321,5 g), aunque se hayan usado menos litros: la leche era más grasa (MG/MP 1,210 frente a 1,183) y esa grasa se ha perdido en el suero. A precios estándar (5,524 €/kg de MG y 9,848 €/kg de MP), el coste por kilo de queso parece incluso algo menor (4,42 € frente a 4,45 €), porque el queso lleva más agua. Referido al extracto seco, el empeoramiento es claro:</p>
+<ul>
+<li>estándar: (0,3215 × 5,524 + 0,2717 × 9,848)/0,5200 = 4,452/0,5200 ≈ <strong>8,56 €/kg de EST</strong>;</li>
+<li>real: (0,3237 × 5,524 + 0,2676 × 9,848)/0,4995 = 4,423/0,4995 ≈ <strong>8,86 €/kg de EST</strong>,</li>
+</ul>
+<p>un 3,4 % más caro. La descomposición de la desviación lo confirma: el efecto rendimiento cuesta unos 81 € por fabricación, y solo el efecto composición (el queso más húmedo) lo compensa en apariencia.</p>
+<p><strong>b) La leche es más rica o más cara.</strong> Con una leche más rica en proteína se necesitan menos litros por kilo, pero cada litro cuesta más, porque la leche se paga por composición. Si además lleva un exceso de grasa respecto a la estandarización prevista, una parte de ese exceso se pierde en el suero, de modo que se paga grasa que no llega al queso.</p>
+<p><strong>c) Cambia el precio de la materia.</strong> La desviación por precio depende del mercado y de la compra de leche, no de la tecnología; un litraje bueno puede coincidir con una materia más cara.</p>
+<p>La conclusión es que el rendimiento debe medirse con indicadores que no dependan de la humedad del queso: la recuperación de grasa y el coeficiente ESM/MP.</p>
+<p><em>Dónde se explica:</em> <a href="140-economia.html#sec-litros-kilo">Por qué los litros por kilo no bastan</a>; <a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>; <a href="140-economia.html#sec-desviaciones">Análisis de las desviaciones de una fabricación</a>.</p>
+</section>
+<section id="sec-respuesta-10" class="level2" data-number="H.10">
+<h2 data-number="H.10" class="anchored" data-anchor-id="sec-respuesta-10"><span class="header-section-number">H.10</span> Cuestión 10: coste del kilogramo de grasa y de proteína</h2>
+<p>Datos: coste de la leche en fábrica 0,60 €/L; MG = 41 g/L; MP = 34 g/L; reparto 40/60. Como la composición está ya en g/L, no hace falta convertirla con la densidad.</p>
+<p><span class="math display">\[ \text{Precio MG} = \frac{\text{0,60} \times \text{0,40}}{41} \times 1000 = \frac{\text{0,24}}{\text{0,041}} = \text{5,85}\ \text{€/kg} \]</span></p>
+<p><span class="math display">\[ \text{Precio MP} = \frac{\text{0,60} \times \text{0,60}}{34} \times 1000 = \frac{\text{0,36}}{\text{0,034}} = \text{10,59}\ \text{€/kg} \]</span></p>
+<p>Con un reparto del 50 %:</p>
+<p><span class="math display">\[ \text{Precio MG} = \frac{\text{0,30}}{\text{0,041}} = \text{7,32}\ \text{€/kg} \qquad \text{Precio MP} = \frac{\text{0,30}}{\text{0,034}} = \text{8,82}\ \text{€/kg} \]</span></p>
+<p><strong>Por qué la proteína es más cara incluso con un reparto del 50 %.</strong> El precio por kilo es el coste asignado dividido entre los kilos del componente. Con el mismo coste asignado (0,30 € por litro), la proteína está en menor concentración que la grasa (34 frente a 41 g/L), de modo que el mismo dinero se reparte entre menos kilogramos. Solo con una leche en la que MP ≥ MG resultaría la proteína igual o más barata con ese reparto.</p>
+<p>El reparto 40/60, que es un criterio habitual de las empresas, acentúa la diferencia. Responde a que la industria quesera valora más la proteína: es la que forma la red del queso y determina el rendimiento, y es la que el ganadero apenas puede modificar con la alimentación (0,1–0,2 puntos, frente a hasta un punto en la grasa).</p>
+<p><em>Dónde se explica:</em> <a href="140-economia.html#sec-precio-leche">La construcción del precio de la leche</a>.</p>
+</section>
+<section id="sec-respuesta-11" class="level2" data-number="H.11">
+<h2 data-number="H.11" class="anchored" data-anchor-id="sec-respuesta-11"><span class="header-section-number">H.11</span> Cuestión 11: litraje unitario con un coeficiente ESM/MP del 90 %</h2>
+<p>Se sigue el procedimiento de la <a href="140-economia.html#tbl-estandar" class="quarto-xref">Tabla&nbsp;<span>14.7</span></a>: MP en cuba 34,11 g/L, MG en cuba 40,35 g/L, queso con un 25 % de ESM (250 g/kg) y un 27 % de MG.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Paso</th>
+<th style="text-align: right;">Estándar (92 %)</th>
+<th style="text-align: right;">Nuevo (90 %)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ESM obtenido por litro (g/L)</td>
+<td style="text-align: right;">34,11 × 0,92 = 31,38</td>
+<td style="text-align: right;">34,11 × 0,90 = 30,70</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Litraje unitario (L/kg)</td>
+<td style="text-align: right;">250/31,38 = 7,967</td>
+<td style="text-align: right;">250/30,70 = <strong>8,144</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Consumo de MP (g/kg)</td>
+<td style="text-align: right;">271,7</td>
+<td style="text-align: right;">277,8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Consumo de MG (g/kg)</td>
+<td style="text-align: right;">321,5</td>
+<td style="text-align: right;">328,6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Recuperación de MG (%)</td>
+<td style="text-align: right;">83,99</td>
+<td style="text-align: right;">82,17</td>
+</tr>
+</tbody>
+</table>
+<p>La bajada de dos puntos del coeficiente supone <strong>0,177 L más por kilo de queso</strong>, un 2,2 % más de leche: <strong>177 L más por cada 1000 kg de queso</strong>.</p>
+<p><strong>Valoración por cada 1000 kg de queso</strong>, a los precios del presupuesto (5,524 €/kg de MG y 9,848 €/kg de MP):</p>
+<ul>
+<li>proteína: 177 L × 34,11 g/L = 6,04 kg de MP × 9,848 €/kg ≈ <strong>59,5 €</strong>;</li>
+<li>grasa: 177 L × 40,35 g/L = 7,14 kg de MG × 5,524 €/kg ≈ <strong>39,5 €</strong>. El queso sigue teniendo un 27 % de grasa, de modo que toda esa grasa adicional se pierde en el suero: la recuperación baja del 84,0 al 82,2 %;</li>
+<li>total: ≈ <strong>99 € por cada 1000 kg de queso</strong>.</li>
+</ul>
+<p>Si se valora directamente al coste de la leche en fábrica (0,583 €/L), resultan 177 × 0,583 ≈ 103 €. La diferencia se debe a que el precio de la materia del presupuesto se calculó con la composición de la leche presupuestada (42,2 g/L de MG y 35,5 g/L de MP), no con la de la leche en cuba del estándar.</p>
+<p>Con la producción anual del ejemplo del capítulo (163 795 kg de queso a la salida del salado), dos puntos de coeficiente equivalen a unos 16 000 € al año.</p>
+<p><em>Dónde se explica:</em> <a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>.</p>
+</section>
+<section id="sec-respuesta-12" class="level2" data-number="H.12">
+<h2 data-number="H.12" class="anchored" data-anchor-id="sec-respuesta-12"><span class="header-section-number">H.12</span> Cuestión 12: velocidad máxima de acidificación con el modelo logístico</h2>
+<p><span class="math display">\[ V_{max} = \frac{r\,(A - K)}{4} = \frac{\text{0,60} \times (\text{6,60} - \text{5,30})}{4} = \frac{\text{0,60} \times \text{1,30}}{4} = \text{0,195}\ \text{unidades de pH/h} \]</span></p>
+<p>En el modelo logístico la curva es simétrica y el punto de inflexión está en el 50 % del descenso, es decir, a pH (6,60 + 5,30)/2 = 5,95.</p>
+<p><strong>Por qué no puede compararse con el <em>r</em> de Gompertz.</strong> Los dos modelos tienen la misma notación, pero el parámetro <em>r</em> no significa lo mismo en cada uno, porque las funciones tienen formas distintas:</p>
+<ul>
+<li>en el logístico, el punto de inflexión está en el 50 % del descenso y <span class="math inline">\(V_{max} = r(A - K)/4\)</span>;</li>
+<li>en el de Gompertz, la curva es asimétrica, el punto de inflexión está en el 63,2 % del descenso (<span class="math inline">\(1 - 1/e\)</span>) y <span class="math inline">\(V_{max} = r(A - K)/e\)</span>.</li>
+</ul>
+<p>Dos curvas con la misma amplitud y la misma velocidad máxima tienen un <em>r</em> logístico <span class="math inline">\(4/e\)</span> ≈ 1,47 veces el de Gompertz. Para la curva del enunciado, el modelo de Gompertz con la misma <span class="math inline">\(V_{max}\)</span> tendría <span class="math inline">\(r = \text{0,195}\,e/\text{1,30}\)</span> ≈ 0,41 h⁻¹, no 0,60. Al ajustar los dos modelos a unos mismos datos la relación se aparta de ese valor, porque una forma es simétrica y la otra no. Las asíntotas <em>A</em> y <em>K</em>, en cambio, tienen el mismo significado en los dos modelos. Por eso, en un histórico de fabricaciones hay que ajustar siempre el mismo modelo.</p>
+<p><em>Dónde se explica:</em> <a href="080-acidificacion.html#sec-modelos-acidificacion">Modelos sigmoides y sus parámetros</a>.</p>
+</section>
+<section id="sec-respuesta-13" class="level2" data-number="H.13">
+<h2 data-number="H.13" class="anchored" data-anchor-id="sec-respuesta-13"><span class="header-section-number">H.13</span> Cuestión 13: qué parámetro priorizar al sustituir un fermento</h2>
+<p><strong>Parámetro prioritario: el pH final, <em>K</em>.</strong> Es el parámetro más relevante de la curva, porque marca el límite de la desmineralización, que solo se alcanza si el suero sigue saliendo hasta ese pH, y con ella condiciona la textura y la maduración. Además es el que menos se puede corregir con el proceso sin alterar otras cosas.</p>
+<p><strong>Parámetros que se corrigen con el proceso:</strong></p>
+<ul>
+<li><strong><em>t</em><sub>i</sub> (posición de la curva en el tiempo).</strong> Se ajusta con la <strong>dosis de siembra</strong>: duplicar la dosis adelanta la curva un tiempo de generación (alrededor de 1 h para mesófilos a 32–35 °C) sin cambiar <em>r</em> ni <span class="math inline">\(V_{max}\)</span>. También con la temperatura o con el formato del fermento (semidirecto frente a directo).</li>
+<li><strong><em>V</em><sub>max</sub> y <em>r</em> (velocidad).</strong> Se ajustan con la <strong>temperatura</strong>, dentro del intervalo de la cepa: hasta el óptimo, subirla aumenta <em>r</em>, adelanta <em>t</em><sub>i</sub> y eleva <span class="math inline">\(V_{max}\)</span>.</li>
+</ul>
+<p><strong>Parámetros que dependen de la cepa:</strong></p>
+<ul>
+<li><strong><em>K</em>.</strong> Depende del fermento y del sustrato disponible, y de la capacidad tampón de la leche. En algunos fermentos depende también de la temperatura (en el TA050 varía más de 0,5 unidades entre 32 y 40 °C), pero corregirlo con la temperatura cambia a la vez la velocidad y la planificación. En el queso, el pH final puede subirse limitando la lactosa de la cuajada con el deslactosado, pero no bajarse más allá del límite de la cepa.</li>
+<li><strong>La forma de la curva (<em>ν</em> en el modelo de Richards).</strong> Depende sobre todo de la cepa: entre 0,36 y 1,45 en el fermento mesófilo MA11 y entre 3,3 y 6,5 en el termófilo TA050, sin solaparse. Dentro de cada cepa varía también con la temperatura.</li>
+</ul>
+<p>Además de la curva, hay que considerar los criterios de selección que recoge la <a href="130-calidad.html#fig-factores-calidad" class="quarto-xref">Figura&nbsp;<span>13.1</span></a>: sensibilidad a los fagos, propiedades en la maduración y velocidad de lisis.</p>
+<p><strong>Procedimiento:</strong> al menos tres fabricaciones paralelas (referencia y candidato), con leche de composición estandarizada para que la capacidad tampón sea constante, ajuste del mismo modelo a todas las curvas y comparación de los parámetros entre fabricaciones. La dispersión que hay que tener en cuenta es la variabilidad entre fabricaciones independientes; el intervalo de confianza del ajuste de una sola curva no la sustituye.</p>
+<p><em>Dónde se explica:</em> <a href="080-acidificacion.html#sec-modelos-acidificacion">Modelos sigmoides y sus parámetros</a>; <a href="080-acidificacion.html#sec-variables-acidificacion">Efecto de las variables de proceso</a>; capítulo <a href="080-acidificacion.html">La acidificación</a>, «Los parámetros de acidificación como herramienta de control»; <a href="090-salado.html#sec-postacidificacion">El fenómeno de la postacidificación</a>; <a href="130-calidad.html">Factores que determinan la calidad del queso</a>.</p>
+</section>
+<section id="sec-respuesta-14" class="level2" data-number="H.14">
+<h2 data-number="H.14" class="anchored" data-anchor-id="sec-respuesta-14"><span class="header-section-number">H.14</span> Cuestión 14: plan para localizar una pérdida de dos puntos en el coeficiente ESM/MP</h2>
+<p><strong>Magnitud.</strong> Con los datos de la <a href="140-economia.html#tbl-estandar" class="quarto-xref">Tabla&nbsp;<span>14.7</span></a>, dos puntos de coeficiente suponen unos 0,18 L más por kilo de queso y unos 99 € por cada 1000 kg (<a href="#sec-respuesta-11">cuestión 11</a>): del orden de 16 000 € al año en la quesería del ejemplo.</p>
+<p><strong>Observación previa.</strong> El coeficiente ESM/MP se calcula con la <strong>proteína de la leche en cuba</strong>. Las pérdidas del balance líquido (recepción → cuba) quedan fuera de él por definición: si la quesería mide bien la leche en cuba, esas pérdidas no pueden explicar un coeficiente bajo. Pueden influir de dos formas indirectas: si la MP en cuba no se mide sino que se calcula a partir de la recepción, o si hay errores de volumen o de muestreo en la propia cuba. El plan tiene, por tanto, tres etapas.</p>
+<p><strong>1. Verificar las medidas.</strong> Antes de buscar pérdidas, hay que descartar errores, porque un error de medida puede confundirse con una pérdida:</p>
+<ul>
+<li>calibración de básculas, contadores y caudalímetros de leche en cuba y de queso;</li>
+<li>muestreo de la leche en cuba y del queso (representatividad, momento) y error analítico del laboratorio;</li>
+<li>cálculo del ESM del queso (EST y MG) en el mismo estado que el estándar (por ejemplo, a la salida del salado).</li>
+</ul>
+<p><strong>2. Balance líquido, por semanas.</strong> Aunque no explique el coeficiente, conviene cerrarlo a la vez, porque las causas de pérdida suelen ser comunes:</p>
+<ul>
+<li>balance semanal con los depósitos vacíos, por componentes (MG y MP) y con los totales de la semana;</li>
+<li>revisión de válvulas, juntas y arrastres de fin de línea (demasiado cortos, pérdida de materia; demasiado largos, dilución);</li>
+<li>control de existencias.</li>
+</ul>
+<p><strong>3. Balance de producción (cuba → queso).</strong> Es donde se explica una caída del coeficiente. Hay que analizar:</p>
+<ul>
+<li><strong>El suero.</strong> Grasa y proteína en el suero, y cantidad de finos de cuba y de moldeo. La grasa del suero indica la calidad del corte: en un queso con un 50 % de G/ES debe ser inferior al 0,3 %.</li>
+<li><strong>La coagulación y el corte.</strong> Corte por firmeza y no por tiempo (un corte a firmeza inadecuada puede costar un 3 % de la caseína), estado de las liras y de los útiles de corte, intensidad de la agitación, bombas de cuajada.</li>
+<li><strong>La calidad de la leche.</strong> Proteólisis antes del desuerado: plasmina, según el tiempo de almacenamiento y el estado sanitario (−1 a −4 %), proteasas de psicrotrofos (hasta −5 % de la proteína), recuento de células somáticas. La proporción de caseína en la proteína total puede bajar sin que cambie la proteína total.</li>
+<li><strong>La acidificación.</strong> Premaduración y dosis de siembra excesivas (−1 a −5 % por proteólisis de los fermentos), y pH de la cuajada al prensado: cuanto más bajo, más fosfato cálcico se pierde con el suero (de unos 6–7 g de minerales por 100 g de paracaseína a pH 6,3–6,4 a unos 2 g a pH 5,5).</li>
+<li><strong>Los demás componentes del ESM.</strong> El coeficiente incluye lactosa, lactato y sales. Un cambio en el salado o en la lactosa residual lo modifica sin que cambie la recuperación de proteína. El deslactosado actúa por las dos vías: reduce la lactosa del queso y, según Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>)</span>, supone una pérdida de rendimiento del 2 al 3 %.</li>
+</ul>
+<p>Cada causa tiene un responsable distinto (preparación de la leche, quesería, laboratorio, compras), y por eso conviene separar el balance por tramos.</p>
+<p><em>Dónde se explica:</em> <a href="140-economia.html#sec-balance">El balance de materia</a>; <a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>; <a href="050-coagulacion.html#sec-corte">El punto de corte</a>; <a href="070-desuerado.html#sec-desuerado-cuba">Desuerado en cuba</a>.</p>
+</section>
+<section id="sec-respuesta-15" class="level2" data-number="H.15">
+<h2 data-number="H.15" class="anchored" data-anchor-id="sec-respuesta-15"><span class="header-section-number">H.15</span> Cuestión 15: tamaño del corte y temperatura de cuajado</h2>
+<p>La regla de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span> dice que, a igual velocidad de acidificación, todo lo que frena la sinéresis refuerza el carácter láctico de la cuajada, y todo lo que la acelera refuerza el carácter enzimático.</p>
+<p><strong>Cortar en trozos más grandes → carácter más láctico.</strong> Con trozos mayores la superficie de desuerado es menor y el recorrido del suero mayor. El caudal es proporcional a la superficie e inversamente proporcional al recorrido (ley de Darcy), y el tiempo característico de desuerado crece con el cuadrado del tamaño del grano: un grano de lado doble desuera unas cuatro veces más despacio. La cuajada sigue perdiendo suero cuando el pH ya ha bajado, de modo que el queso sale más húmedo y más desmineralizado. Es una de las medidas que proponen Mietton et al.&nbsp;para reforzar el carácter láctico con leches ricas en caseína (oveja, búfala o leche de vaca enriquecida por ultrafiltración), junto con bajar la temperatura o el pH de cuajado, alargar el endurecimiento del gel y limitar la agitación.</p>
+<p><strong>Subir la temperatura de cuajado → carácter más enzimático.</strong> En la tabla de factores del capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, la temperatura de cuajado tiene la intensidad máxima (+++) a favor del carácter enzimático, porque da un gel más organizado. El gel de cuajo es muy contráctil, sobre todo a temperatura elevada, y la sinéresis se acelera: el suero sale antes de que el pH baje, y la cuajada sale más mineralizada.</p>
+<p>Hay que tener en cuenta un efecto secundario: la temperatura actúa también sobre los fermentos. Hasta el óptimo de la cepa, una temperatura más alta acelera la acidificación, lo que iría en sentido láctico; por encima del óptimo la frena (en el fermento mesófilo MA11, la <span class="math inline">\(V_{max}\)</span> es menor a 37 °C que a 32 °C). La regla se formula «a igual velocidad de acidificación».</p>
+<p><em>Dónde se explica:</em> capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «La regla de la cinética de desuerado» y «Factores que refuerzan el carácter láctico o enzimático»; <a href="070-desuerado.html#sec-sineresis-cuantitativa">Una aproximación cuantitativa</a>; capítulo <a href="050-coagulacion.html">La coagulación</a>, «Dos modos de coagulación»; <a href="080-acidificacion.html#sec-variables-acidificacion">Efecto de las variables de proceso</a>.</p>
+</section>
+<section id="sec-respuesta-16" class="level2" data-number="H.16">
+<h2 data-number="H.16" class="anchored" data-anchor-id="sec-respuesta-16"><span class="header-section-number">H.16</span> Cuestión 16: dos Camembert con el mismo EST y distinto G/ES</h2>
+<p><span class="math display">\[ \mathrm{MG} = \mathrm{EST} \times \mathrm{G/ES} \qquad \mathrm{ESD} = \mathrm{EST} - \mathrm{MG} \qquad \mathrm{H_2O} = 100 - \mathrm{EST} \]</span></p>
+<p><span class="math display">\[ \mathrm{H_2O/ESD} = \frac{100 - \mathrm{EST}}{\mathrm{ESD}} \qquad \mathrm{HFD} = \frac{100 - \mathrm{EST}}{100 - \mathrm{MG}} \times 100 \]</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Queso A</th>
+<th style="text-align: right;">Queso B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">EST (%)</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">44</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">G/ES (%)</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">50</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MG (%)</td>
+<td style="text-align: right;">44 × 0,40 = 17,6</td>
+<td style="text-align: right;">44 × 0,50 = 22,0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ESD (%)</td>
+<td style="text-align: right;">26,4</td>
+<td style="text-align: right;">22,0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">H₂O (%)</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">56</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">H₂O/ESD (g/g)</td>
+<td style="text-align: right;">56/26,4 = <strong>2,12</strong></td>
+<td style="text-align: right;">56/22,0 = <strong>2,55</strong></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">HFD (%)</td>
+<td style="text-align: right;">56/82,4 = <strong>68,0</strong></td>
+<td style="text-align: right;">56/78,0 = <strong>71,8</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>El queso A está más desuerado.</strong> Los dos tienen la misma agua respecto al queso entero, pero la grasa prácticamente no fija agua: el queso B tiene menos extracto seco desgrasado para la misma agua, de modo que su HFD es más alta. A igual EST, un queso más graso tiene la misma humedad pero una HFD mayor.</p>
+<p><strong>EST necesario para que B tenga el grado de desuerado de A.</strong> Se busca HFD = 0,680 con G/ES = 0,50. Con las fórmulas que despejan la composición a partir de los indicadores (en tanto por uno):</p>
+<p><span class="math display">\[ \mathrm{EST} = \frac{1 - \mathrm{HFD}}{1 - \mathrm{HFD} \cdot \mathrm{G/ES}} = \frac{1 - \text{0,680}}{1 - \text{0,680} \times \text{0,50}} = \frac{\text{0,320}}{\text{0,660}} = \text{0,485} \]</span></p>
+<p>El queso B debería tener un <strong>EST del 48,5 %</strong> (MG = 24,2 %). Comprobación: ESD = 24,2 %, H₂O = 51,5 %, H₂O/ESD = 2,12 y HFD = 51,5/75,8 = 68,0 %.</p>
+<p>Es la conclusión de la tabla 18 de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span>: para aumentar la relación grasa/extracto seco de un queso manteniendo su grado de desuerado, hay que aumentar también su EST.</p>
+<p><em>Dónde se explica:</em> <a href="060-mietton.html#sec-agua-minerales">Agua y minerales: los indicadores de caracterización del queso</a>.</p>
+</section>
+<section id="sec-respuesta-17" class="level2" data-number="H.17">
+<h2 data-number="H.17" class="anchored" data-anchor-id="sec-respuesta-17"><span class="header-section-number">H.17</span> Cuestión 17: acidificación bajo prensa en el Beaufort y en el Emmental</h2>
+<p>La diferencia se explica por el <strong>isómero del lactato</strong> que produce cada fermento y por la fermentación propiónica que se busca o se evita. Los datos son de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span>.</p>
+<ul>
+<li><em>Streptococcus thermophilus</em> (y <em>Lactococcus lactis</em>) producen exclusivamente lactato L(+).</li>
+<li><em>Lactobacillus helveticus</em> produce lactato DL, y <em>Lb. delbrueckii</em>, lactato D(−).</li>
+<li>Las bacterias propiónicas, responsables en parte de los ojos de las pastas cocidas, <strong>fermentan preferentemente el lactato L(+)</strong>: con una mezcla de los dos isómeros, consumen el L(+) más deprisa que el D(−) <span class="citation" data-cites="Crow1986">(<a href="920-referencias.html#ref-Crow1986" role="doc-biblioref">Crow, 1986</a>)</span>, y la capacidad de usar cada uno varía entre cepas.</li>
+</ul>
+<p><strong>Emmental.</strong> Se busca una apertura abundante, con ojos grandes, que procede de la fermentación propiónica. Se usa la simbiosis entre <em>S. thermophilus</em> y los lactobacilos para una acidificación rápida bajo prensa y una producción de lactato L(+) suficiente como sustrato de las bacterias propiónicas. La maduración en cava caliente (19–24 °C) favorece la fermentación. Al desmoldeo hay unos 750 mg/100 g de L(+) (62 % del lactato), y al final de la maduración el lactato ha bajado a 200–600 mg/100 g y el ácido propiónico llega a 200–700 mg/100 g.</p>
+<p><strong>Beaufort.</strong> No se busca ninguna apertura, de modo que hay que <strong>evitar</strong> la fermentación propiónica. Se acidifica bajo prensa solo con lactobacilos, que producen sobre todo lactato D(−) y DL, un sustrato que las propiónicas aprovechan menos, y se madura a baja temperatura (≤ 15 °C). Al final de la maduración el lactato sigue alto (1000–1500 mg/100 g) y el propiónico es mínimo (5–20 mg/100 g). Su G/ES más alto (&gt; 50 %) también va en contra de la apertura: la apertura se ve favorecida por una relación grasa/extracto seco más baja <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref"><span class="nocase">Mietton et&nbsp;al.</span>, 1994</a>)</span>.</p>
+<p>El Comté es intermedio: usa los mismos fermentos que el Emmental, pero busca una apertura limitada, con una maduración más fría (≤ 19 °C).</p>
+<p><em>Dónde se explica:</em> capítulo <a href="100-maduracion.html">La maduración</a>, «Lactosa residual, lactato y citrato».</p>
+</section>
+<section id="sec-respuesta-18" class="level2" data-number="H.18">
+<h2 data-number="H.18" class="anchored" data-anchor-id="sec-respuesta-18"><span class="header-section-number">H.18</span> Cuestión 18: por qué un queso tipo Gruyère no alcanza el equilibrio de sal</h2>
+<p>La penetración de la sal es un proceso de difusión que sigue la segunda ley de Fick:</p>
+<p><span class="math display">\[ \frac{\partial C}{\partial t} = D^{*}\,\frac{\partial^2 C}{\partial x^2} \]</span></p>
+<p>La profundidad alcanzada crece con la raíz cuadrada del tiempo (<span class="math inline">\(x \propto \sqrt{D^{*} t}\)</span>), y el tiempo necesario para igualar las concentraciones a lo largo de una distancia <em>L</em> crece con su cuadrado (<span class="math inline">\(t \propto L^2/D^{*}\)</span>). En un queso grande se combinan tres factores desfavorables:</p>
+<ol type="1">
+<li><strong>La distancia.</strong> Es la causa principal. Un Camembert alcanza el equilibrio en 7–8 días tras el salado en salmuera, y un Roquefort en unas 15 semanas. En un queso grande, la distancia hasta el centro es varias veces mayor, y el tiempo crece con su cuadrado.</li>
+<li><strong>Un coeficiente de difusión bajo.</strong> <span class="math inline">\(D^{*}\)</span> es un coeficiente aparente, mucho menor que el de la sal en agua libre (0,1–0,3 cm²/día frente a 1,0 cm²/día a 12 °C <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>)</span>), porque la red de caseína y la grasa obstaculizan el paso de los iones. Aumenta casi linealmente con la humedad: es de unos 0,14 cm²/día en un queso de ≈ 37 % de humedad, como el Emmental, frente a unos 0,22 cm²/día en un queso azul de ≈ 50 %. Una pasta cocida, muy desuerada, está en el extremo bajo.</li>
+<li><strong>Las condiciones cambian durante la maduración.</strong> El queso pierde agua por la superficie, se forma la corteza y <span class="math inline">\(D^{*}\)</span> disminuye a medida que baja la humedad.</li>
+</ol>
+<p><strong>Orden de magnitud</strong> (cálculo ilustrativo, con un recorrido supuesto de 5 cm hasta el centro, que no procede de la bibliografía): <span class="math inline">\(t \approx L^2/D^{*} = 25/\text{0,14} \approx 180\)</span> días. Ese es el tiempo característico para que la sal se haga notar en el centro; acercarse al equilibrio exige varias veces ese tiempo, y en ese plazo el queso ya ha madurado y se ha consumido. Por eso en los quesos grandes tipo Gruyère el equilibrio no llega a alcanzarse <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref"><span class="nocase">Mietton et&nbsp;al.</span>, 1994</a>)</span>.</p>
+<p>Una consecuencia práctica es que en estos quesos la sal tiene un gradiente permanente, de modo que la actividad de agua, y con ella la actividad microbiana y enzimática, no es la misma en la superficie que en el centro.</p>
+<p><em>Dónde se explica:</em> <a href="090-salado.html#sec-salado-transferencia">El salado como transferencia de materia</a>; <a href="100-maduracion.html#sec-reactor-solido">Un reactor en estado sólido</a>.</p>
+</section>
+<section id="sec-respuesta-19" class="level2" data-number="H.19">
+<h2 data-number="H.19" class="anchored" data-anchor-id="sec-respuesta-19"><span class="header-section-number">H.19</span> Cuestión 19: preparación de una leche refrigerada con más de 10⁵ ufc/mL</h2>
+<p>Con más de 10⁵ ufc/mL de flora total (y, en general, más de 2·10⁴ psicrotrofos/mL), el esquema A, almacenamiento en frío y maduración en caliente, no es adecuado: está reservado a leches de calidad bacteriológica excelente. Corresponden los <strong>esquemas B o C</strong>. Se describe el esquema B (<a href="040-preparacion.html#fig-premaduracion" class="quarto-xref">Figura&nbsp;<span>4.2</span></a>); el C difiere en que la maduración en frío se interrumpe con una refrigeración (R) a 6–8 °C, lo que da una leche algo más ácida al día siguiente.</p>
+<p><strong>Día anterior a la fabricación (D−1)</strong></p>
+<ol type="1">
+<li><strong>Recepción y control.</strong> Medida del volumen, análisis de composición, recuento total y de psicrotrofos, inhibidores.</li>
+<li><strong>Termización (T₁), 63–65 °C durante 15–20 s.</strong> Reduce la flora psicrotrofa antes de que crezca. <em>Pseudomonas</em> empieza a crecer a 4–5 °C desde el segundo día, y sus proteasas termorresistentes degradan la caseína, reducen el rendimiento (hasta un 5 % de la proteína) y dan amargor. La termización actúa antes de que se acumulen esas enzimas.</li>
+<li><strong>Maduración en frío, a 10–12 °C, con un fermento (F₁) y cloruro cálcico.</strong> Cumple los objetivos de la estandarización biológica: devuelve a la leche su aptitud para la coagulación, produce factores de crecimiento por una acidificación biológica y empieza a regular el pH. Según la <a href="040-preparacion.html#tbl-correcciones-leche" class="quarto-xref">Tabla&nbsp;<span>4.2</span></a>, una maduración de 15 h a 10 °C con un 0,1 % de fermento devuelve a la leche refrigerada la firmeza de la leche fresca, y el CaCl₂ refuerza la corrección.</li>
+</ol>
+<p><strong>Día de fabricación (D)</strong></p>
+<ol start="4" type="1">
+<li><strong>Estandarización.</strong> Proteína ajustada entre 35 y 40 g/L (ultrafiltración, retentado, caseinato o microfiltración) y grasa ajustada a la proteína para obtener el G/ES del queso.</li>
+<li><strong>Pasteurización (T₂), 72 °C durante 15 s.</strong> Destruye la mayor parte de la flora original y de la sembrada en la maduración en frío, y reduce así las contaminaciones arrastradas de la premaduración. No elimina los bacteriófagos, que resisten este tratamiento: su control depende de la higiene, del aislamiento de la sala de fermentos y de la rotación de cultivos. Una pasteurización moderada apenas modifica el calcio soluble y desnaturaliza poca proteína sérica.</li>
+<li><strong>Maduración en caliente, a 30–35 °C durante 1–2 h, con el fermento de fabricación (F₂) y cloruro cálcico (80–200 mg/L).</strong> Lleva la leche al pH de cuajado y deja los fermentos activos para dirigir la acidificación durante el desuerado. Es una etapa decisiva: el pH de cuajado fija los tiempos de fabricación y la mineralización de la cuajada, y, por tanto, su posición de partida en el mapa (<a href="060-mietton.html#fig-mietton" class="quarto-xref">Figura&nbsp;<span>6.1</span></a>).</li>
+<li><strong>Adición del cuajo</strong> a la temperatura de cuajado y con la dosis de la tecnología.</li>
+</ol>
+<p><em>Dónde se explica:</em> capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>, «Recepción y almacenamiento en frío», «Estandarización de la proteína y de la grasa» y «Estandarización biológica: siembra y maduración de la leche»; <a href="040-preparacion.html#sec-tratamientos-termicos">Tratamientos térmicos</a>; <a href="040-preparacion.html#sec-correcciones-mineral">Correcciones del equilibrio mineral</a>; <a href="030-biocatalizadores.html#sec-fermentos">Fermentos lácticos</a>.</p>
+</section>
+<section id="sec-respuesta-20" class="level2" data-number="H.20">
+<h2 data-number="H.20" class="anchored" data-anchor-id="sec-respuesta-20"><span class="header-section-number">H.20</span> Cuestión 20: estandarización de la leche de cabra y de la de vaca</h2>
+<p><strong>Por qué.</strong> La relación entre grasa y caseína de la leche determina sobre todo el G/ES del queso: con un proceso constante, la relación MG/caseína de la leche se correlaciona bien con el G/ES del queso. En los datos de recepción (<a href="020-leche.html#fig-gp-lactosa" class="quarto-xref">Figura&nbsp;<span>2.7</span></a>), la relación MG/MP:</p>
+<ul>
+<li>en la <strong>vaca</strong> apenas cambia (1,12–1,15): la estandarización puede mantenerse casi fija;</li>
+<li>en la <strong>cabra</strong> varía de 1,33 en julio y agosto a 1,50 en diciembre: la grasa varía mucho más que la proteína, y en invierno hay que retirar más grasa para mantener el G/ES.</li>
+</ul>
+<p>(En la oveja la relación se mantiene, entre 1,29 y 1,35, pero la grasa y la proteína absolutas cambian mucho, y su estacionalidad afecta más al rendimiento que al G/ES.)</p>
+<p><strong>Qué cambiaría si no se estandarizara.</strong> Según la fórmula de Mahaut et al. <span class="citation" data-cites="Mahaut2003">(<a href="920-referencias.html#ref-Mahaut2003" role="doc-biblioref">2003</a>)</span>,</p>
+<p><span class="math display">\[ \frac{G_f/\mathrm{EST}_f}{1 - G_f/\mathrm{EST}_f} = \frac{a}{b}\,\frac{G_l}{\mathrm{ESD}_l} \]</span></p>
+<p>donde <em>a</em> y <em>b</em> son los coeficientes de recuperación de la grasa y del extracto seco desgrasado, el subíndice <em>f</em> se refiere al queso y el <em>l</em>, a la leche. Con coeficientes constantes, la relación G/ES/(1 − G/ES) del queso es proporcional a la relación entre grasa y extracto seco desgrasado de la leche. Como aproximación (usando MG/MP como indicador de la relación MG/ESD de la leche, lo que supone que el resto del ESD varía en la misma proporción que la proteína): si un queso de cabra tiene un 45 % de G/ES en verano y la relación MG/MP sube de 1,33 a 1,50 (+12,8 %), la relación 0,45/0,55 = 0,818 pasa a 0,818 × 1,128 = 0,923, y el G/ES a 0,923/1,923 ≈ <strong>48 %</strong>. El queso cambiaría de composición a lo largo del año, con consecuencias:</p>
+<ul>
+<li><strong>Legales y comerciales:</strong> el queso se clasifica por su grasa sobre el extracto seco (<a href="060-mietton.html#tbl-codex-grasa" class="quarto-xref">Tabla&nbsp;<span>6.5</span></a>), y un G/ES variable dificulta cumplir una especificación fija.</li>
+<li><strong>Sobre la tecnología:</strong> con una tecnología fija, una parte del exceso de grasa queda retenida y cambia la composición del queso; otra se pierde en el suero y aumentan las pérdidas; y cambia la expulsión del suero, con ella la lactosa retenida, la acidificación y el extracto seco. La grasa refuerza el carácter láctico de la cuajada (más HFD) y frena la sinéresis.</li>
+<li><strong>Sobre el rendimiento y su control:</strong> el rendimiento variaría de forma sistemática a lo largo del año, y esa variación enmascararía los problemas tecnológicos reales.</li>
+</ul>
+<p>La grasa del queso no se corrige en la cuba: hay que preparar la leche con la grasa necesaria para cubrir la retención y las pérdidas previstas.</p>
+<p><em>Dónde se explica:</em> <a href="020-leche.html#sec-variacion-estacional">Variación estacional de la composición</a>; capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>, «Estandarización de la proteína y de la grasa» y «La leche cambia a lo largo del año»; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «Factores que refuerzan el carácter láctico o enzimático»; <a href="140-economia.html#sec-rendimiento">El rendimiento: recuperación de grasa y coeficiente ESM/MP</a>.</p>
+</section>
+<section id="sec-respuesta-21" class="level2" data-number="H.21">
+<h2 data-number="H.21" class="anchored" data-anchor-id="sec-respuesta-21"><span class="header-section-number">H.21</span> Cuestión 21: leche de final de lactación</h2>
+<p><strong>Consecuencias en la coagulación.</strong> Las leches de final de lactación tienen una relación Ca/N más baja (Mocquot et al., citados por Mahaut et al. <span class="citation" data-cites="Mahaut2003">(<a href="920-referencias.html#ref-Mahaut2003" role="doc-biblioref">2003</a>)</span>: 0,20 en las leches «lentas» frente a 0,23 en las normales). Con menos calcio respecto al nitrógeno:</p>
+<ul>
+<li>el tiempo de coagulación se alarga, porque la fase de agregación de las micelas de paracaseína necesita calcio;</li>
+<li>el gel es más blando y frágil, desuera peor y el rendimiento es menor;</li>
+<li>al final de la lactación aumentan también los activadores del plasminógeno, de modo que hay más plasmina activa y más proteólisis.</li>
+</ul>
+<p><strong>Consecuencias en la acidificación.</strong> La lactosa es el sustrato de los fermentos. Con menos lactosa se reducen la fermentación y el descenso del pH, con efectos sobre la textura y la maduración: el pH final de la curva (<em>K</em>) puede quedar más alto y la desmineralización de la cuajada es menor. En las leches de oveja y de cabra, el mínimo de lactosa coincide con el final de la campaña (4,57 % en octubre en la oveja, 4,58 % en julio en la cabra). Al interpretar la acidificación hay que considerar también la lactosa referida a la fase acuosa y la capacidad tampón, que no depende solo de la lactosa.</p>
+<p><strong>Correcciones:</strong></p>
+<ul>
+<li><strong>Cloruro cálcico</strong> (50–200 mg/L): aumenta el calcio soluble, el ionizado y el coloidal, acorta la coagulación, da un gel más firme y reduce los finos. Por encima de ≈ 1 g/L la firmeza disminuye.</li>
+<li><strong>Ajuste del pH de cuajado</strong> por maduración con fermentos (en caliente, 30–35 °C durante 1 h, con CaCl₂; o en frío, 0,1 % de fermento a 10–12 °C durante 15 h), o con glucono-δ-lactona o CO₂. Bajar el pH de cuajado acorta la coagulación y da un gel más firme.</li>
+<li><strong>Estandarización de la proteína</strong> a 35–40 g/L (ultrafiltración, retentado, caseinatos), porque la proteína explica la mayor parte de la variación de la firmeza del gel entre leches.</li>
+<li><strong>Acidificación:</strong> si la tecnología incluye deslactosado, conviene reducirlo, porque retira un sustrato que ya es escaso. Como la dosis de siembra solo desplaza la curva en el tiempo y no corrige la falta de sustrato, hay que vigilar el pH alcanzado en cada etapa (pH al desmoldeo) y ajustar los tiempos. La adición de leche en polvo, una de las correcciones del equilibrio mineral, aporta también lactosa; su efecto sobre el carácter de la cuajada es claramente láctico (+++ en la tabla de factores de Mietton et al.), lo que hay que tener en cuenta.</li>
+</ul>
+<p><em>Dónde se explica:</em> <a href="020-leche.html#sec-variacion-estacional">Variación estacional de la composición</a>; capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>, «La leche cambia a lo largo del año» y «Estandarización biológica: siembra y maduración de la leche»; <a href="040-preparacion.html#sec-correcciones-mineral">Correcciones del equilibrio mineral</a>; <a href="030-biocatalizadores.html#sec-enzimas-leche">Enzimas propias de la leche</a>; <a href="050-coagulacion.html#sec-factores-coagulacion">Factores que controlan la coagulación enzimática</a>; <a href="080-acidificacion.html#sec-variables-acidificacion">Efecto de las variables de proceso</a>.</p>
+</section>
+<section id="sec-respuesta-22" class="level2" data-number="H.22">
+<h2 data-number="H.22" class="anchored" data-anchor-id="sec-respuesta-22"><span class="header-section-number">H.22</span> Cuestión 22: el amargor en la figura de factores de calidad</h2>
+<p>El amargor aparece cuando se acumulan péptidos hidrófobos que las peptidasas de los fermentos no degradan con rapidez suficiente. Es, por tanto, un desequilibrio entre la producción de péptidos (proteólisis primaria) y su degradación (proteólisis secundaria). Recorriendo la <a href="130-calidad.html#fig-factores-calidad" class="quarto-xref">Figura&nbsp;<span>13.1</span></a> de arriba abajo:</p>
+<p><strong>Leche cruda</strong></p>
+<ul>
+<li><em>Calidad microbiológica</em> (higiene, temperatura y tiempo en la explotación, el transporte y la fábrica): las proteasas termorresistentes de <em>Pseudomonas</em> resisten la pasteurización. Con leches de 5·10⁶ <em>Pseudomonas</em>/mL aparece amargor en pastas blandas y en pastas prensadas cocidas.</li>
+<li><em>Composición: enzimas</em> y <em>recuento de células somáticas</em>: las células somáticas son una fuente de proteasas, y la plasmina aumenta al final de la lactación y en las mastitis.</li>
+</ul>
+<p><strong>Leche de quesería</strong></p>
+<ul>
+<li><em>Termización y pasteurización:</em> la termización limita la flora psicrotrofa; la pasteurización no inactiva la plasmina (incluso aumenta su actividad).</li>
+</ul>
+<p><strong>Coagulante (tipo y dosis)</strong></p>
+<ul>
+<li>Es el factor más directo. La quimosina libera de la β-caseína el péptido β-CN (193–209), que es amargo <span class="citation" data-cites="Fox2017">(<a href="920-referencias.html#ref-Fox2017" role="doc-biblioref">Fox et&nbsp;al., 2017</a>)</span>. Los coagulantes poco específicos cortan por muchos puntos: la cardosina corta nueve enlaces de la αs1-caseína y seis de la β-caseína donde la quimosina corta uno y dos, y según el criterio de hidrofobicidad de Ney, todos los péptidos de la αs1-caseína y cuatro de los de la β-caseína que forma son amargos <span class="citation" data-cites="Macedo1996">(<a href="920-referencias.html#ref-Macedo1996" role="doc-biblioref">Macedo et&nbsp;al., 1996</a>)</span>. Los cardos de actividad proteolítica alta empeoran el amargor de la Torta del Casar <span class="citation" data-cites="Ordiales2013">(<a href="920-referencias.html#ref-Ordiales2013" role="doc-biblioref">Ordiales et&nbsp;al., 2013</a>)</span>, y la pasta de cordero dio un sabor algo más amargo en el queso de Murcia al Vino <span class="citation" data-cites="JarosRohm2017">(<a href="920-referencias.html#ref-JarosRohm2017" role="doc-biblioref">Jaros y Rohm, 2017</a>)</span>.</li>
+<li><em>Retención del coagulante</em> (figura: cuajada y suero, cocción, acidificación): la cantidad de coagulante que queda en la cuajada depende del pH al desuerado y de la cocción. Es más soluble a pH alto y la cocción a 52–55 °C lo inactiva en gran parte; por eso pesa más en las pastas blandas y en las prensadas no cocidas.</li>
+</ul>
+<p><strong>Fermento (criterios de selección)</strong></p>
+<ul>
+<li><em>Propiedades en la maduración</em> y <em>velocidad de lisis:</em> las peptidasas, que degradan los péptidos amargos, se liberan cuando las bacterias se lisan. Un fermento con poca actividad peptidásica o que se lisa poco deja acumularse los péptidos.</li>
+<li><em>Sensibilidad a los fagos</em> y <em>producción de ácido:</em> una acidificación anormal cambia el pH y la retención del coagulante. En pastas blandas, una lactosa residual excesiva provoca sabores ácidos o amargos.</li>
+</ul>
+<p><strong>Queso fresco: salado</strong></p>
+<ul>
+<li>La sal frena la hidrólisis de la β-caseína que da el péptido amargo: un salado insuficiente favorece el amargor.</li>
+</ul>
+<p><strong>Maduración</strong> (temperatura, humedad relativa y tiempo; agentes: cuajo, enzimas de la leche, enzimas del fermento, cultivo secundario, flora adventicia)</p>
+<ul>
+<li>En el Camembert, una temperatura de afinado por encima de 14 °C aumenta el amargor, y una mala implantación de <em>P. camemberti</em> da una capa bajo la corteza muy fluida y amarga.</li>
+</ul>
+<p><strong>Composición del queso</strong> (humedad, pH, NaCl)</p>
+<ul>
+<li>La HFD, la sal en la humedad y el pH fijan la actividad de agua y las condiciones en que trabajan todas estas enzimas; el pH condiciona además la retención del coagulante y la actividad de la plasmina.</li>
+</ul>
+<p><strong>Lectura de diagnóstico.</strong> Ante un amargor, la figura orienta las preguntas en el orden del proceso: calidad microbiológica de la leche y tiempo de almacenamiento; tipo, dosis y retención del coagulante (pH al desuerado, cocción); fermento (cepas, lisis, fagos); sal en la humedad; temperatura de maduración. Muchos factores interactúan, y conviene comparar con la composición del lote (HFD, NaCl/H₂O, pH) antes de atribuir la causa a uno solo. El <a href="912-casos-practicos.html#sec-solucion-calidad">caso del capítulo 13</a> desarrolla las preguntas que propone McSweeney <span class="citation" data-cites="McSweeney2007Amargor">(<a href="920-referencias.html#ref-McSweeney2007Amargor" role="doc-biblioref">2007</a>)</span>.</p>
+<p><em>Dónde se explica:</em> <a href="130-calidad.html">Factores que determinan la calidad del queso</a>; <a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>; <a href="100-maduracion.html#sec-afinado-camembert">El Camembert, de la cuba al afinado</a>; capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>, «Coagulantes»; <a href="030-biocatalizadores.html#sec-enzimas-leche">Enzimas propias de la leche</a>; capítulo <a href="040-preparacion.html">La preparación de la leche para quesería</a>, «Recepción y almacenamiento en frío».</p>
+</section>
+<section id="sec-respuesta-23" class="level2" data-number="H.23">
+<h2 data-number="H.23" class="anchored" data-anchor-id="sec-respuesta-23"><span class="header-section-number">H.23</span> Cuestión 23: una pasta prensada cocida cuajada a pH 6,20</h2>
+<p><strong>El gel de partida no es el de una pasta prensada.</strong> Un pH de cuajado de 6,20 cae en el intervalo del gel <strong>mixto</strong> de la <a href="050-coagulacion.html#tbl-tipos-gel" class="quarto-xref">Tabla&nbsp;<span>5.2</span></a> (6,15–6,45; Camembert, Brie, azules), no en el de cuajo dominante (6,55–6,75), que es el de las pastas prensadas. A ese pH el gel se forma deprisa y es firme, pero ya ha solubilizado parte del fosfato cálcico coloidal, y la dosis alta de fermento hace que el pH siga bajando durante todo el trabajo en cuba.</p>
+<p><strong>La trayectoria en el mapa.</strong> El tramo horizontal de la cuba no empieza en pH ≈ 6,5, como en la trayectoria 7, sino en 6,2, y durante el largo trabajo necesario para llegar a un ESD ≈ 30 % se inclina hacia abajo, porque la acidificación avanza a la vez que el desuerado. La cuajada llega al molde seca, como la de una pasta cocida, pero con un pH sensiblemente más bajo. Ninguna de las siete trayectorias del mapa combina ese extracto seco con ese pH en el moldeo.</p>
+<p><strong>Defectos esperables.</strong></p>
+<ol type="1">
+<li><strong>Pérdidas en cuba.</strong> El corte fino, la agitación larga y la cocción son las acciones que admite una cuajada enzimática poco desmineralizada, contráctil y resistente. La cuajada mixta es frágil: con esas acciones pierde cohesión, desuera de forma irregular y forma finos, que se pierden con el suero junto con grasa. Cabe esperar más finos en el suero y una recuperación de grasa y de caseína más baja que en una pasta cocida normal.</li>
+<li><strong>Desmineralización.</strong> El calcio que se solubiliza sale con el suero mientras haya desuerado. Aquí el pH baja mientras sale la mayor parte del suero, de modo que el queso queda con un Ca/ESD claramente inferior al de una pasta cocida (2,9–3,1 % en la trayectoria 7). La red resulta menos cohesiva y elástica, más quebradiza: un queso «corto», que se rompe en lugar de deformarse, impropio de una pasta cocida.</li>
+<li><strong>Acidificación excesiva en el molde, sin efecto sobre el calcio.</strong> La cuajada lleva al molde la lactosa del suero que retiene, menos la que ya se ha fermentado en la cuba, y un fermento abundante y activo. El pH sigue bajando, como en la trayectoria 7, pero desde un valor más bajo y con menos sustancia tampón, porque parte del fosfato cálcico se ha perdido con el suero. Cabe esperar un pH al desmoldeo inferior al de una pasta cocida (≈ 5,3). Como apenas sale ya suero, el Ca/ESD cambia poco en esta etapa, igual que en el Comté: el calcio que falta se perdió en la cuba.</li>
+<li><strong>Maduración desviada.</strong> Desuerar a pH más bajo aumenta la quimosina retenida en la cuajada, aunque la cocción inactiva una parte, y un queso menos mineralizado tiene menos poder tampón. Cabe esperar una proteólisis más rápida que la de una pasta cocida, con riesgo de amargor si la sal en la humedad es baja.</li>
+</ol>
+<p><strong>Conclusión.</strong> El proceso combina la acidificación adelantada de una cuajada mixta con el desuerado intenso en cuba de una cuajada enzimática. Según la regla de Mietton et al. <span class="citation" data-cites="Mietton1994">(<a href="920-referencias.html#ref-Mietton1994" role="doc-biblioref">1994</a>)</span>, a igual nivel de sinéresis, acelerar la acidificación refuerza el carácter láctico: el resultado es un queso seco pero desmineralizado, con pérdidas de rendimiento y una textura quebradiza. Para una pasta cocida, la acidificación en cuba debe ser mínima (cuajado a pH ≈ 6,5–6,6 y fermentos que se activan después, bajo prensa). La magnitud de estos efectos no puede calcularse con los datos del enunciado: depende de la cinética del fermento y de los tiempos de cada etapa.</p>
+<p><em>Dónde se explica:</em> capítulo <a href="050-coagulacion.html">La coagulación</a>, «Dos modos de coagulación»; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «Las tres etapas: cuba, molde y oreo» y «La regla de la cinética de desuerado»; <a href="060-mietton.html#sec-ca-esd">La curva Ca/ESD: la mineralización del queso</a>; capítulo <a href="070-desuerado.html">El desuerado</a>, «Factores del desuerado»; <a href="090-salado.html#sec-postacidificacion">El fenómeno de la postacidificación</a>; <a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>.</p>
+</section>
+<section id="sec-respuesta-24" class="level2" data-number="H.24">
+<h2 data-number="H.24" class="anchored" data-anchor-id="sec-respuesta-24"><span class="header-section-number">H.24</span> Cuestión 24: moldeo a pH alto y desuerado solo por gravedad</h2>
+<p><strong>El gel de partida.</strong> Cuajado a pH 6,60, el gel es de cuajo dominante, el de las pastas prensadas y las pastas blandas estabilizadas. Con un corte en grano grueso, poca agitación y sin cocción, el desuerado en cuba es mínimo: la cuajada llega al molde con un ESD bajo y con casi toda la lactosa de la leche.</p>
+<p><strong>El desuerado en el molde.</strong> El gel de cuajo es poco permeable, y sus mallas se cierran durante la sinéresis. Sin acciones mecánicas, desuera mal por gravedad. Lo que permite que el desuerado continúe en los geles mixtos es la acidificación, que aumenta la permeabilidad del gel. Con poco fermento, la acidificación es lenta, y el desuerado por gravedad también lo es.</p>
+<p><strong>Defectos esperables.</strong></p>
+<ol type="1">
+<li><strong>Queso húmedo.</strong> El queso sale del molde con una HFD demasiado alta para cualquier tecnología de pasta prensada, y con más lactosa de la que los fermentos pueden consumir antes del salado.</li>
+<li><strong>Barrera microbiológica débil.</strong> El descenso del pH es la barrera frente a microorganismos indeseables, y su velocidad importa tanto como el pH final. Con una acidificación lenta y un queso húmedo a pH alto durante muchas horas, aumenta el riesgo de que crezcan coliformes y otros contaminantes; los coliformes producen gas y dan aberturas en la pasta (<a href="912-casos-practicos.html#sec-solucion-acidificacion">caso del capítulo 8</a>).</li>
+<li><strong>Postacidificación.</strong> La lactosa que queda en el queso se fermenta más tarde, después del desmoldeo y del salado. El pH final es más bajo que el previsto. En una pasta blanda da corazón blanco y sabores ácidos o amargos; en una pasta prensada, los azúcares que no consumen los fermentos pueden alimentar fermentaciones secundarias de bacterias heterofermentativas, con defectos de sabor y de apertura.</li>
+<li><strong>Mineralización mal controlada.</strong> Cuando por fin baja el pH, el calcio que se solubiliza solo sale del queso en la medida en que siga saliendo suero. El Ca/ESD final dependerá de cuánto desuere el queso mientras se acidifica, algo que con este proceso no se controla.</li>
+</ol>
+<p><strong>Comparación con el Carré de l’Est y el Morbier.</strong> El Carré de l’Est se moldea a pH ≈ 6,25 con un EST ≈ 22 %, sigue desuerando en el molde mientras se acidifica y se desmoldea a pH ≈ 4,9, con el EST en ≈ 38 % y el Ca/ESD bajado de ≈ 3,25 a ≈ 1,9 %: es una cuajada mixta que desuera por gravedad porque la acidificación la hace permeable. El Morbier se moldea a pH ≈ 6,35 con un EST ≈ 29 % y se prensa. El caso de la cuestión no cumple las condiciones de ninguno de los dos: moldea a un pH más alto que ambos, como una pasta prensada, pero sin prensar y sin desuerado en cuba, y con una acidificación demasiado lenta para dar al gel la permeabilidad que necesita el desuerado por gravedad. Para desuerar por gravedad hay que moldear una cuajada mixta, ya acidificada, como el Carré de l’Est; para moldear a pH alto hay que desuerar en cuba o prensar, como el Morbier o el Comté. Como en la cuestión anterior, puede preverse el sentido de los efectos, no su magnitud.</p>
+<p><em>Dónde se explica:</em> capítulo <a href="050-coagulacion.html">La coagulación</a>, «Dos modos de coagulación»; capítulo <a href="060-mietton.html">El mapa tecnológico del queso</a>, «Un ejemplo: tres cuajadas durante el desuerado en molde»; capítulo <a href="070-desuerado.html">El desuerado</a>, «Mecanismos del desuerado»; capítulo <a href="080-acidificacion.html">La acidificación</a>, «La curva de acidificación»; <a href="090-salado.html#sec-postacidificacion">El fenómeno de la postacidificación</a>.</p>
+</section>
+<section id="sec-respuesta-25" class="level2" data-number="H.25">
+<h2 data-number="H.25" class="anchored" data-anchor-id="sec-respuesta-25"><span class="header-section-number">H.25</span> Cuestión 25: un Gamonéu con exceso de cuajo rico en pepsina, grano desigual y despizcado</h2>
+<p>El caso combina dos errores que se refuerzan: uno de biocatalizador (el coagulante) y uno de equipo y de operación en cuba (el corte y la agitación). A ellos se suma el despizcado, que es práctica habitual en el Gamonéu, pero cuyo efecto empeora con una cuajada como la que dan esos errores. Las consecuencias se ven sobre todo en la maduración, porque determinan si el queso puede airearse y desarrollar el moho.</p>
+<p><strong>1. El coagulante: demasiado y poco específico.</strong></p>
+<ul>
+<li><strong>Especificidad.</strong> La quimosina corta la κ-caseína casi solo en el enlace Phe105–Met106; la pepsina es mucho menos específica y corta las caseínas por muchos más puntos. Lo que distingue a un buen coagulante es la relación entre su actividad coagulante y su actividad proteolítica general, y un cuajo rico en pepsina, como el de animales adultos, tiene una relación peor.</li>
+<li><strong>Retención.</strong> La cuajada retiene una fracción del coagulante añadido (entre el 1 y el 20 %, según Walstra et al. <span class="citation" data-cites="Walstra2006">(<a href="920-referencias.html#ref-Walstra2006" role="doc-biblioref">2006</a>)</span>), que es uno de los factores que más influyen en la velocidad de la proteólisis. En la elaboración del Gamonéu no hay cocción, la operación que inactiva gran parte del coagulante en las pastas cocidas. Con una dosis excesiva, queda en la pasta mucha más actividad proteolítica de la necesaria.</li>
+<li><strong>Rendimiento.</strong> Una proteólisis general excesiva convierte caseína en péptidos solubles que se pierden con el suero y reduce el rendimiento.</li>
+<li><strong>Amargor.</strong> El amargor aparece cuando se acumulan péptidos hidrófobos que las peptidasas no degradan con suficiente rapidez. Con un coagulante poco específico y en exceso, la producción de péptidos supera su degradación. El cambio de coagulante es una de las causas que McSweeney <span class="citation" data-cites="McSweeney2007Amargor">(<a href="920-referencias.html#ref-McSweeney2007Amargor" role="doc-biblioref">2007</a>)</span> propone revisar ante un amargor inesperado.</li>
+<li><strong>Variabilidad.</strong> La actividad de la pepsina depende mucho del pH, de modo que la proteólisis variará de una fabricación a otra, y dentro del queso, con el pH de cada zona.</li>
+</ul>
+<p><strong>2. La cuba y el corte.</strong></p>
+<ul>
+<li><strong>Una cuba pensada para otra cuajada.</strong> La cuba holandesa, de funcionamiento parecido al de las cubas doble O, se diseñó para pastas prensadas no cocidas como el Edam, de cuajada enzimática, poco desmineralizada, contráctil y resistente, que admite acciones mecánicas intensas. Las palas de movimiento rotativo golpean el grano; un útil que desgarra la cuajada en lugar de cortarla no puede dar granos regulares.</li>
+<li><strong>Grano desigual.</strong> Los granos de distinto tamaño desueran a velocidades muy distintas, porque el tiempo característico de desuerado crece con el cuadrado de su dimensión, y llegan al moldeo con distinta humedad y distinta lactosa. En el molde, esas diferencias se convierten en zonas con más suero que acidifican de forma irregular, con diferencias de HFD y de Ca/ESD dentro del mismo queso.</li>
+<li><strong>Un grano con pared, pero blando.</strong> Las acciones mecánicas aceleran la sinéresis, y la sinéresis contrae antes la superficie del grano que su interior. Con un gel firme y contráctil por el exceso de cuajo, la agitación con palas rotativas, se suba o no la temperatura, da al exterior del grano consistencia y una pared menos permeable que la de un grano recién cortado. Es el mismo principio que el endurecimiento superficial que produce una cocción rápida (<a href="912-casos-practicos.html#sec-solucion-desuerado">caso del capítulo 7</a>): la capa menos permeable limita la salida del suero de todo el grano. Pero, sin cocción, el grano no llega a la firmeza del de una pasta cocida: el interior sigue blando. Un corte irregular y una agitación que desgarra el grano forman finos, que se pierden con el suero y reducen el rendimiento.</li>
+<li><strong>Carácter enzimático y desmineralización.</strong> El exceso de cuajo da un gel más firme y contráctil, con rasgos de cuajada enzimática. Pero el carácter de la cuajada no lo fija la dosis de cuajo, sino el orden y el peso relativo de la acidificación y del desuerado. Al acidificarse, el fosfato cálcico coloidal pasa a la fase acuosa y la red de caseína pierde el calcio que le da cohesión. Como el grano retiene el suero detrás de su pared, ese calcio no sale del queso: se queda en la fase acuosa. El queso puede tener un Ca/ESD total relativamente alto y, sin embargo, una red pobre en calcio unido a la caseína, que es el que da la cohesión. La desmineralización reduce la cohesión de la cuajada, y los granos se sueldan mal entre sí. Puede además acelerar la proteólisis: O’Mahony et al. <span class="citation" data-cites="OMahony2005">(<a href="920-referencias.html#ref-OMahony2005" role="doc-biblioref">2005</a>)</span> consideran probable que la solubilización del fosfato cálcico coloidal haga la caseína más accesible a la quimosina, y ese efecto se sumaría al del exceso de coagulante.</li>
+</ul>
+<p><strong>3. El despizcado.</strong> Es práctica habitual en el Gamonéu. Romper a mano los granos y amasar la cuajada antes de llenar los moldes reduce la estructura de granos y cierra parte de los canales entre ellos, por los que sale el suero en el molde. En términos de la ley de Darcy, la masa amasada tiene menos porosidad y menos permeabilidad, y el suero tiene que recorrer distancias mayores, de modo que el desuerado en el molde es más lento y menos completo. Con una cuajada bien desuerada, el efecto se limita a dar una masa más cerrada. Con la cuajada de este caso, de granos desiguales que retienen suero detrás de su pared, el amasado encierra ese suero en la masa, con su lactosa, y el queso sigue acidificando sin perderlo: queda húmedo y ácido, con riesgo de postacidificación. Con una red desmineralizada y granos poco cohesionados, la pasta resulta granulosa y friable, la textura propia de las cuajadas desmineralizadas.</p>
+<p><strong>4. Las consecuencias en la maduración: un Gamonéu sin azul.</strong> El Gamonéu de elaboración tradicional tiene vetas azules, aunque menos que el Cabrales, porque su tecnología (granos más pequeños, prensado ligero opcional, despizcado y ahumado) dificulta la entrada de aire. El pliego vigente describe un queso de pasta blanca o blanco amarillenta, con leves afloraciones verde azuladas en los bordes <span class="citation" data-cites="PliegoGamoneu2024">(<a href="920-referencias.html#ref-PliegoGamoneu2024" role="doc-biblioref">Consejo Regulador de la DOP Gamonéu, 2024</a>)</span>, que refleja una evolución de la tecnología en ese sentido. <em>P. roqueforti</em> es aerobio, y su desarrollo en el interior depende de que entre oxígeno. En este caso, una masa todavía más compacta y húmeda, cerrada además por el ahumado según su intensidad, limita aún más la entrada de oxígeno, y el azul puede quedar reducido a los bordes o desaparecer. Es una explicación coherente con el mecanismo, pero sin datos experimentales no se puede confirmar. Las consecuencias son:</p>
+<ul>
+<li><strong>Pasta blanca, granulosa, ácida y friable,</strong> sin desarrollo de azul en el interior.</li>
+<li><strong>Aroma.</strong> En el Gamonéu, el aroma es sobre todo de origen lipolítico <span class="citation" data-cites="GonzalezDeLlano1990">(<a href="920-referencias.html#ref-GonzalezDeLlano1990" role="doc-biblioref">González de Llano et&nbsp;al., 1990</a>)</span>: ácidos grasos libres, metilcetonas y alcoholes secundarios que proceden de la acción del moho sobre la grasa. Con menos moho, ese aroma será más débil que en un Gamonéu bien elaborado.</li>
+<li><strong>Proteólisis.</strong> Sin el moho, que en los azules tiene una intensa actividad proteolítica, la proteólisis de la pasta queda en manos del coagulante retenido y de las enzimas de los fermentos. Con un exceso de pepsina, es una proteólisis poco específica, con riesgo de amargor.</li>
+</ul>
+<p><strong>5. Correcciones.</strong></p>
+<ul>
+<li>Usar un cuajo rico en quimosina, a la dosis justa para la coagulación. El pliego del Gamonéu admite cuajo animal u otros coagulantes autorizados, de modo que la elección es libre.</li>
+<li>En la cuba, cortar con herramientas bien afiladas y a la firmeza adecuada, moderar la intensidad de la agitación y comprobar la regularidad del grano por tamizado o por análisis de imagen y por las pérdidas en el suero (finos y grasa).</li>
+<li>Despizcar una cuajada bien desuerada y de grano regular, sin amasar la masa más de lo necesario, para no encerrar suero ni impedir la aireación posterior.</li>
+<li>Asegurar una sal suficiente en la fase acuosa, que frena la hidrólisis que da el péptido amargo β-CN (193–209).</li>
+<li>Revisar la intensidad y el momento del ahumado, que también condiciona la entrada de oxígeno.</li>
+</ul>
+<p><strong>6. Para ampliar: la rotura con cucharón en el Gamonéu del puertu.</strong> El enunciado plantea un corte mecánico, pero en la elaboración tradicional del Gamonéu del puertu la leche se cuaja en cubas pequeñas, de no más de 200 L, y la cuajada no se corta con liras ni en cuba automática: se rompe a mano con un cucharón o garcilla, sin bordes de corte. La herramienta no corta el gel, lo desgarra y lo desmenuza. El resultado es una cuajada de fragmentos muy irregulares en tamaño y en forma, con superficies rotas en lugar de caras de corte limpias. Los efectos previsibles, coherentes con los mecanismos del corte y del desuerado, son:</p>
+<ul>
+<li><strong>Pérdida de rendimiento.</strong> Desgarrar el gel produce más finos que cortarlo, y los finos se van con el suero. La rotura del gel libera también grasa, que no queda retenida en la red de caseína. Las dos pérdidas reducen la recuperación de materia seca y de grasa en el queso.</li>
+<li><strong>Desuerado irregular entre fragmentos.</strong> Como el tiempo característico de desuerado crece con el cuadrado de la dimensión del grano, una distribución de tamaños muy ancha da fragmentos pequeños que desueran deprisa y fragmentos grandes que retienen suero. La cuajada llega al molde con humedad y lactosa muy desiguales, y esas diferencias se trasladan al queso: zonas de distinta HFD, que acidifican de forma distinta y terminan con distinto pH y distinto Ca/ESD.</li>
+<li><strong>Desuerado irregular en el molde.</strong> Los finos y los fragmentos pequeños pueden ocupar los huecos entre los mayores y reducir la permeabilidad de la masa en el sentido de la ley de Darcy, de modo que el desuerado en el molde también será desigual de un punto a otro del queso. Es una deducción a partir de la teoría, que sin datos experimentales no se puede confirmar ni cuantificar.</li>
+<li><strong>Maduración heterogénea.</strong> Las diferencias de humedad, pH y desmineralización dentro del queso se traducen en una proteólisis y una textura desiguales, porque la actividad del coagulante retenido y la textura dependen del pH y del calcio de cada zona.</li>
+<li><strong>Variabilidad entre fabricaciones.</strong> La rotura manual depende del operario, de la firmeza del gel en el momento de romper y del tiempo dedicado. Sin un corte reproducible, la distribución de tamaños cambia de una fabricación a otra, y con ella el rendimiento y la composición del queso.</li>
+<li><strong>Un posible efecto sobre el azul, no verificado.</strong> Una masa de fragmentos irregulares, si no se amasa ni se prensa, puede dejar huecos irregulares entre ellos, cavidades donde <em>P. roqueforti</em> podría instalarse. El despizcado, que es práctica habitual, reduce esa apertura. Sin datos analíticos detallados no se puede determinar cuál de los dos efectos predomina en la elaboración tradicional.</li>
+</ul>
+<p>El despizcado y el uso del cucharón se describen aquí a partir del conocimiento de la elaboración tradicional, no de la bibliografía; los efectos anteriores se deducen del tamaño y la regularidad del grano, de la ley de Darcy y de la relación entre pH, desmineralización y proteólisis. Puede preverse su sentido, no su magnitud.</p>
+<p><em>Dónde se explica:</em> capítulo <a href="030-biocatalizadores.html">Los biocatalizadores: coagulantes y fermentos</a>, «Coagulantes»; <a href="060-mietton.html#sec-panel-ph">El panel izquierdo: por qué importa el pH</a>; capítulo <a href="070-desuerado.html">El desuerado</a>, «Factores del desuerado»; <a href="070-desuerado.html#sec-sineresis-cuantitativa">Una aproximación cuantitativa</a>; <a href="070-desuerado.html#sec-regularidad-corte">La regularidad del corte y su medida</a>; <a href="090-salado.html#sec-postacidificacion">El fenómeno de la postacidificación</a>; <a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>; <a href="100-maduracion.html#sec-mohos">El caso de los quesos con mohos</a>; <a href="100-maduracion.html#sec-cabrales-gamoneu">Dos quesos asturianos con mohos: Cabrales y Gamonéu</a>.</p>
+</section>
+<section id="sec-respuesta-26" class="level2" data-number="H.26">
+<h2 data-number="H.26" class="anchored" data-anchor-id="sec-respuesta-26"><span class="header-section-number">H.26</span> Cuestión 26: un Gamonéu de pasta más blanca</h2>
+<p><strong>El punto de partida.</strong> <em>P. roqueforti</em> es aerobio y se desarrolla donde llega el oxígeno. Una tecnología que cierra más la pasta y la corteza (masa más compacta, ahumado más intenso o más temprano) reduce la superficie colonizada por el moho y la cantidad de grasa y de proteína sobre la que actúa. El agua no es el factor limitante: con actividades de agua del orden de 0,95–0,97, su crecimiento no está limitado.</p>
+<p><strong>Efectos esperables en el aroma.</strong></p>
+<ul>
+<li><strong>Menos aroma de moho.</strong> En el Gamonéu, los compuestos volátiles más abundantes del queso maduro son ácidos grasos libres de 4 a 14 átomos de carbono, metilcetonas de cadena impar (2-heptanona y, sobre todo, 2-nonanona) y los alcoholes secundarios correspondientes, que proceden de la β-oxidación de los ácidos grasos por <em>Penicillium</em> <span class="citation" data-cites="GonzalezDeLlano1990">(<a href="920-referencias.html#ref-GonzalezDeLlano1990" role="doc-biblioref">González de Llano et&nbsp;al., 1990</a>)</span>. Con menos moho, se forman menos metilcetonas y alcoholes secundarios, y el aroma característico de los azules se debilita.</li>
+<li><strong>Menos lipólisis.</strong> El moho tiene además una intensa actividad lipolítica. Con menos moho se liberan menos ácidos grasos libres, que aportan notas propias y son además el sustrato de las metilcetonas.</li>
+<li><strong>Un perfil con otro equilibrio.</strong> Al debilitarse los compuestos de origen fúngico, ganan peso relativo las notas que no dependen del moho: las lácticas de los fermentos y, en el Gamonéu, el ahumado.</li>
+</ul>
+<p><strong>Efectos esperables en el sabor y en la textura.</strong> <em>P. roqueforti</em> tiene una intensa actividad proteolítica. Con menos moho, la proteólisis queda sobre todo en manos del coagulante retenido, de la plasmina y de las peptidasas de las bacterias, y será menos extensa: menos aminoácidos libres y menos amoníaco, un sabor menos intenso y una pasta que se ablanda menos durante la maduración.</p>
+<p><strong>Conclusión.</strong> Una pasta más blanca no es un defecto de maduración, sino el resultado de una tecnología que limita la aireación. Su consecuencia esperable es un queso de aroma y sabor menos intensos y menos característicos de los azules, con más peso relativo del ahumado y de las notas lácticas. Es la otra cara del caso práctico del Gamonéu del capítulo <a href="100-maduracion.html">La maduración</a>, que busca intensificar el aroma sin aumentar las vetas. Puede preverse el sentido de estos cambios, pero no su magnitud: los datos de compuestos volátiles del Gamonéu citados proceden de tres lotes analizados en los años ochenta, y no comparan quesos de pasta blanca con quesos de pasta veteada.</p>
+<p><em>Dónde se explica:</em> <a href="100-maduracion.html#sec-proteolisis">Proteólisis</a>; capítulo <a href="100-maduracion.html">La maduración</a>, «Lipólisis»; <a href="100-maduracion.html#sec-flora-maduracion">La flora de maduración</a>; <a href="100-maduracion.html#sec-mohos">El caso de los quesos con mohos</a>; <a href="100-maduracion.html#sec-cabrales-gamoneu">Dos quesos asturianos con mohos: Cabrales y Gamonéu</a>; <a href="090-salado.html">El salado</a>.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list" style="display: none">
+<div id="ref-PliegoGamoneu2024" class="csl-entry" role="listitem">
+Consejo Regulador de la DOP Gamonéu. (2024). <em>Pliego de condiciones de la Denominación de Origen Protegida «Gamonéu»</em>. <a href="https://mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/queso_gamoneu_2024_01_12_tcm30-210476.pdf">https://mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/queso_gamoneu_2024_01_12_tcm30-210476.pdf</a>
+</div>
+<div id="ref-Crow1986" class="csl-entry" role="listitem">
+Crow, V. L. (1986). Utilization of lactate isomers by <span>Propionibacterium freudenreichii</span> subsp. shermanii: regulatory role for intracellular pyruvate. <em>Applied and Environmental Microbiology</em>, <em>52</em>, 352-358.
+</div>
+<div id="ref-Fox2017" class="csl-entry" role="listitem">
+Fox, P. F., Guinee, T. P., Cogan, T. M. y McSweeney, P. L. H. (2017). <em>Fundamentals of Cheese Science</em> (2.ª ed.). Springer. <a href="https://doi.org/10.1007/978-1-4899-7681-9">https://doi.org/10.1007/978-1-4899-7681-9</a>
+</div>
+<div id="ref-Geurts1972" class="csl-entry" role="listitem">
+Geurts, T. J. (1972). <em>Diffusie van zout en water bij het zouten van kaas</em> [Tesis doctoral, Landbouwhogeschool Wageningen]. <a href="https://edepot.wur.nl/309775">https://edepot.wur.nl/309775</a>
+</div>
+<div id="ref-GonzalezDeLlano1990" class="csl-entry" role="listitem">
+González de Llano, D., Ramos, M., Polo, C., Sanz, J. y Martínez-Castro, I. (1990). Evolution of the volatile components of an artisanal blue cheese during ripening. <em>Journal of Dairy Science</em>, <em>73</em>(7), 1676-1683. <a href="https://doi.org/10.3168/jds.S0022-0302(90)78842-X">https://doi.org/10.3168/jds.S0022-0302(90)78842-X</a>
+</div>
+<div id="ref-JarosRohm2017" class="csl-entry" role="listitem">
+Jaros, D. y Rohm, H. (2017). Rennets: Applied Aspects. En P. L. H. McSweeney, P. F. Fox, P. D. Cotter, y D. W. Everett (Eds.), <em>Cheese: Chemistry, Physics and Microbiology</em> (4.ª ed.). Academic Press. <a href="https://doi.org/10.1016/B978-0-12-417012-4.00003-X">https://doi.org/10.1016/B978-0-12-417012-4.00003-X</a>
+</div>
+<div id="ref-Macedo1996" class="csl-entry" role="listitem">
+Macedo, I. Q., Faro, C. J. y Pires, E. M. (1996). Caseinolytic Specificity of Cardosin, an Aspartic Protease from the Cardoon Cynara cardunculus L.: Action on Bovine αs- and β-Casein and Comparison with Chymosin. <em>Journal of Agricultural and Food Chemistry</em>, <em>44</em>(1), 42-47. <a href="https://doi.org/10.1021/jf9406929">https://doi.org/10.1021/jf9406929</a>
+</div>
+<div id="ref-Mahaut2003" class="csl-entry" role="listitem">
+Mahaut, M., Jeantet, R. y Brulé, G. (2003). <em>Introducción a la tecnología quesera</em>. Acribia.
+</div>
+<div id="ref-McSweeney2007Amargor" class="csl-entry" role="listitem">
+McSweeney, P. L. H. (2007). How can the problem of bitterness in cheese be solved? En P. L. H. McSweeney (Ed.), <em>Cheese Problems Solved</em> (pp. 194-195). Woodhead Publishing.
+</div>
+<div id="ref-Mietton1994" class="csl-entry" role="listitem">
+<span class="nocase">Mietton, B., Desmazeaud, M., de Roissart, H. y Weber, F.</span> (1994). La transformation du lait en fromage. En <span class="nocase">H. de Roissart y F. M. Luquet (Eds.)</span>, <em>Bactéries lactiques: aspects fondamentaux et technologiques</em> (Vol. 2, pp. 55-133). Lorica.
+</div>
+<div id="ref-OMahony2005" class="csl-entry" role="listitem">
+O’Mahony, J. A., Lucey, J. A. y McSweeney, P. L. H. (2005). Chymosin-mediated proteolysis, calcium solubilization, and texture development during the ripening of <span>Cheddar</span> cheese. <em>Journal of Dairy Science</em>, <em>88</em>(9), 3101-3114. <a href="https://doi.org/10.3168/jds.S0022-0302(05)72992-1">https://doi.org/10.3168/jds.S0022-0302(05)72992-1</a>
+</div>
+<div id="ref-Ordiales2013" class="csl-entry" role="listitem">
+Ordiales, E., Benito, M. J., Martín, A., Fernández, M., Hernández, A. y Córdoba, M. de G. (2013). Proteolytic effect of Cynara cardunculus rennet for use in the elaboration of «Torta del Casar» cheese. <em>Journal of Dairy Research</em>, <em>80</em>(4), 429-438.
+</div>
+<div id="ref-Sicard2010" class="csl-entry" role="listitem">
+Sicard, M. (2010). <em>Méthodes, concepts et outils des systèmes complexes pour maîtriser les procédés alimentaires. Application à l’affinage de camemberts</em> [Tesis doctoral, AgroParisTech]. <a href="https://pastel.hal.science/tel-00450100">https://pastel.hal.science/tel-00450100</a>
+</div>
+<div id="ref-Walstra2006" class="csl-entry" role="listitem">
+Walstra, P., Wouters, J. T. M. y Geurts, T. J. (2006). <em>Dairy Science and Technology</em> (2.ª ed.). CRC Press, Taylor &amp; Francis.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+<nav class="page-navigation" aria-label="Página">
+  <div class="nav-page nav-page-previous">
+      <a href="./912-casos-practicos.html" class="pagination-link" aria-label="Casos prácticos resueltos">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">G</span>&nbsp; <span class="chapter-title">Casos prácticos resueltos</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./920-referencias.html" class="pagination-link" aria-label="Referencias">
+        <span class="nav-page-text"><span class="chapter-number">I</span>&nbsp; <span class="chapter-title">Referencias</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Juan Riera · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">CC BY-NC-SA 4.0</a></p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="https://talamera.com">talamera.com</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

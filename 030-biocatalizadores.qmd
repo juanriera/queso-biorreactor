@@ -139,7 +139,7 @@ En los quesos tradicionales de leche cruda, la flora secundaria es mucho más di
 ::: {.callout-note}
 ## Caso práctico: ¿qué son los bacteriófagos y cómo se evita la infección del fermento?
 
-Beresford [-@Beresford2007Fagos] describe los bacteriófagos de las bacterias lácticas y las estrategias que usa la industria para proteger los fermentos.
+Una infección del fermento por fagos hace más lenta la producción de ácido o, en casos extremos, la detiene. Altera los horarios de fabricación, reduce la calidad y puede impedir que se obtenga queso. Las grandes plantas automatizadas son especialmente vulnerables: manejan volúmenes de fermento que favorecen la proliferación de los fagos y toleran peor una acidificación irregular. Sin un sistema de control, la fabricación a gran escala no sería viable. Beresford [-@Beresford2007Fagos] describe los bacteriófagos de las bacterias lácticas y las estrategias que usa la industria para proteger los fermentos.
 
 1. Describe el ciclo lítico. ¿Qué dos parámetros del ciclo determinan la gravedad de una infección?
 2. Un fermento con 10⁶ ufc/mL y un tiempo de generación de 30 min se infecta con 1 ufp/mL de un fago con el mismo tiempo de generación y un tamaño de explosión de 100. ¿Por qué desaparece el fermento en unos 150 min aunque siga creciendo?
