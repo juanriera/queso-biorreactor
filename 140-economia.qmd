@@ -105,9 +105,9 @@ Para repartir el coste por kilogramo hay que expresar la composición en g/L. Lo
 
 Con el presupuesto:
 
-$$ \text{Precio MG} = \frac{0\text{,}583 \times 0\text{,}40}{42\text{,}213} \times 1000 \approx 5\text{,}524\ \text{€/kg} $$
+$$ \text{Precio MG} = \frac{\text{0,583} \times \text{0,40}}{\text{42,213}} \times 1000 \approx \text{5,524}\ \text{€/kg} $$
 
-$$ \text{Precio MP} = \frac{0\text{,}583 \times 0\text{,}60}{35\text{,}521} \times 1000 \approx 9\text{,}848\ \text{€/kg} $$
+$$ \text{Precio MP} = \frac{\text{0,583} \times \text{0,60}}{\text{35,521}} \times 1000 \approx \text{9,848}\ \text{€/kg} $$
 
 Aunque el reparto fuese del 50 % para cada uno, el coste unitario de la proteína seguiría siendo mayor (6,906 frente a 8,206 €/kg), porque la proteína está en menor concentración: el mismo coste se reparte entre menos kilogramos.
 
@@ -282,7 +282,7 @@ No hay una función conocida que prediga cómo se reparte ese exceso. Por eso es
 
 La estandarización es en sí un cálculo de balance. Por ejemplo, para preparar una cuba de 50 000 L a 34,5 g/L de MP y 57,3 g/L de MG (1725 kg de MP y 2865 kg de MG) a partir de leche entera, nata de suero, fermentos y nata, la proteína y el volumen que faltan se completan con retentado de ultrafiltración (B, a 90 g/L de MP) y leche desnatada (A, a 32 g/L), resolviendo el sistema:
 
-$$ A + B = 3400\ \text{L} \qquad 0\text{,}032\,A + 0\text{,}090\,B = 178\ \text{kg de MP} $$
+$$ A + B = 3400\ \text{L} \qquad \text{0,032}\,A + \text{0,090}\,B = 178\ \text{kg de MP} $$
 
 de donde B = 1193 L y A = 2207 L. En esta secuencia se juega buena parte del rendimiento y de la regularidad del producto.
 

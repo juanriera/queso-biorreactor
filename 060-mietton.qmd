@@ -318,9 +318,9 @@ La figura puede usarse al revés. A partir del análisis de un queso (HFD y, sob
 
 **Ejemplo [@Mietton1994].** Un queso con aspecto de pasta blanda, de 2 kg, da en el análisis EST = 51 %, MG = 28 % y Ca = 0,53 %.
 
-$$ \mathrm{HFD} = \frac{100 - 51}{100 - 28} \times 100 = 68\text{,}1\ \% $$
+$$ \mathrm{HFD} = \frac{100 - 51}{100 - 28} \times 100 = \text{68,1}\ \% $$
 
-$$ \mathrm{Ca/ESD} = \frac{0\text{,}53}{51 - 28} \times 100 = 2\text{,}3\ \% $$
+$$ \mathrm{Ca/ESD} = \frac{\text{0,53}}{51 - 28} \times 100 = \text{2,3}\ \% $$
 
 La figura indica:
 
@@ -409,7 +409,7 @@ $$ \text{HFD} = \frac{f\,(A/P)}{1 + f\,(A/P)} $$
 | Semiduro | 1,5–2 | Meses | 55–62 | Firme o semiduro, 54–69 |
 | Duro | < 1,2 | Años | < 49 | Duro y extraduro, < 51–56 |
 
-: Clasificación por la relación agua/proteína según Walstra et al. [-@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = 0\text{,}8$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
+: Clasificación por la relación agua/proteína según Walstra et al. [-@Walstra2006] y su equivalencia aproximada en HFD. La HFD está calculada con $f = \text{0,8}$, un valor supuesto para el conjunto de los quesos y no un dato de la fuente: la equivalencia es orientativa. {#tbl-walstra-hfd}
 
 Las correspondencias con los límites del Codex (@tbl-codex-consistencia) son razonables, lo que confirma que la humedad referida a la materia no grasa es el criterio de fondo de todas estas clasificaciones.
 
