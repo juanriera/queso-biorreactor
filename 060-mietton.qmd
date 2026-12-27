@@ -322,11 +322,17 @@ $$ \mathrm{HFD} = \frac{100 - 51}{100 - 28} \times 100 = \text{68,1}\ \% $$
 
 $$ \mathrm{Ca/ESD} = \frac{\text{0,53}}{51 - 28} \times 100 = \text{2,3}\ \% $$
 
+La @fig-mietton-inverso muestra en rojo el recorrido inverso de este queso, que queda entre las trayectorias 4 y 5.
+
+![Uso inverso del mapa tecnológico de la @fig-mietton. En rojo, recorrido del queso del ejemplo, desde su HFD (68,1 %) hasta el pH de cuajado. Azul: subsistema cuba; beige: subsistema queso sólido (más claro, el oreo). Adaptado de Mietton et al. [-@Mietton1994, fig. 39].](imagenes/060/mietton_uso_inverso.svg){#fig-mietton-inverso width=85%}
+
 La figura indica:
 
 - un pH al desmoldeo de ≈ 5,20–5,25;
 - una tecnología intermedia entre las pastas blandas estabilizadas y las pastas prensadas, con moldeo hacia un ESD del 17–18 %;
 - un pH de cuajado de ≈ 6,50.
+
+El tramo horizontal en cuba es una simplificación: los fermentos siguen acidificando durante el trabajo en cuba, de modo que el pH al moldeo es algo menor que el de cuajado. Por eso, el pH de cuajado que se obtiene en la lectura inversa debe entenderse como un valor mínimo.
 
 Para intentar reproducir el queso, el punto de partida es ajustar los factores de desuerado que permitan obtener esos valores de HFD y Ca/ESD.
 
