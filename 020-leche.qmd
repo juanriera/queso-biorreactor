@@ -41,7 +41,7 @@ Las leches de oveja y de cabra tienen composiciones distintas (@tbl-especies). L
 
 Desde el punto de vista físico, la leche es un sistema de tres fases superpuestas (@fig-emulsion): una **emulsión** de glóbulos de grasa, una **suspensión coloidal** de micelas de caseína y una **disolución** de lactosa, sales y proteínas séricas. Cada fase se comporta de forma distinta en el proceso: la grasa se separa por centrifugación y queda atrapada en el gel; las micelas son las que coagulan y forman la red; lo disuelto pasa al suero y solo queda en el queso la parte contenida en el agua retenida.
 
-![La leche como emulsión, suspensión coloidal y disolución, vista a tres aumentos sucesivos. Cada círculo amplía la zona marcada en el anterior (×10 y ×20, es decir, ×200 entre el primero y el tercero). Tamaños de los glóbulos grasos y de las micelas según Tetra Pak [-@TetraPak2025, cap. 2]; los de las proteínas séricas, la lactosa y los iones son orientativos, como en la @fig-tamanos. Elaboración propia.](imagenes/020/leche_emulsion_suspension.svg){#fig-emulsion width=100%}
+![La leche como emulsión, suspensión coloidal y disolución, vista a tres aumentos sucesivos. Cada círculo amplía la zona marcada en el anterior (×10 y ×20, es decir, ×200 entre el primero y el tercero). Tamaños de los glóbulos grasos y de las micelas según Tetra Pak [-@TetraPak2025, cap. 2]; los de las proteínas séricas, la lactosa y los iones son orientativos, como en la @fig-tamanos. Composición propia a partir de una ilustración generada con inteligencia artificial.](imagenes/020/leche_emulsion_suspension_3d.svg){#fig-emulsion width=100%}
 
 | | Emulsión | Suspensión coloidal | Disolución |
 |:---|:---|:---|:---|
@@ -72,7 +72,7 @@ En la leche, las caseínas no están en disolución sino organizadas en **micela
 
 El modelo de estructura más aceptado hoy es el de los **nanoagregados de fosfato cálcico** (@fig-micela): las caseínas αs1, αs2 y β se unen por sus grupos fosfoserina a pequeños agregados de fosfato cálcico distribuidos por toda la micela, y entre sí por interacciones hidrófobas; la κ-caseína, que apenas está fosforilada, queda en la superficie [@Dalgleish2011].
 
-![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Elaboración propia a partir de Dalgleish [-@Dalgleish2011].](imagenes/020/micela_caseina.svg){#fig-micela width=85%}
+![Estructura de la micela de caseína según el modelo de nanoagregados de fosfato cálcico. Representación artística sin escala, generada con inteligencia artificial, con rótulos de elaboración propia; modelo descrito por Dalgleish [-@Dalgleish2011].](imagenes/020/micela_caseina_3d.svg){#fig-micela width=100%}
 
 Dos rasgos de su estructura son decisivos para la quesería:
 
